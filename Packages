@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1795929982
-PACKAGES: 1854
+TIMESTAMP: 1795930891
+PACKAGES: 1855
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -26352,6 +26352,32 @@ SIZE: 2170880
 SLOT: 6
 USE: X abi_x86_64 amd64 elibc_glibc kernel_linux pulseaudio
 MTIME: 1795578274
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-qt/qtbase-6.11.2:6[wayland] dev-util/wayland-scanner virtual/pkgconfig app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.27.0:* virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1795930574
+CPV: kde-misc/kdeconnect-26.08.3-r1
+DEFINED_PHASES: compile configure info install nofetch postinst postrm preinst prepare test unpack
+DEPEND: dev-libs/libei dev-libs/openssl:0/4= >=dev-libs/wayland-1.15.0 >=dev-qt/qtbase-6.11.2:6/6.12.1=[dbus,gui,network,wayland,widgets,X] >=dev-qt/qtdeclarative-6.11.2:6[widgets] >=dev-qt/qtmultimedia-6.11.2:6 >=kde-frameworks/kcolorscheme-6.27.0:6 >=kde-frameworks/kconfig-6.27.0:6[qml] >=kde-frameworks/kcoreaddons-6.27.0:6 >=kde-frameworks/kcrash-6.27.0:6 >=kde-frameworks/kdbusaddons-6.27.0:6 >=kde-frameworks/kguiaddons-6.27.0:6 >=kde-frameworks/ki18n-6.27.0:6 >=kde-frameworks/kiconthemes-6.27.0:6 >=kde-frameworks/kio-6.27.0:6 >=kde-frameworks/kirigami-6.27.0:6 >=kde-frameworks/kitemmodels-6.27.0:6 >=kde-frameworks/knotifications-6.27.0:6 >=kde-frameworks/kpeople-6.27.0:6 >=kde-frameworks/kservice-6.27.0:6 >=kde-frameworks/kstatusnotifieritem-6.27.0:6 >=kde-frameworks/kwidgetsaddons-6.27.0:6 >=kde-frameworks/kwindowsystem-6.27.0:6 >=kde-frameworks/qqc2-desktop-style-6.27.0:6 >=kde-frameworks/solid-6.27.0:6 sys-apps/dbus dev-libs/libevdev >=media-libs/pulseaudio-qt-1.4:0/5= x11-libs/libfakekey x11-libs/libX11 x11-libs/libXtst x11-libs/libxkbcommon dev-libs/wayland-protocols dev-qt/qtbase:6
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: bluetooth +digitizer pulseaudio telephony X debug test selinux
+KEYWORDS: amd64 arm64 ~ppc64 ~x86
+LICENSE: GPL-2+
+MD5: 39910ec54e714ea33eb0f7d74496590a
+PATH: pkgs-kde-misc/kdeconnect-26.08.3-r1-1.gpkg.tar
+PROVIDES: x86_64: kdeconnect.so kdeconnect_battery.so kdeconnect_clipboard.so kdeconnect_connectivity_report.so kdeconnect_contacts.so kdeconnect_digitizer.so kdeconnect_findmyphone.so kdeconnect_findthisdevice.so kdeconnect_lockdevice.so kdeconnect_mousepad.so kdeconnect_mpriscontrol.so kdeconnect_mprisremote.so kdeconnect_notifications.so kdeconnect_pausemusic.so kdeconnect_ping.so kdeconnect_presenter.so kdeconnect_remotecommands.so kdeconnect_remotecontrol.so kdeconnect_remotekeyboard.so kdeconnect_remotesystemvolume.so kdeconnect_runcommand.so kdeconnect_screensaver_inhibit.so kdeconnect_sendnotifications.so kdeconnect_sftp.so kdeconnect_share.so kdeconnect_shareinputdevices.so kdeconnect_shareinputdevicesremote.so kdeconnect_sms.so kdeconnect_systemvolume.so kdeconnect_telephony.so kdeconnect_virtualmonitor.so kdeconnectfileitemaction.so libkdeconnect_findthisdevice_qmlhelper.so libkdeconnectcore.so.26 libkdeconnectdeclarativeplugin.so
+RDEPEND: dev-libs/libei dev-libs/openssl:0/4= >=dev-libs/wayland-1.15.0 >=dev-qt/qtbase-6.11.2:6/6.12.1=[dbus,gui,network,wayland,widgets,X] >=dev-qt/qtdeclarative-6.11.2:6[widgets] >=dev-qt/qtmultimedia-6.11.2:6 >=kde-frameworks/kcolorscheme-6.27.0:6 >=kde-frameworks/kconfig-6.27.0:6[qml] >=kde-frameworks/kcoreaddons-6.27.0:6 >=kde-frameworks/kcrash-6.27.0:6 >=kde-frameworks/kdbusaddons-6.27.0:6 >=kde-frameworks/kguiaddons-6.27.0:6 >=kde-frameworks/ki18n-6.27.0:6 >=kde-frameworks/kiconthemes-6.27.0:6 >=kde-frameworks/kio-6.27.0:6 >=kde-frameworks/kirigami-6.27.0:6 >=kde-frameworks/kitemmodels-6.27.0:6 >=kde-frameworks/knotifications-6.27.0:6 >=kde-frameworks/kpeople-6.27.0:6 >=kde-frameworks/kservice-6.27.0:6 >=kde-frameworks/kstatusnotifieritem-6.27.0:6 >=kde-frameworks/kwidgetsaddons-6.27.0:6 >=kde-frameworks/kwindowsystem-6.27.0:6 >=kde-frameworks/qqc2-desktop-style-6.27.0:6 >=kde-frameworks/solid-6.27.0:6 sys-apps/dbus dev-libs/libevdev >=media-libs/pulseaudio-qt-1.4:0/5= x11-libs/libfakekey x11-libs/libX11 x11-libs/libXtst x11-libs/libxkbcommon dev-libs/kirigami-addons:6 >=dev-qt/qt5compat-6.11.2:6[qml] >=dev-qt/qtmultimedia-6.11.2:6[qml] >=dev-qt/qttools-6.11.2:6[qdbus] >=kde-frameworks/kdeclarative-6.27.0:6 >=kde-frameworks/kdnssd-6.27.0:6 kde-plasma/libplasma:6 net-fs/sshfs virtual/udev || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+REPO_REVISIONS: {"gentoo": "44c4fd555346bf64a588d0ec9dd25b5b4dff6fdb"}
+REQUIRES: x86_64: libKF6ConfigCore.so.6 libKF6CoreAddons.so.6 libKF6Crash.so.6 libKF6DBusAddons.so.6 libKF6GuiAddons.so.6 libKF6I18n.so.6 libKF6JobWidgets.so.6 libKF6KIOCore.so.6 libKF6KIOFileWidgets.so.6 libKF6KIOGui.so.6 libKF6KIOWidgets.so.6 libKF6Notifications.so.6 libKF6People.so.6 libKF6PulseAudioQt.so.5 libKF6Service.so.6 libKF6Solid.so.6 libKF6StatusNotifierItem.so.6 libKF6WindowSystem.so.6 libQt6Core.so.6 libQt6DBus.so.6 libQt6Gui.so.6 libQt6Multimedia.so.6 libQt6Network.so.6 libQt6Qml.so.6 libQt6Quick.so.6 libQt6QuickControls2.so.6 libQt6WaylandClient.so.6 libQt6Widgets.so.6 libX11.so.6 libXtst.so.6 libc.so.6 libcrypto.so.4 libdbus-1.so.3 libei.so.1 libevdev.so.2 libfakekey.so.0 libstdc++.so.6 libwayland-client.so.0 libxkbcommon.so.0
+RESTRICT: test test
+SHA1: 30275689f9b8ad0e32f6c14b40a6dc957e3c7867
+SIZE: 2170880
+SLOT: 6
+USE: X abi_x86_64 amd64 digitizer elibc_glibc kernel_linux pulseaudio
+MTIME: 1795930576
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
