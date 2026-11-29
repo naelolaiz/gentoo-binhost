@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1795932720
-PACKAGES: 1860
+TIMESTAMP: 1795933465
+PACKAGES: 1861
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -37219,6 +37219,29 @@ SHA1: 21d9de05146ac955946759d13f5c064d87aefb5c
 SIZE: 22036480
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1795843535
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-lang/go-1.26.10 dev-libs/stb app-alternatives/ninja >=dev-build/cmake-3.28.5 >=dev-lang/go-1.24.11:0/1.27.4= app-arch/unzip virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1795933373
+CPV: sci-ml/ollama-0.40.19
+DEFINED_PHASES: compile configure install postinst preinst prepare test unpack
+DEPEND: acct-group/ollama acct-user/ollama >=sci-ml/ggml-0.29.0:0/1.1.1=
+EAPI: 8
+KEYWORDS: ~amd64
+LICENSE: MIT
+MD5: 15a67965c5aa9bac94430a567b62fb25
+PATH: pkgs-sci-ml/ollama-0.40.19-1.gpkg.tar
+PROVIDES: x86_64: libllama-common.so.1 libllama-quantize-impl.so libllama-server-impl.so libllama.so.1 libmtmd.so.1
+RDEPEND: acct-group/ollama acct-user/ollama >=sci-ml/ggml-0.29.0:0/1.1.1= net-misc/curl:0/0= >=sys-libs/glibc-2.43-r4
+REPO_REVISIONS: {"gentoo": "44c4fd555346bf64a588d0ec9dd25b5b4dff6fdb"}
+REQUIRES: x86_64: libc.so.6 libgcc_s.so.1 libggml-base.so.1 libggml.so.1 libm.so.6 libstdc++.so.6
+RESTRICT: mirror test
+SHA1: 5a988ae74f552eb7957bf789e60b2874ac262cff
+SIZE: 22159360
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1795933378
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
