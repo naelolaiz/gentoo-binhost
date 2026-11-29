@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1795927552
-PACKAGES: 1850
+TIMESTAMP: 1795929675
+PACKAGES: 1853
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -2422,6 +2422,26 @@ SHA1: 72048077c3e8c792b00703fbf9ea34d7c288bf01
 SIZE: 11018240
 USE: abi_x86_64 acl amd64 elibc_glibc kernel_linux nls
 MTIME: 1795321080
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-build/autoconf-2.71
+BUILD_ID: 1
+BUILD_TIME: 1795928634
+CPV: app-editors/vim-core-9.2.1421
+DEFINED_PHASES: compile configure install postinst postrm prepare setup test
+DEPEND: >=sys-libs/ncurses-5.2-r2:0
+EAPI: 8
+IUSE: nls acl minimal
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~arm64-macos ~x64-macos ~x64-solaris
+LICENSE: vim
+MD5: a054e04dc9fea45326969b5f86ea0e2d
+PATH: pkgs-app-editors/vim-core-9.2.1421-1.gpkg.tar
+RDEPEND: dev-util/xxd
+SHA1: dc8c8c5235c275c2aa882c403b4043d999838fbf
+SIZE: 10956800
+USE: abi_x86_64 acl amd64 elibc_glibc kernel_linux nls
+MTIME: 1795928639
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -5473,6 +5493,29 @@ SHA1: 4d8751511da74d2d5fff7bd6b4f4459e5fcd9bcd
 SIZE: 6768640
 USE: abi_x86_64 amd64 cet debuginfod elibc_glibc guile_single_target_3-0 kernel_linux nls python python_single_target_python3_14 server xml
 MTIME: 1793596291
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-arch/xz-utils sys-apps/texinfo app-alternatives/yacc sys-devel/gettext virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1795929343
+CPV: dev-debug/gdb-18.1-r3
+DEFINED_PHASES: configure install postinst prepare setup test
+DEPEND: dev-libs/mpfr:0/6= dev-libs/gmp:0/10.4= >=sys-libs/ncurses-5.2-r2:0/6= >=sys-libs/readline-7:0/8= virtual/zlib:0/1= dev-libs/elfutils[debuginfod(-)] dev-lang/python:3.14 dev-libs/expat
+EAPI: 8
+IUSE: cet +debuginfod guile lzma multitarget nls +python rocm +server sim source-highlight test vanilla +xml xxhash zstd guile_single_target_2-2 guile_single_target_3-0 python_single_target_python3_12 python_single_target_python3_13 python_single_target_python3_14
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~x64-macos ~x64-solaris
+LICENSE: GPL-3+ LGPL-2.1+
+MD5: daa30f361f4c2d38010c680e40d9305e
+PATH: pkgs-dev-debug/gdb-18.1-r3-1.gpkg.tar
+PROVIDES: x86_64: libinproctrace.so
+RDEPEND: dev-libs/mpfr:0/6= dev-libs/gmp:0/10.4= >=sys-libs/ncurses-5.2-r2:0/6= >=sys-libs/readline-7:0/8= virtual/zlib:0/1= dev-libs/elfutils[debuginfod(-)] dev-lang/python:3.14 dev-libs/expat >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libdebuginfod.so.1 libexpat.so.1 libgcc_s.so.1 libgmp.so.10 libm.so.6 libmpfr.so.6 libncursesw.so.6 libpython3.14.so.1.0 libreadline.so.8 libstdc++.so.6 libtinfow.so.6 libz.so.1
+RESTRICT: test
+SHA1: 975553c845022b758b9dfd01d29b489d54fe8a51
+SIZE: 6768640
+USE: abi_x86_64 amd64 cet debuginfod elibc_glibc guile_single_target_3-0 kernel_linux nls python python_single_target_python3_14 server xml
+MTIME: 1795929347
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -10554,6 +10597,28 @@ SHA1: 41bf632d763408d56d2fee0131ddef798645e7e6
 SIZE: 481280
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1794116038
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-python/hatch-fancy-pypi-readme-25.1[python_targets_python3_14(-)] dev-python/hatch-vcs[python_targets_python3_14(-)] dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/hatchling[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1795929580
+CPV: dev-python/filelock-4.3.2
+DEFINED_PHASES: compile configure install prepare test unpack
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_pypy3_12 python_targets_python3_12 python_targets_python3_13 python_targets_python3_14t python_targets_python3_14 python_targets_python3_15t python_targets_python3_15 verify-provenance
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~x64-macos
+LICENSE: MIT
+MD5: 55dfaea21979ae79797dac52393dbf38
+PATH: pkgs-dev-python/filelock-4.3.2-1.gpkg.tar
+RDEPEND: dev-lang/python:3.14
+REPO_REVISIONS: {"gentoo": "44c4fd555346bf64a588d0ec9dd25b5b4dff6fdb"}
+RESTRICT: test
+SHA1: 91b41e04431a341a6b2c38f310d090e910924b40
+SIZE: 593920
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1795929582
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
