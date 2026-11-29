@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1795927244
-PACKAGES: 1849
+TIMESTAMP: 1795927552
+PACKAGES: 1850
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -6698,6 +6698,32 @@ SIZE: 7772160
 SLOT: 2
 USE: abi_x86_32 abi_x86_64 amd64 dbus elf elibc_glibc introspection kernel_linux mime xattr
 MTIME: 1794370584
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-text/docbook-xsl-stylesheets >=dev-build/meson-1.4.0 dev-libs/libxslt >=sys-devel/gettext-0.19.8 dev-python/docutils || ( dev-lang/python:3.15[xml(+)] dev-lang/python:3.14[xml(+)] dev-lang/python:3.13[xml(+)] dev-lang/python:3.12[xml(+)] ) virtual/pkgconfig || ( ( dev-lang/python:3.15[xml(+)] dev-python/setuptools[python_targets_python3_15(-)] ) ( dev-lang/python:3.14[xml(+)] dev-python/setuptools[python_targets_python3_14(-)] ) ( dev-lang/python:3.13[xml(+)] dev-python/setuptools[python_targets_python3_13(-)] ) ( dev-lang/python:3.12[xml(+)] dev-python/setuptools[python_targets_python3_12(-)] ) ) virtual/pkgconfig sys-devel/bison app-alternatives/lex || ( dev-lang/python:3.15[xml(+)] dev-lang/python:3.14[xml(+)] dev-lang/python:3.13[xml(+)] dev-lang/python:3.12[xml(+)] ) app-arch/xz-utils >=dev-build/meson-1.2.3 app-alternatives/ninja
+BUILD_ID: 1
+BUILD_TIME: 1795927296
+CPV: dev-libs/glib-2.88.4-r1
+DEFINED_PHASES: compile configure install postinst postrm preinst prepare setup test
+DEPEND: !<dev-libs/gobject-introspection-1.86.0 !<dev-util/gdbus-codegen-2.88.4 >=virtual/libiconv-0-r1[abi_x86_32(-),abi_x86_64(-)] >=dev-libs/libpcre2-10.32:0/3=[abi_x86_32(-),abi_x86_64(-),unicode(+)] >=dev-libs/libffi-3.0.13-r1:0/8=[abi_x86_32(-),abi_x86_64(-)] >=virtual/zlib-1.2.8-r1:0/1=[abi_x86_32(-),abi_x86_64(-)] >=virtual/libintl-0-r2[abi_x86_32(-),abi_x86_64(-)] >=sys-apps/util-linux-2.23[abi_x86_32(-),abi_x86_64(-)] virtual/libelf:0/1=
+EAPI: 8
+IUSE: dbus debug +elf doc +introspection +mime selinux static-libs sysprof systemtap test utils xattr abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~arm64-macos ~x64-macos ~x64-solaris
+LICENSE: LGPL-2.1+
+MD5: f492500258ca032fe99b247bf3f34a81
+PATH: pkgs-dev-libs/glib-2.88.4-r1-1.gpkg.tar
+PDEPEND: gnome-base/dconf x11-misc/shared-mime-info
+PROVIDES: x86_32: libgio-2.0.so.0 libgirepository-2.0.so.0 libglib-2.0.so.0 libgmodule-2.0.so.0 libgobject-2.0.so.0 libgthread-2.0.so.0 x86_64: libgio-2.0.so.0 libgirepository-2.0.so.0 libglib-2.0.so.0 libgmodule-2.0.so.0 libgobject-2.0.so.0 libgthread-2.0.so.0
+RDEPEND: !<dev-libs/gobject-introspection-1.86.0 !<dev-util/gdbus-codegen-2.88.4 >=virtual/libiconv-0-r1[abi_x86_32(-),abi_x86_64(-)] >=dev-libs/libpcre2-10.32:0/3=[abi_x86_32(-),abi_x86_64(-),unicode(+)] >=dev-libs/libffi-3.0.13-r1:0/8=[abi_x86_32(-),abi_x86_64(-)] >=virtual/zlib-1.2.8-r1:0/1=[abi_x86_32(-),abi_x86_64(-)] >=virtual/libintl-0-r2[abi_x86_32(-),abi_x86_64(-)] >=sys-apps/util-linux-2.23[abi_x86_32(-),abi_x86_64(-)] virtual/libelf:0/1= >=sys-libs/glibc-2.43-r4
+REPO_REVISIONS: {"gentoo": "44c4fd555346bf64a588d0ec9dd25b5b4dff6fdb"}
+REQUIRES: x86_32: libc.so.6 libffi.so.8 libm.so.6 libmount.so.1 libpcre2-8.so.0 libz.so.1 x86_64: libc.so.6 libelf.so.1 libffi.so.8 libm.so.6 libmount.so.1 libpcre2-8.so.0 libz.so.1
+RESTRICT: test
+SHA1: 0e91e98dbf1d7e5316f2fe9216700dc10ee86a38
+SIZE: 7772160
+SLOT: 2
+USE: abi_x86_32 abi_x86_64 amd64 dbus elf elibc_glibc introspection kernel_linux mime xattr
+MTIME: 1795927299
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
