@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796081832
-PACKAGES: 1910
+TIMESTAMP: 1796082198
+PACKAGES: 1941
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -3913,6 +3913,26 @@ MTIME: 1795583230
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: app-arch/unzip
+BUILD_ID: 1
+BUILD_TIME: 1796082081
+CPV: app-text/convertlit-1.8-r4
+DEFINED_PHASES: compile install
+DEPEND: >=dev-libs/libtommath-0.36-r1
+EAPI: 8
+KEYWORDS: ~alpha amd64 ~arm arm64 ~hppa ~loong ppc ppc64 ~riscv x86
+LICENSE: GPL-2+
+MD5: 30302ec99d6eda4453b24e803478a75d
+PATH: pkgs-app-text/convertlit-1.8-r4-1.gpkg.tar
+RDEPEND: >=dev-libs/libtommath-0.36-r1 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libtommath.so.1
+SHA1: bb2f3afafb7e6c5bcb8b73b48dcf19c4a52f57e2
+SIZE: 81920
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796082081
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BUILD_ID: 1
 BUILD_TIME: 1791216604
 CPV: app-text/discount-3.0.2.0
@@ -5249,6 +5269,25 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1796081805
+CPV: dev-cpp/cli11-2.7.2
+DEFINED_PHASES: compile configure install prepare test
+EAPI: 8
+IUSE: doc test
+KEYWORDS: amd64 arm arm64 ppc64 ~riscv x86
+LICENSE: BSD
+MD5: c34b096f125bb5e798e29a2cb39c55d5
+PATH: pkgs-dev-cpp/cli11-2.7.2-1.gpkg.tar
+RESTRICT: test
+SHA1: e1ba02cfe93b919b91f1f2fa355a95e0c419f7fc
+SIZE: 215040
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796081806
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
 BUILD_ID: 3
 BUILD_TIME: 1795405585
 CPV: dev-cpp/eigen-3.4.1-r1
@@ -5425,6 +5464,25 @@ SHA1: ae836dea716efa0bba4afc0b3e261ff07f596c1d
 SIZE: 450560
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1794386741
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1796081795
+CPV: dev-cpp/nlohmann_json-3.12.0-r1
+DEFINED_PHASES: compile configure install prepare test
+EAPI: 8
+IUSE: test
+KEYWORDS: amd64 arm arm64 ~hppa ~loong ppc ppc64 ~riscv ~sparc x86
+LICENSE: MIT
+MD5: 27e6b9fa32d481fad5b8070a4bbd674d
+PATH: pkgs-dev-cpp/nlohmann_json-3.12.0-r1-1.gpkg.tar
+RESTRICT: test
+SHA1: 434c5624ede2090b562383576557af36a3db63c8
+SIZE: 276480
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796081796
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -7008,6 +7066,29 @@ SHA1: d44e7756e0422458ecfa5dcaa36e5ae323702c7f
 SIZE: 368640
 USE: abi_x86_32 abi_x86_64 amd64 elibc_glibc kernel_linux unicode
 MTIME: 1791389889
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1796081937
+CPV: dev-libs/flatbuffers-25.12.19
+DEFINED_PHASES: compile configure install prepare test
+EAPI: 8
+IUSE: static-libs test
+KEYWORDS: amd64 ~arm arm64 ~loong ~riscv x86
+LICENSE: Apache-2.0
+MD5: 8079781302d1c207e435a08a9b564c11
+PATH: pkgs-dev-libs/flatbuffers-25.12.19-1.gpkg.tar
+PROVIDES: x86_64: libflatbuffers.so.25.12.19
+RDEPEND: >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libgcc_s.so.1 libm.so.6 libstdc++.so.6
+RESTRICT: test
+SHA1: ee3b707a50e5a24049a3962981073494f6ef393a
+SIZE: 1935360
+SLOT: 0/25.12.19
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796081938
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -8913,6 +8994,28 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1796081803
+CPV: dev-libs/pugixml-1.16
+DEFINED_PHASES: compile configure install prepare test
+EAPI: 8
+IUSE: test
+KEYWORDS: amd64 ~arm arm64 ~hppa ppc ppc64 ~riscv ~sparc x86
+LICENSE: MIT
+MD5: 60b9e1952a0f05f7901a229ca550c488
+PATH: pkgs-dev-libs/pugixml-1.16-1.gpkg.tar
+PROVIDES: x86_64: libpugixml.so.1
+RDEPEND: >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libgcc_s.so.1 libm.so.6 libstdc++.so.6
+RESTRICT: test
+SHA1: d4f316708276bbb63d98eaf0e0e3ddb7f13a7bc0
+SIZE: 174080
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796081803
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
 BUILD_ID: 6
 BUILD_TIME: 1795501546
 CPV: dev-libs/qcoro-0.13.0
@@ -9027,6 +9130,25 @@ SIZE: 133120
 SLOT: 0/1
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1794570231
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1796081940
+CPV: dev-libs/rapidjson-1.1.0_p20250205
+DEFINED_PHASES: compile configure install prepare test
+EAPI: 8
+IUSE: doc examples test
+KEYWORDS: amd64 arm arm64 ~hppa ~loong ppc ppc64 ~riscv ~s390 ~sparc x86
+LICENSE: MIT
+MD5: 196ba19bef1dfe1e8c040920a0bc8fca
+PATH: pkgs-dev-libs/rapidjson-1.1.0_p20250205-1.gpkg.tar
+RESTRICT: test
+SHA1: 21ef987ee35d2072ad273014ff3681e3cfa93044
+SIZE: 215040
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796081941
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -9730,6 +9852,30 @@ MTIME: 1791277794
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1796081866
+CPV: dev-libs/xerces-c-3.3.0-r1
+DEFINED_PHASES: compile configure install prepare setup test
+DEPEND: dev-libs/icu:0/78= virtual/libiconv
+EAPI: 8
+IUSE: cpu_flags_x86_sse2 curl doc examples iconv icu static-libs test
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ppc ppc64 ~riscv ~s390 ~sparc x86 ~x64-macos
+LICENSE: Apache-2.0
+MD5: 306fe9175eb13000cb708e18a84b096f
+PATH: pkgs-dev-libs/xerces-c-3.3.0-r1-1.gpkg.tar
+PROVIDES: x86_64: libxerces-c-3.3.so
+RDEPEND: dev-libs/icu:0/78= virtual/libiconv >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libgcc_s.so.1 libicuuc.so.78 libm.so.6 libstdc++.so.6
+RESTRICT: test
+SHA1: c308ff851dd946f7a989d930db776313c899d3ab
+SIZE: 4362240
+SLOT: 0/3.3
+USE: abi_x86_64 amd64 cpu_flags_x86_sse2 elibc_glibc iconv icu kernel_linux
+MTIME: 1796081867
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BUILD_ID: 1
 BUILD_TIME: 1791057553
 CPV: dev-libs/xxhash-0.8.3-r2
@@ -9815,6 +9961,92 @@ MTIME: 1791276651
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: >=dev-perl/Capture-Tiny-0.170.0 >=virtual/perl-ExtUtils-MakeMaker-6.640.0 >=virtual/perl-ExtUtils-ParseXS-3.300.0 >=dev-perl/FFI-CheckLib-0.110.0 >=dev-perl/File-Which-1.100.0 dev-perl/File-chdir >=virtual/perl-Scalar-List-Utils-1.330.0 >=dev-perl/Path-Tiny-0.77.0 >=virtual/perl-Test-Simple-1.302.96 >=virtual/perl-Text-ParseWords-3.260.0 virtual/pkgconfig >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath]
+BUILD_ID: 1
+BUILD_TIME: 1796082000
+CPV: dev-perl/Alien-Build-2.840.0-r1
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath]
+EAPI: 8
+IUSE: minimal zip perl_features_debug perl_features_ithreads perl_features_quadmath test examples
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~x64-macos
+LICENSE: || ( Artistic GPL-1+ )
+MD5: edf1082c0bdf6aafcb0c9aea66550736
+PATH: pkgs-dev-perl/Alien-Build-2.840.0-r1-1.gpkg.tar
+RDEPEND: >=dev-perl/Capture-Tiny-0.170.0 >=virtual/perl-ExtUtils-MakeMaker-6.640.0 >=virtual/perl-ExtUtils-ParseXS-3.300.0 >=dev-perl/FFI-CheckLib-0.110.0 >=dev-perl/File-Which-1.100.0 dev-perl/File-chdir >=virtual/perl-Scalar-List-Utils-1.330.0 >=dev-perl/Path-Tiny-0.77.0 >=virtual/perl-Test-Simple-1.302.96 >=virtual/perl-Text-ParseWords-3.260.0 virtual/pkgconfig >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath] dev-lang/perl:0/5.44=
+RESTRICT: test
+SHA1: 828d1757ba750633f613c72afcb156703d08c6b5
+SIZE: 204800
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796082001
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-perl/Alien-Build-2.120.0 dev-libs/libxml2:2/16= >=dev-perl/Alien-Build-2.370.0 virtual/perl-ExtUtils-CBuilder >=virtual/perl-ExtUtils-MakeMaker-6.520.0 >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath]
+BUILD_ID: 1
+BUILD_TIME: 1796082009
+CPV: dev-perl/Alien-Libxml2-0.170.0-r1
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-libs/libxml2:2/16= >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath]
+EAPI: 8
+IUSE: perl_features_debug perl_features_ithreads perl_features_quadmath test
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~x64-macos
+LICENSE: || ( Artistic GPL-1+ )
+MD5: dd7d8b967a272f7db227f29893d714c1
+PATH: pkgs-dev-perl/Alien-Libxml2-0.170.0-r1-1.gpkg.tar
+RDEPEND: >=dev-perl/Alien-Build-2.120.0 dev-libs/libxml2:2/16= >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath] dev-lang/perl:0/5.44=
+RESTRICT: test
+SHA1: cc923d73e38be47f44146318ae7691cea4b7efa9
+SIZE: 40960
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796082010
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-perl/Crypt-URandom dev-perl/Digest-HMAC >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath]
+BUILD_ID: 1
+BUILD_TIME: 1796081994
+CPV: dev-perl/Authen-SASL-2.200.0
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath]
+EAPI: 8
+IUSE: kerberos perl_features_debug perl_features_ithreads perl_features_quadmath test
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~mips ppc ppc64 ~riscv ~s390 ~sparc x86
+LICENSE: || ( Artistic GPL-1+ )
+MD5: 3a3a28c2dfb6cf94eed4271d236d246a
+PATH: pkgs-dev-perl/Authen-SASL-2.200.0-1.gpkg.tar
+RDEPEND: dev-perl/Crypt-URandom dev-perl/Digest-HMAC >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath] dev-lang/perl:0/5.44=
+RESTRICT: test
+SHA1: 8648b6695005726f34fbca8d7f033a7501487748
+SIZE: 51200
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796081994
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath]
+BUILD_ID: 1
+BUILD_TIME: 1796081949
+CPV: dev-perl/Crypt-URandom-0.550.0
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath]
+EAPI: 8
+IUSE: perl_features_debug perl_features_ithreads perl_features_quadmath test
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~mips ppc ppc64 ~riscv ~s390 ~sparc x86
+LICENSE: || ( Artistic GPL-1+ )
+MD5: 417368e59f2632a8b2da23952afd7f15
+PATH: pkgs-dev-perl/Crypt-URandom-0.550.0-1.gpkg.tar
+PROVIDES: x86_64: URandom.so
+RDEPEND: >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath] dev-lang/perl:0/5.44= >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6
+RESTRICT: test
+SHA1: 9a65067dfe042e236b486be4982742b906b2721d
+SIZE: 40960
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796081949
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath]
 BUILD_ID: 1
 BUILD_TIME: 1791277480
@@ -9833,6 +10065,132 @@ SHA1: 4c4feaeec5384471faa55465899624aa4fbec740
 SIZE: 942080
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1791277482
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=virtual/perl-Digest-MD5-2.0.0 >=virtual/perl-Digest-SHA-1.0.0 virtual/perl-ExtUtils-MakeMaker >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath]
+BUILD_ID: 1
+BUILD_TIME: 1796081984
+CPV: dev-perl/Digest-HMAC-1.50.0
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath]
+EAPI: 8
+IUSE: perl_features_debug perl_features_ithreads perl_features_quadmath test
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~arm64-macos ~x64-macos ~x64-solaris
+LICENSE: || ( Artistic GPL-1+ )
+MD5: bb95a9508de19548fcaa66fccbe38510
+PATH: pkgs-dev-perl/Digest-HMAC-1.50.0-1.gpkg.tar
+RDEPEND: >=virtual/perl-Digest-MD5-2.0.0 >=virtual/perl-Digest-SHA-1.0.0 >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath] dev-lang/perl:0/5.44=
+RESTRICT: test
+SHA1: 66e23b9bb5c7021395fa1b36765fb8417c369a87
+SIZE: 30720
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796081985
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-perl/Module-Build-0.280.0 virtual/perl-ExtUtils-MakeMaker >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath]
+BUILD_ID: 1
+BUILD_TIME: 1796082003
+CPV: dev-perl/Error-0.170.300-r1
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-perl/Module-Build >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath]
+EAPI: 8
+IUSE: perl_features_debug perl_features_ithreads perl_features_quadmath test
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~arm64-macos ~x64-macos ~x64-solaris
+LICENSE: || ( Artistic GPL-1+ ) MIT
+MD5: d963e2f13cb2c21bdc07d08f01585824
+PATH: pkgs-dev-perl/Error-0.170.300-r1-1.gpkg.tar
+RDEPEND: >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath] dev-lang/perl:0/5.44=
+RESTRICT: test
+SHA1: cb89f2b5fffd957121737b115636f48056b4e351
+SIZE: 40960
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796082004
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-perl/File-Which >=virtual/perl-Scalar-List-Utils-1.330.0 virtual/perl-ExtUtils-MakeMaker >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath]
+BUILD_ID: 1
+BUILD_TIME: 1796081976
+CPV: dev-perl/FFI-CheckLib-0.310.0-r1
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath]
+EAPI: 8
+IUSE: perl_features_debug perl_features_ithreads perl_features_quadmath test examples
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~x64-macos
+LICENSE: || ( Artistic GPL-1+ )
+MD5: 1eaf0430e38a76c67c1e6662340cda51
+PATH: pkgs-dev-perl/FFI-CheckLib-0.310.0-r1-1.gpkg.tar
+RDEPEND: dev-perl/File-Which >=virtual/perl-Scalar-List-Utils-1.330.0 >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath] dev-lang/perl:0/5.44=
+RESTRICT: test
+SHA1: 2712624e1e8fddeb4e9950c127886f275d85cbda
+SIZE: 40960
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796081976
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath]
+BUILD_ID: 1
+BUILD_TIME: 1796081945
+CPV: dev-perl/File-Which-1.270.0-r1
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath]
+EAPI: 8
+IUSE: pwhich perl_features_debug perl_features_ithreads perl_features_quadmath test
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~x64-macos ~x64-solaris
+LICENSE: || ( Artistic GPL-1+ )
+MD5: 9f00e816d6916ff73f49f0ec02386059
+PATH: pkgs-dev-perl/File-Which-1.270.0-r1-1.gpkg.tar
+RDEPEND: >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath] dev-lang/perl:0/5.44=
+RESTRICT: test
+SHA1: a642012376c6e35240c4c9c3e9ffa44f4e184065
+SIZE: 40960
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796081945
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: virtual/perl-Carp virtual/perl-Exporter >=virtual/perl-File-Spec-3.27 >=virtual/perl-ExtUtils-MakeMaker-6.170.0 >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath]
+BUILD_ID: 1
+BUILD_TIME: 1796081978
+CPV: dev-perl/File-chdir-0.101.100-r1
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath]
+EAPI: 8
+IUSE: perl_features_debug perl_features_ithreads perl_features_quadmath test
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~x64-macos
+LICENSE: || ( Artistic GPL-1+ )
+MD5: 55238d95a1f0a8abbff8a36b03c89051
+PATH: pkgs-dev-perl/File-chdir-0.101.100-r1-1.gpkg.tar
+RDEPEND: virtual/perl-Carp virtual/perl-Exporter >=virtual/perl-File-Spec-3.27 >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath] dev-lang/perl:0/5.44=
+RESTRICT: test
+SHA1: 1fce78d6b22b9b122b331fe21be53b1c0637f9f7
+SIZE: 40960
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796081979
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-perl/TimeDate virtual/perl-IO >=virtual/perl-libnet-1.50.0 virtual/perl-ExtUtils-MakeMaker >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath]
+BUILD_ID: 1
+BUILD_TIME: 1796082006
+CPV: dev-perl/MailTools-2.220.0
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath]
+EAPI: 8
+IUSE: perl_features_debug perl_features_ithreads perl_features_quadmath test examples
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~arm64-macos ~x64-macos ~x64-solaris
+LICENSE: || ( Artistic GPL-1+ )
+MD5: 1ca590245b777176eb6769282fbb54bd
+PATH: pkgs-dev-perl/MailTools-2.220.0-1.gpkg.tar
+RDEPEND: dev-perl/TimeDate virtual/perl-IO >=virtual/perl-libnet-1.50.0 >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath] dev-lang/perl:0/5.44=
+RESTRICT: test
+SHA1: d2006afcff5e6ef17127fdb7222392efde569657
+SIZE: 81920
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796082006
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -9856,6 +10214,136 @@ SHA1: 965c904364b9156f81c76d56fe833ccb0d11613a
 SIZE: 317440
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1793682293
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-perl/Unicode-UTF8-0.580.0 >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath]
+BUILD_ID: 1
+BUILD_TIME: 1796081996
+CPV: dev-perl/Path-Tiny-0.150.0
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath]
+EAPI: 8
+IUSE: minimal perl_features_debug perl_features_ithreads perl_features_quadmath test
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~x64-macos ~x64-solaris
+LICENSE: Apache-2.0
+MD5: a24509737f2592fdd28ff5c4b72c0873
+PATH: pkgs-dev-perl/Path-Tiny-0.150.0-1.gpkg.tar
+RDEPEND: >=dev-perl/Unicode-UTF8-0.580.0 >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath] dev-lang/perl:0/5.44=
+RESTRICT: test
+SHA1: 9850cbddcc95d2056f432c21e38b8b5a01e4cee0
+SIZE: 81920
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796081997
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: virtual/perl-Carp virtual/perl-Exporter virtual/perl-XSLoader >=virtual/perl-ExtUtils-MakeMaker-6.590.0 >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath]
+BUILD_ID: 1
+BUILD_TIME: 1796081982
+CPV: dev-perl/Unicode-UTF8-0.620.0-r1
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath]
+EAPI: 8
+IUSE: perl_features_debug perl_features_ithreads perl_features_quadmath test
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~x64-macos ~x64-solaris
+LICENSE: || ( Artistic GPL-1+ )
+MD5: e4d82eb4d1d6ef9303e330675db163ad
+PATH: pkgs-dev-perl/Unicode-UTF8-0.620.0-r1-1.gpkg.tar
+PROVIDES: x86_64: UTF8.so
+RDEPEND: virtual/perl-Carp virtual/perl-Exporter virtual/perl-XSLoader >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath] dev-lang/perl:0/5.44= >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6
+RESTRICT: test
+SHA1: 9e613f348847c3c6372b859a636fb7ed6d5308ce
+SIZE: 40960
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796081982
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-perl/XML-NamespaceSupport-1.70.0 >=dev-perl/XML-SAX-1.20.0-r1 dev-perl/XML-SAX-Base >=dev-libs/libxml2-2.6.21:2/16= dev-perl/Alien-Build >=dev-perl/Alien-Libxml2-0.140.0 >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath]
+BUILD_ID: 1
+BUILD_TIME: 1796082017
+CPV: dev-perl/XML-LibXML-2.21.0-r1
+DEFINED_PHASES: compile configure install postinst postrm prepare test
+DEPEND: >=dev-libs/libxml2-2.6.21:2/16= >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath]
+EAPI: 8
+IUSE: minimal perl_features_debug perl_features_ithreads perl_features_quadmath test examples
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~x64-macos
+LICENSE: || ( Artistic GPL-1+ )
+MD5: e37a8054e45d8896aacf5fab7d1711b3
+PATH: pkgs-dev-perl/XML-LibXML-2.21.0-r1-1.gpkg.tar
+PROVIDES: x86_64: LibXML.so
+RDEPEND: >=dev-perl/XML-NamespaceSupport-1.70.0 >=dev-perl/XML-SAX-1.20.0-r1 dev-perl/XML-SAX-Base >=dev-libs/libxml2-2.6.21:2/16= >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath] dev-lang/perl:0/5.44= >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libxml2.so.16
+RESTRICT: test
+SHA1: 31abc219dce1aef4f435ff76bdee51640b28a1f5
+SIZE: 276480
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796082017
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=virtual/perl-ExtUtils-MakeMaker-6.170.0 >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath]
+BUILD_ID: 1
+BUILD_TIME: 1796081970
+CPV: dev-perl/XML-NamespaceSupport-1.120.0-r1
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath]
+EAPI: 8
+IUSE: perl_features_debug perl_features_ithreads perl_features_quadmath test
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~x64-macos ~x64-solaris
+LICENSE: || ( Artistic GPL-1+ )
+MD5: a9396aaa11a81ebf7d335db313ae0b1e
+PATH: pkgs-dev-perl/XML-NamespaceSupport-1.120.0-r1-1.gpkg.tar
+RDEPEND: >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath] dev-lang/perl:0/5.44=
+RESTRICT: test
+SHA1: d75b63af51405981ed1098c298d5be4fb1a69671
+SIZE: 40960
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796081971
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-perl/XML-SAX-Base-1.50.0 >=dev-perl/XML-NamespaceSupport-0.30.0 >=dev-libs/libxml2-2.4.1:2/16= virtual/perl-File-Temp virtual/perl-ExtUtils-MakeMaker >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath]
+BUILD_ID: 1
+BUILD_TIME: 1796081990
+CPV: dev-perl/XML-SAX-1.20.0-r2
+DEFINED_PHASES: compile configure install postinst prepare test
+DEPEND: >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath]
+EAPI: 8
+IUSE: perl_features_debug perl_features_ithreads perl_features_quadmath test
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~x64-macos ~x64-solaris
+LICENSE: || ( Artistic GPL-1+ )
+MD5: 57491b39e980d9c83d57ed24c4be42ee
+PATH: pkgs-dev-perl/XML-SAX-1.20.0-r2-1.gpkg.tar
+RDEPEND: >=dev-perl/XML-SAX-Base-1.50.0 >=dev-perl/XML-NamespaceSupport-0.30.0 >=dev-libs/libxml2-2.4.1:2/16= virtual/perl-File-Temp >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath] dev-lang/perl:0/5.44=
+RESTRICT: test
+SHA1: bf0b6ce9603388b8e21bc64364686e3817fbeb74
+SIZE: 61440
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796081990
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: !<dev-perl/XML-SAX-0.990.0 virtual/perl-ExtUtils-MakeMaker >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath]
+BUILD_ID: 1
+BUILD_TIME: 1796081973
+CPV: dev-perl/XML-SAX-Base-1.90.0-r1
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath]
+EAPI: 8
+IUSE: perl_features_debug perl_features_ithreads perl_features_quadmath test
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~x64-macos ~x64-solaris
+LICENSE: || ( Artistic GPL-1+ )
+MD5: 36274fda435b5c754f7c4be32c495c2b
+PATH: pkgs-dev-perl/XML-SAX-Base-1.90.0-r1-1.gpkg.tar
+RDEPEND: !<dev-perl/XML-SAX-0.990.0 >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath] dev-lang/perl:0/5.44=
+RESTRICT: test
+SHA1: 002e7ce40821843c007d6772e3661c6d2a8cb6c0
+SIZE: 51200
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796081974
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -29896,6 +30384,30 @@ MTIME: 1796066381
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1796081792
+CPV: media-libs/assimp-6.0.2
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: virtual/minizip:0/1=
+EAPI: 8
+IUSE: collada doc samples test
+KEYWORDS: amd64 ~arm ~arm64 ~loong ~ppc64 ~riscv x86
+LICENSE: BSD
+MD5: e501ae4ece9d4ae1a23a49c8690ee628
+PATH: pkgs-media-libs/assimp-6.0.2-1.gpkg.tar
+PROVIDES: x86_64: libassimp.so.6
+RDEPEND: virtual/minizip:0/1= >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libgcc_s.so.1 libm.so.6 libminizip.so.1 libstdc++.so.6 libz.so.1
+RESTRICT: test
+SHA1: 9d3d1e82c909b4cfb240881b641945c1ad6c6cf6
+SIZE: 3993600
+SLOT: 0/6
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796081793
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
 BUILD_ID: 4
 BUILD_TIME: 1792733867
@@ -30051,6 +30563,27 @@ SHA1: 3e70c8750356cd51d6372376adb9a6a2d67c5cda
 SIZE: 5427200
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1791277462
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1796081880
+CPV: media-libs/faad2-2.11.2
+DEFINED_PHASES: compile configure install prepare test
+EAPI: 8
+IUSE: abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~sparc x86 ~x64-macos
+LICENSE: GPL-2+
+MD5: c04017b2abc0d7ceda612eb39be8127d
+PATH: pkgs-media-libs/faad2-2.11.2-1.gpkg.tar
+PROVIDES: x86_64: libfaad.so.2 libfaad_drm.so.2
+RDEPEND: >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libm.so.6
+SHA1: 2f205000d6735e6346ec784cfc0748c52811be40
+SIZE: 286720
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796081880
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -38688,6 +39221,30 @@ MTIME: 1791061976
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1796081957
+CPV: sys-apps/lm-sensors-3.6.2
+DEFINED_PHASES: compile configure install postinst prepare setup test
+DEPEND: app-alternatives/yacc app-alternatives/lex
+EAPI: 8
+IUSE: contrib selinux sensord static-libs test abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~alpha amd64 arm arm64 ~loong ~mips ppc ppc64 ~riscv ~sparc x86
+LICENSE: GPL-2+ LGPL-2.1
+MD5: 4898759aa760d34f46a8624e68481ea1
+PATH: pkgs-sys-apps/lm-sensors-3.6.2-1.gpkg.tar
+PROVIDES: x86_64: libsensors.so.5
+RDEPEND: dev-lang/perl >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libm.so.6
+RESTRICT: test
+SHA1: 6cbe65f32cf024c14cd4559a901cb074fde3bd57
+SIZE: 204800
+SLOT: 0/5.0.0
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796081958
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: app-arch/xz-utils virtual/pkgconfig >=app-text/po4a-0.45 sys-devel/gettext virtual/libiconv virtual/libintl virtual/pkgconfig >=app-portage/elt-patches-20250306
 BUILD_ID: 1
 BUILD_TIME: 1794888946
@@ -40395,6 +40952,27 @@ MTIME: 1794109272
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BUILD_ID: 1
+BUILD_TIME: 1796082076
+CPV: sys-libs/slang-2.3.3-r2
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: sys-libs/ncurses:0/6= >=dev-libs/libpcre-8.33-r1[abi_x86_64(-)] >=media-libs/libpng-1.6.10:0/16=[abi_x86_64(-)] >=sys-libs/readline-6.2_p5-r1:0/8=[abi_x86_64(-)] >=virtual/zlib-1.2.8-r1:0/1=[abi_x86_64(-)]
+EAPI: 8
+IUSE: cjk pcre png readline static-libs zlib abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~x64-macos
+LICENSE: GPL-2
+MD5: e68061dbda412804535f2995acbe811f
+PATH: pkgs-sys-libs/slang-2.3.3-r2-1.gpkg.tar
+PROVIDES: x86_64: base64-module.so chksum-module.so csv-module.so fcntl-module.so fork-module.so histogram-module.so iconv-module.so json-module.so libslang.so.2 pcre-module.so png-module.so rand-module.so select-module.so slsmg-module.so socket-module.so stats-module.so sysconf-module.so termios-module.so varray-module.so zlib-module.so
+RDEPEND: sys-libs/ncurses:0/6= >=dev-libs/libpcre-8.33-r1[abi_x86_64(-)] >=media-libs/libpng-1.6.10:0/16=[abi_x86_64(-)] >=sys-libs/readline-6.2_p5-r1:0/8=[abi_x86_64(-)] >=virtual/zlib-1.2.8-r1:0/1=[abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libm.so.6 libpcre.so.1 libpng16.so.16 libreadline.so.8 libz.so.1
+SHA1: fe0c4b3c4dc8d45906214601b74c5c2794bd64b6
+SIZE: 1044480
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux pcre png readline zlib
+MTIME: 1796082077
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: || ( >=app-arch/xz-utils-5.4.0 app-arch/plzip app-arch/pdlzip app-arch/lzip )
 BUILD_ID: 1
 BUILD_TIME: 1791058107
@@ -40934,6 +41512,72 @@ SHA1: da9e6192458fb50ca200ad62ae75e0418c78ca6f
 SIZE: 20480
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux ssl
 MTIME: 1792987580
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BUILD_ID: 1
+BUILD_TIME: 1796081950
+CPV: virtual/perl-Digest-MD5-2.590.0-r1
+DEFINED_PHASES: -
+EAPI: 8
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~arm64-macos ~x64-macos ~x64-solaris
+MD5: 46935b518fd99782c88226f9325f74a4
+PATH: pkgs-virtual/perl-Digest-MD5-2.590.0-r1-1.gpkg.tar
+RDEPEND: || ( =dev-lang/perl-5.44* =dev-lang/perl-5.42* ~perl-core/Digest-MD5-2.590.0 ) dev-lang/perl:0/5.44= !<perl-core/Digest-MD5-2.590.0 !>perl-core/Digest-MD5-2.590.0-r999
+SHA1: b72cb002f03811eea1cb7a35e943c868e3627ab6
+SIZE: 20480
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796081951
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BUILD_ID: 1
+BUILD_TIME: 1796081952
+CPV: virtual/perl-Digest-SHA-6.40.0-r3
+DEFINED_PHASES: -
+EAPI: 8
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~arm64-macos ~x64-macos ~x64-solaris
+MD5: e6bee4aec46d2a1c9ea067141ead9315
+PATH: pkgs-virtual/perl-Digest-SHA-6.40.0-r3-1.gpkg.tar
+RDEPEND: || ( =dev-lang/perl-5.44* =dev-lang/perl-5.42* =dev-lang/perl-5.40* =dev-lang/perl-5.38* ~perl-core/Digest-SHA-6.40.0 ) dev-lang/perl:0/5.44= !<perl-core/Digest-SHA-6.40.0 !>perl-core/Digest-SHA-6.40.0-r999
+SHA1: fd02c5b0dccd2d46188a2790ef502cec68c1f1d2
+SIZE: 20480
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796081952
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BUILD_ID: 1
+BUILD_TIME: 1796081953
+CPV: virtual/perl-Test-Simple-1.302.219
+DEFINED_PHASES: -
+EAPI: 8
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~arm64-macos ~x64-macos ~x64-solaris
+MD5: ae236f4d8053e72320fe105d16b41d72
+PATH: pkgs-virtual/perl-Test-Simple-1.302.219-1.gpkg.tar
+RDEPEND: || ( =dev-lang/perl-5.44* ~perl-core/Test-Simple-1.302.219 ) dev-lang/perl:0/5.44= !<dev-perl/Test-Tester-0.114.0 !<dev-perl/Test-use-ok-0.160.0
+SHA1: 129349518f59613de7435d011a1a4071f9b8914b
+SIZE: 20480
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796081954
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BUILD_ID: 1
+BUILD_TIME: 1796081991
+CPV: virtual/perl-libnet-3.150.0-r3
+DEFINED_PHASES: -
+EAPI: 8
+IUSE: +ssl
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~arm64-macos ~x64-macos ~x64-solaris
+MD5: 12ec1fd41072c3ce81be3774609f775f
+PATH: pkgs-virtual/perl-libnet-3.150.0-r3-1.gpkg.tar
+PDEPEND: >=dev-perl/IO-Socket-SSL-2.7.0
+RDEPEND: || ( =dev-lang/perl-5.44* =dev-lang/perl-5.42* =dev-lang/perl-5.40* =dev-lang/perl-5.38* ~perl-core/libnet-3.150.0 ) dev-lang/perl:0/5.44= !<perl-core/libnet-3.150.0 !>perl-core/libnet-3.150.0-r999
+SHA1: 66cdd7e682e712faf4307c3280a75b4056e5fca6
+SIZE: 20480
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux ssl
+MTIME: 1796081992
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
