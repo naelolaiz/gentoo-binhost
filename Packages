@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796079659
-PACKAGES: 1890
+TIMESTAMP: 1796079993
+PACKAGES: 1901
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -879,6 +879,28 @@ SIZE: 706560
 SLOT: 0/13
 USE: abi_x86_64 acl amd64 bzip2 e2fsprogs elibc_glibc iconv kernel_linux lzma xattr zstd
 MTIME: 1793683176
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1796079483
+CPV: app-arch/libdeflate-1.25
+DEFINED_PHASES: compile configure install prepare test
+EAPI: 8
+IUSE: +utils test abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~s390 ~sparc x86
+LICENSE: MIT
+MD5: 1b88e5d4fde8d32cf4978fd941ebe209
+PATH: pkgs-app-arch/libdeflate-1.25-1.gpkg.tar
+PROVIDES: x86_64: libdeflate.so.0
+RDEPEND: >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6
+RESTRICT: test
+SHA1: 37b4c572fdfc7d1c416c5da475386bbb7fd19ea9
+SIZE: 112640
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux utils
+MTIME: 1796079484
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -3749,6 +3771,27 @@ MTIME: 1791216599
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796079523
+CPV: app-text/asciidoc-10.2.1
+DEFINED_PHASES: compile configure install postinst prepare setup test
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_single_target_python3_12 python_single_target_python3_13 python_single_target_python3_14 python_single_target_python3_15
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~x64-macos ~x64-solaris
+LICENSE: GPL-2
+MD5: 8d44c1383347105c6641b1d6c1477f66
+PATH: pkgs-app-text/asciidoc-10.2.1-1.gpkg.tar
+RDEPEND: app-text/docbook-xml-dtd:4.5 >=app-text/docbook-xsl-stylesheets-1.75 dev-libs/libxslt dev-libs/libxml2:2 dev-lang/python:3.14
+RESTRICT: test
+SHA1: 7364f224919744b272219f7c6c7d45601c355dbc
+SIZE: 450560
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_single_target_python3_14
+MTIME: 1796079524
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: virtual/pkgconfig sys-devel/gettext sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
 BUILD_ID: 4
 BUILD_TIME: 1794115785
@@ -5295,6 +5338,28 @@ MTIME: 1794395996
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: || ( >=sys-devel/binutils-2.44:* llvm-core/lld sys-devel/native-cctools ) app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1796079656
+CPV: dev-cpp/highway-1.4.0
+DEFINED_PHASES: compile configure install prepare pretend setup test unpack
+EAPI: 8
+IUSE: cpu_flags_arm_neon test abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64 verify-sig
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~ppc ppc64 ~riscv ~sparc x86
+LICENSE: || ( Apache-2.0 BSD ) CC0-1.0
+MD5: 8a85a0f96dc632809eb102cd69f2f148
+PATH: pkgs-dev-cpp/highway-1.4.0-1.gpkg.tar
+PROVIDES: x86_64: libhwy.so.1 libhwy_contrib.so.1
+RDEPEND: >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libgcc_s.so.1 libstdc++.so.6
+RESTRICT: test
+SHA1: 45d5683691d591a96fc05dd6df7c8838756e1916
+SIZE: 1464320
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796079657
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) app-arch/xz-utils >=dev-build/meson-1.2.3 app-alternatives/ninja
 BUILD_ID: 2
 BUILD_TIME: 1794386740
@@ -5490,6 +5555,27 @@ SIZE: 235520
 SLOT: 0/0.9
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1791092227
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BUILD_ID: 1
+BUILD_TIME: 1796079781
+CPV: dev-db/lmdb-0.9.36
+DEFINED_PHASES: compile configure install prepare test
+EAPI: 8
+IUSE: static-libs abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~arm64-macos ~x64-macos ~x64-solaris
+LICENSE: OPENLDAP
+MD5: 5bfb7ae2d42e432a3364875c03668f80
+PATH: pkgs-dev-db/lmdb-0.9.36-1.gpkg.tar
+PROVIDES: x86_64: liblmdb.so.0
+RDEPEND: >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6
+SHA1: fc852d7d8edc9cae6e00098e5e43fa9953f1dabc
+SIZE: 143360
+SLOT: 0/0.9.36
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796079782
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -7251,6 +7337,28 @@ SIZE: 204800
 SLOT: 6
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1793960445
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=app-portage/elt-patches-20250306
+BUILD_ID: 1
+BUILD_TIME: 1796079800
+CPV: dev-libs/libbsd-0.11.8
+DEFINED_PHASES: compile configure install prepare test unpack
+DEPEND: app-crypt/libmd[abi_x86_64(-)] >=sys-kernel/linux-headers-3.17
+EAPI: 8
+IUSE: static-libs abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64 verify-sig
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86
+LICENSE: BEER-WARE BSD BSD-2 BSD-4 ISC MIT
+MD5: 0a385927164f70db671e51c9e48cf881
+PATH: pkgs-dev-libs/libbsd-0.11.8-1.gpkg.tar
+PROVIDES: x86_64: libbsd.so.0
+RDEPEND: app-crypt/libmd[abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libmd.so.0
+SHA1: 5893135e424db1ea38cf6d50f46713e30995f040
+SIZE: 266240
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796079801
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -19266,6 +19374,24 @@ MTIME: 1791694036
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BUILD_ID: 1
+BUILD_TIME: 1796079776
+CPV: dev-util/unifdef-2.12-r2
+DEFINED_PHASES: prepare
+EAPI: 8
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86
+LICENSE: BSD-2 BSD
+MD5: 793dca537e509daf8f7cdd6fef0d7370
+PATH: pkgs-dev-util/unifdef-2.12-r2-1.gpkg.tar
+RDEPEND: >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6
+SHA1: becd6b4b22b405020d6889fcd0420717f202630c
+SIZE: 51200
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796079777
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
 BUILD_ID: 1
 BUILD_TIME: 1791063917
@@ -28929,6 +29055,25 @@ MTIME: 1792307833
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: >=app-portage/elt-patches-20250306 virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1796079806
+CPV: media-fonts/font-util-1.4.2
+DEFINED_PHASES: compile configure install postinst postrm prepare unpack
+EAPI: 8
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~x64-macos ~x64-solaris
+LICENSE: MIT
+MD5: 40f2333205b5cb1a69bbe5084d6381b6
+PATH: pkgs-media-fonts/font-util-1.4.2-1.gpkg.tar
+RDEPEND: >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6
+SHA1: 8ff86722a1690f042e512dfc3c2235f792ab176e
+SIZE: 81920
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796079806
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: app-arch/unzip >=x11-apps/mkfontscale-1.2.0 media-fonts/encodings
 BUILD_ID: 2
 BUILD_TIME: 1791216719
@@ -33607,6 +33752,26 @@ MTIME: 1794117968
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BUILD_ID: 1
+BUILD_TIME: 1796079788
+CPV: media-sound/gsm-1.0.24-r1
+DEFINED_PHASES: compile configure install prepare test
+EAPI: 8
+IUSE: abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~s390 ~sparc x86
+LICENSE: gsm
+MD5: b46722c1a8f9f179ee7a4b62826fc6f8
+PATH: pkgs-media-sound/gsm-1.0.24-r1-1.gpkg.tar
+PROVIDES: x86_64: libgsm.so.1
+RDEPEND: >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6
+SHA1: da4291b1c7845ac0f254c84d9112c4bd957e4383
+SIZE: 81920
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796079789
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: || ( dev-lang/python:3.14[threads(+)] dev-lang/python:3.13[threads(+)] dev-lang/python:3.12[threads(+)] ) virtual/pkgconfig dev-lang/sassc dev-util/gperf dev-util/intltool sys-devel/gettext
 BUILD_ID: 2
 BUILD_TIME: 1791431782
@@ -34569,28 +34734,27 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: >=dev-build/meson-0.59 virtual/pkgconfig >=dev-util/gdbus-codegen-2.80.5-r1 >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig virtual/pkgconfig
-BUILD_ID: 1
-BUILD_TIME: 1795752207
+BUILD_ID: 2
+BUILD_TIME: 1796079698
 CPV: media-video/pipewire-1.6.12
 DEFINED_PHASES: compile configure install postinst postrm preinst prepare setup test
-DEPEND: acct-group/audio acct-group/pipewire media-libs/alsa-lib[abi_x86_64(-)] sys-libs/ncurses:0/6=[unicode(+)] virtual/libintl[abi_x86_64(-)] virtual/libudev[abi_x86_64(-)] dev-libs/glib media-libs/fdk-aac media-sound/liblc3 media-libs/libldac media-libs/libfreeaptx media-libs/opus media-libs/sbc >=net-wireless/bluez-4.101:0/3= virtual/libusb:1 sys-auth/elogind sys-apps/dbus[abi_x86_64(-)] >=media-libs/libsndfile-1.0.20 media-video/ffmpeg:0/61.63.63= sci-libs/fftw:3.0/3=[abi_x86_64(-)] >=dev-libs/glib-2.32.0:2 >=media-libs/gstreamer-1.22.0:1.0 >=media-libs/gst-plugins-base-1.22.0:1.0 >=dev-libs/glib-2.26.0:2 >=media-sound/jack2-1.9.10:2[dbus] media-libs/libebur128:0/1=[abi_x86_64(-)] media-libs/lilv >=media-libs/alsa-lib-1.2.10[abi_x86_64(-)] media-libs/libpulse !media-sound/pulseaudio-daemon sys-libs/readline:0/8= dev-libs/openssl:0/4= media-libs/libv4l media-libs/libcanberra x11-libs/libX11 x11-libs/libXfixes
+DEPEND: acct-group/audio acct-group/pipewire media-libs/alsa-lib[abi_x86_64(-)] sys-libs/ncurses:0/6=[unicode(+)] virtual/libintl[abi_x86_64(-)] virtual/libudev[abi_x86_64(-)] dev-libs/glib media-libs/fdk-aac media-sound/liblc3 media-libs/libldac media-libs/libfreeaptx media-libs/opus media-libs/sbc >=net-wireless/bluez-4.101:0/3= virtual/libusb:1 sys-auth/elogind sys-apps/dbus[abi_x86_64(-)] >=media-libs/libsndfile-1.0.20 media-video/ffmpeg:0/60.62.62= sci-libs/fftw:3.0/3=[abi_x86_64(-)] >=dev-libs/glib-2.32.0:2 >=media-libs/gstreamer-1.22.0:1.0 >=media-libs/gst-plugins-base-1.22.0:1.0 >=dev-libs/glib-2.26.0:2 >=media-sound/jack2-1.9.10:2[dbus] media-libs/libebur128:0/1=[abi_x86_64(-)] media-libs/lilv >=media-libs/alsa-lib-1.2.10[abi_x86_64(-)] media-libs/libpulse !media-sound/pulseaudio-daemon sys-libs/readline:0/8= dev-libs/openssl:0/4= media-libs/libv4l media-libs/libcanberra x11-libs/libX11 x11-libs/libXfixes
 EAPI: 8
 IUSE: man bluetooth elogind dbus doc echo-cancel extra ffmpeg fftw flatpak gstreamer gsettings ieee1394 jack-client jack-sdk libcamera loudness lv2 modemmanager pipewire-alsa readline roc selinux pulseaudio sound-server sofa ssl system-service systemd test v4l X zeroconf abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
 KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~mips ~ppc ~ppc64 ~riscv ~sparc ~x86
 LICENSE: MIT LGPL-2.1+ GPL-2
-MD5: a954062ab542c35d43e5fb40ff99182e
-PATH: pkgs-media-video/pipewire-1.6.12-1.gpkg.tar
+MD5: 4f6efc63887d3160abc0c9e80f9c0d03
+PATH: pkgs-media-video/pipewire-1.6.12-2.gpkg.tar
 PDEPEND: >=media-video/wireplumber-0.5.2
 PROVIDES: x86_64: libasound_module_ctl_pipewire.so libasound_module_pcm_pipewire.so libgstpipewire.so libjack.so.0 libjacknet.so.0 libjackserver.so.0 libpipewire-0.3.so.0 libpipewire-module-access.so libpipewire-module-adapter.so libpipewire-module-avb.so libpipewire-module-client-device.so libpipewire-module-client-node.so libpipewire-module-combine-stream.so libpipewire-module-echo-cancel.so libpipewire-module-fallback-sink.so libpipewire-module-filter-chain.so libpipewire-module-jack-tunnel.so libpipewire-module-jackdbus-detect.so libpipewire-module-link-factory.so libpipewire-module-loopback.so libpipewire-module-metadata.so libpipewire-module-netjack2-driver.so libpipewire-module-netjack2-manager.so libpipewire-module-parametric-equalizer.so libpipewire-module-pipe-tunnel.so libpipewire-module-portal.so libpipewire-module-profiler.so libpipewire-module-protocol-native.so libpipewire-module-protocol-pulse.so libpipewire-module-protocol-simple.so libpipewire-module-pulse-tunnel.so libpipewire-module-raop-sink.so libpipewire-module-rt.so libpipewire-module-rtkit.so libpipewire-module-rtp-sap.so libpipewire-module-rtp-sink.so libpipewire-module-rtp-source.so libpipewire-module-session-manager.so libpipewire-module-spa-device-factory.so libpipewire-module-spa-device.so libpipewire-module-spa-node-factory.so libpipewire-module-spa-node.so libpipewire-module-vban-recv.so libpipewire-module-vban-send.so libpipewire-module-x11-bell.so libpw-v4l2.so libspa-aec-null.so libspa-alsa.so libspa-audioconvert.so libspa-audiomixer.so libspa-audiotestsrc.so libspa-avb.so libspa-bluez5.so libspa-codec-bluez5-aac.so libspa-codec-bluez5-aptx.so libspa-codec-bluez5-faststream.so libspa-codec-bluez5-g722.so libspa-codec-bluez5-hfp-cvsd.so libspa-codec-bluez5-hfp-lc3-a127.so libspa-codec-bluez5-hfp-lc3-swb.so libspa-codec-bluez5-hfp-msbc.so libspa-codec-bluez5-lc3.so libspa-codec-bluez5-ldac.so libspa-codec-bluez5-opus-g.so libspa-codec-bluez5-opus.so libspa-codec-bluez5-sbc.so libspa-control.so libspa-dbus.so libspa-ffmpeg.so libspa-filter-graph-plugin-builtin.so libspa-filter-graph-plugin-ebur128.so libspa-filter-graph-plugin-ffmpeg.so libspa-filter-graph-plugin-ladspa.so libspa-filter-graph-plugin-lv2.so libspa-filter-graph.so libspa-jack.so libspa-support.so libspa-v4l2.so libspa-videoconvert.so libspa-videotestsrc.so libspa-volume.so libspa.so
-RDEPEND: acct-group/audio acct-group/pipewire media-libs/alsa-lib[abi_x86_64(-)] sys-libs/ncurses:0/6=[unicode(+)] virtual/libintl[abi_x86_64(-)] virtual/libudev[abi_x86_64(-)] dev-libs/glib media-libs/fdk-aac media-sound/liblc3 media-libs/libldac media-libs/libfreeaptx media-libs/opus media-libs/sbc >=net-wireless/bluez-4.101:0/3= virtual/libusb:1 sys-auth/elogind sys-apps/dbus[abi_x86_64(-)] >=media-libs/libsndfile-1.0.20 media-video/ffmpeg:0/61.63.63= sci-libs/fftw:3.0/3=[abi_x86_64(-)] >=dev-libs/glib-2.32.0:2 >=media-libs/gstreamer-1.22.0:1.0 >=media-libs/gst-plugins-base-1.22.0:1.0 >=dev-libs/glib-2.26.0:2 >=media-sound/jack2-1.9.10:2[dbus] media-libs/libebur128:0/1=[abi_x86_64(-)] media-libs/lilv >=media-libs/alsa-lib-1.2.10[abi_x86_64(-)] media-libs/libpulse !media-sound/pulseaudio-daemon sys-libs/readline:0/8= dev-libs/openssl:0/4= media-libs/libv4l media-libs/libcanberra x11-libs/libX11 x11-libs/libXfixes virtual/tmpfiles >=sys-libs/glibc-2.43-r4
-REPO_REVISIONS: {"gentoo": "ede60eef9b8d07fc45fbf1c06f2ee2cab3f6a586"}
-REQUIRES: x86_64: libX11.so.6 libXfixes.so.3 libasound.so.2 libavcodec.so.63 libavfilter.so.12 libavformat.so.63 libavutil.so.61 libbluetooth.so.3 libc.so.6 libcanberra.so.0 libcrypto.so.4 libdbus-1.so.3 libebur128.so.1 libelogind.so.0 libfdk-aac.so.2 libfftw3f.so.3 libfreeaptx.so.0 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libgstallocators-1.0.so.0 libgstaudio-1.0.so.0 libgstbase-1.0.so.0 libgstreamer-1.0.so.0 libgstvideo-1.0.so.0 liblc3.so.1 libldacBT_abr.so.2 libldacBT_enc.so.2 liblilv-0.so.0 libm.so.6 libncursesw.so.6 libopus.so.0 libpulse.so.0 libreadline.so.8 libsbc.so.1 libsndfile.so.1 libswscale.so.10 libtinfow.so.6 libudev.so.1 libusb-1.0.so.0
+RDEPEND: acct-group/audio acct-group/pipewire media-libs/alsa-lib[abi_x86_64(-)] sys-libs/ncurses:0/6=[unicode(+)] virtual/libintl[abi_x86_64(-)] virtual/libudev[abi_x86_64(-)] dev-libs/glib media-libs/fdk-aac media-sound/liblc3 media-libs/libldac media-libs/libfreeaptx media-libs/opus media-libs/sbc >=net-wireless/bluez-4.101:0/3= virtual/libusb:1 sys-auth/elogind sys-apps/dbus[abi_x86_64(-)] >=media-libs/libsndfile-1.0.20 media-video/ffmpeg:0/60.62.62= sci-libs/fftw:3.0/3=[abi_x86_64(-)] >=dev-libs/glib-2.32.0:2 >=media-libs/gstreamer-1.22.0:1.0 >=media-libs/gst-plugins-base-1.22.0:1.0 >=dev-libs/glib-2.26.0:2 >=media-sound/jack2-1.9.10:2[dbus] media-libs/libebur128:0/1=[abi_x86_64(-)] media-libs/lilv >=media-libs/alsa-lib-1.2.10[abi_x86_64(-)] media-libs/libpulse !media-sound/pulseaudio-daemon sys-libs/readline:0/8= dev-libs/openssl:0/4= media-libs/libv4l media-libs/libcanberra x11-libs/libX11 x11-libs/libXfixes virtual/tmpfiles >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libX11.so.6 libXfixes.so.3 libasound.so.2 libavcodec.so.62 libavfilter.so.11 libavformat.so.62 libavutil.so.60 libbluetooth.so.3 libc.so.6 libcanberra.so.0 libcrypto.so.4 libdbus-1.so.3 libebur128.so.1 libelogind.so.0 libfdk-aac.so.2 libfftw3f.so.3 libfreeaptx.so.0 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libgstallocators-1.0.so.0 libgstaudio-1.0.so.0 libgstbase-1.0.so.0 libgstreamer-1.0.so.0 libgstvideo-1.0.so.0 liblc3.so.1 libldacBT_abr.so.2 libldacBT_enc.so.2 liblilv-0.so.0 libm.so.6 libncursesw.so.6 libopus.so.0 libpulse.so.0 libreadline.so.8 libsbc.so.1 libsndfile.so.1 libswscale.so.9 libtinfow.so.6 libudev.so.1 libusb-1.0.so.0
 RESTRICT: test
-SHA1: 07a1fb48fea62e53b1d23dd1e8135001201d9859
+SHA1: 695d2f8c3416f40f02349f25f87c8c12bc873c80
 SIZE: 5396480
 SLOT: 0/0.4
 USE: X abi_x86_64 amd64 bluetooth dbus elibc_glibc elogind extra ffmpeg fftw gsettings gstreamer jack-client kernel_linux loudness lv2 pipewire-alsa pulseaudio readline sound-server ssl v4l
-MTIME: 1795752210
+MTIME: 1796079699
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -34856,6 +35020,24 @@ SIZE: 471040
 SLOT: 0/2.5.5
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux pam
 MTIME: 1794112624
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BUILD_ID: 1
+BUILD_TIME: 1796079783
+CPV: net-dialup/ppp-scripts-0
+DEFINED_PHASES: install
+DEPEND: !<net-dialup/ppp-2.4.7-r1
+EAPI: 7
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~s390 ~sparc x86
+LICENSE: GPL-2
+MD5: 78b0bbf72c4e9b9bb58b855c381304e1
+PATH: pkgs-net-dialup/ppp-scripts-0-1.gpkg.tar
+RDEPEND: !<net-dialup/ppp-2.4.7-r1
+SHA1: 5f25f7f2b961c44e76ea846207ee80f3a810f40b
+SIZE: 20480
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796079784
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -40494,6 +40676,25 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BUILD_ID: 1
+BUILD_TIME: 1796079807
+CPV: virtual/minizip-1.3.1
+DEFINED_PHASES: -
+EAPI: 8
+IUSE: static-libs abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~arm64-macos ~x64-macos ~x64-solaris
+MD5: 772af74e2a1889f19c44b8545b09575f
+PATH: pkgs-virtual/minizip-1.3.1-1.gpkg.tar
+RDEPEND: || ( >=sys-libs/zlib-1.3.1[abi_x86_64(-),minizip] sys-libs/minizip-ng[abi_x86_64(-),compat] )
+REPO_REVISIONS: {"gentoo": "f10863c4cc4fbe3ba44424f148cc2141e966d26f"}
+SHA1: 303595835f21e99805ddef87e4154517af15b2c3
+SIZE: 30720
+SLOT: 0/1
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796079808
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BUILD_ID: 1
 BUILD_TIME: 1792307840
 CPV: virtual/mta-1-r2
 DEFINED_PHASES: -
@@ -40506,6 +40707,23 @@ SHA1: afd58ff96413d9f19b8b4d790878f4cd89178133
 SIZE: 20480
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1792307841
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BUILD_ID: 1
+BUILD_TIME: 1796079670
+CPV: virtual/opencl-3-r5
+DEFINED_PHASES: postinst
+EAPI: 8
+IUSE: abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: amd64 arm64 ~loong ppc64 ~riscv x86
+MD5: c025ed9c167e7b02bf3d18a59b465bab
+PATH: pkgs-virtual/opencl-3-r5-1.gpkg.tar
+RDEPEND: >=dev-libs/opencl-icd-loader-2023.02.06[abi_x86_64(-)]
+SHA1: 5ab24e4958200fdfa99b5fecea3dfe7beb552c27
+SIZE: 30720
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796079670
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
