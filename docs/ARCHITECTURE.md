@@ -99,9 +99,9 @@ period.
 `scripts/container-build.sh` in the container:
 
 1. `scripts/setup-consumer.sh`: sync the tree, apply the profile from
-   `config/profiles/`, write `binrepos.conf` (this binhost and the official
-   one), trust the signing key.  The same script prepares the container of
-   the install check.
+   `config/profiles/`, write `binrepos.conf` (this binhost only — the official
+   stable binhost is not mixed into `~amd64` resolution), trust the signing
+   key.  The same script prepares the container of the install check.
 2. Builder-only settings: `buildpkg`, signing, ccache, `MAKEOPTS`.
 3. Per tier: resolve with `emerge --pretend`, then build only the versions
    that have to be compiled.  A tier whose packages all exist as binaries

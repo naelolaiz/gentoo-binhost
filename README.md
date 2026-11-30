@@ -21,7 +21,7 @@ says the same.
 
 ## Using it
 
-1. Tell Portage about the binhost, next to the official one:
+1. Tell Portage about the binhost:
 
    ```ini
    # /etc/portage/binrepos.conf/binhost.conf
@@ -29,13 +29,12 @@ says the same.
    priority = 10
    sync-uri = https://raw.githubusercontent.com/naelolaiz/gentoo-binhost/binhost
    verify-signature = true
-
-   [gentoobinhost]
-   priority = 1
-   sync-uri = https://distfiles.gentoo.org/releases/amd64/binpackages/23.0/x86-64-v3
-   verify-signature = true
    ```
 
+   Do **not** configure Gentoo's official stable binhost (`[gentoobinhost]`)
+   alongside this one on a `~amd64` machine: official binaries are built
+   against stable library subslots (`openssl:0/3`, older KDE/libavif/libjxl)
+   and can force downgrades or slot conflicts even at lower priority.
    Remove any `PORTAGE_BINHOST` line from `make.conf`; `binrepos.conf`
    replaces it.
 
@@ -49,7 +48,7 @@ says the same.
 3. Install as usual:
 
    ```bash
-   emerge --ask --update --deep --newuse --getbinpkg @world
+   emerge --ask --update --deep --newuse --getbinpkg --backtrack=100 --binpkg-changed-deps=y @world
    ```
 
    Packages marked `[binary]` come from a binhost; anything Portage lists
