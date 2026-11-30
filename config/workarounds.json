@@ -114,5 +114,64 @@
       "package": "media-video/smplayer",
       "pinned": "25.6.0_p20250903-r1"
     }
+  },
+  {
+    "key": "pyside-qt612",
+    "title": "Remove the Qt 6.12.1 mask — dev-python/pyside-6.12.1 may be in the tree now",
+    "body_lines": [
+      "`dev-qt/*:6/6.12.1`, `>=dev-python/pyqt6-6.12`, `>=dev-qt/qt-creator-21`, and",
+      "`>=dev-qt/qtwebengine-6.140` in `package.mask/00-binhost` were added because",
+      "`dev-python/pyside-6.11.3` pins `=dev-qt/qt*-6.11.3*` and `pyside-6.12.1` was",
+      "not yet in `::gentoo` (while `6.12.0` is masked in the Gentoo profile).",
+      "",
+      "A `dev-python/pyside` ebuild **newer than `6.12.0` is now in the tree**.",
+      "",
+      "Please verify that Qt 6.12.1 resolves alongside `dev-python/pyside`, then remove",
+      "those mask lines (here and on the machines) and this entry."
+    ],
+    "check": {
+      "type": "ebuild-gt",
+      "package": "dev-python/pyside",
+      "pinned": "6.12.0-r99"
+    }
+  },
+  {
+    "key": "opencv-ffmpeg9",
+    "title": "Remove the FFmpeg 9 mask — media-libs/opencv may support FFmpeg 9 now",
+    "body_lines": [
+      "`>=media-video/ffmpeg-9` in `package.mask/00-binhost` was added because",
+      "`media-libs/opencv-4.14.0[ffmpeg]` pins `<media-video/ffmpeg-9:=` (Gentoo bug 980612),",
+      "causing slot conflicts with `media-video/ffmpeg-9.1` and consumers built against it.",
+      "",
+      "A `media-libs/opencv` ebuild **newer than `4.14.0` is now in the tree**.",
+      "",
+      "Please verify whether it drops the `<media-video/ffmpeg-9` pin, then remove the mask",
+      "(here and on the machines) and this entry."
+    ],
+    "check": {
+      "type": "ebuild-gt",
+      "package": "media-libs/opencv",
+      "pinned": "4.14.0-r99"
+    }
+  },
+  {
+    "key": "mesa-clc-libclc23",
+    "title": "Remove the libclc 23 mask — dev-util/mesa_clc may support LLVM 23 now",
+    "body_lines": [
+      "`>=llvm-runtimes/libclc-23` in `package.mask/00-binhost` was added because",
+      "`dev-util/mesa_clc` only supported `LLVM_COMPAT=( {18..22} )` and pinned",
+      "`=llvm-runtimes/libclc-22*`.",
+      "",
+      "`dev-util/mesa_clc` **now appears to support LLVM 23**.",
+      "",
+      "Please verify and remove `>=llvm-runtimes/libclc-23` (here and on the machines)",
+      "and this entry."
+    ],
+    "check": {
+      "type": "dep-grep",
+      "package": "dev-util/mesa_clc",
+      "pattern": "LLVM_COMPAT=.*(\\.\\.2[3-9]|\\b2[3-9]\\b)",
+      "present_means_needed": false
+    }
   }
 ]

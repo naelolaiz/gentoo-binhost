@@ -67,15 +67,22 @@ Portage ignore every binary of a Python package.
 ## Checking how much a machine would get
 
 ```bash
-emerge --pretend --verbose --update --deep --newuse --getbinpkg @world
+emerge --pretend --verbose --update --deep --newuse --getbinpkg --backtrack=100 --binpkg-changed-deps=y @world
 ```
 
-- `[binary ...]` lines are packages that come from a binhost.
+- `[binary ...]` lines are packages that come from the binhost.
 - `[ebuild ...]` lines would be compiled.
 - At the end, **"The following binary packages have been ignored due to non
   matching USE"** lists every binary Portage found and rejected, with the
   flags that differ.  Each entry is either a setting to align, or a package
   you prefer to build your own way.
+
+Do not keep Gentoo's official stable `[gentoobinhost]` enabled in
+`/etc/portage/binrepos.conf/` alongside this `~amd64` binhost.  Even with a
+lower `priority`, Portage can select an official stable binary when its
+`BUILD_ID` is higher or when a package is not yet in this binhost, pulling in
+older subslot pins (such as `dev-libs/openssl:0/3=` or older KDE/libavif/libjxl
+subslots) that force downgrades and slot conflicts.
 
 Portage only prints that list when `--binpkg-respect-use` is not given on
 the command line or in `EMERGE_DEFAULT_OPTS`; its default behaviour is the

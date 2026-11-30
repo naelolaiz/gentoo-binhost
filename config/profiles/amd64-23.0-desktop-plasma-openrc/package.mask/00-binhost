@@ -1,5 +1,26 @@
 # Package masks shared by the builder and the machines it serves.
 #
-# Empty on purpose.  A mask changes which versions Portage picks, so anything
-# added here has to be added on the machines too, and needs an entry in
-# config/workarounds.json so that a weekly check reports when it can go.
+# A mask changes which versions Portage picks, so anything added here has to
+# be added on the machines too, and needs an entry in config/workarounds.json
+# so that a weekly check reports when it can go.
+
+# Hold Qt at 6.11.3 until dev-python/pyside-6.12.1 lands in ::gentoo.
+# pyside-6.11.3 pins =dev-qt/qt*-6.11.3*, so machines with pyside (freecad,
+# matplotlib, qtpy) cannot upgrade to Qt 6.12.1 yet, and qt-creator-21 pulls
+# qtcanvaspainter-6.12.1.  qtwebengine-6.140 is also held so it stays aligned
+# with Qt 6.11.3.  (config/workarounds.json: pyside-qt612)
+dev-qt/*:6/6.12.1
+>=dev-python/pyqt6-6.12
+>=dev-qt/qt-creator-21
+>=dev-qt/qtwebengine-6.140
+
+# Hold FFmpeg at 8.x until media-libs/opencv supports FFmpeg 9 (Gentoo bug
+# 980612).  opencv-4.14.0 pins <media-video/ffmpeg-9:=, so ffmpeg-9.1 and
+# consumers built against it (e.g. qtmultimedia) conflict with opencv.
+# (config/workarounds.json: opencv-ffmpeg9)
+>=media-video/ffmpeg-9
+
+# Hold libclc at 22.x until dev-util/mesa_clc supports LLVM 23 (mesa_clc
+# currently sets LLVM_COMPAT=( {18..22} ) and pins =llvm-runtimes/libclc-22*).
+# (config/workarounds.json: mesa-clc-libclc23)
+>=llvm-runtimes/libclc-23

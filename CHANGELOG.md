@@ -10,6 +10,23 @@ The format loosely follows [Keep a Changelog](https://keepachangelog.com/).
 
 ### Tree changes
 
+- Gentoo's official stable binhost (`[gentoobinhost]`) is no longer configured
+  in `binrepos.conf` by `scripts/setup-consumer.sh` or recommended alongside
+  this `~amd64` binhost in the docs.  Mixing stable binaries into a `~amd64`
+  system caused downgrades and slot conflicts (e.g. `openssl:0/3` vs `0/4`,
+  older KDE PIM / `libavif` / `libjxl` subslots) even at lower priority when
+  the official binhost carried a higher `BUILD_ID`.  The builder now uses
+  `OFFICIAL_BINHOST` only transiently while bootstrapping `dev-util/ccache`,
+  and passes `--binpkg-changed-deps=y` during resolution.
+- Added temporary masks in `package.mask/00-binhost` (with weekly checks in
+  `config/workarounds.json`; machines should copy `package.mask/00-binhost`):
+  - Hold Qt at `6.11.3` (`dev-qt/*:6/6.12.1`, `>=dev-python/pyqt6-6.12`,
+    `>=dev-qt/qt-creator-21`, `>=dev-qt/qtwebengine-6.140`) until
+    `dev-python/pyside-6.12.1` lands in `::gentoo`.
+  - Hold FFmpeg at `8.x` (`>=media-video/ffmpeg-9`) until `media-libs/opencv`
+    supports FFmpeg 9 (Gentoo bug 980612).
+  - Hold `llvm-runtimes/libclc` at `22.x` (`>=llvm-runtimes/libclc-23`) until
+    `dev-util/mesa_clc` supports LLVM 23.
 - `media-video/smplayer` builds against Qt 6.12 again.  Qt 6.12's `uic`
   rejects empty `<connection>` blocks in four `.ui` files (Gentoo bug 983380,
   upstream `smplayer-dev/smplayer#1420`).  The builder applies the upstream

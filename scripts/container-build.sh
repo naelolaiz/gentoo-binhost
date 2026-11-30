@@ -449,12 +449,29 @@ setup_signing() {
 install_ccache() {
   if ! command -v ccache >/dev/null; then
     log "Installing ccache"
-    # A stable binary from a binhost is enough.  If it does not run (a
-    # binary linked against a library version this image does not have),
-    # build it instead.
-    if ! ACCEPT_KEYWORDS="amd64" FEATURES="-ccache -buildpkg" emerge --oneshot --quiet \
+    # A stable binary from the official binhost is enough (ccache ships with
+    # +static-c++ so it does not pin ~amd64 C++ library subslots).  Add the
+    # official binhost only for this command and remove it right after so the
+    # tier builds never pull stable binaries with stale subslots.  If it does
+    # not run, build ccache instead.
+    local bootstrap_conf="/etc/portage/binrepos.conf/zz-ccache-bootstrap.conf"
+    if [[ -n "${OFFICIAL_BINHOST:-}" ]]; then
+      cat > "$bootstrap_conf" <<EOF
+[gentoobinhost-bootstrap]
+priority = 1
+sync-uri = ${OFFICIAL_BINHOST}
+verify-signature = true
+EOF
+    fi
+    local ccache_ok=false
+    if ACCEPT_KEYWORDS="amd64" FEATURES="-ccache -buildpkg" emerge --oneshot --quiet \
            --usepkgonly --getbinpkg --binpkg-respect-use=n --with-bdeps=n dev-util/ccache \
-       || ! ccache --version >/dev/null 2>&1; then
+       && ccache --version >/dev/null 2>&1; then
+      ccache_ok=true
+    fi
+    rm -f "$bootstrap_conf"
+    rm -rf /var/cache/binhost/gentoobinhost-bootstrap
+    if [[ "$ccache_ok" != true ]]; then
       echo "::warning::No usable ccache binary; building it"
       FEATURES="-ccache" emerge --oneshot --quiet --usepkg=n dev-util/ccache
       ccache --version >/dev/null
@@ -524,7 +541,7 @@ bootstrap() {
 
 # ── Resolving ───────────────────────────────────────────────────────────
 
-BASE_OPTS=(--oneshot --usepkg --getbinpkg --backtrack=100 --verbose-conflicts)
+BASE_OPTS=(--oneshot --usepkg --getbinpkg --backtrack=100 --binpkg-changed-deps=y --verbose-conflicts)
 # What `emerge -uDN` does on a real machine: bring the whole dependency tree
 # of the roots up to date and in line with the configured USE flags.
 DEEP_OPTS=(--update --deep --newuse)

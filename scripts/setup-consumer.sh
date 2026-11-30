@@ -54,6 +54,10 @@ log "Portage ${portage_version}"
 
 # binrepos.conf only: with PORTAGE_BINHOST set, Portage stores fetched
 # packages in PKGDIR, mixed with the ones built here.
+# Do not add Gentoo's official stable binhost alongside a ~amd64 binhost:
+# stable binaries pin older subslots (openssl:0/3, older KDE/libavif/libjxl)
+# and force downgrades or slot conflicts, even at lower priority when their
+# BUILD_ID is higher.
 rm -rf /etc/portage/binrepos.conf
 mkdir -p /etc/portage/binrepos.conf
 cat > /etc/portage/binrepos.conf/binhost.conf <<EOF
@@ -61,12 +65,7 @@ cat > /etc/portage/binrepos.conf/binhost.conf <<EOF
 priority = 10
 sync-uri = ${BINHOST_URI}
 verify-signature = true
-
-[gentoobinhost]
-priority = 1
-sync-uri = ${OFFICIAL_BINHOST}
-verify-signature = true
 EOF
-log "binrepos.conf: ${BINHOST_URI} (own), ${OFFICIAL_BINHOST} (official)"
+log "binrepos.conf: ${BINHOST_URI} (own)"
 
 bash "${SCRIPT_DIR}/trust-binhost-key.sh" "$TRUST_KEY"
