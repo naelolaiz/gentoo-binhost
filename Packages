@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796097122
-PACKAGES: 2218
+TIMESTAMP: 1796097493
+PACKAGES: 2248
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -1630,6 +1630,28 @@ SHA1: 9058a20c954b5631ee9e55c14bf781bfe4f1a363
 SIZE: 389120
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1794116917
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-go/go-md2man
+BUILD_ID: 1
+BUILD_TIME: 1796096978
+CPV: app-containers/conmon-2.2.1
+DEFINED_PHASES: compile install prepare
+DEPEND: dev-libs/glib:2/2= sys-libs/libseccomp
+EAPI: 8
+IUSE: +seccomp selinux systemd
+KEYWORDS: amd64 arm64 ~loong ~ppc64 ~riscv
+LICENSE: Apache-2.0
+MD5: 349ed7b38686b3876d344ddce1f6e8e9
+PATH: pkgs-app-containers/conmon-2.2.1-1.gpkg.tar
+RDEPEND: dev-libs/glib:2/2= sys-libs/libseccomp >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libglib-2.0.so.0
+RESTRICT: test
+SHA1: 75f153d59c889025845146e401c1a554e3f5f952
+SIZE: 71680
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux seccomp
+MTIME: 1796096979
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -6917,6 +6939,28 @@ MTIME: 1796091457
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1796097078
+CPV: dev-games/freecell-solver-6.16.0
+DEFINED_PHASES: compile configure install prepare setup test
+DEPEND: dev-lang/python:3.14 dev-libs/rinutils dev-python/pysol-cards[python_targets_python3_14(-)] dev-python/random2[python_targets_python3_14(-)] dev-python/six[python_targets_python3_14(-)] dev-perl/Moo dev-perl/Path-Tiny dev-perl/Template-Toolkit
+EAPI: 8
+IUSE: tcmalloc python_single_target_python3_12 python_single_target_python3_13 python_single_target_python3_14
+KEYWORDS: amd64 arm64 ~loong ~riscv x86
+LICENSE: MIT
+MD5: f54b4312c83fdff7928022b5a52ba064
+PATH: pkgs-dev-games/freecell-solver-6.16.0-1.gpkg.tar
+PROVIDES: x86_64: libfreecell-solver.so.0
+RDEPEND: dev-lang/python:3.14 dev-libs/rinutils dev-python/pysol-cards[python_targets_python3_14(-)] dev-python/random2[python_targets_python3_14(-)] dev-python/six[python_targets_python3_14(-)] >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6
+SHA1: b8225eac06116ae71e6b231795899a2dda980a69
+SIZE: 225280
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_single_target_python3_14
+MTIME: 1796097079
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: >=dev-lang/go-1.24.11:0/1.27.4= app-arch/unzip
 BUILD_ID: 1
 BUILD_TIME: 1796096713
@@ -8032,6 +8076,29 @@ SIZE: 378880
 SLOT: 2
 USE: abi_x86_64 amd64 elibc_glibc gdbm kernel_linux pam ssl
 MTIME: 1793709696
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-libs/expat-2.1.0-r3 >=dev-libs/glib-2.40:2 >=sys-apps/dbus-1.8 >=dev-util/glib-utils-2.40 >=dev-build/gtk-doc-am-1.14 virtual/pkgconfig sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
+BUILD_ID: 1
+BUILD_TIME: 1796096992
+CPV: dev-libs/dbus-glib-0.114
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: >=dev-libs/expat-2.1.0-r3[abi_x86_64(-)] >=dev-libs/glib-2.40:2[abi_x86_64(-)] >=sys-apps/dbus-1.8[abi_x86_64(-)]
+EAPI: 8
+IUSE: debug static-libs test abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86
+LICENSE: || ( GPL-2 AFL-2.1 )
+MD5: 083bd17ca330758162c8768322eb19d9
+PATH: pkgs-dev-libs/dbus-glib-0.114-1.gpkg.tar
+PROVIDES: x86_64: libdbus-glib-1.so.2
+RDEPEND: >=dev-libs/expat-2.1.0-r3[abi_x86_64(-)] >=dev-libs/glib-2.40:2[abi_x86_64(-)] >=sys-apps/dbus-1.8[abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libdbus-1.so.3 libexpat.so.1 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0
+RESTRICT: test
+SHA1: b34b8ac8b76adc3aa97391d1bd5ed9386d639f79
+SIZE: 215040
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796096993
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -11198,6 +11265,29 @@ MTIME: 1791865705
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)] dev-python/wheel[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796097031
+CPV: dev-libs/tree-sitter-bash-0.25.1
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15 debug test python
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~x64-macos
+LICENSE: MIT
+MD5: 87c81bffdbb2a724a2afc4b0439ac5ff
+PATH: pkgs-dev-libs/tree-sitter-bash-0.25.1-1.gpkg.tar
+PROVIDES: x86_64: _binding.abi3.so libtree-sitter-bash.so.15.0
+RDEPEND: dev-lang/python:3.14 >=dev-python/tree-sitter-0.21.0[python_targets_python3_14(-)] >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6
+RESTRICT: test
+SHA1: c48ec396dd9849b0d35e6fa762bbb2e21ac04481
+SIZE: 245760
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python python_targets_python3_14
+MTIME: 1796097032
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BUILD_ID: 1
 BUILD_TIME: 1796096023
 CPV: dev-libs/tree-sitter-c-0.24.2
@@ -13310,6 +13400,27 @@ MTIME: 1795664843
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/hatchling[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796096945
+CPV: dev-python/beautifulsoup4-4.15.0
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test doc python_targets_python3_12 python_targets_python3_13 python_targets_python3_14t python_targets_python3_14 python_targets_python3_15t python_targets_python3_15
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~x64-macos
+LICENSE: MIT
+MD5: 1d0c677f13c7f9128d9de24559518ce5
+PATH: pkgs-dev-python/beautifulsoup4-4.15.0-1.gpkg.tar
+RDEPEND: dev-python/html5lib[python_targets_python3_14(-)] dev-python/lxml[python_targets_python3_14(-)] >=dev-python/soupsieve-2.6[python_targets_python3_14(-)] >=dev-python/typing-extensions-4.0.0[python_targets_python3_14(-)] dev-lang/python:3.14
+RESTRICT: test
+SHA1: ec324942409069e92f41487fe53db4daabca8891
+SIZE: 348160
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796096946
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
 BUILD_ID: 1
 BUILD_TIME: 1791278616
@@ -13490,6 +13601,30 @@ MTIME: 1794715974
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: >=dev-libs/libffi-3.4.4-r1:0/8= dev-python/pycparser[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)] virtual/pkgconfig dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796097090
+CPV: dev-python/cffi-2.1.1
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: >=dev-libs/libffi-3.4.4-r1:0/8= dev-lang/python:3.14
+EAPI: 8
+IUSE: doc test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14t python_targets_python3_14 python_targets_python3_15t python_targets_python3_15 debug
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~arm64-macos ~x64-macos ~x64-solaris
+LICENSE: MIT-0
+MD5: 369dabdb69cdc59d26c8e35045d71da9
+PATH: pkgs-dev-python/cffi-2.1.1-1.gpkg.tar
+PROVIDES: x86_64: _cffi_backend.cpython-314-x86_64-linux-gnu.so
+RDEPEND: >=dev-libs/libffi-3.4.4-r1:0/8= dev-python/pycparser[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)] dev-lang/python:3.14 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libffi.so.8
+RESTRICT: test
+SHA1: 1b81dc050d8e98a2ac73f57b29877c900e247d91
+SIZE: 399360
+SLOT: 0/2.1.1
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796097091
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
 BUILD_ID: 1
 BUILD_TIME: 1791278243
@@ -13508,6 +13643,27 @@ SHA1: dbbd11b6a5b0fd0336fa3ec581875393c6734a08
 SIZE: 61440
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1791278244
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-python/hatch-vcs[python_targets_python3_14(-)] dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/hatchling[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796097078
+CPV: dev-python/chardet-6.0.0_p1
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14t python_targets_python3_14 python_targets_python3_15t python_targets_python3_15
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~x64-macos ~x64-solaris
+LICENSE: LGPL-2.1
+MD5: 1e308cb17241541eb94ebcf488025805
+PATH: pkgs-dev-python/chardet-6.0.0_p1-1.gpkg.tar
+RDEPEND: dev-lang/python:3.14
+RESTRICT: test
+SHA1: b0ba877825e8f11d0943ed0917203581ffde3ba8
+SIZE: 1157120
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796097079
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -13877,6 +14033,27 @@ MTIME: 1792305928
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796097019
+CPV: dev-python/distro-1.9.0
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14t python_targets_python3_14 python_targets_python3_15t python_targets_python3_15
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86
+LICENSE: Apache-2.0
+MD5: 27e357e4a1f824808e2f83f92f3b6204
+PATH: pkgs-dev-python/distro-1.9.0-1.gpkg.tar
+RDEPEND: dev-lang/python:3.14
+RESTRICT: test
+SHA1: d4c3bbe4520f58f67d166ea69d70510c1c941a5a
+SIZE: 81920
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796097019
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/uv-build[python_targets_python3_14(-)]
 BUILD_ID: 1
 BUILD_TIME: 1791620726
@@ -14109,6 +14286,47 @@ SHA1: 1684b230d0f641475f0d8d770aeb9cd78def5be2
 SIZE: 112640
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1793684072
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796096999
+CPV: dev-python/feedparser-6.0.14
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15
+KEYWORDS: ~alpha amd64 arm arm64 ppc ppc64 ~riscv ~s390 x86
+LICENSE: BSD-2
+MD5: 5a49aa515801013d5ce18dfbb158970f
+PATH: pkgs-dev-python/feedparser-6.0.14-1.gpkg.tar
+RDEPEND: =dev-python/feedparser-sgmllib-2*[python_targets_python3_14(-)] dev-lang/python:3.14
+SHA1: b56b511e84e9e1dce04a3ec4512f2d5773bd84f5
+SIZE: 194560
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796097000
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/poetry-core[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796096947
+CPV: dev-python/feedparser-sgmllib-2.1.0
+DEFINED_PHASES: compile configure install prepare test unpack
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15 verify-provenance
+KEYWORDS: ~alpha amd64 arm arm64 ppc ppc64 ~riscv ~s390 x86
+LICENSE: PSF-2
+MD5: e61cf7ce076f336aec0db798aa9eb9e7
+PATH: pkgs-dev-python/feedparser-sgmllib-2.1.0-1.gpkg.tar
+RDEPEND: dev-lang/python:3.14
+RESTRICT: test
+SHA1: 9bbab95b6bc4030f24839df3a4cd926a6f93312e
+SIZE: 61440
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796096947
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -14607,6 +14825,27 @@ MTIME: 1793246133
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: dev-python/setuptools-scm[python_targets_python3_14(-)] dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796097030
+CPV: dev-python/html2text-2025.4.15-r1
+DEFINED_PHASES: compile configure install prepare test unpack
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15 verify-provenance
+KEYWORDS: amd64 ~arm ~arm64 ~ppc ~ppc64 ~sparc x86
+LICENSE: GPL-3
+MD5: b0cc2c1149e941fd7f04b5cbce805149
+PATH: pkgs-dev-python/html2text-2025.4.15-r1-1.gpkg.tar
+RDEPEND: dev-lang/python:3.14
+RESTRICT: test
+SHA1: 5bdd903ef8f5ee924dc93e347803f887f5c94aa7
+SIZE: 102400
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796097031
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: virtual/pkgconfig dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
 BUILD_ID: 1
 BUILD_TIME: 1791278464
@@ -14693,6 +14932,48 @@ MTIME: 1791079758
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796097009
+CPV: dev-python/ifaddr-0.2.0
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15
+KEYWORDS: amd64 arm arm64 ~mips ~ppc ~ppc64 ~s390 ~sparc x86
+LICENSE: MIT
+MD5: 440c4b72be3a52535a923f578a7f47d5
+PATH: pkgs-dev-python/ifaddr-0.2.0-1.gpkg.tar
+RDEPEND: dev-lang/python:3.14
+RESTRICT: test
+SHA1: 7f393f4c3669d4a7bb3a3a46cc5c2e89cdac4ad2
+SIZE: 71680
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796097010
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796097023
+CPV: dev-python/imagesize-2.0.1
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~x64-solaris
+LICENSE: MIT
+MD5: d596b0d494c9e1e1fb72e8e98162cd54
+PATH: pkgs-dev-python/imagesize-2.0.1-1.gpkg.tar
+RDEPEND: dev-lang/python:3.14
+RESTRICT: test
+SHA1: aac773bf56e0690e213d08a3862753ea6b536cef
+SIZE: 92160
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796097024
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: >=dev-python/setuptools-scm-8[python_targets_python3_14(-)] dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
 BUILD_ID: 1
 BUILD_TIME: 1791278276
@@ -14775,6 +15056,27 @@ SHA1: 059e2d3c36b268cae8bbae5d17fdd830c6cda63e
 SIZE: 348160
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1791950260
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796097011
+CPV: dev-python/jaconv-0.5.0
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15
+KEYWORDS: amd64 ~arm64
+LICENSE: MIT
+MD5: 2597e1f6d3bfbbe69d8642beb27afcad
+PATH: pkgs-dev-python/jaconv-0.5.0-1.gpkg.tar
+RDEPEND: dev-lang/python:3.14
+RESTRICT: test
+SHA1: 3c31c0e017ca099cfc638dd5b92135576885051d
+SIZE: 81920
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796097012
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -14880,6 +15182,27 @@ SHA1: 04ab7da9c1f2ee867b0268bc9f97590cd8e26659
 SIZE: 389120
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1796067176
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796097062
+CPV: dev-python/linkify-it-py-2.2.0
+DEFINED_PHASES: compile configure install prepare test unpack
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14t python_targets_python3_14 python_targets_python3_15t python_targets_python3_15 verify-provenance
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86
+LICENSE: MIT
+MD5: 13f6fe9ba1a99b0e98eb0c6ad64bee80
+PATH: pkgs-dev-python/linkify-it-py-2.2.0-1.gpkg.tar
+RDEPEND: dev-python/uc-micro-py[python_targets_python3_14(-)] dev-lang/python:3.14
+RESTRICT: test
+SHA1: 11f2b39de2db89784d11b0d4eaa2289cb30fbe82
+SIZE: 102400
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796097062
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -15227,6 +15550,27 @@ MTIME: 1796096919
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796097001
+CPV: dev-python/mechanize-0.4.11
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15
+KEYWORDS: ~alpha amd64 ~arm arm64 ~ppc ~sparc x86 ~x64-macos
+LICENSE: || ( BSD ZPL )
+MD5: a1d2cafc5221341ff7e53e1842a2fdee
+PATH: pkgs-dev-python/mechanize-0.4.11-1.gpkg.tar
+RDEPEND: >=dev-python/html5lib-0.999999999[python_targets_python3_14(-)] dev-lang/python:3.14
+RESTRICT: test
+SHA1: 755ced04cebcb4c6671eb137ad5eb6d322e12cf8
+SIZE: 358400
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796097002
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: app-alternatives/ninja >=dev-python/pyproject-metadata-0.7.1[python_targets_python3_14(-)] >=dev-build/meson-0.63.0 dev-util/patchelf dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)]
 BUILD_ID: 2
 BUILD_TIME: 1793943634
@@ -15375,6 +15719,28 @@ SHA1: 86ab77b559a7a1721103da82d86e687913c72cc4
 SIZE: 337920
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1794455215
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796097005
+CPV: dev-python/netifaces-0.11.0-r2
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15 debug
+KEYWORDS: amd64 arm arm64 ~loong ppc64 ~riscv x86
+LICENSE: MIT
+MD5: 7f6caf4c52f613d0e7a08c520f79f0b8
+PATH: pkgs-dev-python/netifaces-0.11.0-r2-1.gpkg.tar
+PROVIDES: x86_64: netifaces.cpython-314-x86_64-linux-gnu.so
+RDEPEND: dev-lang/python:3.14 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6
+SHA1: 99dd6ea648776a15fd30ef88e913db56d6770c47
+SIZE: 61440
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796097006
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -16056,6 +16422,27 @@ MTIME: 1792209459
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796096990
+CPV: dev-python/ply-3.11-r2
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: examples python_targets_python3_12 python_targets_python3_13 python_targets_python3_14t python_targets_python3_14 python_targets_python3_15t python_targets_python3_15
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~arm64-macos ~x64-macos ~x64-solaris
+LICENSE: BSD
+MD5: 2e62a2a57595c78d69d6f79b834efbe0
+PATH: pkgs-dev-python/ply-3.11-r2-1.gpkg.tar
+RDEPEND: dev-lang/python:3.14
+SHA1: 2860ed68aea6c414240b43cb40cdd9f46cd98e66
+SIZE: 225280
+SLOT: 0/3.11
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796096991
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: >=dev-python/fastjsonschema-2.21.2[python_targets_python3_14(-)] >=dev-python/lark-1.3.1[python_targets_python3_14(-)] >=dev-python/packaging-26.2[python_targets_python3_14(-)] dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)]
 BUILD_ID: 1
 BUILD_TIME: 1791065547
@@ -16185,6 +16572,48 @@ MTIME: 1794975392
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/hatchling[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796096942
+CPV: dev-python/py-landlock-0.1.1
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15
+KEYWORDS: amd64
+LICENSE: MIT
+MD5: 33ea7dd2cfb06537938d4b767ddcfe44
+PATH: pkgs-dev-python/py-landlock-0.1.1-1.gpkg.tar
+RDEPEND: dev-lang/python:3.14
+RESTRICT: test
+SHA1: c52e263cd8bbf17014431055f63f1370ba3b9b0b
+SIZE: 81920
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796096943
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796097016
+CPV: dev-python/pyaml-26.7.0
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15
+KEYWORDS: amd64 arm arm64 ~ppc64 ~riscv x86
+LICENSE: WTFPL-2
+MD5: 5b573ddfd69fec0f0e4b656b6f62ef90
+PATH: pkgs-dev-python/pyaml-26.7.0-1.gpkg.tar
+RDEPEND: dev-python/pyyaml[python_targets_python3_14(-)] dev-lang/python:3.14
+RESTRICT: test
+SHA1: bd014181a3a14e67f59f0dd33afafbaab08533d9
+SIZE: 112640
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796097017
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja dev-build/meson-format-array dev-lang/python:3.14[threads(+)]
 BUILD_ID: 1
 BUILD_TIME: 1791394365
@@ -16206,6 +16635,29 @@ SHA1: 60882a76f987585c19b8a121b3434e15ceafcca8
 SIZE: 174080
 USE: X abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1791394366
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796097006
+CPV: dev-python/pychm-0.8.6-r1
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-libs/chmlib dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15 debug
+KEYWORDS: amd64 ~arm ~arm64 ~ppc x86
+LICENSE: GPL-2+
+MD5: 0b8e99aa2b1d5e0d2687ad496bc99a31
+PATH: pkgs-dev-python/pychm-0.8.6-r1-1.gpkg.tar
+PROVIDES: x86_64: _chmlib.cpython-314-x86_64-linux-gnu.so
+RDEPEND: dev-libs/chmlib dev-lang/python:3.14 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libchm.so.0
+RESTRICT: test
+SHA1: 4e3051175c89c19e922e42d45e3a1157bb76b984
+SIZE: 71680
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796097007
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -16673,6 +17125,27 @@ SHA1: beda8a8e3a31383bfe35270d6291541e599e0d5c
 SIZE: 112640
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1791226154
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-python/setuptools-scm[python_targets_python3_14(-)] dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796097061
+CPV: dev-python/pykakasi-2.3.0
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15
+KEYWORDS: amd64 ~arm64
+LICENSE: GPL-3+
+MD5: 597a63a65275d2fff29bbd7413dda316
+PATH: pkgs-dev-python/pykakasi-2.3.0-1.gpkg.tar
+RDEPEND: dev-python/deprecated[python_targets_python3_14(-)] dev-python/jaconv[python_targets_python3_14(-)] dev-lang/python:3.14
+RESTRICT: test
+SHA1: 5995e9b93b50edf542b1e15bf8aef6c26be2f556
+SIZE: 2529280
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796097062
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -17164,6 +17637,26 @@ MTIME: 1795582871
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796096994
+CPV: dev-python/pysol-cards-0.24.0
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15
+KEYWORDS: amd64 arm64 ~loong ~riscv x86
+LICENSE: Apache-2.0 MIT
+MD5: aab2bf86cec8f4f3e54bb84643d7bd16
+PATH: pkgs-dev-python/pysol-cards-0.24.0-1.gpkg.tar
+RDEPEND: dev-lang/python:3.14
+SHA1: c9d51249008884d69f663c638a79357ab82a8285
+SIZE: 81920
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796096995
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: >=dev-python/setuptools-scm-6.2.3[python_targets_python3_14(-)] dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
 BUILD_ID: 1
 BUILD_TIME: 1791278626
@@ -17649,6 +18142,26 @@ MTIME: 1795319459
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796096996
+CPV: dev-python/random2-1.0.2
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15
+KEYWORDS: amd64 arm64 ~loong ~riscv x86
+LICENSE: PSF-2
+MD5: 6e3ef1a4cb3e4cacd7db8e88bd87ec3e
+PATH: pkgs-dev-python/random2-1.0.2-1.gpkg.tar
+RDEPEND: dev-lang/python:3.14
+SHA1: b81e04ba1f5a26fdedf2e0a3f34addb8dce44144
+SIZE: 71680
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796096997
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: dev-lang/python:3.14[threads(+)] >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/poetry-core[python_targets_python3_14(-)]
 BUILD_ID: 1
 BUILD_TIME: 1796077712
@@ -17846,6 +18359,48 @@ SHA1: 79b9cbd1b9a65fce961a89eb3a7def9ad514284d
 SIZE: 552960
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1791278238
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796097021
+CPV: dev-python/resolvelib-1.2.1
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14t python_targets_python3_14 python_targets_python3_15t python_targets_python3_15
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86
+LICENSE: ISC
+MD5: fef2077b053bac813d8864e4096f2825
+PATH: pkgs-dev-python/resolvelib-1.2.1-1.gpkg.tar
+RDEPEND: dev-lang/python:3.14
+RESTRICT: test
+SHA1: 6e2502a34c9208fbf80db1ac341ac3311bbbc587
+SIZE: 92160
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796097022
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/poetry-core[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796097098
+CPV: dev-python/rich-15.0.0
+DEFINED_PHASES: compile configure install postinst prepare test
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14t python_targets_python3_14 python_targets_python3_15t python_targets_python3_15
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86
+LICENSE: MIT
+MD5: caba8f1003f72557702b5b726133fcf7
+PATH: pkgs-dev-python/rich-15.0.0-1.gpkg.tar
+RDEPEND: dev-python/colorama[python_targets_python3_14(-)] >=dev-python/markdown-it-py-2.2.0[python_targets_python3_14(-)] >=dev-python/pygments-2.13.0[python_targets_python3_14(-)] dev-lang/python:3.14
+RESTRICT: test
+SHA1: 21f0e08187fc4126395ae20b7b20e838d6d31012
+SIZE: 972800
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796097099
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -18215,6 +18770,27 @@ SHA1: 4bf06881e178ac178d14e2c811d34a6a874f63b5
 SIZE: 471040
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1795932563
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796097026
+CPV: dev-python/snowballstemmer-3.1.1
+DEFINED_PHASES: compile configure install prepare test unpack
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15 verify-provenance
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~x64-macos ~x64-solaris
+LICENSE: BSD
+MD5: 34959be34aa35983029f3b6649b72760
+PATH: pkgs-dev-python/snowballstemmer-3.1.1-1.gpkg.tar
+RDEPEND: dev-lang/python:3.14
+RESTRICT: test
+SHA1: 6fb8a031c95dd17376b441ec3b0f61919247876c
+SIZE: 440320
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796097027
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -18648,6 +19224,27 @@ MTIME: 1793511908
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: dev-python/setuptools-scm[python_targets_python3_14(-)] dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796097033
+CPV: dev-python/tabulate-0.10.0
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~s390 ~sparc x86
+LICENSE: MIT
+MD5: d105030b9559a9905ecac88190455010
+PATH: pkgs-dev-python/tabulate-0.10.0-1.gpkg.tar
+RDEPEND: dev-python/wcwidth[python_targets_python3_14(-)] dev-lang/python:3.14
+RESTRICT: test
+SHA1: 249b2420f5e8d1d3b3f6dfbe3a42d2378d06d869
+SIZE: 143360
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796097034
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/flit-core[python_targets_python3_14(-)]
 BUILD_ID: 1
 BUILD_TIME: 1796091495
@@ -18904,6 +19501,27 @@ SHA1: f2de5a772e067b0aa3b3d844ec5626a23d6a3fe9
 SIZE: 40960
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1792735402
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796097014
+CPV: dev-python/uc-micro-py-2.0.0
+DEFINED_PHASES: compile configure install prepare test unpack
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14t python_targets_python3_14 python_targets_python3_15t python_targets_python3_15 verify-provenance
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86
+LICENSE: MIT
+MD5: e86e823ac46eaa419e364c180184cd95
+PATH: pkgs-dev-python/uc-micro-py-2.0.0-1.gpkg.tar
+RDEPEND: dev-lang/python:3.14
+RESTRICT: test
+SHA1: 02c18b50ae405efa7045dca0c6d4913cd0c80a77
+SIZE: 51200
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796097015
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -42465,6 +43083,26 @@ SHA1: c49e96d861479bc2562d76a9282aa157c9e51139
 SIZE: 1945600
 USE: abi_x86_64 amd64 ap dbus elibc_glibc fils gui kernel_linux mbo mesh readline
 MTIME: 1793687076
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-util/intltool dev-util/desktop-file-utils dev-libs/libxslt virtual/pkgconfig sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
+BUILD_ID: 1
+BUILD_TIME: 1796096986
+CPV: sci-chemistry/chemical-mime-data-0.1.95_pre20171122
+DEFINED_PHASES: configure postinst postrm preinst prepare
+DEPEND: x11-misc/shared-mime-info
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+KEYWORDS: amd64 arm arm64 x86
+LICENSE: LGPL-2.1
+MD5: 169c13bad0ccaf8c6b9c6377dc0e4c69
+PATH: pkgs-sci-chemistry/chemical-mime-data-0.1.95_pre20171122-1.gpkg.tar
+RDEPEND: x11-misc/shared-mime-info
+SHA1: f4188292d3d4eb0cf754e2e0660555fd4c74f3f4
+SIZE: 81920
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796096987
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
