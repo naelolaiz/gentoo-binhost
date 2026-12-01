@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796097493
-PACKAGES: 2248
+TIMESTAMP: 1796098446
+PACKAGES: 2260
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -3681,6 +3681,25 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BUILD_ID: 1
+BUILD_TIME: 1796097436
+CPV: app-eselect/eselect-repository-15
+DEFINED_PHASES: compile install setup test
+EAPI: 8
+IUSE: +git mercurial test python_single_target_python3_12 python_single_target_python3_13 python_single_target_python3_14
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~arm64-macos ~x64-macos
+LICENSE: GPL-2+
+MD5: ed16f9547ce2acc761f771a64d339ac9
+PATH: pkgs-app-eselect/eselect-repository-15-1.gpkg.tar
+RDEPEND: dev-lang/python:3.14 app-admin/eselect dev-python/lxml[python_targets_python3_14(-)] net-misc/wget dev-vcs/git
+RESTRICT: test
+SHA1: 8d2ae45bdde01f897b8ac59020b87b8b855e38ab
+SIZE: 40960
+USE: abi_x86_64 amd64 elibc_glibc git kernel_linux python_single_target_python3_14
+MTIME: 1796097437
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BUILD_ID: 1
 BUILD_TIME: 1791092125
 CPV: app-eselect/eselect-ruby-20251225
 DEFINED_PHASES: install
@@ -6357,6 +6376,31 @@ MTIME: 1791228549
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: virtual/pkgconfig >=app-portage/elt-patches-20250306 app-arch/xz-utils
+BUILD_ID: 1
+BUILD_TIME: 1796097668
+CPV: dev-cpp/gtkmm-2.24.5-r2
+DEFINED_PHASES: compile configure install postinst postrm preinst prepare test
+DEPEND: >=dev-cpp/glibmm-2.34.1:2[abi_x86_64(-)] >=x11-libs/gtk+-2.24.15:2[abi_x86_64(-)] >=x11-libs/gdk-pixbuf-2.28:2[abi_x86_64(-)] >=dev-cpp/atkmm-2.22.7:0[abi_x86_64(-)] >=dev-cpp/cairomm-1.10.0-r1:0[abi_x86_64(-)] >=dev-cpp/pangomm-2.34.0:1.4[abi_x86_64(-)] >=dev-libs/libsigc++-2.3.2:2[abi_x86_64(-)]
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: doc examples test abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~alpha amd64 arm ~arm64 ~hppa ~loong ppc ppc64 ~sparc x86
+LICENSE: LGPL-2.1+
+MD5: 6f0fd0ffdd25ac6b27b420f58d06217d
+PATH: pkgs-dev-cpp/gtkmm-2.24.5-r2-1.gpkg.tar
+PROVIDES: x86_64: libgdkmm-2.4.so.1 libgtkmm-2.4.so.1
+RDEPEND: >=dev-cpp/glibmm-2.34.1:2[abi_x86_64(-)] >=x11-libs/gtk+-2.24.15:2[abi_x86_64(-)] >=x11-libs/gdk-pixbuf-2.28:2[abi_x86_64(-)] >=dev-cpp/atkmm-2.22.7:0[abi_x86_64(-)] >=dev-cpp/cairomm-1.10.0-r1:0[abi_x86_64(-)] >=dev-cpp/pangomm-2.34.0:1.4[abi_x86_64(-)] >=dev-libs/libsigc++-2.3.2:2[abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libatkmm-1.6.so.1 libc.so.6 libcairomm-1.0.so.1 libgcc_s.so.1 libgdk-x11-2.0.so.0 libgdk_pixbuf-2.0.so.0 libgiomm-2.4.so.1 libglib-2.0.so.0 libglibmm-2.4.so.1 libgobject-2.0.so.0 libgtk-x11-2.0.so.0 libm.so.6 libpangomm-1.4.so.1 libsigc-2.0.so.0 libstdc++.so.6
+RESTRICT: test
+SHA1: 3fdae1ad5c6d2add3e9134340da7f00099a2ecbf
+SIZE: 1658880
+SLOT: 2.4
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796097668
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: virtual/pkgconfig || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) app-arch/xz-utils >=dev-build/meson-1.2.3 app-alternatives/ninja
 BUILD_ID: 3
 BUILD_TIME: 1794388011
@@ -6641,6 +6685,30 @@ SIZE: 235520
 SLOT: 0/0.9
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1791092227
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-5.249.0:*
+BUILD_ID: 1
+BUILD_TIME: 1796097394
+CPV: dev-db/futuresql-0.1.1
+DEFINED_PHASES: compile configure info install nofetch postinst postrm preinst prepare setup test unpack
+DEPEND: dev-qt/qtbase:6[sql] dev-qt/qtbase:6
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: debug examples test
+KEYWORDS: amd64 arm64 ~loong ~riscv ~x86
+LICENSE: MIT
+MD5: 26d76c6644488b835da5ebe5c5c3907e
+PATH: pkgs-dev-db/futuresql-0.1.1-1.gpkg.tar
+PROVIDES: x86_64: libfuturesql6.so.0
+RDEPEND: dev-qt/qtbase:6[sql] || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libQt6Core.so.6 libQt6Sql.so.6 libc.so.6 libstdc++.so.6
+RESTRICT: test test
+SHA1: c544b6a9df858424f91d9883203e3d405cc49e4a
+SIZE: 71680
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796097395
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -8628,6 +8696,31 @@ SHA1: b511d426b52e5ae5f8bf48a1f3a13d4d56338a02
 SIZE: 266240
 USE: abi_x86_64 amd64 elibc_glibc introspection kernel_linux nls
 MTIME: 1794376298
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-qt/qttools-6.6.2:6[linguist] app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-5.245.0:*
+BUILD_ID: 1
+BUILD_TIME: 1796097857
+CPV: dev-libs/kdiagram-3.0.1
+DEFINED_PHASES: compile configure info install nofetch postinst postrm preinst prepare setup test unpack
+DEPEND: >=dev-qt/qtbase-6.6.2:6[gui,widgets] >=dev-qt/qtsvg-6.6.2:6 dev-qt/qtbase:6
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: debug examples doc test
+KEYWORDS: amd64 arm64 ~ppc64 ~riscv ~x86
+LICENSE: GPL-2
+MD5: ecace3964812e0047579bf2ef0a5e4c3
+PATH: pkgs-dev-libs/kdiagram-3.0.1-1.gpkg.tar
+PROVIDES: x86_64: libKChart6.so.3 libKGantt6.so.3
+RDEPEND: >=dev-qt/qtbase-6.6.2:6[gui,widgets] >=dev-qt/qtsvg-6.6.2:6 || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libQt6Core.so.6 libQt6Gui.so.6 libQt6PrintSupport.so.6 libQt6Svg.so.6 libQt6Widgets.so.6 libc.so.6 libm.so.6 libstdc++.so.6
+RESTRICT: test
+SHA1: c5af96d4b6d2f47583f8983fe08340ce5ef588e1
+SIZE: 849920
+SLOT: 6
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796097858
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -23728,6 +23821,28 @@ MTIME: 1794204305
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: app-alternatives/lex app-alternatives/yacc app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.9.0:*
+BUILD_ID: 1
+BUILD_TIME: 1796097384
+CPV: dev-util/kdevelop-pg-qt-2.4.0
+DEFINED_PHASES: compile configure info install nofetch prepare test unpack
+DEPEND: dev-qt/qtbase:6
+EAPI: 8
+IUSE: debug test
+KEYWORDS: amd64 arm64
+LICENSE: LGPL-2+ LGPL-2.1+
+MD5: 56266c4ef3430bb2faea5150a8a92ce5
+PATH: pkgs-dev-util/kdevelop-pg-qt-2.4.0-1.gpkg.tar
+RDEPEND: !dev-util/kdevelop-pg-qt:6 || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libQt6Core.so.6 libc.so.6 libgcc_s.so.1 libstdc++.so.6
+RESTRICT: test
+SHA1: 8879c451fc88c6e899571f8115e17a019febabcf
+SIZE: 573440
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796097385
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.27.0:*
 BUILD_ID: 1
 BUILD_TIME: 1793982053
@@ -27359,49 +27474,49 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: >=dev-qt/qtbase-6.11.2:6[wayland] app-alternatives/ninja >=dev-build/cmake-3.28.5 >=kde-frameworks/kdoctools-6.27.0:6 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.27.0:*
-BUILD_ID: 2
-BUILD_TIME: 1795582354
+BUILD_ID: 3
+BUILD_TIME: 1796097993
 CPV: kde-apps/krfb-26.08.3
 DEFINED_PHASES: compile configure info install nofetch postinst postrm preinst prepare test unpack
-DEPEND: >=dev-qt/qtbase-6.11.2:6/6.12.1=[dbus,network,wayland,widgets,X] >=kde-frameworks/kcompletion-6.27.0:6 >=kde-frameworks/kconfig-6.27.0:6 >=kde-frameworks/kconfigwidgets-6.27.0:6 >=kde-frameworks/kcoreaddons-6.27.0:6 >=kde-frameworks/kcrash-6.27.0:6 >=kde-frameworks/kdbusaddons-6.27.0:6 >=kde-frameworks/kdnssd-6.27.0:6 >=kde-frameworks/ki18n-6.27.0:6 >=kde-frameworks/knotifications-6.27.0:6 >=kde-frameworks/kstatusnotifieritem-6.27.0:6 >=kde-frameworks/kwallet-6.27.0:6 >=kde-frameworks/kwidgetsaddons-6.27.0:6 >=kde-frameworks/kwindowsystem-6.27.0:6 >=kde-frameworks/kxmlgui-6.27.0:6 >=net-libs/libvncserver-0.9.14 x11-libs/libX11 x11-libs/libxcb x11-libs/libXtst x11-libs/xcb-util-image dev-libs/wayland kde-plasma/kpipewire:6 kde-plasma/kwayland:6 >=media-video/pipewire-0.3 >=dev-libs/plasma-wayland-protocols-1.5.0 dev-qt/qtbase:6
+DEPEND: >=dev-qt/qtbase-6.11.2:6/6.11.3=[dbus,network,wayland,widgets,X] >=kde-frameworks/kcompletion-6.27.0:6 >=kde-frameworks/kconfig-6.27.0:6 >=kde-frameworks/kconfigwidgets-6.27.0:6 >=kde-frameworks/kcoreaddons-6.27.0:6 >=kde-frameworks/kcrash-6.27.0:6 >=kde-frameworks/kdbusaddons-6.27.0:6 >=kde-frameworks/kdnssd-6.27.0:6 >=kde-frameworks/ki18n-6.27.0:6 >=kde-frameworks/knotifications-6.27.0:6 >=kde-frameworks/kstatusnotifieritem-6.27.0:6 >=kde-frameworks/kwallet-6.27.0:6 >=kde-frameworks/kwidgetsaddons-6.27.0:6 >=kde-frameworks/kwindowsystem-6.27.0:6 >=kde-frameworks/kxmlgui-6.27.0:6 >=net-libs/libvncserver-0.9.14 x11-libs/libX11 x11-libs/libxcb x11-libs/libXtst x11-libs/xcb-util-image dev-libs/wayland kde-plasma/kpipewire:6 kde-plasma/kwayland:6 >=media-video/pipewire-0.3 >=dev-libs/plasma-wayland-protocols-1.5.0 dev-qt/qtbase:6
 EAPI: 8
 IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
 IUSE: wayland debug +handbook
 KEYWORDS: amd64 arm64 ~ppc64 ~riscv ~x86
 LICENSE: GPL-2
-MD5: edef71d6bebeae9d3cf4301842f31363
-PATH: pkgs-kde-apps/krfb-26.08.3-2.gpkg.tar
+MD5: 885880e12b5c4d1d2abd9eb70154d9c3
+PATH: pkgs-kde-apps/krfb-26.08.3-3.gpkg.tar
 PROVIDES: x86_64: libkrfbprivate.so.5.0 pw.so x11.so xcb.so xdp.so
-RDEPEND: >=dev-qt/qtbase-6.11.2:6/6.12.1=[dbus,network,wayland,widgets,X] >=kde-frameworks/kcompletion-6.27.0:6 >=kde-frameworks/kconfig-6.27.0:6 >=kde-frameworks/kconfigwidgets-6.27.0:6 >=kde-frameworks/kcoreaddons-6.27.0:6 >=kde-frameworks/kcrash-6.27.0:6 >=kde-frameworks/kdbusaddons-6.27.0:6 >=kde-frameworks/kdnssd-6.27.0:6 >=kde-frameworks/ki18n-6.27.0:6 >=kde-frameworks/knotifications-6.27.0:6 >=kde-frameworks/kstatusnotifieritem-6.27.0:6 >=kde-frameworks/kwallet-6.27.0:6 >=kde-frameworks/kwidgetsaddons-6.27.0:6 >=kde-frameworks/kwindowsystem-6.27.0:6 >=kde-frameworks/kxmlgui-6.27.0:6 >=net-libs/libvncserver-0.9.14 x11-libs/libX11 x11-libs/libxcb x11-libs/libXtst x11-libs/xcb-util-image dev-libs/wayland kde-plasma/kpipewire:6 kde-plasma/kwayland:6 >=media-video/pipewire-0.3 sys-apps/xdg-desktop-portal[screencast(+)] || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+RDEPEND: >=dev-qt/qtbase-6.11.2:6/6.11.3=[dbus,network,wayland,widgets,X] >=kde-frameworks/kcompletion-6.27.0:6 >=kde-frameworks/kconfig-6.27.0:6 >=kde-frameworks/kconfigwidgets-6.27.0:6 >=kde-frameworks/kcoreaddons-6.27.0:6 >=kde-frameworks/kcrash-6.27.0:6 >=kde-frameworks/kdbusaddons-6.27.0:6 >=kde-frameworks/kdnssd-6.27.0:6 >=kde-frameworks/ki18n-6.27.0:6 >=kde-frameworks/knotifications-6.27.0:6 >=kde-frameworks/kstatusnotifieritem-6.27.0:6 >=kde-frameworks/kwallet-6.27.0:6 >=kde-frameworks/kwidgetsaddons-6.27.0:6 >=kde-frameworks/kwindowsystem-6.27.0:6 >=kde-frameworks/kxmlgui-6.27.0:6 >=net-libs/libvncserver-0.9.14 x11-libs/libX11 x11-libs/libxcb x11-libs/libXtst x11-libs/xcb-util-image dev-libs/wayland kde-plasma/kpipewire:6 kde-plasma/kwayland:6 >=media-video/pipewire-0.3 sys-apps/xdg-desktop-portal[screencast(+)] || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libKF6ConfigCore.so.6 libKF6ConfigGui.so.6 libKF6ConfigWidgets.so.6 libKF6CoreAddons.so.6 libKF6Crash.so.6 libKF6DBusAddons.so.6 libKF6DNSSD.so.6 libKF6I18n.so.6 libKF6Notifications.so.6 libKF6StatusNotifierItem.so.6 libKF6Wallet.so.6 libKF6WidgetsAddons.so.6 libKF6WindowSystem.so.6 libKF6XmlGui.so.6 libKPipeWire.so.6 libKPipeWireDmaBuf.so.6 libKWaylandClient.so.6 libQt6Core.so.6 libQt6DBus.so.6 libQt6Gui.so.6 libQt6Network.so.6 libQt6Widgets.so.6 libX11.so.6 libXtst.so.6 libc.so.6 libm.so.6 libstdc++.so.6 libvncserver.so.1 libwayland-client.so.0 libxcb-damage.so.0 libxcb-image.so.0 libxcb-shm.so.0 libxcb.so.1
-SHA1: 7324f4bfcf23992e88a43737210b0fffa7bc0007
+SHA1: 54774dffb027c0394c5203cd19bee9f9cc18b122
 SIZE: 1454080
 SLOT: 6
 USE: abi_x86_64 amd64 elibc_glibc handbook kernel_linux wayland
-MTIME: 1795582355
+MTIME: 1796097994
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 >=kde-frameworks/kdoctools-6.27.0:6 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.27.0:*
-BUILD_ID: 2
-BUILD_TIME: 1795580788
+BUILD_ID: 3
+BUILD_TIME: 1796097441
 CPV: kde-apps/kruler-26.08.3
 DEFINED_PHASES: compile configure info install nofetch postinst postrm preinst prepare test unpack
-DEPEND: >=dev-qt/qtbase-6.11.2:6[gui,widgets] >=kde-frameworks/kconfig-6.27.0:6 >=kde-frameworks/kconfigwidgets-6.27.0:6 >=kde-frameworks/kcoreaddons-6.27.0:6 >=kde-frameworks/kcrash-6.27.0:6 >=kde-frameworks/ki18n-6.27.0:6 >=kde-frameworks/knotifications-6.27.0:6 >=kde-frameworks/kstatusnotifieritem-6.27.0:6 >=kde-frameworks/kwidgetsaddons-6.27.0:6 >=kde-frameworks/kwindowsystem-6.27.0:6[X] >=kde-frameworks/kxmlgui-6.27.0:6 >=dev-qt/qtbase-6.11.2:6/6.12.1=[X] x11-libs/libxcb dev-qt/qtbase:6
+DEPEND: >=dev-qt/qtbase-6.11.2:6[gui,widgets] >=kde-frameworks/kconfig-6.27.0:6 >=kde-frameworks/kconfigwidgets-6.27.0:6 >=kde-frameworks/kcoreaddons-6.27.0:6 >=kde-frameworks/kcrash-6.27.0:6 >=kde-frameworks/ki18n-6.27.0:6 >=kde-frameworks/knotifications-6.27.0:6 >=kde-frameworks/kstatusnotifieritem-6.27.0:6 >=kde-frameworks/kwidgetsaddons-6.27.0:6 >=kde-frameworks/kwindowsystem-6.27.0:6[X] >=kde-frameworks/kxmlgui-6.27.0:6 >=dev-qt/qtbase-6.11.2:6/6.11.3=[X] x11-libs/libxcb dev-qt/qtbase:6
 EAPI: 8
 IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
 IUSE: X debug +handbook
 KEYWORDS: amd64 arm64 ~loong ~ppc64 ~riscv ~x86
 LICENSE: GPL-2+ FDL-1.2
-MD5: d375ccc29a08091c7addbc1cc488715c
-PATH: pkgs-kde-apps/kruler-26.08.3-2.gpkg.tar
-RDEPEND: >=dev-qt/qtbase-6.11.2:6[gui,widgets] >=kde-frameworks/kconfig-6.27.0:6 >=kde-frameworks/kconfigwidgets-6.27.0:6 >=kde-frameworks/kcoreaddons-6.27.0:6 >=kde-frameworks/kcrash-6.27.0:6 >=kde-frameworks/ki18n-6.27.0:6 >=kde-frameworks/knotifications-6.27.0:6 >=kde-frameworks/kstatusnotifieritem-6.27.0:6 >=kde-frameworks/kwidgetsaddons-6.27.0:6 >=kde-frameworks/kwindowsystem-6.27.0:6[X] >=kde-frameworks/kxmlgui-6.27.0:6 >=dev-qt/qtbase-6.11.2:6/6.12.1=[X] x11-libs/libxcb || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+MD5: cb10dc40a4dad5a478f2a2c486a351ad
+PATH: pkgs-kde-apps/kruler-26.08.3-3.gpkg.tar
+RDEPEND: >=dev-qt/qtbase-6.11.2:6[gui,widgets] >=kde-frameworks/kconfig-6.27.0:6 >=kde-frameworks/kconfigwidgets-6.27.0:6 >=kde-frameworks/kcoreaddons-6.27.0:6 >=kde-frameworks/kcrash-6.27.0:6 >=kde-frameworks/ki18n-6.27.0:6 >=kde-frameworks/knotifications-6.27.0:6 >=kde-frameworks/kstatusnotifieritem-6.27.0:6 >=kde-frameworks/kwidgetsaddons-6.27.0:6 >=kde-frameworks/kwindowsystem-6.27.0:6[X] >=kde-frameworks/kxmlgui-6.27.0:6 >=dev-qt/qtbase-6.11.2:6/6.11.3=[X] x11-libs/libxcb || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libKF6ConfigCore.so.6 libKF6ConfigGui.so.6 libKF6ConfigWidgets.so.6 libKF6CoreAddons.so.6 libKF6Crash.so.6 libKF6I18n.so.6 libKF6Notifications.so.6 libKF6StatusNotifierItem.so.6 libKF6WidgetsAddons.so.6 libKF6WindowSystem.so.6 libKF6XmlGui.so.6 libQt6Core.so.6 libQt6Gui.so.6 libQt6Widgets.so.6 libc.so.6 libstdc++.so.6
-SHA1: 8879c1d137b4a58e17af1fef60aaa6e3f6a0e253
+SHA1: bceca3c2eb9036a1cf61b524627eee49dad1bccf
 SIZE: 348160
 SLOT: 6
 USE: X abi_x86_64 amd64 elibc_glibc handbook kernel_linux
-MTIME: 1795580790
+MTIME: 1796097442
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -31850,25 +31965,25 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: >=dev-qt/qtbase-6.11.2:6[wayland] dev-util/wayland-scanner app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.27.0:*
-BUILD_ID: 2
-BUILD_TIME: 1795582660
+BUILD_ID: 3
+BUILD_TIME: 1796098113
 CPV: kde-misc/kclock-26.08.3
 DEFINED_PHASES: compile configure info install nofetch postinst postrm preinst prepare test unpack
-DEPEND: dev-libs/kirigami-addons:6 dev-libs/wayland >=dev-qt/qtbase-6.11.2:6/6.12.1=[gui,network,wayland,widgets] >=dev-qt/qtdeclarative-6.11.2:6 >=dev-qt/qtmultimedia-6.11.2:6[qml] >=kde-frameworks/kconfig-6.27.0:6 >=kde-frameworks/kcoreaddons-6.27.0:6 >=kde-frameworks/kcrash-6.27.0:6 >=kde-frameworks/kdbusaddons-6.27.0:6 >=kde-frameworks/ki18n-6.27.0:6 >=kde-frameworks/kio-6.27.0:6 >=kde-frameworks/kirigami-6.27.0:6 >=kde-frameworks/kjobwidgets-6.27.0:6 >=kde-frameworks/knotifications-6.27.0:6 >=kde-frameworks/kstatusnotifieritem-6.27.0:6 >=kde-frameworks/ksvg-6.27.0:6 >=kde-frameworks/kwindowsystem-6.27.0:6[wayland] kde-plasma/libplasma:6/8= >=dev-libs/plasma-wayland-protocols-1.8 >=dev-libs/wayland-protocols-1.21 dev-qt/qtbase:6
+DEPEND: dev-libs/kirigami-addons:6 dev-libs/wayland >=dev-qt/qtbase-6.11.2:6/6.11.3=[gui,network,wayland,widgets] >=dev-qt/qtdeclarative-6.11.2:6 >=dev-qt/qtmultimedia-6.11.2:6[qml] >=kde-frameworks/kconfig-6.27.0:6 >=kde-frameworks/kcoreaddons-6.27.0:6 >=kde-frameworks/kcrash-6.27.0:6 >=kde-frameworks/kdbusaddons-6.27.0:6 >=kde-frameworks/ki18n-6.27.0:6 >=kde-frameworks/kio-6.27.0:6 >=kde-frameworks/kirigami-6.27.0:6 >=kde-frameworks/kjobwidgets-6.27.0:6 >=kde-frameworks/knotifications-6.27.0:6 >=kde-frameworks/kstatusnotifieritem-6.27.0:6 >=kde-frameworks/ksvg-6.27.0:6 >=kde-frameworks/kwindowsystem-6.27.0:6[wayland] kde-plasma/libplasma:6/8= >=dev-libs/plasma-wayland-protocols-1.8 >=dev-libs/wayland-protocols-1.21 dev-qt/qtbase:6
 EAPI: 8
 IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
 IUSE: debug
 KEYWORDS: amd64 arm64 ~ppc64 ~x86
 LICENSE: CC0-1.0 CC-BY-4.0 GPL-2+ GPL-3+ LGPL-2.1+
-MD5: 38d4cc8887dae9a6c01034db8de7e3a3
-PATH: pkgs-kde-misc/kclock-26.08.3-2.gpkg.tar
+MD5: f607631b1e632dcfecb488a4d1860abe
+PATH: pkgs-kde-misc/kclock-26.08.3-3.gpkg.tar
 PROVIDES: x86_64: org.kde.plasma.kclock_1x2.so
-RDEPEND: dev-libs/kirigami-addons:6 dev-libs/wayland >=dev-qt/qtbase-6.11.2:6/6.12.1=[gui,network,wayland,widgets] >=dev-qt/qtdeclarative-6.11.2:6 >=dev-qt/qtmultimedia-6.11.2:6[qml] >=kde-frameworks/kconfig-6.27.0:6 >=kde-frameworks/kcoreaddons-6.27.0:6 >=kde-frameworks/kcrash-6.27.0:6 >=kde-frameworks/kdbusaddons-6.27.0:6 >=kde-frameworks/ki18n-6.27.0:6 >=kde-frameworks/kio-6.27.0:6 >=kde-frameworks/kirigami-6.27.0:6 >=kde-frameworks/kjobwidgets-6.27.0:6 >=kde-frameworks/knotifications-6.27.0:6 >=kde-frameworks/kstatusnotifieritem-6.27.0:6 >=kde-frameworks/ksvg-6.27.0:6 >=kde-frameworks/kwindowsystem-6.27.0:6[wayland] kde-plasma/libplasma:6/8= || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+RDEPEND: dev-libs/kirigami-addons:6 dev-libs/wayland >=dev-qt/qtbase-6.11.2:6/6.11.3=[gui,network,wayland,widgets] >=dev-qt/qtdeclarative-6.11.2:6 >=dev-qt/qtmultimedia-6.11.2:6[qml] >=kde-frameworks/kconfig-6.27.0:6 >=kde-frameworks/kcoreaddons-6.27.0:6 >=kde-frameworks/kcrash-6.27.0:6 >=kde-frameworks/kdbusaddons-6.27.0:6 >=kde-frameworks/ki18n-6.27.0:6 >=kde-frameworks/kio-6.27.0:6 >=kde-frameworks/kirigami-6.27.0:6 >=kde-frameworks/kjobwidgets-6.27.0:6 >=kde-frameworks/knotifications-6.27.0:6 >=kde-frameworks/kstatusnotifieritem-6.27.0:6 >=kde-frameworks/ksvg-6.27.0:6 >=kde-frameworks/kwindowsystem-6.27.0:6[wayland] kde-plasma/libplasma:6/8= || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libKF6ConfigCore.so.6 libKF6ConfigGui.so.6 libKF6CoreAddons.so.6 libKF6Crash.so.6 libKF6DBusAddons.so.6 libKF6I18n.so.6 libKF6I18nQml.so.6 libKF6JobWidgets.so.6 libKF6KIOGui.so.6 libKF6Notifications.so.6 libKF6Service.so.6 libKF6StatusNotifierItem.so.6 libKF6Svg.so.6 libKF6WindowSystem.so.6 libPlasma.so.8 libQt6Core.so.6 libQt6DBus.so.6 libQt6Gui.so.6 libQt6Multimedia.so.6 libQt6Qml.so.6 libQt6Quick.so.6 libQt6QuickControls2.so.6 libQt6WaylandClient.so.6 libQt6Widgets.so.6 libc.so.6 libm.so.6 libstdc++.so.6 libwayland-client.so.0
-SHA1: f2d9587b07b0db26c46f63bdc54fabd6a43c36c1
-SIZE: 870400
+SHA1: af498012f3e6eebc05c641469bd1c6638bbaf65c
+SIZE: 798720
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1795582661
+MTIME: 1796098113
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -36005,6 +36120,28 @@ MTIME: 1791222212
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: virtual/pkgconfig sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
+BUILD_ID: 1
+BUILD_TIME: 1796097417
+CPV: media-libs/libao-1.2.2-r3
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: >=media-libs/alsa-lib-1.0.27.2[abi_x86_64(-)] media-libs/libpulse[abi_x86_64(-)]
+EAPI: 8
+IUSE: alsa nas mmap pulseaudio sndio abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~sparc x86 ~x64-macos
+LICENSE: GPL-2
+MD5: c966d40520d213324369ddfcf692c252
+PATH: pkgs-media-libs/libao-1.2.2-r3-1.gpkg.tar
+PROVIDES: x86_64: libalsa.so libao.so.4 libpulse.so
+RDEPEND: >=media-libs/alsa-lib-1.0.27.2[abi_x86_64(-)] media-libs/libpulse[abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libasound.so.2 libc.so.6 libpulse-simple.so.0 libpulse.so.0
+SHA1: 5ef8d4f16d0c146115283673557aa974cc5bc7bc
+SIZE: 92160
+USE: abi_x86_64 alsa amd64 elibc_glibc kernel_linux pulseaudio
+MTIME: 1796097417
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: || ( dev-lang/python:3.15 dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) dev-lang/perl dev-lang/yasm app-alternatives/ninja >=dev-build/cmake-3.28.5
 BUILD_ID: 1
 BUILD_TIME: 1791065280
@@ -38177,6 +38314,28 @@ CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
 BUILD_ID: 1
+BUILD_TIME: 1796097864
+CPV: media-libs/sdl3-ttf-3.2.2
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: >=media-libs/libsdl3-3.2.10[abi_x86_64(-)] >=media-libs/freetype-2.13.2[harfbuzz,abi_x86_64(-)] virtual/opengl[abi_x86_64(-)] >=media-libs/harfbuzz-8.1.1:0/6.0.0=[abi_x86_64(-)] >=media-libs/plutosvg-0.0.6[abi_x86_64(-)]
+EAPI: 8
+IUSE: +harfbuzz +plutosvg static-libs X abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: amd64 arm arm64 ~loong ~ppc ppc64 ~riscv x86
+LICENSE: ZLIB
+MD5: d404ded4707918c3dcd9b9e0c3144a69
+PATH: pkgs-media-libs/sdl3-ttf-3.2.2-1.gpkg.tar
+PROVIDES: x86_64: libSDL3_ttf.so.0
+RDEPEND: >=media-libs/libsdl3-3.2.10[abi_x86_64(-)] >=media-libs/freetype-2.13.2[harfbuzz,abi_x86_64(-)] virtual/opengl[abi_x86_64(-)] >=media-libs/harfbuzz-8.1.1:0/6.0.0=[abi_x86_64(-)] >=media-libs/plutosvg-0.0.6[abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libSDL3.so.0 libc.so.6 libfreetype.so.6 libharfbuzz.so.0 libplutosvg.so.0
+SHA1: 9fac09ca333dbb320cf873da7b794741de5004f0
+SIZE: 256000
+USE: X abi_x86_64 amd64 elibc_glibc harfbuzz kernel_linux plutosvg
+MTIME: 1796097865
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
 BUILD_TIME: 1791065539
 CPV: media-libs/shaderc-2026.3
 DEFINED_PHASES: compile configure install prepare setup test
@@ -39209,6 +39368,28 @@ MTIME: 1794574246
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1796097673
+CPV: media-plugins/ir_lv2-1.3.4-r1
+DEFINED_PHASES: compile install postinst
+DEPEND: media-libs/libsamplerate media-libs/libsndfile media-libs/lv2 >=media-libs/zita-convolver-3:0/4= >=x11-libs/gtk+-2.16:2
+EAPI: 7
+IUSE: tools
+KEYWORDS: amd64
+LICENSE: GPL-2+
+MD5: 75773b52a57fa0e9e308fa5f9d6adc33
+PATH: pkgs-media-plugins/ir_lv2-1.3.4-r1-1.gpkg.tar
+PROVIDES: x86_64: ir.so ir_gui.so
+RDEPEND: media-libs/libsamplerate media-libs/libsndfile media-libs/lv2 >=media-libs/zita-convolver-3:0/4= >=x11-libs/gtk+-2.16:2 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libcairo.so.2 libgcc_s.so.1 libgdk-x11-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libgtk-x11-2.0.so.0 libm.so.6 libsamplerate.so.0 libsndfile.so.1 libstdc++.so.6 libzita-convolver.so.4
+SHA1: d753d67007ccc134fa86a9684348064710bebeb8
+SIZE: 153600
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796097673
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja
 BUILD_ID: 2
 BUILD_TIME: 1794394721
@@ -39354,6 +39535,26 @@ SHA1: 74f56c4be73894e9804978b6bd665562036462b2
 SIZE: 51200
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1791277493
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BUILD_ID: 1
+BUILD_TIME: 1796097681
+CPV: media-plugins/xsynth-dssi-0.9.4
+DEFINED_PHASES: -
+DEPEND: media-libs/alsa-lib >=media-libs/dssi-0.9 >=media-libs/liblo-0.12 x11-libs/gtk+:2 media-libs/ladspa-sdk virtual/pkgconfig
+EAPI: 7
+KEYWORDS: amd64
+LICENSE: GPL-2+
+MD5: 2870b586b0e48963fa5fb3b67ccd6bff
+PATH: pkgs-media-plugins/xsynth-dssi-0.9.4-1.gpkg.tar
+PROVIDES: x86_64: xsynth-dssi.so
+RDEPEND: media-libs/alsa-lib >=media-libs/dssi-0.9 >=media-libs/liblo-0.12 x11-libs/gtk+:2 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libcairo.so.2 libgdk-x11-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libgtk-x11-2.0.so.0 liblo.so.7 libm.so.6 libmvec.so.1
+SHA1: 0359a69178e662dfa43d8e31b6e630d2d2fdf8e6
+SIZE: 184320
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796097682
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -40630,27 +40831,27 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: dev-lang/python:3.14 >=dev-build/meson-1.3.0 virtual/pkgconfig dev-python/docutils >=dev-util/wayland-scanner-1.23 >=dev-build/meson-1.2.3 app-alternatives/ninja
-BUILD_ID: 3
-BUILD_TIME: 1794396018
+BUILD_ID: 4
+BUILD_TIME: 1796097759
 CPV: media-video/mpv-0.42.0
 DEFINED_PHASES: compile configure install postinst postrm preinst setup test
-DEPEND: media-libs/libass:0/9=[fontconfig] >=media-libs/libplacebo-7.387.0:0/387=[vulkan] >=media-video/ffmpeg-6.1:0/61.63.63=[encode(+),threads(+)] x11-libs/libX11 x11-libs/libXScrnSaver x11-libs/libXext x11-libs/libXfixes x11-libs/libXpresent x11-libs/libXrandr x11-libs/libXv media-libs/alsa-lib media-libs/libbluray:0/3= dev-libs/libcdio-paranoia:0/2= dev-libs/libcdio:0/21= net-misc/curl media-libs/libdisplay-info:0/4= x11-libs/libdrm media-libs/mesa[gbm(+)] media-libs/libdvdnav >=media-libs/libdvdread-7.1.1:0/8= media-libs/libglvnd media-libs/libplacebo[opengl] media-libs/libsdl2[joystick] virtual/libiconv app-i18n/uchardet virtual/jack media-libs/libjpeg-turbo:0/0.2= media-libs/lcms:2 dev-lang/luajit:2/2.1.1787165859= media-libs/openal media-video/pipewire:0/0.4= media-libs/libpulse media-libs/rubberband:0/3= media-libs/vulkan-loader[X,wayland] >=dev-libs/wayland-1.23 x11-libs/libxkbcommon virtual/zlib:0/1= x11-base/xorg-proto sys-kernel/linux-headers dev-util/vulkan-headers >=dev-libs/wayland-protocols-1.41
+DEPEND: media-libs/libass:0/9=[fontconfig] >=media-libs/libplacebo-7.387.0:0/387=[vulkan] >=media-video/ffmpeg-6.1:0/60.62.62=[encode(+),threads(+)] x11-libs/libX11 x11-libs/libXScrnSaver x11-libs/libXext x11-libs/libXfixes x11-libs/libXpresent x11-libs/libXrandr x11-libs/libXv media-libs/alsa-lib media-libs/libbluray:0/3= dev-libs/libcdio-paranoia:0/2= dev-libs/libcdio:0/21= net-misc/curl media-libs/libdisplay-info:0/4= x11-libs/libdrm media-libs/mesa[gbm(+)] media-libs/libdvdnav >=media-libs/libdvdread-7.1.1:0/8= media-libs/libglvnd media-libs/libplacebo[opengl] media-libs/libsdl2[joystick] virtual/libiconv app-i18n/uchardet virtual/jack media-libs/libjpeg-turbo:0/0.2= media-libs/lcms:2 dev-lang/luajit:2/2.1.1787165859= media-libs/openal media-video/pipewire:0/0.4= media-libs/libpulse media-libs/rubberband:0/3= media-libs/vulkan-loader[X,wayland] >=dev-libs/wayland-1.23 x11-libs/libxkbcommon virtual/zlib:0/1= x11-base/xorg-proto sys-kernel/linux-headers dev-util/vulkan-headers >=dev-libs/wayland-protocols-1.41
 EAPI: 8
 IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
 IUSE: +X +alsa aqua archive bluray cdda +cli coreaudio +curl debug +drm dvb dvd +egl gamepad +iconv jack javascript jpeg lcms libcaca +libmpv +lua nvenc openal pipewire pulseaudio rubberband sdl selinux sixel sndio soc subrandr test tools +uchardet vaapi vdpau +vulkan wayland xv zimg zlib lua_single_target_luajit lua_single_target_lua5-1 python_single_target_python3_12 python_single_target_python3_13 python_single_target_python3_14 python_single_target_python3_15
 KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~ppc ~ppc64 ~riscv ~x86
 LICENSE: LGPL-2.1+ GPL-2+ BSD ISC MIT
-MD5: 1a93cb21abbe173943766e458a660565
-PATH: pkgs-media-video/mpv-0.42.0-3.gpkg.tar
+MD5: 203f6811bd3d6f33e19869a6171bb0df
+PATH: pkgs-media-video/mpv-0.42.0-4.gpkg.tar
 PROVIDES: x86_64: libmpv.so.2
-RDEPEND: media-libs/libass:0/9=[fontconfig] >=media-libs/libplacebo-7.387.0:0/387=[vulkan] >=media-video/ffmpeg-6.1:0/61.63.63=[encode(+),threads(+)] x11-libs/libX11 x11-libs/libXScrnSaver x11-libs/libXext x11-libs/libXfixes x11-libs/libXpresent x11-libs/libXrandr x11-libs/libXv media-libs/alsa-lib media-libs/libbluray:0/3= dev-libs/libcdio-paranoia:0/2= dev-libs/libcdio:0/21= net-misc/curl media-libs/libdisplay-info:0/4= x11-libs/libdrm media-libs/mesa[gbm(+)] media-libs/libdvdnav >=media-libs/libdvdread-7.1.1:0/8= media-libs/libglvnd media-libs/libplacebo[opengl] media-libs/libsdl2[joystick] virtual/libiconv app-i18n/uchardet virtual/jack media-libs/libjpeg-turbo:0/0.2= media-libs/lcms:2 dev-lang/luajit:2/2.1.1787165859= media-libs/openal media-video/pipewire:0/0.4= media-libs/libpulse media-libs/rubberband:0/3= media-libs/vulkan-loader[X,wayland] >=dev-libs/wayland-1.23 x11-libs/libxkbcommon virtual/zlib:0/1= dev-lang/python:3.14 >=sys-libs/glibc-2.43-r4
-REQUIRES: x86_64: libEGL.so.1 libSDL2-2.0.so.0 libX11.so.6 libXext.so.6 libXfixes.so.3 libXpresent.so.1 libXrandr.so.2 libXss.so.1 libXv.so.1 libasound.so.2 libass.so.9 libavcodec.so.63 libavdevice.so.63 libavfilter.so.12 libavformat.so.63 libavutil.so.61 libbluray.so.3 libc.so.6 libcdio.so.21 libcdio_cdda.so.2 libcdio_paranoia.so.2 libcurl.so.4 libdisplay-info.so.4 libdrm.so.2 libdvdnav.so.4 libdvdread.so.8 libgbm.so.1 libjack.so.0 libjpeg.so.62 liblcms2.so.2 libluajit-5.1.so.2 libm.so.6 libopenal.so.1 libpipewire-0.3.so.0 libplacebo.so.387 libpulse.so.0 librubberband.so.3 libswresample.so.7 libswscale.so.10 libuchardet.so.0 libvulkan.so.1 libwayland-client.so.0 libwayland-cursor.so.0 libwayland-egl.so.1 libxkbcommon.so.0 libz.so.1
+RDEPEND: media-libs/libass:0/9=[fontconfig] >=media-libs/libplacebo-7.387.0:0/387=[vulkan] >=media-video/ffmpeg-6.1:0/60.62.62=[encode(+),threads(+)] x11-libs/libX11 x11-libs/libXScrnSaver x11-libs/libXext x11-libs/libXfixes x11-libs/libXpresent x11-libs/libXrandr x11-libs/libXv media-libs/alsa-lib media-libs/libbluray:0/3= dev-libs/libcdio-paranoia:0/2= dev-libs/libcdio:0/21= net-misc/curl media-libs/libdisplay-info:0/4= x11-libs/libdrm media-libs/mesa[gbm(+)] media-libs/libdvdnav >=media-libs/libdvdread-7.1.1:0/8= media-libs/libglvnd media-libs/libplacebo[opengl] media-libs/libsdl2[joystick] virtual/libiconv app-i18n/uchardet virtual/jack media-libs/libjpeg-turbo:0/0.2= media-libs/lcms:2 dev-lang/luajit:2/2.1.1787165859= media-libs/openal media-video/pipewire:0/0.4= media-libs/libpulse media-libs/rubberband:0/3= media-libs/vulkan-loader[X,wayland] >=dev-libs/wayland-1.23 x11-libs/libxkbcommon virtual/zlib:0/1= dev-lang/python:3.14 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libEGL.so.1 libSDL2-2.0.so.0 libX11.so.6 libXext.so.6 libXfixes.so.3 libXpresent.so.1 libXrandr.so.2 libXss.so.1 libXv.so.1 libasound.so.2 libass.so.9 libavcodec.so.62 libavdevice.so.62 libavfilter.so.11 libavformat.so.62 libavutil.so.60 libbluray.so.3 libc.so.6 libcdio.so.21 libcdio_cdda.so.2 libcdio_paranoia.so.2 libcurl.so.4 libdisplay-info.so.4 libdrm.so.2 libdvdnav.so.4 libdvdread.so.8 libgbm.so.1 libjack.so.0 libjpeg.so.62 liblcms2.so.2 libluajit-5.1.so.2 libm.so.6 libopenal.so.1 libpipewire-0.3.so.0 libplacebo.so.387 libpulse.so.0 librubberband.so.3 libswresample.so.6 libswscale.so.9 libuchardet.so.0 libvulkan.so.1 libwayland-client.so.0 libwayland-cursor.so.0 libwayland-egl.so.1 libxkbcommon.so.0 libz.so.1
 RESTRICT: test
-SHA1: a3835f3585bf2c088c007710902394e09629fc11
+SHA1: 18d1da12dbae956b181d31b2ca3264a11157ff0c
 SIZE: 3379200
 SLOT: 0/2
 USE: X abi_x86_64 alsa amd64 bluray cdda cli curl drm dvb dvd egl elibc_glibc gamepad iconv jack jpeg kernel_linux lcms libmpv lua lua_single_target_luajit openal pipewire pulseaudio python_single_target_python3_14 rubberband tools uchardet vulkan wayland xv zlib
-MTIME: 1794396019
+MTIME: 1796097760
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -40724,25 +40925,25 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: kde-frameworks/extra-cmake-modules:0 dev-lang/swig dev-lang/swig app-alternatives/ninja >=dev-build/cmake-3.28.5
-BUILD_ID: 2
-BUILD_TIME: 1795582775
+BUILD_ID: 3
+BUILD_TIME: 1796097902
 CPV: media-video/obs-studio-33.0.2
 DEFINED_PHASES: compile configure install postinst postrm preinst prepare setup test unpack
-DEPEND: dev-cpp/nlohmann_json dev-libs/glib:2 dev-libs/jansson:0/4= dev-libs/simde dev-libs/uthash dev-qt/qtbase:6/6.12.1=[dbus,network,widgets,X,xml(+)] dev-qt/qtsvg:6 media-libs/libglvnd[X] media-libs/libva media-libs/rnnoise media-libs/x264:0/164= >=media-video/ffmpeg-6.1:0/61.63.63=[opus,x264] net-misc/curl net-libs/mbedtls:3/16.21.7= sys-apps/dbus sys-apps/pciutils sys-apps/util-linux virtual/zlib:0/1= x11-libs/libdrm x11-libs/libX11 x11-libs/libxcb:0/1.12= x11-libs/libXcomposite x11-libs/libXfixes x11-libs/libxkbcommon media-libs/alsa-lib >=app-accessibility/at-spi2-core-2.46.0:2 dev-libs/expat dev-libs/glib dev-libs/nspr dev-libs/nss media-libs/alsa-lib media-libs/fontconfig media-libs/mesa[gbm(+)] net-print/cups x11-libs/cairo x11-libs/libXcursor x11-libs/libXdamage x11-libs/libXext x11-libs/libXi x11-libs/libxkbcommon x11-libs/libXrandr x11-libs/libXrender x11-libs/libXScrnSaver x11-libs/libxshmfence x11-libs/libXtst x11-libs/pango virtual/jack dev-lang/luajit:2/2.1.1787165859= net-libs/librist net-libs/srt media-libs/libpulse dev-lang/python:3.14 media-video/pipewire:0/0.4= media-libs/speexdsp media-libs/fontconfig media-libs/freetype media-libs/libv4l virtual/udev dev-libs/wayland dev-qt/qtbase:6[wayland] x11-libs/libxkbcommon dev-cpp/asio dev-cpp/websocketpp dev-libs/qr-code-generator
+DEPEND: dev-cpp/nlohmann_json dev-libs/glib:2 dev-libs/jansson:0/4= dev-libs/simde dev-libs/uthash dev-qt/qtbase:6/6.11.3=[dbus,network,widgets,X,xml(+)] dev-qt/qtsvg:6 media-libs/libglvnd[X] media-libs/libva media-libs/rnnoise media-libs/x264:0/164= >=media-video/ffmpeg-6.1:0/60.62.62=[opus,x264] net-misc/curl net-libs/mbedtls:3/16.21.7= sys-apps/dbus sys-apps/pciutils sys-apps/util-linux virtual/zlib:0/1= x11-libs/libdrm x11-libs/libX11 x11-libs/libxcb:0/1.12= x11-libs/libXcomposite x11-libs/libXfixes x11-libs/libxkbcommon media-libs/alsa-lib >=app-accessibility/at-spi2-core-2.46.0:2 dev-libs/expat dev-libs/glib dev-libs/nspr dev-libs/nss media-libs/alsa-lib media-libs/fontconfig media-libs/mesa[gbm(+)] net-print/cups x11-libs/cairo x11-libs/libXcursor x11-libs/libXdamage x11-libs/libXext x11-libs/libXi x11-libs/libxkbcommon x11-libs/libXrandr x11-libs/libXrender x11-libs/libXScrnSaver x11-libs/libxshmfence x11-libs/libXtst x11-libs/pango virtual/jack dev-lang/luajit:2/2.1.1787165859= net-libs/librist net-libs/srt media-libs/libpulse dev-lang/python:3.14 media-video/pipewire:0/0.4= media-libs/speexdsp media-libs/fontconfig media-libs/freetype media-libs/libv4l virtual/udev dev-libs/wayland dev-qt/qtbase:6[wayland] x11-libs/libxkbcommon dev-cpp/asio dev-cpp/websocketpp dev-libs/qr-code-generator
 EAPI: 8
 IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
 IUSE: +alsa browser decklink fdk jack lua mpegts nvenc pulseaudio python qsv screencast sndio speex test-input truetype v4l vlc wayland websocket +lua_single_target_luajit python_single_target_python3_12 python_single_target_python3_13 python_single_target_python3_14
 KEYWORDS: ~amd64 ~arm64 ~ppc64 ~x86
 LICENSE: Boost-1.0 GPL-2+ MIT Unlicense
-MD5: b76e37acc32bc8afd963e2c90ca92340
-PATH: pkgs-media-video/obs-studio-33.0.2-2.gpkg.tar
+MD5: e4d9c7bc859f2851a33597de56b15965
+PATH: pkgs-media-video/obs-studio-33.0.2-3.gpkg.tar
 PROVIDES: x86_64: _obspython.so frontend-tools.so image-source.so libEGL.so libGLESv2.so libcef.so libobs-frontend-api.so.30 libobs-opengl.so.30 libobs-scripting.so.30 libobs.so.30 libvk_swiftshader.so libvulkan.so.1 linux-alsa.so linux-capture.so linux-jack.so linux-pipewire.so linux-pulseaudio.so linux-v4l2.so obs-browser.so obs-ffmpeg.so obs-filters.so obs-outputs.so obs-transitions.so obs-vst.so obs-websocket.so obs-x264.so obslua.so rtmp-services.so text-freetype2.so
-RDEPEND: dev-cpp/nlohmann_json dev-libs/glib:2 dev-libs/jansson:0/4= dev-libs/simde dev-libs/uthash dev-qt/qtbase:6/6.12.1=[dbus,network,widgets,X,xml(+)] dev-qt/qtsvg:6 media-libs/libglvnd[X] media-libs/libva media-libs/rnnoise media-libs/x264:0/164= >=media-video/ffmpeg-6.1:0/61.63.63=[opus,x264] net-misc/curl net-libs/mbedtls:3/16.21.7= sys-apps/dbus sys-apps/pciutils sys-apps/util-linux virtual/zlib:0/1= x11-libs/libdrm x11-libs/libX11 x11-libs/libxcb:0/1.12= x11-libs/libXcomposite x11-libs/libXfixes x11-libs/libxkbcommon media-libs/alsa-lib >=app-accessibility/at-spi2-core-2.46.0:2 dev-libs/expat dev-libs/glib dev-libs/nspr dev-libs/nss media-libs/alsa-lib media-libs/fontconfig media-libs/mesa[gbm(+)] net-print/cups x11-libs/cairo x11-libs/libXcursor x11-libs/libXdamage x11-libs/libXext x11-libs/libXi x11-libs/libxkbcommon x11-libs/libXrandr x11-libs/libXrender x11-libs/libXScrnSaver x11-libs/libxshmfence x11-libs/libXtst x11-libs/pango virtual/jack dev-lang/luajit:2/2.1.1787165859= net-libs/librist net-libs/srt media-libs/libpulse dev-lang/python:3.14 media-video/pipewire:0/0.4= media-libs/speexdsp media-libs/fontconfig media-libs/freetype media-libs/libv4l virtual/udev dev-libs/wayland dev-qt/qtbase:6[wayland] x11-libs/libxkbcommon dev-cpp/asio dev-cpp/websocketpp dev-libs/qr-code-generator >=sys-libs/glibc-2.43-r4
-REQUIRES: x86_64: ld-linux-x86-64.so.2 libEGL.so.1 libGLX.so.0 libOpenGL.so.0 libQt6Core.so.6 libQt6DBus.so.6 libQt6Gui.so.6 libQt6Network.so.6 libQt6Svg.so.6 libQt6Widgets.so.6 libQt6Xml.so.6 libX11-xcb.so.1 libX11.so.6 libXcomposite.so.1 libXdamage.so.1 libXext.so.6 libXfixes.so.3 libXrandr.so.2 libasound.so.2 libatk-1.0.so.0 libatk-bridge-2.0.so.0 libatspi.so.0 libavcodec.so.63 libavdevice.so.63 libavformat.so.63 libavutil.so.61 libc.so.6 libcups.so.2 libcurl.so.4 libdbus-1.so.3 libdrm.so.2 libexpat.so.1 libfontconfig.so.1 libfreetype.so.6 libgbm.so.1 libgcc_s.so.1 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libjack.so.0 libjansson.so.4 libluajit-5.1.so.2 libm.so.6 libmbedcrypto-3.so.16 libmbedtls-3.so.21 libmbedx509-3.so.7 libnspr4.so libnss3.so libnssutil3.so libpci.so.3 libpipewire-0.3.so.0 libpulse.so.0 libpython3.14.so.1.0 libqrcodegencpp.so.1 librist.so.4 librnnoise.so.0 libsmime3.so libspeexdsp.so.1 libsrt.so.1.5 libstdc++.so.6 libswresample.so.7 libswscale.so.10 libudev.so.1 libuuid.so.1 libv4l2.so.0 libva-drm.so.2 libva.so.2 libwayland-client.so.0 libwayland-egl.so.1 libx264.so.164 libxcb-composite.so.0 libxcb-randr.so.0 libxcb-shm.so.0 libxcb-xfixes.so.0 libxcb-xinerama.so.0 libxcb-xinput.so.0 libxcb.so.1 libxkbcommon.so.0 libz.so.1
-SHA1: 909f981bc95d206a0f709e109249238fc51844b6
-SIZE: 152596480
+RDEPEND: dev-cpp/nlohmann_json dev-libs/glib:2 dev-libs/jansson:0/4= dev-libs/simde dev-libs/uthash dev-qt/qtbase:6/6.11.3=[dbus,network,widgets,X,xml(+)] dev-qt/qtsvg:6 media-libs/libglvnd[X] media-libs/libva media-libs/rnnoise media-libs/x264:0/164= >=media-video/ffmpeg-6.1:0/60.62.62=[opus,x264] net-misc/curl net-libs/mbedtls:3/16.21.7= sys-apps/dbus sys-apps/pciutils sys-apps/util-linux virtual/zlib:0/1= x11-libs/libdrm x11-libs/libX11 x11-libs/libxcb:0/1.12= x11-libs/libXcomposite x11-libs/libXfixes x11-libs/libxkbcommon media-libs/alsa-lib >=app-accessibility/at-spi2-core-2.46.0:2 dev-libs/expat dev-libs/glib dev-libs/nspr dev-libs/nss media-libs/alsa-lib media-libs/fontconfig media-libs/mesa[gbm(+)] net-print/cups x11-libs/cairo x11-libs/libXcursor x11-libs/libXdamage x11-libs/libXext x11-libs/libXi x11-libs/libxkbcommon x11-libs/libXrandr x11-libs/libXrender x11-libs/libXScrnSaver x11-libs/libxshmfence x11-libs/libXtst x11-libs/pango virtual/jack dev-lang/luajit:2/2.1.1787165859= net-libs/librist net-libs/srt media-libs/libpulse dev-lang/python:3.14 media-video/pipewire:0/0.4= media-libs/speexdsp media-libs/fontconfig media-libs/freetype media-libs/libv4l virtual/udev dev-libs/wayland dev-qt/qtbase:6[wayland] x11-libs/libxkbcommon dev-cpp/asio dev-cpp/websocketpp dev-libs/qr-code-generator >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: ld-linux-x86-64.so.2 libEGL.so.1 libGLX.so.0 libOpenGL.so.0 libQt6Core.so.6 libQt6DBus.so.6 libQt6Gui.so.6 libQt6Network.so.6 libQt6Svg.so.6 libQt6Widgets.so.6 libQt6Xml.so.6 libX11-xcb.so.1 libX11.so.6 libXcomposite.so.1 libXdamage.so.1 libXext.so.6 libXfixes.so.3 libXrandr.so.2 libasound.so.2 libatk-1.0.so.0 libatk-bridge-2.0.so.0 libatspi.so.0 libavcodec.so.62 libavdevice.so.62 libavformat.so.62 libavutil.so.60 libc.so.6 libcups.so.2 libcurl.so.4 libdbus-1.so.3 libdrm.so.2 libexpat.so.1 libfontconfig.so.1 libfreetype.so.6 libgbm.so.1 libgcc_s.so.1 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libjack.so.0 libjansson.so.4 libluajit-5.1.so.2 libm.so.6 libmbedcrypto-3.so.16 libmbedtls-3.so.21 libmbedx509-3.so.7 libnspr4.so libnss3.so libnssutil3.so libpci.so.3 libpipewire-0.3.so.0 libpulse.so.0 libpython3.14.so.1.0 libqrcodegencpp.so.1 librist.so.4 librnnoise.so.0 libsmime3.so libspeexdsp.so.1 libsrt.so.1.5 libstdc++.so.6 libswresample.so.6 libswscale.so.9 libudev.so.1 libuuid.so.1 libv4l2.so.0 libva-drm.so.2 libva.so.2 libwayland-client.so.0 libwayland-egl.so.1 libx264.so.164 libxcb-composite.so.0 libxcb-randr.so.0 libxcb-shm.so.0 libxcb-xfixes.so.0 libxcb-xinerama.so.0 libxcb-xinput.so.0 libxcb.so.1 libxkbcommon.so.0 libz.so.1
+SHA1: 3a85b6b6ec812ac605171d15d383ca3a6083b89d
+SIZE: 152586240
 USE: abi_x86_64 alsa amd64 browser elibc_glibc jack kernel_linux lua lua_single_target_luajit mpegts pulseaudio python python_single_target_python3_14 screencast speex truetype v4l wayland websocket
-MTIME: 1795582780
+MTIME: 1796097908
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -41288,6 +41489,28 @@ SIZE: 6266880
 SLOT: 6
 USE: abi_x86_64 amd64 crypt elibc_glibc handbook kernel_linux
 MTIME: 1793969937
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BUILD_ID: 1
+BUILD_TIME: 1796097167
+CPV: net-libs/accounts-qt-1.17-r2
+DEFINED_PHASES: configure install prepare
+DEPEND: dev-libs/glib:2 dev-qt/qtbase:6[xml] >=net-libs/libaccounts-glib-1.23:0/0=
+EAPI: 9
+IUSE: doc test
+KEYWORDS: amd64 ~arm arm64 ~loong ~ppc64 ~riscv ~x86
+LICENSE: LGPL-2.1
+MD5: 6d009a8cffaabb857a7ba076559a274a
+PATH: pkgs-net-libs/accounts-qt-1.17-r2-1.gpkg.tar
+PROVIDES: x86_64: libaccounts-qt6.so.1
+RDEPEND: dev-libs/glib:2 dev-qt/qtbase:6[xml] >=net-libs/libaccounts-glib-1.23:0/0= >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libQt6Core.so.6 libQt6Xml.so.6 libaccounts-glib.so.0 libc.so.6 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libstdc++.so.6
+RESTRICT: test
+SHA1: a440b0516b06762f17c136c304af0730e27e3c30
+SIZE: 92160
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796097168
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -42127,6 +42350,28 @@ SIZE: 112640
 SLOT: 1
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1793686926
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BUILD_ID: 1
+BUILD_TIME: 1796097286
+CPV: net-libs/signond-8.61-r102
+DEFINED_PHASES: configure install postinst prepare
+DEPEND: dev-qt/qtbase:6[dbus,gui,network,sql] net-libs/libproxy
+EAPI: 8
+IUSE: doc test
+KEYWORDS: amd64 arm64 ~loong ~ppc64 ~riscv ~x86
+LICENSE: LGPL-2.1
+MD5: 30eee66ef2a9b9f0762cd99d356bf69c
+PATH: pkgs-net-libs/signond-8.61-r102-1.gpkg.tar
+PROVIDES: x86_64: libpasswordplugin.so libsignon-extension.so.1 libsignon-plugins-common.so.1 libsignon-plugins.so.1 libsignon-qt6.so.1 libssotest2plugin.so libssotestplugin.so
+RDEPEND: dev-qt/qtbase:6[dbus,gui,network,sql] net-libs/libproxy >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libQt6Core.so.6 libQt6DBus.so.6 libQt6Gui.so.6 libQt6Sql.so.6 libc.so.6 libstdc++.so.6
+RESTRICT: test test
+SHA1: e9806eaf2ea635456fc0895b29a8172e8e96958e
+SIZE: 522240
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796097287
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -48381,6 +48626,31 @@ SHA1: 1b08029b83609113a82acaa5dec6b2701e33271f
 SIZE: 1894400
 USE: X abi_x86_32 abi_x86_64 amd64 elibc_glibc glib kernel_linux
 MTIME: 1794370605
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-util/wayland-scanner app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1796097429
+CPV: x11-libs/fltk-1.4.5
+DEFINED_PHASES: compile configure install postinst postrm preinst prepare test
+DEPEND: media-libs/libjpeg-turbo:0/0.2= media-libs/libpng:0/16= virtual/zlib:0/1= x11-libs/libX11 x11-libs/libXcursor x11-libs/libXfixes x11-libs/libXinerama dev-libs/glib:2 x11-libs/cairo x11-libs/pango[X] media-libs/glu media-libs/libglvnd[X] dev-libs/wayland gui-libs/libdecor x11-libs/libxkbcommon sys-apps/dbus x11-base/xorg-proto dev-libs/wayland-protocols
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: +X +cairo +dbus doc examples opengl static-libs test wayland
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~sparc x86
+LICENSE: FLTK LGPL-2 MIT ZLIB
+MD5: d4600bea8bee55e2afca6b44316d4c6b
+PATH: pkgs-x11-libs/fltk-1.4.5-1.gpkg.tar
+PROVIDES: x86_64: libfltk.so.1.4 libfltk_forms.so.1.4 libfltk_gl.so.1.4 libfltk_images.so.1.4
+RDEPEND: media-libs/libjpeg-turbo:0/0.2= media-libs/libpng:0/16= virtual/zlib:0/1= x11-libs/libX11 x11-libs/libXcursor x11-libs/libXfixes x11-libs/libXinerama dev-libs/glib:2 x11-libs/cairo x11-libs/pango[X] media-libs/glu media-libs/libglvnd[X] dev-libs/wayland gui-libs/libdecor x11-libs/libxkbcommon sys-apps/dbus >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libEGL.so.1 libGL.so.1 libGLU.so.1 libX11.so.6 libXcursor.so.1 libXfixes.so.3 libXinerama.so.1 libc.so.6 libcairo.so.2 libdbus-1.so.3 libdecor-0.so.0 libgcc_s.so.1 libgobject-2.0.so.0 libjpeg.so.62 libm.so.6 libpango-1.0.so.0 libpangocairo-1.0.so.0 libpng16.so.16 libstdc++.so.6 libwayland-client.so.0 libwayland-cursor.so.0 libwayland-egl.so.1 libxkbcommon.so.0 libz.so.1
+RESTRICT: test
+SHA1: 8d1d7279626749210f4ec80712599b9cbec8f96e
+SIZE: 2826240
+SLOT: 1/1.4
+USE: X abi_x86_64 amd64 cairo dbus elibc_glibc kernel_linux opengl static-libs wayland
+MTIME: 1796097430
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
