@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796091547
-PACKAGES: 2042
+TIMESTAMP: 1796093132
+PACKAGES: 2066
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -38,6 +38,22 @@ SHA1: 54b3bf3336f5877889f45701fd1f967e8da68b2f
 SIZE: 20480
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1791277680
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BUILD_ID: 1
+BUILD_TIME: 1796091430
+CPV: acct-group/avahi-0-r3
+DEFINED_PHASES: install preinst pretend
+EAPI: 8
+IDEPEND: >=sys-apps/shadow-4.6
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~arm64-macos ~x64-macos ~x64-solaris
+MD5: 20b629e22fb58ec50ae412ea94da9609
+PATH: pkgs-acct-group/avahi-0-r3-1.gpkg.tar
+SHA1: 9fee5c624ba320fb239f4ac91ee2c5c47b4d3d4b
+SIZE: 20480
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796091431
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -90,6 +106,22 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BUILD_ID: 1
+BUILD_TIME: 1796091441
+CPV: acct-group/netdev-0-r3
+DEFINED_PHASES: install preinst pretend
+EAPI: 8
+IDEPEND: >=sys-apps/shadow-4.6
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~arm64-macos ~x64-macos ~x64-solaris
+MD5: 9aa60761dace7a66768d6dc1db861e3c
+PATH: pkgs-acct-group/netdev-0-r3-1.gpkg.tar
+SHA1: 5bb25610cd925e1ba8ffb816145ffbb217d0134d
+SIZE: 20480
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796091442
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BUILD_ID: 1
 BUILD_TIME: 1792305872
 CPV: acct-group/nullmail-0-r2
 DEFINED_PHASES: install preinst pretend
@@ -118,6 +150,22 @@ SHA1: 68dcce2ade0fc4812a017e195f77d413051e5e8b
 SIZE: 20480
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1791277641
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BUILD_ID: 1
+BUILD_TIME: 1796091451
+CPV: acct-group/pcap-0-r1
+DEFINED_PHASES: install preinst pretend
+EAPI: 8
+IDEPEND: >=sys-apps/shadow-4.6
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~arm64-macos ~x64-macos ~x64-solaris
+MD5: 475f1c809d44f90e51692f1de2f7bc04
+PATH: pkgs-acct-group/pcap-0-r1-1.gpkg.tar
+SHA1: 97f4513c3427f757a7ee36a0666d32af237cd69b
+SIZE: 20480
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796091451
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -4145,6 +4193,29 @@ MTIME: 1791216606
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: app-arch/unzip || ( gnome-base/librsvg media-gfx/inkscape )
+BUILD_ID: 1
+BUILD_TIME: 1796091614
+CPV: app-text/djvu-3.5.30
+DEFINED_PHASES: configure install postinst postrm preinst
+DEPEND: media-libs/libjpeg-turbo:0/0.2= media-libs/tiff:0/6=
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: debug doc jpeg tiff xml
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~x64-macos
+LICENSE: GPL-2+
+MD5: 1e28643225ecca9323e756ac419ab4d2
+PATH: pkgs-app-text/djvu-3.5.30-1.gpkg.tar
+PROVIDES: x86_64: libdjvulibre.so.21
+RDEPEND: media-libs/libjpeg-turbo:0/0.2= media-libs/tiff:0/6= >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libgcc_s.so.1 libjpeg.so.62 libm.so.6 libstdc++.so.6 libtiff.so.6
+SHA1: c4035fe9146ae275a7f2dea8f5ac4747aa48edc8
+SIZE: 1392640
+USE: abi_x86_64 amd64 elibc_glibc jpeg kernel_linux tiff xml
+MTIME: 1796091615
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
 BUILD_ID: 4
 BUILD_TIME: 1794112605
@@ -4301,9 +4372,9 @@ MTIME: 1796082351
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: virtual/pkgconfig sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.19:1.19 >=dev-build/automake-1.18.1:1.18 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
-BUILD_ID: 1
-BUILD_TIME: 1792306697
+BDEPEND: virtual/pkgconfig sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
+BUILD_ID: 2
+BUILD_TIME: 1796092048
 CPV: app-text/ghostscript-gpl-10.08.0
 DEFINED_PHASES: compile configure install prepare pretend setup
 DEPEND: app-arch/brotli:0/1= app-text/libpaper:0/2= media-libs/fontconfig >=media-libs/freetype-2.4.9:2/2= >=media-libs/jbig2dec-0.19:0/0.20= >=media-libs/lcms-2.6:2 >=media-libs/libpng-1.6.2:0/16= media-libs/libjpeg-turbo:0/0.2= >=media-libs/openjpeg-2.1.0:2/7= >=media-libs/tiff-4.0.1:0/6= >=virtual/zlib-1.2.7:0/1= >=net-print/cups-1.3.8 sys-apps/dbus x11-libs/gtk+:3 net-dns/libidn:0/12= x11-libs/libXt x11-libs/libXext
@@ -4311,16 +4382,16 @@ EAPI: 9
 IUSE: cups cpu_flags_arm_neon dbus gtk l10n_de openmp static-libs unicode X l10n_ja l10n_ko l10n_zh-CN l10n_zh-TW
 KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~arm64-macos ~x64-macos ~x64-solaris
 LICENSE: AGPL-3 CPL-1.0
-MD5: 2dd5a465637c0fb1c911af78faa6ab97
-PATH: pkgs-app-text/ghostscript-gpl-10.08.0-1.gpkg.tar
+MD5: 17ac01a5de8a08f8e1c73bba6bd1e511
+PATH: pkgs-app-text/ghostscript-gpl-10.08.0-2.gpkg.tar
 PROVIDES: x86_64: libgs.so.10 libijs-0.35.so
 RDEPEND: app-arch/brotli:0/1= app-text/libpaper:0/2= media-libs/fontconfig >=media-libs/freetype-2.4.9:2/2= >=media-libs/jbig2dec-0.19:0/0.20= >=media-libs/lcms-2.6:2 >=media-libs/libpng-1.6.2:0/16= media-libs/libjpeg-turbo:0/0.2= >=media-libs/openjpeg-2.1.0:2/7= >=media-libs/tiff-4.0.1:0/6= >=virtual/zlib-1.2.7:0/1= >=net-print/cups-1.3.8 sys-apps/dbus x11-libs/gtk+:3 net-dns/libidn:0/12= x11-libs/libXt x11-libs/libXext >=app-text/poppler-data-0.4.11-r2 >=media-fonts/urw-fonts-2.4.9 >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libX11.so.6 libXt.so.6 libbrotlidec.so.1 libbrotlienc.so.1 libc.so.6 libcairo.so.2 libcups.so.2 libfontconfig.so.1 libfreetype.so.6 libgcc_s.so.1 libgdk-3.so.0 libgdk_pixbuf-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libgomp.so.1 libgtk-3.so.0 libidn.so.12 libjbig2dec.so.0 libjpeg.so.62 liblcms2.so.2 libm.so.6 libopenjp2.so.7 libpaper.so.2 libpng16.so.16 libstdc++.so.6 libtiff.so.6 libz.so.1
-SHA1: 59d07d13e50dfcbe813405efd2ffc2ac0a6a938e
+SHA1: 9c9b39d84127bd3052b7393a5be7a73ef26dbee7
 SIZE: 24012800
 SLOT: 0/10.08
 USE: X abi_x86_64 amd64 cups dbus elibc_glibc gtk kernel_linux openmp unicode
-MTIME: 1792306701
+MTIME: 1796092050
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -4851,6 +4922,23 @@ SHA1: 6e09a61ea5122e3f14435af94770fab6ef093a05
 SIZE: 522240
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1794117370
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BUILD_ID: 1
+BUILD_TIME: 1796091419
+CPV: app-text/xmltoman-0.6-r1
+DEFINED_PHASES: install prepare
+EAPI: 8
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~s390 ~sparc x86
+LICENSE: GPL-2
+MD5: 8876f28c454a82d2c4439ec0096bd38b
+PATH: pkgs-app-text/xmltoman-0.6-r1-1.gpkg.tar
+RDEPEND: dev-lang/perl dev-perl/XML-Parser
+SHA1: 5fb834dcf7b250686e5d70e40778b8b2792fa2de
+SIZE: 20480
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796091420
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -6264,6 +6352,30 @@ MTIME: 1794115735
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1796091456
+CPV: dev-embedded/libftdi-1.5-r8
+DEFINED_PHASES: compile configure install prepare setup test
+DEPEND: virtual/libusb:1
+EAPI: 8
+IUSE: cxx doc examples python test tools python_single_target_python3_12 python_single_target_python3_13 python_single_target_python3_14
+KEYWORDS: amd64 arm arm64 ~loong ~mips ppc ppc64 ~riscv ~sparc x86
+LICENSE: LGPL-2
+MD5: 82292d89adcd5d0bbe83567e1133476c
+PATH: pkgs-dev-embedded/libftdi-1.5-r8-1.gpkg.tar
+PROVIDES: x86_64: libftdi1.so.2
+RDEPEND: virtual/libusb:1 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libusb-1.0.so.0
+RESTRICT: test
+SHA1: e98475d0ccb655bddbb5d266990f69f9ec391280
+SIZE: 92160
+SLOT: 1
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_single_target_python3_14
+MTIME: 1796091457
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: app-arch/unzip
 BUILD_ID: 1
 BUILD_TIME: 1792679170
@@ -7030,6 +7142,24 @@ MTIME: 1794112598
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BUILD_ID: 1
+BUILD_TIME: 1796091571
+CPV: dev-libs/atk-2.46.0
+DEFINED_PHASES: -
+EAPI: 8
+IUSE: +introspection abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~x64-macos
+LICENSE: metapackage
+MD5: c259dbf92ce3c0cc52bbd89b183eeeee
+PATH: pkgs-dev-libs/atk-2.46.0-1.gpkg.tar
+RDEPEND: >=app-accessibility/at-spi2-core-2.46.0[introspection,abi_x86_64(-)]
+SHA1: c2fd8d99588ac66cacce51b4dfb00a2a67c74ad6
+SIZE: 30720
+USE: abi_x86_64 amd64 elibc_glibc introspection kernel_linux
+MTIME: 1796091571
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
 BUILD_ID: 1
 BUILD_TIME: 1791436939
@@ -7584,6 +7714,28 @@ SIZE: 153600
 SLOT: 0/4
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_single_target_python3_14
 MTIME: 1794386746
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1796091460
+CPV: dev-libs/hidapi-0.15.0
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: virtual/libusb:1[abi_x86_64(-)] virtual/libudev:0[abi_x86_64(-)]
+EAPI: 8
+IUSE: doc abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: amd64 arm arm64 ~loong ppc ppc64 ~riscv ~sparc x86
+LICENSE: || ( BSD GPL-3 HIDAPI )
+MD5: adb845080197d27be1eafa79479765c9
+PATH: pkgs-dev-libs/hidapi-0.15.0-1.gpkg.tar
+PROVIDES: x86_64: libhidapi-hidraw.so.0 libhidapi-libusb.so.0
+RDEPEND: virtual/libusb:1[abi_x86_64(-)] virtual/libudev:0[abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libudev.so.1 libusb-1.0.so.0
+SHA1: 2742ed49c5a471e7a6d16fc4068980f4fe22fabb
+SIZE: 71680
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796091460
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -8540,6 +8692,28 @@ SIZE: 2314240
 SLOT: 0/3
 USE: abi_x86_32 abi_x86_64 amd64 bzip2 elibc_glibc jit kernel_linux pcre16 pcre32 readline unicode zlib
 MTIME: 1791058292
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BUILD_ID: 1
+BUILD_TIME: 1796091492
+CPV: dev-libs/librevenge-0.0.6
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: virtual/zlib:0/1=[abi_x86_64(-)] dev-libs/boost
+EAPI: 8
+IUSE: test abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~alpha amd64 ~arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~sparc x86
+LICENSE: || ( MPL-2.0 LGPL-2.1 )
+MD5: 2f3f57e0243030e176bac3e41b0a362d
+PATH: pkgs-dev-libs/librevenge-0.0.6-1.gpkg.tar
+PROVIDES: x86_64: librevenge-0.0.so.0 librevenge-generators-0.0.so.0 librevenge-stream-0.0.so.0
+RDEPEND: virtual/zlib:0/1=[abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libgcc_s.so.1 libm.so.6 libstdc++.so.6 libz.so.1
+RESTRICT: test
+SHA1: f240137841a0ed492e3ee7f80fe79187dfdb30d2
+SIZE: 378880
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796091493
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -10458,6 +10632,30 @@ MTIME: 1794369567
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: || ( dev-lang/python:3.15[xml(+)] dev-lang/python:3.14[xml(+)] dev-lang/python:3.13[xml(+)] dev-lang/python:3.12[xml(+)] ) app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1796092841
+CPV: dev-libs/zziplib-0.13.80
+DEFINED_PHASES: compile configure install prepare setup test
+DEPEND: virtual/zlib:0/1= media-libs/libsdl2
+EAPI: 8
+IUSE: sdl test
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~x64-macos ~x64-solaris
+LICENSE: || ( LGPL-2.1 MPL-1.1 )
+MD5: a037701b1152410724dd77b792664fa2
+PATH: pkgs-dev-libs/zziplib-0.13.80-1.gpkg.tar
+PROVIDES: x86_64: libzzip.so.13 libzzipfseeko.so.13 libzzipmmapped.so.13
+RDEPEND: virtual/zlib:0/1= media-libs/libsdl2 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libz.so.1
+RESTRICT: test
+SHA1: f6b70dee08833576268ceaa4d0249e730f824a5f
+SIZE: 174080
+SLOT: 0/13
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux sdl
+MTIME: 1796092842
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: virtual/pkgconfig app-alternatives/ninja >=dev-build/cmake-3.28.5
 BUILD_ID: 1
 BUILD_TIME: 1791276649
@@ -12183,6 +12381,27 @@ SHA1: aba7b0e565cdd5aa6902381d11058680c4f65e4c
 SIZE: 71680
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1791062473
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/hatchling[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796091502
+CPV: dev-python/hatch-fancy-pypi-readme-25.1.0
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_pypy3_12 python_targets_python3_12 python_targets_python3_13 python_targets_python3_14t python_targets_python3_14 python_targets_python3_15t python_targets_python3_15
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~arm64-macos ~x64-macos
+LICENSE: MIT
+MD5: 2e9a3094858724281f8fd64769340603
+PATH: pkgs-dev-python/hatch-fancy-pypi-readme-25.1.0-1.gpkg.tar
+RDEPEND: dev-python/hatchling[python_targets_python3_14(-)] dev-lang/python:3.14
+RESTRICT: test
+SHA1: bbf6f4563222e8eb6a46256037f28a4284f0a838
+SIZE: 71680
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796091503
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -16203,6 +16422,27 @@ SHA1: fcb63bd68b52a6aacc6d6be1be77584863e49faf
 SIZE: 71680
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1793511908
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/flit-core[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796091495
+CPV: dev-python/tinycss2-1.5.1
+DEFINED_PHASES: compile configure install prepare test unpack
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15 verify-provenance
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ppc ppc64 ~riscv ~s390 ~sparc x86
+LICENSE: BSD
+MD5: e159f9fd1ff6941c81ca1a398874e907
+PATH: pkgs-dev-python/tinycss2-1.5.1-1.gpkg.tar
+RDEPEND: >=dev-python/webencodings-0.4[python_targets_python3_14(-)] dev-lang/python:3.14
+RESTRICT: test
+SHA1: e62f572039d0efa069e37b9fb3d762b51006ae4b
+SIZE: 122880
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796091496
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -20579,6 +20819,26 @@ MTIME: 1794116471
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
+BUILD_ID: 1
+BUILD_TIME: 1796091499
+CPV: dev-util/itstool-2.0.7_p20250326
+DEFINED_PHASES: prepare setup test
+DEPEND: dev-lang/python:3.14[xml(+)] dev-python/lxml[python_targets_python3_14(-)]
+EAPI: 8
+IUSE: python_single_target_python3_12 python_single_target_python3_13 python_single_target_python3_14
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~x64-macos ~x64-solaris
+LICENSE: GPL-3+
+MD5: 6daa991551032f2861e18f3ecb445a3c
+PATH: pkgs-dev-util/itstool-2.0.7_p20250326-1.gpkg.tar
+RDEPEND: dev-lang/python:3.14[xml(+)] dev-python/lxml[python_targets_python3_14(-)]
+SHA1: 3a1bca0d729d20714bc417ff5594697419528a89
+SIZE: 61440
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_single_target_python3_14
+MTIME: 1796091500
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 >=kde-frameworks/kdoctools-6.27.0:6 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.27.0:*
 BUILD_ID: 3
 BUILD_TIME: 1794204299
@@ -21730,8 +21990,8 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
-BUILD_ID: 3
-BUILD_TIME: 1795573503
+BUILD_ID: 4
+BUILD_TIME: 1796092826
 CPV: gui-libs/kddockwidgets-2.5.1
 DEFINED_PHASES: compile configure install prepare test
 DEPEND: dev-cpp/nlohmann_json
@@ -21739,18 +21999,17 @@ EAPI: 8
 IUSE: qml
 KEYWORDS: amd64 arm64 ~loong ~ppc64 ~riscv ~x86
 LICENSE: || ( GPL-2 GPL-3 ) BSD MIT
-MD5: f2152f2f92161929c2501aa2527916ec
-PATH: pkgs-gui-libs/kddockwidgets-2.5.1-3.gpkg.tar
+MD5: c214663d7a1a417924d36ff856a1f87e
+PATH: pkgs-gui-libs/kddockwidgets-2.5.1-4.gpkg.tar
 PROVIDES: x86_64: libkddockwidgets-qt6.so.4
-RDEPEND: dev-qt/qtbase:6/6.12.1=[X,widgets] dev-qt/qtdeclarative:6/6.12.1= >=sys-libs/glibc-2.43-r4
-REPO_REVISIONS: {"gentoo": "72c292a26348fe3752c8792d99f52983dbf84b71"}
+RDEPEND: dev-qt/qtbase:6/6.11.3=[X,widgets] dev-qt/qtdeclarative:6/6.11.3= >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libQt6Core.so.6 libQt6Gui.so.6 libQt6Qml.so.6 libQt6Quick.so.6 libQt6Widgets.so.6 libc.so.6 libgcc_s.so.1 libstdc++.so.6
 RESTRICT: test
-SHA1: f61eb4f97a46e12621f476aa12fe12264c027ceb
+SHA1: 908a033b3de96805f0285a7649fb89b305cc92cd
 SIZE: 1064960
 SLOT: 0/4
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux qml
-MTIME: 1795573504
+MTIME: 1796092828
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -29689,27 +29948,27 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.30.0:*
-BUILD_ID: 2
-BUILD_TIME: 1795573943
+BUILD_ID: 3
+BUILD_TIME: 1796092740
 CPV: kde-plasma/oxygen-6.8.3
 DEFINED_PHASES: compile configure info install nofetch postinst postrm preinst prepare test unpack
-DEPEND: >=dev-qt/qtbase-6.11.2:6[dbus,gui,widgets] >=dev-qt/qtdeclarative-6.11.2:6 >=kde-frameworks/frameworkintegration-6.30.0:6 >=kde-frameworks/kcmutils-6.30.0:6 >=kde-frameworks/kcompletion-6.30.0:6 >=kde-frameworks/kconfig-6.30.0:6 >=kde-frameworks/kconfigwidgets-6.30.0:6 >=kde-frameworks/kcoreaddons-6.30.0:6 >=kde-frameworks/kguiaddons-6.30.0:6 >=kde-frameworks/ki18n-6.30.0:6 >=kde-frameworks/kwidgetsaddons-6.30.0:6 >=kde-frameworks/kwindowsystem-6.30.0:6 >=kde-plasma/kdecoration-6.8.3:6 >=kde-plasma/libplasma-6.8.3:6/8= >=dev-qt/qtbase-6.11.2:6/6.12.1=[gui,X] x11-libs/libxcb >=kde-frameworks/kservice-6.30.0:6 dev-qt/qtbase:6
+DEPEND: >=dev-qt/qtbase-6.11.2:6[dbus,gui,widgets] >=dev-qt/qtdeclarative-6.11.2:6 >=kde-frameworks/frameworkintegration-6.30.0:6 >=kde-frameworks/kcmutils-6.30.0:6 >=kde-frameworks/kcompletion-6.30.0:6 >=kde-frameworks/kconfig-6.30.0:6 >=kde-frameworks/kconfigwidgets-6.30.0:6 >=kde-frameworks/kcoreaddons-6.30.0:6 >=kde-frameworks/kguiaddons-6.30.0:6 >=kde-frameworks/ki18n-6.30.0:6 >=kde-frameworks/kwidgetsaddons-6.30.0:6 >=kde-frameworks/kwindowsystem-6.30.0:6 >=kde-plasma/kdecoration-6.8.3:6 >=kde-plasma/libplasma-6.8.3:6/8= >=dev-qt/qtbase-6.11.2:6/6.11.3=[gui,X] x11-libs/libxcb >=kde-frameworks/kservice-6.30.0:6 dev-qt/qtbase:6
 EAPI: 8
 IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
 IUSE: X debug test
 KEYWORDS: ~amd64 ~arm64
 LICENSE: GPL-2
-MD5: 6607ae078a9afd28e8e752399b691a88
-PATH: pkgs-kde-plasma/oxygen-6.8.3-2.gpkg.tar
+MD5: f6bfb2d59c175b2bc11fdfd87dda4d4d
+PATH: pkgs-kde-plasma/oxygen-6.8.3-3.gpkg.tar
 PROVIDES: x86_64: kcm_oxygendecoration.so kstyle_oxygen_config.so liboxygenstyle6.so.6 liboxygenstyleconfig6.so.6 org.kde.oxygen.so oxygen6.so
-RDEPEND: >=dev-qt/qtbase-6.11.2:6[dbus,gui,widgets] >=dev-qt/qtdeclarative-6.11.2:6 >=kde-frameworks/frameworkintegration-6.30.0:6 >=kde-frameworks/kcmutils-6.30.0:6 >=kde-frameworks/kcompletion-6.30.0:6 >=kde-frameworks/kconfig-6.30.0:6 >=kde-frameworks/kconfigwidgets-6.30.0:6 >=kde-frameworks/kcoreaddons-6.30.0:6 >=kde-frameworks/kguiaddons-6.30.0:6 >=kde-frameworks/ki18n-6.30.0:6 >=kde-frameworks/kwidgetsaddons-6.30.0:6 >=kde-frameworks/kwindowsystem-6.30.0:6 >=kde-plasma/kdecoration-6.8.3:6 >=kde-plasma/libplasma-6.8.3:6/8= >=dev-qt/qtbase-6.11.2:6/6.12.1=[gui,X] x11-libs/libxcb !<kde-plasma/libplasma-6.1.90:*[-kf6compat(-)] !<kde-plasma/oxygen-6.5.0:5 >=dev-qt/qtsvg-6.11.2:6 || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+RDEPEND: >=dev-qt/qtbase-6.11.2:6[dbus,gui,widgets] >=dev-qt/qtdeclarative-6.11.2:6 >=kde-frameworks/frameworkintegration-6.30.0:6 >=kde-frameworks/kcmutils-6.30.0:6 >=kde-frameworks/kcompletion-6.30.0:6 >=kde-frameworks/kconfig-6.30.0:6 >=kde-frameworks/kconfigwidgets-6.30.0:6 >=kde-frameworks/kcoreaddons-6.30.0:6 >=kde-frameworks/kguiaddons-6.30.0:6 >=kde-frameworks/ki18n-6.30.0:6 >=kde-frameworks/kwidgetsaddons-6.30.0:6 >=kde-frameworks/kwindowsystem-6.30.0:6 >=kde-plasma/kdecoration-6.8.3:6 >=kde-plasma/libplasma-6.8.3:6/8= >=dev-qt/qtbase-6.11.2:6/6.11.3=[gui,X] x11-libs/libxcb !<kde-plasma/libplasma-6.1.90:*[-kf6compat(-)] !<kde-plasma/oxygen-6.5.0:5 >=dev-qt/qtsvg-6.11.2:6 || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libKF6ColorScheme.so.6 libKF6Completion.so.6 libKF6ConfigCore.so.6 libKF6ConfigGui.so.6 libKF6ConfigWidgets.so.6 libKF6CoreAddons.so.6 libKF6GuiAddons.so.6 libKF6I18n.so.6 libKF6KCMUtils.so.6 libKF6KCMUtilsCore.so.6 libKF6Style.so.6 libKF6WidgetsAddons.so.6 libKF6WindowSystem.so.6 libQt6Core.so.6 libQt6DBus.so.6 libQt6Gui.so.6 libQt6Quick.so.6 libQt6Widgets.so.6 libc.so.6 libkdecorations3.so.6 libm.so.6 libstdc++.so.6 libxcb.so.1
 RESTRICT: test
-SHA1: 2b85f21c63f99ba142bd464d1de9ab7c2e9e209b
+SHA1: 66aa6854da4cf6dc98cf7e4c55c8118b5aac91bd
 SIZE: 40816640
 SLOT: 6
 USE: X abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1795573948
+MTIME: 1796092745
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -31176,6 +31435,30 @@ MTIME: 1794117834
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: sys-devel/gettext dev-lang/python:3.14 app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1796092244
+CPV: media-gfx/fontforge-20230101-r2
+DEFINED_PHASES: compile configure install postinst postrm preinst prepare setup test
+DEPEND: >=dev-libs/glib-2.67:2 dev-libs/libltdl:0 dev-libs/libxml2:2/16= >=media-libs/freetype-2.3.7:2/2= media-libs/giflib:0/7= media-libs/libjpeg-turbo:0/0.2= media-libs/libpng:0/16= media-libs/tiff:0/6= >=x11-libs/gtk+-3.10:3 dev-lang/python:3.14 sys-libs/readline:0/8=
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: doc truetype-debugger gif gtk jpeg png +python readline test tiff svg woff2 X python_single_target_python3_12 python_single_target_python3_13 python_single_target_python3_14
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86
+LICENSE: BSD GPL-3+
+MD5: 51751ec2974fa848b3168b76f3ee0533
+PATH: pkgs-media-gfx/fontforge-20230101-r2-1.gpkg.tar
+PROVIDES: x86_64: fontforge.so libfontforge.so.4 psMat.so
+RDEPEND: >=dev-libs/glib-2.67:2 dev-libs/libltdl:0 dev-libs/libxml2:2/16= >=media-libs/freetype-2.3.7:2/2= media-libs/giflib:0/7= media-libs/libjpeg-turbo:0/0.2= media-libs/libpng:0/16= media-libs/tiff:0/6= >=x11-libs/gtk+-3.10:3 dev-lang/python:3.14 sys-libs/readline:0/8= >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libcairo.so.2 libfreetype.so.6 libgdk-3.so.0 libgif.so.7 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libjpeg.so.62 libm.so.6 libpango-1.0.so.0 libpangocairo-1.0.so.0 libpng16.so.16 libpython3.14.so.1.0 libreadline.so.8 libtiff.so.6 libxml2.so.16 libz.so.1
+RESTRICT: test
+SHA1: 5f0de17127296ea2accae2338ee9d8465cd4b291
+SIZE: 7751680
+USE: X abi_x86_64 amd64 elibc_glibc gif gtk jpeg kernel_linux png python python_single_target_python3_14 readline svg tiff
+MTIME: 1796092246
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: >=dev-lang/perl-5.30.3 dev-libs/libxslt >=dev-util/gdbus-codegen-2.80.5-r1 >=sys-devel/gettext-0.21 virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja dev-build/meson-format-array
 BUILD_ID: 1
 BUILD_TIME: 1791308674
@@ -31727,6 +32010,26 @@ SHA1: e6e672dddaa2d4feb51da37f00f13771c84054ad
 SIZE: 235520
 USE: abi_x86_64 amd64 elibc_glibc gif kernel_linux
 MTIME: 1794117197
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796091566
+CPV: media-gfx/scour-0.38.2-r1
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15
+KEYWORDS: ~alpha amd64 ~arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~s390 ~sparc x86
+LICENSE: Apache-2.0
+MD5: 293c5484daf168b0f1980e565d8a2ba0
+PATH: pkgs-media-gfx/scour-0.38.2-r1-1.gpkg.tar
+RDEPEND: dev-python/six[python_targets_python3_14(-)] dev-lang/python:3.14
+SHA1: af7f262c7d46b2a04c11a7a814fb241987cd9c34
+SIZE: 174080
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796091567
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -32321,6 +32624,28 @@ MTIME: 1794387199
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BUILD_ID: 1
+BUILD_TIME: 1796091469
+CPV: media-libs/glew-2.2.0-r1
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: >=virtual/glu-9.0-r1[abi_x86_64(-)] >=virtual/opengl-7.0-r1[abi_x86_64(-)] >=x11-libs/libX11-1.6.2[abi_x86_64(-)] >=x11-libs/libXext-1.3.2[abi_x86_64(-)] >=x11-libs/libXi-1.7.2[abi_x86_64(-)] >=x11-libs/libXmu-1.1.1-r1[abi_x86_64(-)]
+EAPI: 8
+IUSE: doc egl-only static-libs abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~sparc x86 ~x64-macos ~x64-solaris
+LICENSE: BSD MIT
+MD5: 469b1584527e7995d01816b533fd02f4
+PATH: pkgs-media-libs/glew-2.2.0-r1-1.gpkg.tar
+PROVIDES: x86_64: libGLEW.so.2.2
+RDEPEND: >=virtual/glu-9.0-r1[abi_x86_64(-)] >=virtual/opengl-7.0-r1[abi_x86_64(-)] >=x11-libs/libX11-1.6.2[abi_x86_64(-)] >=x11-libs/libXext-1.3.2[abi_x86_64(-)] >=x11-libs/libXi-1.7.2[abi_x86_64(-)] >=x11-libs/libXmu-1.1.1-r1[abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libGL.so.1 libX11.so.6 libc.so.6
+SHA1: 31ab82a4af8d026c2bc62686cd23383d47a63b74
+SIZE: 573440
+SLOT: 0/2.2
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796091469
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
 BUILD_ID: 1
 BUILD_TIME: 1791092204
@@ -32530,6 +32855,29 @@ SIZE: 112640
 SLOT: 0/0.20
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux png
 MTIME: 1796091154
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1796092158
+CPV: media-libs/kcolorpicker-0.3.1-r1
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-qt/qtbase:6[gui,widgets]
+EAPI: 8
+IUSE: test
+KEYWORDS: amd64 arm64 ~loong ~ppc64 ~riscv ~x86
+LICENSE: LGPL-3+
+MD5: 3f7bd0c688f3d2ec53e18c8281a430b8
+PATH: pkgs-media-libs/kcolorpicker-0.3.1-r1-1.gpkg.tar
+PROVIDES: x86_64: libkColorPicker.so.0
+RDEPEND: dev-qt/qtbase:6[gui,widgets] >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libQt6Core.so.6 libQt6Gui.so.6 libQt6Widgets.so.6 libc.so.6 libgcc_s.so.1 libstdc++.so.6
+RESTRICT: test
+SHA1: a1f832651ae29176214a1dbe6e2df7f3ae9b9044
+SIZE: 61440
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796092158
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -33443,6 +33791,29 @@ SHA1: c293a2c0c9644a849be27056a91e45dc496bb2ab
 SIZE: 143360
 USE: X abi_x86_64 amd64 elibc_glibc kernel_linux sdl
 MTIME: 1794113321
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) dev-util/intltool >=app-portage/elt-patches-20250306
+BUILD_ID: 1
+BUILD_TIME: 1796091511
+CPV: media-libs/libmypaint-1.6.1-r3
+DEFINED_PHASES: configure install prepare pretend setup
+DEPEND: dev-libs/glib:2 dev-libs/json-c:0/5.1= sys-devel/gettext
+EAPI: 7
+IUSE: gegl introspection nls openmp
+KEYWORDS: ~alpha amd64 ~arm arm64 ~hppa ~loong ~ppc ppc64 ~riscv x86
+LICENSE: ISC
+MD5: 78806e0d6aa103b3d8135b9e6791a24c
+PATH: pkgs-media-libs/libmypaint-1.6.1-r3-1.gpkg.tar
+PROVIDES: x86_64: libmypaint.so.0
+RDEPEND: dev-libs/glib:2 dev-libs/json-c:0/5.1= sys-devel/gettext !<media-gfx/mypaint-1.2.1 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libgomp.so.1 libjson-c.so.5 libm.so.6
+SHA1: 022d5e33e96eabeb9d74b1bc404aba614bd7300f
+SIZE: 276480
+SLOT: 0/0.0.0
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux nls openmp
+MTIME: 1796091512
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -34518,6 +34889,30 @@ SHA1: 783461bf3323ac1bb1af53a811b61b2db9df17c3
 SIZE: 143360
 USE: abi_x86_64 alsa amd64 cxx elibc_glibc jack kernel_linux
 MTIME: 1794115931
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-arch/unzip app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1796091514
+CPV: media-libs/portmidi-2.0.6
+DEFINED_PHASES: compile configure install postinst postrm preinst prepare test
+DEPEND: media-libs/alsa-lib
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: debug test-programs
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~sparc x86
+LICENSE: MIT
+MD5: dba909809019d208fc126250b4923448
+PATH: pkgs-media-libs/portmidi-2.0.6-1.gpkg.tar
+PROVIDES: x86_64: libportmidi.so.2
+RDEPEND: media-libs/alsa-lib >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libasound.so.2 libc.so.6
+RESTRICT: test
+SHA1: 918f3bff786e79c87d1da750a015bf4deb902800
+SIZE: 92160
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796091515
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -37000,6 +37395,28 @@ SHA1: 968fbf54f4c6d146cba2d5fbea842f258b043015
 SIZE: 286720
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux wxwidgets
 MTIME: 1794115980
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1796092844
+CPV: media-video/movit-1.7.1
+DEFINED_PHASES: compile install test
+DEPEND: media-libs/mesa[X(+)] >=dev-cpp/eigen-3.2.0:3/3.4= media-libs/libepoxy[egl(+),X] >=sci-libs/fftw-3:3.0/3= media-libs/libsdl2
+EAPI: 8
+KEYWORDS: amd64 arm64 ~loong ~ppc64 ~riscv x86
+LICENSE: GPL-2+
+MD5: 125ee623268c05444de703bc99b30bf4
+PATH: pkgs-media-video/movit-1.7.1-1.gpkg.tar
+PROVIDES: x86_64: libmovit.so.8
+RDEPEND: media-libs/mesa[X(+)] >=dev-cpp/eigen-3.2.0:3/3.4= media-libs/libepoxy[egl(+),X] >=sci-libs/fftw-3:3.0/3= media-libs/libsdl2 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libepoxy.so.0 libfftw3.so.3 libgcc_s.so.1 libm.so.6 libstdc++.so.6
+RESTRICT: test
+SHA1: 41eafb430062b2496aac8b2afa5d945f4d366bbf
+SIZE: 317440
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796092845
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -39957,6 +40374,30 @@ SIZE: 3512320
 SLOT: 0/320-cmake
 USE: abi_x86_64 amd64 elibc_glibc hl kernel_linux zlib
 MTIME: 1791092624
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: virtual/pkgconfig app-alternatives/ninja >=dev-build/cmake-3.28.5 virtual/fortran
+BUILD_ID: 1
+BUILD_TIME: 1796092133
+CPV: sci-libs/lapack-3.12.1-r2
+DEFINED_PHASES: compile configure install postinst postrm prepare setup test
+DEPEND: !app-eselect/eselect-cblas virtual/fortran virtual/fortran
+EAPI: 8
+IUSE: flexiblas lapacke deprecated doc eselect-ldso index64 test
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~arm64-macos ~x64-macos
+LICENSE: BSD
+MD5: 1700c690762d9f3b876701e302f5436e
+PATH: pkgs-sci-libs/lapack-3.12.1-r2-1.gpkg.tar
+PDEPEND: sci-libs/flexiblas[system-blas(-)]
+PROVIDES: x86_64: libblas-reference.so.3 libcblas-reference.so.3 liblapack-reference.so.3 liblapacke-reference.so.3
+RDEPEND: !app-eselect/eselect-cblas virtual/fortran virtual/fortran >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libgcc_s.so.1 libgfortran.so.5 libm.so.6 libmvec.so.1
+RESTRICT: test
+SHA1: e6d25f28499ae207df8ae88e7dec436864509c76
+SIZE: 4802560
+USE: abi_x86_64 amd64 deprecated elibc_glibc flexiblas kernel_linux lapacke
+MTIME: 1796092134
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -43254,6 +43695,22 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BUILD_ID: 1
+BUILD_TIME: 1796092745
+CPV: virtual/freedesktop-icon-theme-0-r4
+DEFINED_PHASES: -
+EAPI: 7
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~sparc x86
+MD5: 1ae9a7a32213ce2bedfe81cffc79a1c7
+PATH: pkgs-virtual/freedesktop-icon-theme-0-r4-1.gpkg.tar
+RDEPEND: || ( x11-themes/adwaita-icon-theme x11-themes/faenza-icon-theme lxde-base/lxde-icon-theme x11-themes/tango-icon-theme kde-frameworks/breeze-icons kde-frameworks/oxygen-icons x11-themes/mate-icon-theme x11-themes/elementary-xfce-icon-theme )
+SHA1: de832b0efa388d679737ed0d6184913e6e192f7b
+SIZE: 20480
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796092746
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BUILD_ID: 1
 BUILD_TIME: 1796078961
 CPV: virtual/jack-2
 DEFINED_PHASES: -
@@ -44902,6 +45359,29 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BUILD_ID: 1
+BUILD_TIME: 1796092408
+CPV: x11-libs/qscintilla-2.14.1-r2
+DEFINED_PHASES: compile configure install unpack
+DEPEND: dev-qt/qtbase:6[gui,widgets]
+EAPI: 8
+IUSE: designer doc
+KEYWORDS: amd64 arm arm64 ppc ~ppc64 ~riscv x86
+LICENSE: GPL-3
+MD5: 8c5140811b4e8bc81aaf65fa564e7dd0
+PATH: pkgs-x11-libs/qscintilla-2.14.1-r2-1.gpkg.tar
+PROVIDES: x86_64: libqscintilla2_qt6.so.15
+RDEPEND: dev-qt/qtbase:6[gui,widgets] >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libQt6Core.so.6 libQt6Gui.so.6 libQt6PrintSupport.so.6 libQt6Widgets.so.6 libc.so.6 libgcc_s.so.1 libm.so.6 libstdc++.so.6
+RESTRICT: test
+SHA1: 358eb93878ebdcc00f8f76af24f709e18a6f6760
+SIZE: 1935360
+SLOT: 0/15
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796092409
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BUILD_ID: 1
 BUILD_TIME: 1791284618
 CPV: x11-libs/qwt-6.3.0-r2
 DEFINED_PHASES: configure install prepare test
@@ -45369,6 +45849,25 @@ SHA1: a389ea3354757ac3bc9495bc3a279cff94ea8379
 SIZE: 64317440
 USE: abi_x86_64 amd64 elibc_glibc grub icons kde kernel_linux offensive pixmaps
 MTIME: 1791107942
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-util/intltool-0.40 sys-devel/gettext virtual/pkgconfig sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3 app-arch/xz-utils
+BUILD_ID: 1
+BUILD_TIME: 1796091553
+CPV: x11-themes/gnome-themes-standard-3.28-r1
+DEFINED_PHASES: configure postinst postrm preinst prepare
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~x64-solaris
+LICENSE: LGPL-2.1+
+MD5: 1e34eeb44fb430138eb800129ef9f76b
+PATH: pkgs-x11-themes/gnome-themes-standard-3.28-r1-1.gpkg.tar
+RDEPEND: >=gnome-base/gsettings-desktop-schemas-3.4
+SHA1: a4db74a5d2c7169562e5d34a5edc1d319de20843
+SIZE: 2897920
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796091558
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
