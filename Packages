@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796091196
-PACKAGES: 2024
+TIMESTAMP: 1796091547
+PACKAGES: 2042
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -5615,6 +5615,25 @@ MTIME: 1795405586
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1796091088
+CPV: dev-cpp/fast_float-8.0.2
+DEFINED_PHASES: compile configure install prepare test
+EAPI: 8
+IUSE: test
+KEYWORDS: amd64 arm arm64 ~loong ppc ppc64 ~riscv ~sparc x86
+LICENSE: || ( Apache-2.0 Boost-1.0 MIT )
+MD5: 9197ab43dd4e28d663c7d530903778fb
+PATH: pkgs-dev-cpp/fast_float-8.0.2-1.gpkg.tar
+RESTRICT: test
+SHA1: e57ca96d488b01537d2d50a02e570692e07f2600
+SIZE: 92160
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796091088
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) dev-cpp/mm-common dev-lang/perl dev-perl/XML-Parser virtual/pkgconfig app-arch/xz-utils >=dev-build/meson-1.2.3 app-alternatives/ninja
 BUILD_ID: 2
 BUILD_TIME: 1794387034
@@ -6764,23 +6783,23 @@ MTIME: 1794196141
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.19:1.19 >=dev-build/automake-1.18.1:1.18 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
-BUILD_ID: 1
-BUILD_TIME: 1792307805
+BDEPEND: sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
+BUILD_ID: 2
+BUILD_TIME: 1796091386
 CPV: dev-lang/sassc-3.6.2
 DEFINED_PHASES: prepare
 DEPEND: >=dev-libs/libsass-3.6.5:0/1=
 EAPI: 7
 KEYWORDS: amd64 arm arm64 ~loong ppc ppc64 ~riscv x86
 LICENSE: MIT
-MD5: 269237e645b7203bde2a6fc131fd3300
-PATH: pkgs-dev-lang/sassc-3.6.2-1.gpkg.tar
+MD5: 3f5599bea4d6741ba8097356ee345897
+PATH: pkgs-dev-lang/sassc-3.6.2-2.gpkg.tar
 RDEPEND: >=dev-libs/libsass-3.6.5:0/1= >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libc.so.6 libsass.so.1
-SHA1: a91a4d0f715a575fa40689e4406ab6803d4cdfa8
+SHA1: dea06e07de099f9f827eac49e979a44d9bdc2116
 SIZE: 30720
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1792307806
+MTIME: 1796091387
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -7937,6 +7956,28 @@ MTIME: 1794117550
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
+BUILD_ID: 1
+BUILD_TIME: 1796091167
+CPV: dev-libs/libdaemon-0.14-r4
+DEFINED_PHASES: compile configure install prepare
+EAPI: 8
+IUSE: doc examples
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~s390 ~sparc x86
+LICENSE: LGPL-2.1
+MD5: 5b79fadebad390f81f219ed05fd03f84
+PATH: pkgs-dev-libs/libdaemon-0.14-r4-1.gpkg.tar
+PROVIDES: x86_64: libdaemon.so.0
+RDEPEND: >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6
+SHA1: 72e000669c368c115b0bad346a9de0abd8c92dfb
+SIZE: 51200
+SLOT: 0/5
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796091168
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: virtual/pkgconfig || ( ( dev-lang/python:3.14 dev-python/jinja2[python_targets_python3_14(-)] ) ( dev-lang/python:3.13 dev-python/jinja2[python_targets_python3_13(-)] ) ( dev-lang/python:3.12 dev-python/jinja2[python_targets_python3_12(-)] ) ) >=dev-build/meson-1.2.3 app-alternatives/ninja
 BUILD_ID: 4
 BUILD_TIME: 1794376128
@@ -8502,24 +8543,24 @@ MTIME: 1791058292
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.19:1.19 >=dev-build/automake-1.18.1:1.18 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
-BUILD_ID: 1
-BUILD_TIME: 1792305810
+BDEPEND: sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
+BUILD_ID: 2
+BUILD_TIME: 1796091290
 CPV: dev-libs/libsass-3.6.6
 DEFINED_PHASES: configure install prepare
 EAPI: 8
 KEYWORDS: amd64 arm arm64 ~hppa ~loong ppc ppc64 ~riscv ~sparc x86
 LICENSE: MIT
-MD5: 87cec5355d9647729da96264e5275073
-PATH: pkgs-dev-libs/libsass-3.6.6-1.gpkg.tar
+MD5: 13c8e39070a0c4814a0488e4fc4a14e7
+PATH: pkgs-dev-libs/libsass-3.6.6-2.gpkg.tar
 PROVIDES: x86_64: libsass.so.1
 RDEPEND: >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libc.so.6 libgcc_s.so.1 libm.so.6 libstdc++.so.6
-SHA1: 07557b26f26458d82dbc5a9a0868238ce6ee5624
+SHA1: 0508875a8ef39be5e269736ae4c70cb40f4bf9b2
 SIZE: 1085440
 SLOT: 0/1
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1792305812
+MTIME: 1796091291
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -10031,6 +10072,29 @@ SHA1: 7533b2c34e1d8f9a233f59372b29d094d3768c6f
 SIZE: 122880
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux stl
 MTIME: 1796090984
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1796091094
+CPV: dev-libs/tinyxml2-11.0.0
+DEFINED_PHASES: compile configure install prepare test
+EAPI: 8
+IUSE: test
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~s390 ~sparc x86
+LICENSE: ZLIB
+MD5: 4f6cda336e87d16e08a5271e4f547bc9
+PATH: pkgs-dev-libs/tinyxml2-11.0.0-1.gpkg.tar
+PROVIDES: x86_64: libtinyxml2.so.11
+RDEPEND: >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libgcc_s.so.1 libstdc++.so.6
+RESTRICT: test
+SHA1: 13291afe54687b1795325533eb5148c20fbf3f42
+SIZE: 92160
+SLOT: 0/11
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796091095
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -31033,6 +31097,24 @@ CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: app-arch/unzip >=x11-apps/mkfontscale-1.2.0 media-fonts/encodings
 BUILD_ID: 1
+BUILD_TIME: 1796091079
+CPV: media-fonts/roboto-2.138
+DEFINED_PHASES: install postinst postrm setup
+EAPI: 7
+IUSE: X
+KEYWORDS: amd64 ~arm arm64 ~loong ~ppc ~ppc64 ~riscv x86 ~x64-macos
+LICENSE: Apache-2.0
+MD5: 33a12eb96bb4b403ad16fd69c80c3aa6
+PATH: pkgs-media-fonts/roboto-2.138-1.gpkg.tar
+SHA1: da91fdcc5df88ab778792ddf01c5e4860f669de4
+SIZE: 3256320
+USE: X abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796091080
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-arch/unzip >=x11-apps/mkfontscale-1.2.0 media-fonts/encodings
+BUILD_ID: 1
 BUILD_TIME: 1796091065
 CPV: media-fonts/tex-gyre-2.501-r1
 DEFINED_PHASES: install postinst postrm setup
@@ -31448,6 +31530,29 @@ MTIME: 1796091017
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1796091091
+CPV: media-gfx/opencsg-1.8.1
+DEFINED_PHASES: compile configure install prepare test
+EAPI: 8
+IUSE: doc
+KEYWORDS: amd64 ~arm64 ~ppc64 ~riscv x86
+LICENSE: GPL-2+
+MD5: 882d194943f5accb0d1f892d680f58f9
+PATH: pkgs-media-gfx/opencsg-1.8.1-1.gpkg.tar
+PROVIDES: x86_64: libopencsg.so.1
+RDEPEND: >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libgcc_s.so.1 libstdc++.so.6
+RESTRICT: test
+SHA1: 1d2aaef60afd11ea519fe3208516f3811306b39f
+SIZE: 112640
+SLOT: 0/1.8
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796091091
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: app-alternatives/yacc app-alternatives/lex dev-util/itstool sys-devel/gettext virtual/pkgconfig app-alternatives/ninja >=dev-build/cmake-3.28.5
 BUILD_ID: 2
 BUILD_TIME: 1791433475
@@ -31490,6 +31595,28 @@ SHA1: 771f095fb493eda96661ba22a3466252563f245f
 SIZE: 122880
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1791276242
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
+BUILD_ID: 1
+BUILD_TIME: 1796091324
+CPV: media-gfx/potrace-1.16-r1
+DEFINED_PHASES: configure install prepare
+DEPEND: virtual/zlib:0/1=
+EAPI: 8
+IUSE: metric
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~x64-macos
+LICENSE: GPL-2
+MD5: d88d5e6a0ed7b4de6bd9fb42f6aaf24c
+PATH: pkgs-media-gfx/potrace-1.16-r1-1.gpkg.tar
+PROVIDES: x86_64: libpotrace.so.0
+RDEPEND: virtual/zlib:0/1= >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libm.so.6 libz.so.1
+SHA1: 581889f19eadfd5954697080e3e8315cda8a202c
+SIZE: 153600
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796091325
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -31729,6 +31856,29 @@ SIZE: 215040
 SLOT: 0/5
 USE: abi_x86_64 amd64 elibc_glibc ffmpeg fftw jack kernel_linux libsamplerate python_targets_python3_14 sndfile
 MTIME: 1792733868
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: virtual/pkgconfig sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3 app-arch/xz-utils
+BUILD_ID: 1
+BUILD_TIME: 1796091224
+CPV: media-libs/audiofile-0.3.6-r6
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: >=media-libs/flac-1.2.1:0/11-14=[abi_x86_64(-)]
+EAPI: 8
+IUSE: flac abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~sparc x86 ~x64-macos
+LICENSE: GPL-2 LGPL-2.1
+MD5: 3fb85d508dcc544e33cdf8e8f51d2f90
+PATH: pkgs-media-libs/audiofile-0.3.6-r6-1.gpkg.tar
+PROVIDES: x86_64: libaudiofile.so.1
+RDEPEND: >=media-libs/flac-1.2.1:0/11-14=[abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libFLAC.so.14 libc.so.6 libm.so.6 libstdc++.so.6
+SHA1: 8cb14b7659642232f8d15ef9d245b6c87739fad5
+SIZE: 215040
+SLOT: 0/1
+USE: abi_x86_64 amd64 elibc_glibc flac kernel_linux
+MTIME: 1796091225
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -32055,6 +32205,27 @@ MTIME: 1794109858
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
+BUILD_ID: 1
+BUILD_TIME: 1796091371
+CPV: media-libs/gavl-1.4.0-r3
+DEFINED_PHASES: compile configure install prepare test
+EAPI: 7
+IUSE: doc abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: amd64 ~arm arm64 ~hppa ~loong ppc ~ppc64 ~riscv x86
+LICENSE: GPL-3
+MD5: 2f6c8da7499bd4f9780d90f08fb50e50
+PATH: pkgs-media-libs/gavl-1.4.0-r3-1.gpkg.tar
+PROVIDES: x86_64: libgavl.so.1
+RDEPEND: >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libm.so.6
+SHA1: 3cb35e37a45db21d81a3de064972229f4f1b6aab
+SIZE: 3358720
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796091372
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: virtual/pkgconfig sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
 BUILD_ID: 38
 BUILD_TIME: 1794113366
@@ -32338,9 +32509,9 @@ MTIME: 1791252661
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.19:1.19 >=dev-build/automake-1.18.1:1.18 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
-BUILD_ID: 1
-BUILD_TIME: 1792305613
+BDEPEND: sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
+BUILD_ID: 2
+BUILD_TIME: 1796091154
 CPV: media-libs/jbig2dec-0.20
 DEFINED_PHASES: configure install prepare setup
 DEPEND: media-libs/libpng:0/16=
@@ -32348,17 +32519,17 @@ EAPI: 8
 IUSE: png static-libs test
 KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~arm64-macos ~x64-macos ~x64-solaris
 LICENSE: AGPL-3
-MD5: a2033497a3ac807b43116d8ede0340d4
-PATH: pkgs-media-libs/jbig2dec-0.20-1.gpkg.tar
+MD5: 4ed26dfa6f7906db49890ea658b40bf9
+PATH: pkgs-media-libs/jbig2dec-0.20-2.gpkg.tar
 PROVIDES: x86_64: libjbig2dec.so.0
 RDEPEND: media-libs/libpng:0/16= >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libc.so.6 libpng16.so.16
 RESTRICT: test
-SHA1: 35105e31e71dff5c91cbec3ce6b8cbbed5904967
+SHA1: 5e1fa8360aa6068c8c1a146f658c9d24ee4b14cc
 SIZE: 112640
 SLOT: 0/0.20
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux png
-MTIME: 1792305614
+MTIME: 1796091154
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -32860,6 +33031,28 @@ MTIME: 1796066386
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1796091379
+CPV: media-libs/libgig-4.4.1
+DEFINED_PHASES: compile install
+DEPEND: media-libs/audiofile media-libs/libsndfile
+EAPI: 8
+IUSE: doc
+KEYWORDS: amd64 ~ppc ~x86
+LICENSE: GPL-2
+MD5: c176355eb05e643ce602d412730b2b98
+PATH: pkgs-media-libs/libgig-4.4.1-1.gpkg.tar
+PROVIDES: x86_64: libakai.so.0 libgig.so.11
+RDEPEND: media-libs/audiofile media-libs/libsndfile >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libgcc_s.so.1 libm.so.6 libsndfile.so.1 libstdc++.so.6 libuuid.so.1
+SHA1: ce32bbccc92a308d39c72c4f5092beb7084bc771
+SIZE: 624640
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796091380
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) >=dev-build/meson-1.2.3 app-alternatives/ninja
 BUILD_ID: 13
 BUILD_TIME: 1794369478
@@ -33006,6 +33199,29 @@ MTIME: 1796090907
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: dev-util/gperf app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1796091116
+CPV: media-libs/libid3tag-0.16.4
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: virtual/zlib:0/1=[abi_x86_64(-)]
+EAPI: 8
+IUSE: abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86
+LICENSE: GPL-2
+MD5: b09789e27c2967400d3f08fcc36a00e6
+PATH: pkgs-media-libs/libid3tag-0.16.4-1.gpkg.tar
+PROVIDES: x86_64: libid3tag.so.0
+RDEPEND: virtual/zlib:0/1=[abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libz.so.1
+SHA1: b2d55a2ba45f7f5186a7f6ea39b2094ec38f9a41
+SIZE: 92160
+SLOT: 0/0.16.4
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796091116
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
 BUILD_ID: 2
 BUILD_TIME: 1791090593
@@ -33117,6 +33333,27 @@ SHA1: 923e54af9b630cdda69458efecffc96337d6ba0c
 SIZE: 51200
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1794115753
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1796091084
+CPV: media-libs/liblscp-1.0.0
+DEFINED_PHASES: compile configure install prepare test
+EAPI: 8
+IUSE: doc
+KEYWORDS: amd64 ~ppc x86
+LICENSE: LGPL-2.1
+MD5: 470872acf98020b131b121b0058dda4b
+PATH: pkgs-media-libs/liblscp-1.0.0-1.gpkg.tar
+PROVIDES: x86_64: liblscp.so.6
+RDEPEND: >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6
+SHA1: 1b9f7034a80046023df67e030580b553831ccf8a
+SIZE: 71680
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796091085
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -33780,6 +34017,27 @@ MTIME: 1791276087
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: virtual/pkgconfig sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
+BUILD_ID: 1
+BUILD_TIME: 1796091331
+CPV: media-libs/libzen-0.4.41
+DEFINED_PHASES: compile configure install prepare
+EAPI: 8
+IUSE: doc static-libs
+KEYWORDS: amd64 ~arm arm64 ~loong ~ppc ~ppc64 ~riscv x86
+LICENSE: ZLIB
+MD5: 24f7417ba8caceb09c8c79d55c294440
+PATH: pkgs-media-libs/libzen-0.4.41-1.gpkg.tar
+PROVIDES: x86_64: libzen.so.0
+RDEPEND: >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libgcc_s.so.1 libm.so.6 libstdc++.so.6
+SHA1: bd3b62932a730b37c77e1918b044fc8e7b15bccc
+SIZE: 194560
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796091331
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja
 BUILD_ID: 8
 BUILD_TIME: 1794369974
@@ -34086,6 +34344,30 @@ MTIME: 1796067058
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1796091127
+CPV: media-libs/opentimelineio-0.18.1
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-libs/imath:3/29=
+EAPI: 8
+IUSE: test
+KEYWORDS: amd64 arm64 ~loong ~ppc64 ~riscv ~x86
+LICENSE: Apache-2.0
+MD5: 89740f007d1d6f9ea665792c500cdabf
+PATH: pkgs-media-libs/opentimelineio-0.18.1-1.gpkg.tar
+PROVIDES: x86_64: libopentime.so.18 libopentimelineio.so.18
+RDEPEND: dev-libs/imath:3/29= >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libgcc_s.so.1 libm.so.6 libstdc++.so.6
+RESTRICT: test
+SHA1: 3844b25b3e88f1c8a0801202a078595abfb31014
+SIZE: 389120
+SLOT: 0/0.18
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796091127
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) >=dev-build/meson-1.2.3 app-alternatives/ninja
 BUILD_ID: 2
 BUILD_TIME: 1794369558
@@ -34239,6 +34521,29 @@ MTIME: 1794115931
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1796091100
+CPV: media-libs/portsmf-239-r1
+DEFINED_PHASES: compile configure install prepare test
+EAPI: 8
+IUSE: test
+KEYWORDS: amd64 ~arm64 ppc64 ~riscv x86
+LICENSE: MIT
+MD5: 9a235cd62d7b28cbdb127c96df32c351
+PATH: pkgs-media-libs/portsmf-239-r1-1.gpkg.tar
+PROVIDES: x86_64: libportSMF.so.1
+RDEPEND: >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libgcc_s.so.1 libm.so.6 libstdc++.so.6
+RESTRICT: test
+SHA1: a7d106157f49944d7bcec30f3be229d24b366505
+SIZE: 133120
+SLOT: 0/1
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796091100
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: virtual/pkgconfig app-alternatives/ninja >=dev-build/cmake-3.28.5 >=kde-frameworks/kdoctools-6.27.0:6 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.27.0:*
 BUILD_ID: 1
 BUILD_TIME: 1791227994
@@ -34260,6 +34565,29 @@ SIZE: 184320
 SLOT: 0/5
 USE: abi_x86_64 amd64 elibc_glibc handbook kernel_linux
 MTIME: 1791227996
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=sys-devel/bison-3 app-alternatives/lex virtual/pkgconfig sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
+BUILD_ID: 1
+BUILD_TIME: 1796091399
+CPV: media-libs/raptor-2.0.16-r1
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-libs/libxml2:2/16=[abi_x86_64(-)] dev-libs/libxslt[abi_x86_64(-)] dev-libs/icu:0/78=[abi_x86_64(-)] net-misc/curl[abi_x86_64(-)] virtual/zlib:0/1=[abi_x86_64(-)]
+EAPI: 8
+IUSE: debug json static-libs abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ppc ppc64 ~riscv ~sparc x86 ~x64-macos ~x64-solaris
+LICENSE: Apache-2.0 GPL-2 LGPL-2.1
+MD5: 8f3dbe1277ad36418a1f8e2cb3221040
+PATH: pkgs-media-libs/raptor-2.0.16-r1-1.gpkg.tar
+PROVIDES: x86_64: libraptor2.so.0
+RDEPEND: dev-libs/libxml2:2/16=[abi_x86_64(-)] dev-libs/libxslt[abi_x86_64(-)] dev-libs/icu:0/78=[abi_x86_64(-)] net-misc/curl[abi_x86_64(-)] virtual/zlib:0/1=[abi_x86_64(-)] !media-libs/raptor:0 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libcurl.so.4 libicudata.so.78 libicuuc.so.78 libm.so.6 libxml2.so.16 libxslt.so.1
+SHA1: bc5fcaf9d92084cc81ca95e8cd77dff7584ad4be
+SIZE: 491520
+SLOT: 2
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796091400
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -34398,6 +34726,28 @@ SHA1: fe349d92259866a0339dcd92a361315eb007dc69
 SIZE: 215040
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1791694221
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1796091111
+CPV: media-libs/soxr-0.1.3-r2
+DEFINED_PHASES: compile configure install prepare test
+EAPI: 8
+IUSE: examples test abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~sparc x86
+LICENSE: LGPL-2.1
+MD5: 1e3e04cb77e9757c95637fd26d2adf8b
+PATH: pkgs-media-libs/soxr-0.1.3-r2-1.gpkg.tar
+PROVIDES: x86_64: libsoxr-lsr.so.0 libsoxr.so.0
+RDEPEND: >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libgomp.so.1 libm.so.6
+RESTRICT: test
+SHA1: 1495b5831ae8f857ef851b7a463b57c14dcf90a7
+SIZE: 153600
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796091112
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -42233,6 +42583,30 @@ MTIME: 1791059934
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: app-text/mandoc
+BUILD_ID: 1
+BUILD_TIME: 1796091082
+CPV: sys-libs/efivar-39-r2
+DEFINED_PHASES: compile configure prepare test
+DEPEND: >=sys-kernel/linux-headers-3.18 virtual/pkgconfig
+EAPI: 8
+IUSE: test
+KEYWORDS: amd64 arm arm64 ~loong ppc64 ~riscv x86
+LICENSE: GPL-2
+MD5: 52a393032e038f1d358bcd8065561ddb
+PATH: pkgs-sys-libs/efivar-39-r2-1.gpkg.tar
+PROVIDES: x86_64: libefiboot.so.1 libefisec.so.1 libefivar.so.1
+RDEPEND: >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6
+RESTRICT: test
+SHA1: 73d3696e7e68a6ab07be1fc47d924a87848200ad
+SIZE: 204800
+SLOT: 0/1
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796091083
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: virtual/pkgconfig app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.27.0:*
 BUILD_ID: 1
 BUILD_TIME: 1793956634
@@ -42281,25 +42655,25 @@ MTIME: 1794111362
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.19:1.19 >=dev-build/automake-1.18.1:1.18 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
-BUILD_ID: 1
-BUILD_TIME: 1791431064
+BDEPEND: sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
+BUILD_ID: 2
+BUILD_TIME: 1796091337
 CPV: sys-libs/libcap-ng-0.9.6
 DEFINED_PHASES: compile configure install prepare pretend setup test
 DEPEND: sys-kernel/linux-headers
 EAPI: 8
 IUSE: bpf deprecated python static-libs python_targets_python3_12 python_targets_python3_13 python_targets_python3_14
-KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86
 LICENSE: GPL-2+ LGPL-2.1+
-MD5: fd16dee3ee6ee3d3a77f312861fe0ae2
-PATH: pkgs-sys-libs/libcap-ng-0.9.6-1.gpkg.tar
+MD5: de1eb11273749ede81f8fbd1b9052e00
+PATH: pkgs-sys-libs/libcap-ng-0.9.6-2.gpkg.tar
 PROVIDES: x86_64: libcap-ng.so.0 libdrop_ambient.so.0
-RDEPEND: >=sys-libs/glibc-2.43-r2
-REQUIRES: x86_64: ld-linux-x86-64.so.2 libc.so.6
-SHA1: be55b8454a7239c06a0b06e88c063771c7a4d2d0
+RDEPEND: >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6
+SHA1: e986b9fb291386130d9be516225063a945f9d1a0
 SIZE: 122880
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
-MTIME: 1791431066
+MTIME: 1796091338
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -44300,6 +44674,28 @@ SHA1: e4ed8c50fe97d731ce32ab95c76c102c82ecc7de
 SIZE: 563200
 USE: abi_x86_32 abi_x86_64 amd64 elibc_glibc kernel_linux udev video_cards_amdgpu video_cards_intel video_cards_nouveau video_cards_radeon
 MTIME: 1794369645
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: x11-base/xorg-proto sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
+BUILD_ID: 1
+BUILD_TIME: 1796091393
+CPV: x11-libs/libfakekey-0.3-r1
+DEFINED_PHASES: configure install prepare
+DEPEND: x11-libs/libXtst
+EAPI: 8
+IUSE: debug doc
+KEYWORDS: amd64 ~arm arm64 ~hppa ~loong ppc ppc64 ~riscv x86
+LICENSE: GPL-2
+MD5: 9f117bbda06bb90b0db1cdc82347aa20
+PATH: pkgs-x11-libs/libfakekey-0.3-r1-1.gpkg.tar
+PROVIDES: x86_64: libfakekey.so.0
+RDEPEND: x11-libs/libXtst >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libX11.so.6 libXtst.so.6 libc.so.6
+SHA1: e6de75cc0b6d9da041650de667ec18b26967fc64
+SIZE: 30720
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796091394
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
