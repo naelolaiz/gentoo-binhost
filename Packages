@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796101216
-PACKAGES: 2266
+TIMESTAMP: 1796102235
+PACKAGES: 2267
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -9,7 +9,7 @@ ACCEPT_RESTRICT: *
 ARCH: amd64
 CBUILD: x86_64-pc-linux-gnu
 CHOST: x86_64-pc-linux-gnu
-CONFIG_PROTECT_MASK: /etc/ca-certificates.conf /etc/dconf /etc/env.d /etc/fonts/fonts.conf /etc/gconf /etc/gentoo-release /etc/sandbox.d /etc/texmf/language.dat.d /etc/texmf/language.def.d /etc/texmf/updmap.d /etc/texmf/web2c
+CONFIG_PROTECT_MASK: /etc/ca-certificates.conf /etc/dconf /etc/env.d /etc/fonts/fonts.conf /etc/gconf /etc/gentoo-release /etc/sandbox.d
 ELIBC: glibc
 FEATURES: assume-digests binpkg-docompress binpkg-dostrip binpkg-logs binpkg-multi-instance binpkg-signing buildpkg buildpkg-live ccache compress-index config-protect-if-modified distlocks ebuild-locks fixlafiles ipc-sandbox merge-wait multilib-strict network-sandbox parallel-fetch pid-sandbox pkgdir-index-trusted preserve-libs protect-owned qa-unresolved-soname-deps sandbox strict unknown-features-warn unmerge-logs unmerge-orphans userfetch userpriv usersandbox usersync xattr
 GENTOO_MIRRORS: http://distfiles.gentoo.org
@@ -10143,6 +10143,29 @@ SHA1: 576f6350fb081898f74f2dbb01f4a8f9b4b2473b
 SIZE: 337920
 USE: abi_x86_64 amd64 crypt elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1794368866
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
+BUILD_ID: 1
+BUILD_TIME: 1796102165
+CPV: dev-libs/libyaml-0.2.7
+DEFINED_PHASES: compile configure install prepare
+EAPI: 8
+IUSE: doc static-libs test
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~arm64-macos ~x64-macos ~x64-solaris
+LICENSE: MIT
+MD5: d576973ed707266ef98357d0946ec71c
+PATH: pkgs-dev-libs/libyaml-0.2.7-1.gpkg.tar
+PROVIDES: x86_64: libyaml-0.so.2
+RDEPEND: >=sys-libs/glibc-2.43-r4
+REPO_REVISIONS: {"gentoo": "496ddd6d475a08c5cf88eb0f99aec43d009f9c9b"}
+REQUIRES: x86_64: libc.so.6
+RESTRICT: test
+SHA1: c69d97dffc6b980c8df36b19dcbf856f7cb80f10
+SIZE: 102400
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796102165
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
