@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796095921
-PACKAGES: 2082
+TIMESTAMP: 1796096268
+PACKAGES: 2101
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -679,6 +679,28 @@ SHA1: f681b0416e0a19a2b7df05fa6a8e169944ccd88a
 SIZE: 2232320
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux nls pam secure-path sendmail ssl
 MTIME: 1793711544
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1796096036
+CPV: app-admin/sysklogd-2.7.2
+DEFINED_PHASES: configure install postinst prepare
+EAPI: 8
+IUSE: logger logrotate
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~mips ppc ppc64 ~riscv ~s390 ~sparc x86
+LICENSE: BSD
+MD5: 7277c1913a42dee8ea73e133a42cd21b
+PATH: pkgs-app-admin/sysklogd-2.7.2-1.gpkg.tar
+PROVIDES: x86_64: libsyslog.so.0
+RDEPEND: !net-misc/inetutils[syslogd] >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6
+RESTRICT: test
+SHA1: c9a81afb1430773f12bcb54277bca5cabf1b987c
+SIZE: 122880
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796096037
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -3410,6 +3432,23 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BUILD_ID: 1
+BUILD_TIME: 1796096111
+CPV: app-eselect/eselect-timidity-20110513-r1
+DEFINED_PHASES: install
+EAPI: 8
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ppc ppc64 ~riscv ~sparc x86
+LICENSE: GPL-2
+MD5: f87bd0db1357c53aa161f8f0520f5d44
+PATH: pkgs-app-eselect/eselect-timidity-20110513-r1-1.gpkg.tar
+RDEPEND: >=app-admin/eselect-1.2.3
+SHA1: dee64448341f31be8baaae32e5e6d6e976b8d0ae
+SIZE: 20480
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796096111
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BUILD_ID: 1
 BUILD_TIME: 1792305575
 CPV: app-eselect/eselect-vi-20221122
 DEFINED_PHASES: -
@@ -3458,6 +3497,23 @@ SHA1: 22e1a1e6a11ca12ddbdeab177ff00533a80b1cd4
 SIZE: 40960
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1796081601
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BUILD_ID: 1
+BUILD_TIME: 1796096115
+CPV: app-eselect/eselect-zig-2
+DEFINED_PHASES: install
+EAPI: 9
+KEYWORDS: amd64 ~arm ~arm64 ~loong ~ppc ~ppc64 ~riscv ~s390 ~x86
+LICENSE: GPL-2
+MD5: c5753ba6e27a00cd3ea2e2b15a9189d8
+PATH: pkgs-app-eselect/eselect-zig-2-1.gpkg.tar
+RDEPEND: app-admin/eselect
+SHA1: 3bb1555f8306f17dc73ac8cd6734bd935ac429d5
+SIZE: 20480
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796096115
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -3516,6 +3572,26 @@ SHA1: 869f5788e0f5bc84ebbf79a406d481758868f39c
 SIZE: 1331200
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux l10n_es
 MTIME: 1791065020
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BUILD_ID: 1
+BUILD_TIME: 1796096086
+CPV: app-i18n/translate-shell-0.9.7.1
+DEFINED_PHASES: install postinst test
+DEPEND: sys-apps/gawk
+EAPI: 8
+IUSE: test
+KEYWORDS: amd64 arm64 x86
+LICENSE: Unlicense
+MD5: 37bdccfa9749ada4dc75a1a76866f4b1
+PATH: pkgs-app-i18n/translate-shell-0.9.7.1-1.gpkg.tar
+RDEPEND: sys-apps/gawk
+RESTRICT: test
+SHA1: 97a1fa4490837dcb6dcb012d0b86f244d7b6d097
+SIZE: 71680
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796096087
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -4092,6 +4168,40 @@ SHA1: f176474d3a7330ab32a08d7764c77eebcfe708a5
 SIZE: 40960
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1791216599
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BUILD_ID: 1
+BUILD_TIME: 1796096007
+CPV: app-shells/push-3.4
+DEFINED_PHASES: compile install
+EAPI: 8
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~x64-macos
+LICENSE: BSD
+MD5: 42ccdcba3e60fd3e67ae2537036f2543
+PATH: pkgs-app-shells/push-3.4-1.gpkg.tar
+SHA1: 100212d4ef4dd91a25b6c19e8917ce2cd48059d2
+SIZE: 20480
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796096008
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BUILD_ID: 1
+BUILD_TIME: 1796096009
+CPV: app-shells/quoter-4.2
+DEFINED_PHASES: configure install
+EAPI: 8
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~x64-macos
+LICENSE: MIT
+MD5: eede4a4865a108ef64de8acc7257e956
+PATH: pkgs-app-shells/quoter-4.2-1.gpkg.tar
+RDEPEND: >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6
+SHA1: 87e876302a99e5be090618b3180736e06a6c9c29
+SIZE: 30720
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796096010
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -6649,6 +6759,27 @@ MTIME: 1796066995
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BUILD_ID: 1
+BUILD_TIME: 1796096014
+CPV: dev-lang/luajit-2.1.1787165859
+DEFINED_PHASES: compile install
+EAPI: 8
+IUSE: lua52compat static-libs
+KEYWORDS: amd64 arm arm64 -hppa ~mips ppc -riscv -sparc x86
+LICENSE: MIT
+MD5: d9b650b708589dad457dc2c821c19190
+PATH: pkgs-dev-lang/luajit-2.1.1787165859-1.gpkg.tar
+PROVIDES: x86_64: libluajit-5.1.so.2
+RDEPEND: >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libgcc_s.so.1 libm.so.6
+SHA1: da8a842f3cc1834f64e98a60befe42c6325e3e26
+SIZE: 491520
+SLOT: 2/2.1.1787165859
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796096014
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: || ( dev-lang/python:3.15 dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 )
 BUILD_ID: 1
 BUILD_TIME: 1791225143
@@ -8234,6 +8365,28 @@ MTIME: 1796091168
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: >=app-portage/elt-patches-20250306
+BUILD_ID: 1
+BUILD_TIME: 1796096083
+CPV: dev-libs/libedit-20240808.3.1
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: >=sys-libs/ncurses-5.9-r3[abi_x86_64(-)]
+EAPI: 8
+IUSE: static-libs abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~x64-macos
+LICENSE: BSD
+MD5: d7f9e05cf00bad3081030b0394e995d4
+PATH: pkgs-dev-libs/libedit-20240808.3.1-1.gpkg.tar
+PROVIDES: x86_64: libedit.so.0
+RDEPEND: >=sys-libs/ncurses-5.9-r3[abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libtinfo.so.6
+SHA1: 6ec44bb516978d94053cb2c5699d428444eb10c1
+SIZE: 163840
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796096085
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: virtual/pkgconfig || ( ( dev-lang/python:3.14 dev-python/jinja2[python_targets_python3_14(-)] ) ( dev-lang/python:3.13 dev-python/jinja2[python_targets_python3_13(-)] ) ( dev-lang/python:3.12 dev-python/jinja2[python_targets_python3_12(-)] ) ) >=dev-build/meson-1.2.3 app-alternatives/ninja
 BUILD_ID: 4
 BUILD_TIME: 1794376128
@@ -8752,6 +8905,29 @@ MTIME: 1791275978
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: dev-build/netsurf-buildsystem
+BUILD_ID: 1
+BUILD_TIME: 1796096028
+CPV: dev-libs/libparserutils-0.2.5
+DEFINED_PHASES: compile configure install test
+EAPI: 8
+IUSE: iconv test
+KEYWORDS: amd64 arm arm64 ~loong ppc ppc64 ~riscv ~sparc x86
+LICENSE: MIT
+MD5: 51b418dbdb83e4131fb757031bdb0a5d
+PATH: pkgs-dev-libs/libparserutils-0.2.5-1.gpkg.tar
+PROVIDES: x86_64: libparserutils.so.0
+RDEPEND: >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6
+RESTRICT: test
+SHA1: cdb4e314b16b39f7b503130c9500b142e2162c9f
+SIZE: 61440
+SLOT: 0/0.2.5
+USE: abi_x86_64 amd64 elibc_glibc iconv kernel_linux
+MTIME: 1796096029
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: virtual/pkgconfig sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
 BUILD_ID: 11
 BUILD_TIME: 1794112137
@@ -9153,6 +9329,29 @@ MTIME: 1794371488
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: >=dev-build/netsurf-buildsystem-1.7-r1
+BUILD_ID: 1
+BUILD_TIME: 1796096026
+CPV: dev-libs/libwapcaplet-0.4.3-r1
+DEFINED_PHASES: compile install test
+EAPI: 7
+IUSE: test
+KEYWORDS: amd64 arm ~arm64 ppc ppc64 ~riscv ~sparc x86
+LICENSE: MIT
+MD5: 9e70e749d829d5769e6a889713dc29e5
+PATH: pkgs-dev-libs/libwapcaplet-0.4.3-r1-1.gpkg.tar
+PROVIDES: x86_64: libwapcaplet.so.0
+RDEPEND: >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6
+RESTRICT: test
+SHA1: 8e81d8e7c1f31ce7bbb9f4c048557c9684e531a4
+SIZE: 30720
+SLOT: 0/0.4.3
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796096027
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja app-arch/xz-utils
 BUILD_ID: 10
 BUILD_TIME: 1794368847
@@ -9291,6 +9490,25 @@ SIZE: 133120
 SLOT: 2
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1796091022
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BUILD_ID: 1
+BUILD_TIME: 1796096004
+CPV: dev-libs/mathjax-3.2.2-r2
+DEFINED_PHASES: compile install setup
+EAPI: 8
+IUSE: doc
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~x64-macos
+LICENSE: Apache-2.0
+MD5: 67fa4d054980ec05b9c632f92b3f18de
+PATH: pkgs-dev-libs/mathjax-3.2.2-r2-1.gpkg.tar
+RDEPEND: !app-doc/mathjax-docs
+SHA1: 3681cdea518e5f77430ba56f97f0b33e8a1e467d
+SIZE: 5120000
+SLOT: 0/3.2.2
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796096005
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -10444,6 +10662,26 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BUILD_ID: 1
+BUILD_TIME: 1796096023
+CPV: dev-libs/tree-sitter-c-0.24.2
+DEFINED_PHASES: compile configure install prepare test
+EAPI: 8
+IUSE: python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15 debug test python
+KEYWORDS: amd64 ~arm arm64 ~ppc ~ppc64 ~riscv x86
+LICENSE: MIT
+MD5: 4dafc971156329adbd1e2533e7da80b8
+PATH: pkgs-dev-libs/tree-sitter-c-0.24.2-1.gpkg.tar
+PROVIDES: x86_64: libtree-sitter-c.so.15.0
+RDEPEND: >=sys-libs/glibc-2.43-r4
+RESTRICT: test
+SHA1: ed82b17d32c0a0a949c555a04be9d2c111fb144d
+SIZE: 122880
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796096024
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BUILD_ID: 1
 BUILD_TIME: 1791275922
 CPV: dev-libs/tree-sitter-lua-0.5.0
 DEFINED_PHASES: compile configure install prepare test
@@ -10523,6 +10761,26 @@ SHA1: fa25d3b4635297b1e617c593bc931b09df0eda87
 SIZE: 204800
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1791275933
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BUILD_ID: 1
+BUILD_TIME: 1796096025
+CPV: dev-libs/tree-sitter-vimdoc-4.1.0
+DEFINED_PHASES: compile configure install prepare test
+EAPI: 8
+IUSE: python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15 debug test python
+KEYWORDS: amd64 ~arm arm64 ~ppc ~ppc64 ~riscv x86
+LICENSE: MIT
+MD5: 9244034ee7c030d07ee6f6fa3afd90ce
+PATH: pkgs-dev-libs/tree-sitter-vimdoc-4.1.0-1.gpkg.tar
+PROVIDES: x86_64: libtree-sitter-vimdoc.so.4
+RDEPEND: >=sys-libs/glibc-2.43-r4
+RESTRICT: test
+SHA1: bd7644f64bae59e1762ae6cc433f805d82c1e33e
+SIZE: 81920
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796096026
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -35634,6 +35892,26 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BUILD_ID: 1
+BUILD_TIME: 1796096042
+CPV: media-libs/zita-alsa-pcmi-0.6.1
+DEFINED_PHASES: compile install
+DEPEND: media-libs/alsa-lib
+EAPI: 8
+KEYWORDS: amd64 arm arm64 ~loong ~mips ppc ppc64 ~riscv ~sparc x86
+LICENSE: GPL-3
+MD5: 9babd7158c1fbea3a186efaf00d52c3b
+PATH: pkgs-media-libs/zita-alsa-pcmi-0.6.1-1.gpkg.tar
+PROVIDES: x86_64: libzita-alsa-pcmi.so.0
+RDEPEND: media-libs/alsa-lib >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libasound.so.2 libc.so.6 libstdc++.so.6
+SHA1: 2922f492dda7ec5dd607ffce9c413819d60626ce
+SIZE: 51200
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796096042
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BUILD_ID: 1
 BUILD_TIME: 1796091037
 CPV: media-libs/zita-convolver-4.0.3
 DEFINED_PHASES: compile install
@@ -36450,6 +36728,29 @@ SHA1: b2bde29fa947099c53338164356948c2bc025b48
 SIZE: 81920
 USE: abi_x86_64 amd64 dbus elibc_glibc kernel_linux python_single_target_python3_13
 MTIME: 1794395243
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: virtual/pkgconfig virtual/pkgconfig virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1796096060
+CPV: media-sound/alsa-utils-1.2.16
+DEFINED_PHASES: configure install postinst postrm unpack
+DEPEND: >=media-libs/alsa-lib-1.2.16 media-libs/libsamplerate >=sys-libs/ncurses-5.7-r7:0/6=
+EAPI: 8
+IUSE: bat doc +libsamplerate ieee1394 +ncurses nls selinux verify-sig
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~sparc x86
+LICENSE: GPL-2
+MD5: b843918649013e1c20077597c2ddaadd
+PATH: pkgs-media-sound/alsa-utils-1.2.16-1.gpkg.tar
+PROVIDES: x86_64: libalsatplg_module_nhlt.so
+RDEPEND: >=media-libs/alsa-lib-1.2.16 media-libs/libsamplerate >=sys-libs/ncurses-5.7-r7:0/6= >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libasound.so.2 libatopology.so.2 libc.so.6 libformw.so.6 libm.so.6 libmenuw.so.6 libncursesw.so.6 libpanelw.so.6 libsamplerate.so.0 libtinfow.so.6
+SHA1: 753ea0eb4dcaa4c7180f7370dda39b460fb45a58
+SIZE: 1392640
+SLOT: 0.9
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux libsamplerate ncurses nls
+MTIME: 1796096061
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -40034,6 +40335,26 @@ MTIME: 1794627808
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1796096094
+CPV: net-wireless/iw-6.17
+DEFINED_PHASES: compile install prepare
+DEPEND: dev-libs/libnl:3/3=
+EAPI: 8
+KEYWORDS: amd64 arm arm64 ~loong ppc ppc64 ~riscv x86
+LICENSE: ISC
+MD5: 3363a1d1ce80bfa28a55fcf300572620
+PATH: pkgs-net-wireless/iw-6.17-1.gpkg.tar
+RDEPEND: dev-libs/libnl:3/3= net-wireless/wireless-regdb >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libnl-3.so.200 libnl-genl-3.so.200
+SHA1: 94359ceee8bd27e765cb59b0d6815c3bea725287
+SIZE: 153600
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796096095
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BUILD_ID: 1
 BUILD_TIME: 1791092005
 CPV: net-wireless/wireless-regdb-20260903
@@ -41254,6 +41575,26 @@ SHA1: 4494192e075678a478145dd76dffa4025be8f5e2
 SIZE: 829440
 USE: X abi_x86_32 abi_x86_64 amd64 elibc_glibc elogind kernel_linux
 MTIME: 1794714840
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1796096038
+CPV: sys-apps/dmidecode-3.7
+DEFINED_PHASES: compile install postinst prepare unpack
+EAPI: 8
+IUSE: selinux verify-sig
+KEYWORDS: -* ~alpha amd64 arm arm64 ~loong ~mips ppc ppc64 ~riscv x86
+LICENSE: GPL-2
+MD5: a8662fcd849397b070566b12a5c44f39
+PATH: pkgs-sys-apps/dmidecode-3.7-1.gpkg.tar
+RDEPEND: >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6
+SHA1: 8c0dd82b0525aa02d84b55bd989ef91223fb55ed
+SIZE: 122880
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796096038
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -42890,6 +43231,27 @@ SIZE: 1177600
 SLOT: 0/12
 USE: abi_x86_64 amd64 argon2 elibc_glibc kernel_linux nls openssl udev
 MTIME: 1793683233
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: virtual/libiconv
+BUILD_ID: 1
+BUILD_TIME: 1796096034
+CPV: sys-fs/dosfstools-4.2
+DEFINED_PHASES: configure install
+EAPI: 7
+IUSE: compat +iconv test
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86
+LICENSE: GPL-3
+MD5: 73490d63585ed847c60fe3ce2fbc1311
+PATH: pkgs-sys-fs/dosfstools-4.2-1.gpkg.tar
+RDEPEND: >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6
+RESTRICT: test
+SHA1: 540063c018ffee9909b249f2dd1892fbab4a94e8
+SIZE: 163840
+USE: abi_x86_64 amd64 elibc_glibc iconv kernel_linux
+MTIME: 1796096035
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -44592,6 +44954,26 @@ SHA1: 17e8df040aaacf68c761603070d9276fc526c7ac
 SIZE: 1269760
 USE: X abi_x86_64 amd64 elibc_glibc gpm kernel_linux nls ssl unicode
 MTIME: 1794111071
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=app-portage/elt-patches-20250306 virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1796096070
+CPV: x11-apps/bdftopcf-1.1.2
+DEFINED_PHASES: compile configure install postinst postrm prepare unpack
+DEPEND: x11-base/xorg-proto
+EAPI: 8
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~x64-macos ~x64-solaris
+LICENSE: MIT
+MD5: 77b130f00b76febc01494d5905424d5a
+PATH: pkgs-x11-apps/bdftopcf-1.1.2-1.gpkg.tar
+RDEPEND: >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6
+SHA1: 02c8e8c9f44d65dcff11eecd71e67d3c661ccf79
+SIZE: 71680
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796096071
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
