@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796098446
-PACKAGES: 2260
+TIMESTAMP: 1796099075
+PACKAGES: 2264
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -1508,6 +1508,27 @@ MTIME: 1795492608
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: virtual/pkgconfig sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
+BUILD_ID: 1
+BUILD_TIME: 1796098184
+CPV: app-cdr/cdrdao-1.2.6
+DEFINED_PHASES: configure prepare
+DEPEND: app-cdr/cdrtools >=media-sound/lame-3.99 media-libs/libao media-libs/libmad media-libs/libao media-libs/libvorbis
+EAPI: 8
+IUSE: encode mad vorbis
+KEYWORDS: ~alpha amd64 ~arm arm64 ~loong ppc ppc64 ~riscv ~sparc x86
+LICENSE: GPL-2+
+MD5: 4d67d75d01f3fecf8d904db9a4f08087
+PATH: pkgs-app-cdr/cdrdao-1.2.6-1.gpkg.tar
+RDEPEND: app-cdr/cdrtools >=media-sound/lame-3.99 media-libs/libao media-libs/libmad media-libs/libao media-libs/libvorbis !app-cdr/cue2toc virtual/libiconv >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libao.so.4 libc.so.6 libgcc_s.so.1 libmad.so.0 libmp3lame.so.0 libstdc++.so.6 libvorbisfile.so.3
+SHA1: 60e6377e8f397a823ab123a7bce0ef62bd6be936
+SIZE: 481280
+USE: abi_x86_64 amd64 elibc_glibc encode kernel_linux mad vorbis
+MTIME: 1796098184
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: >=sys-devel/gettext-0.18.1.1 x11-misc/makedepend sys-libs/libcap sys-devel/gnuconfig
 BUILD_ID: 1
 BUILD_TIME: 1796096853
@@ -1902,6 +1923,27 @@ SHA1: 06a82372812f94e8128478d649c29189cec3f05c
 SIZE: 34570240
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux seccomp
 MTIME: 1794635013
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796098187
+CPV: app-containers/podman-compose-1.6.0
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: app-containers/aardvark-dns app-containers/netavark app-containers/podman dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14
+KEYWORDS: amd64 arm64
+LICENSE: GPL-2
+MD5: a2ab474be74d57ed95ec42269a5cc6c1
+PATH: pkgs-app-containers/podman-compose-1.6.0-1.gpkg.tar
+RDEPEND: app-containers/aardvark-dns app-containers/netavark app-containers/podman dev-python/pyaml[python_targets_python3_14(-)] dev-python/python-dotenv[python_targets_python3_14(-)] dev-lang/python:3.14
+RESTRICT: test
+SHA1: c3cad71d0a10ecb7c6a06ef996efd8b49b62b008
+SIZE: 204800
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796098188
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -27728,24 +27770,24 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 >=kde-frameworks/kdoctools-6.27.0:6 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.27.0:*
-BUILD_ID: 2
-BUILD_TIME: 1795581127
+BUILD_ID: 3
+BUILD_TIME: 1796098343
 CPV: kde-apps/ktouch-26.08.3
 DEFINED_PHASES: compile configure info install nofetch postinst postrm preinst prepare test unpack
-DEPEND: dev-libs/libxml2:2/16= >=dev-qt/qtbase-6.11.2:6[gui,sql,widgets,xml] >=dev-qt/qtdeclarative-6.11.2:6 >=kde-frameworks/kcmutils-6.27.0:6 >=kde-frameworks/kcompletion-6.27.0:6 >=kde-frameworks/kconfig-6.27.0:6 >=kde-frameworks/kconfigwidgets-6.27.0:6 >=kde-frameworks/kcoreaddons-6.27.0:6 >=kde-frameworks/ki18n-6.27.0:6 >=kde-frameworks/kitemviews-6.27.0:6 >=kde-frameworks/kservice-6.27.0:6 >=kde-frameworks/ktextwidgets-6.27.0:6 >=kde-frameworks/kwidgetsaddons-6.27.0:6 >=kde-frameworks/kxmlgui-6.27.0:6 >=dev-qt/qtbase-6.11.2:6/6.12.1=[X] x11-libs/libICE x11-libs/libSM x11-libs/libX11 x11-libs/libxcb x11-libs/libxkbfile >=kde-frameworks/kwindowsystem-6.27.0:6 dev-qt/qtbase:6
+DEPEND: dev-libs/libxml2:2/16= >=dev-qt/qtbase-6.11.2:6[gui,sql,widgets,xml] >=dev-qt/qtdeclarative-6.11.2:6 >=kde-frameworks/kcmutils-6.27.0:6 >=kde-frameworks/kcompletion-6.27.0:6 >=kde-frameworks/kconfig-6.27.0:6 >=kde-frameworks/kconfigwidgets-6.27.0:6 >=kde-frameworks/kcoreaddons-6.27.0:6 >=kde-frameworks/ki18n-6.27.0:6 >=kde-frameworks/kitemviews-6.27.0:6 >=kde-frameworks/kservice-6.27.0:6 >=kde-frameworks/ktextwidgets-6.27.0:6 >=kde-frameworks/kwidgetsaddons-6.27.0:6 >=kde-frameworks/kxmlgui-6.27.0:6 >=dev-qt/qtbase-6.11.2:6/6.11.3=[X] x11-libs/libICE x11-libs/libSM x11-libs/libX11 x11-libs/libxcb x11-libs/libxkbfile >=kde-frameworks/kwindowsystem-6.27.0:6 dev-qt/qtbase:6
 EAPI: 8
 IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
 IUSE: X debug +handbook
 KEYWORDS: amd64 arm64 ~riscv ~x86
 LICENSE: GPL-2
-MD5: b32e6d38d58224751be733c158f6cdd6
-PATH: pkgs-kde-apps/ktouch-26.08.3-2.gpkg.tar
-RDEPEND: dev-libs/libxml2:2/16= >=dev-qt/qtbase-6.11.2:6[gui,sql,widgets,xml] >=dev-qt/qtdeclarative-6.11.2:6 >=kde-frameworks/kcmutils-6.27.0:6 >=kde-frameworks/kcompletion-6.27.0:6 >=kde-frameworks/kconfig-6.27.0:6 >=kde-frameworks/kconfigwidgets-6.27.0:6 >=kde-frameworks/kcoreaddons-6.27.0:6 >=kde-frameworks/ki18n-6.27.0:6 >=kde-frameworks/kitemviews-6.27.0:6 >=kde-frameworks/kservice-6.27.0:6 >=kde-frameworks/ktextwidgets-6.27.0:6 >=kde-frameworks/kwidgetsaddons-6.27.0:6 >=kde-frameworks/kxmlgui-6.27.0:6 >=dev-qt/qtbase-6.11.2:6/6.12.1=[X] x11-libs/libICE x11-libs/libSM x11-libs/libX11 x11-libs/libxcb x11-libs/libxkbfile >=dev-qt/qt5compat-6.11.2:6[qml] >=kde-apps/kqtquickcharts-26.08.3:6 || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 !kde-apps/ktouch:5 >=sys-libs/glibc-2.43-r4
+MD5: 5a45cb50b7697bdcca52984d6d6076d7
+PATH: pkgs-kde-apps/ktouch-26.08.3-3.gpkg.tar
+RDEPEND: dev-libs/libxml2:2/16= >=dev-qt/qtbase-6.11.2:6[gui,sql,widgets,xml] >=dev-qt/qtdeclarative-6.11.2:6 >=kde-frameworks/kcmutils-6.27.0:6 >=kde-frameworks/kcompletion-6.27.0:6 >=kde-frameworks/kconfig-6.27.0:6 >=kde-frameworks/kconfigwidgets-6.27.0:6 >=kde-frameworks/kcoreaddons-6.27.0:6 >=kde-frameworks/ki18n-6.27.0:6 >=kde-frameworks/kitemviews-6.27.0:6 >=kde-frameworks/kservice-6.27.0:6 >=kde-frameworks/ktextwidgets-6.27.0:6 >=kde-frameworks/kwidgetsaddons-6.27.0:6 >=kde-frameworks/kxmlgui-6.27.0:6 >=dev-qt/qtbase-6.11.2:6/6.11.3=[X] x11-libs/libICE x11-libs/libSM x11-libs/libX11 x11-libs/libxcb x11-libs/libxkbfile >=dev-qt/qt5compat-6.11.2:6[qml] >=kde-apps/kqtquickcharts-26.08.3:6 || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 !kde-apps/ktouch:5 >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libKF6ColorScheme.so.6 libKF6Completion.so.6 libKF6ConfigCore.so.6 libKF6ConfigGui.so.6 libKF6ConfigWidgets.so.6 libKF6CoreAddons.so.6 libKF6I18n.so.6 libKF6ItemViews.so.6 libKF6KCMUtils.so.6 libKF6TextWidgets.so.6 libKF6WidgetsAddons.so.6 libKF6XmlGui.so.6 libQt6Core.so.6 libQt6Gui.so.6 libQt6Qml.so.6 libQt6Quick.so.6 libQt6QuickControls2.so.6 libQt6QuickWidgets.so.6 libQt6Sql.so.6 libQt6Widgets.so.6 libQt6Xml.so.6 libX11.so.6 libc.so.6 libm.so.6 libstdc++.so.6 libxcb-xkb.so.1 libxcb.so.1 libxml2.so.16
-SHA1: fcd857aafb20250fe950145d917f4d3274d5a6d7
+SHA1: 2835b4cbf8de347ca4fefe7a0c37b31bdc8011d1
 SIZE: 4874240
 USE: X abi_x86_64 amd64 elibc_glibc handbook kernel_linux
-MTIME: 1795581131
+MTIME: 1796098345
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -34979,9 +35021,9 @@ MTIME: 1796091325
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: dev-build/autoconf-archive sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.19:1.19 >=dev-build/automake-1.18.1:1.18 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
-BUILD_ID: 16
-BUILD_TIME: 1791437901
+BDEPEND: dev-build/autoconf-archive sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
+BUILD_ID: 17
+BUILD_TIME: 1796098628
 CPV: media-gfx/povray-3.7.0.0-r6
 DEFINED_PHASES: configure preinst prepare test
 DEPEND: dev-libs/boost:0/1.91.0= media-libs/libjpeg-turbo:0/0.2= media-libs/libpng:0/16= virtual/zlib:0/1= media-libs/tiff:0/6= media-libs/libsdl
@@ -34989,15 +35031,15 @@ EAPI: 8
 IUSE: debug +io-restrictions tiff X test
 KEYWORDS: ~alpha amd64 ~arm arm64 ~hppa ~loong ppc ppc64 ~riscv ~sparc x86 ~x64-macos
 LICENSE: AGPL-3+ CC-BY-SA-3.0
-MD5: 9dbe644b1747dccf0913c2906b024bbe
-PATH: pkgs-media-gfx/povray-3.7.0.0-r6-16.gpkg.tar
-RDEPEND: dev-libs/boost:0/1.91.0= media-libs/libjpeg-turbo:0/0.2= media-libs/libpng:0/16= virtual/zlib:0/1= media-libs/tiff:0/6= media-libs/libsdl >=sys-libs/glibc-2.43-r2
+MD5: 2db4863a3e70cdc46523385eee31be6e
+PATH: pkgs-media-gfx/povray-3.7.0.0-r6-17.gpkg.tar
+RDEPEND: dev-libs/boost:0/1.91.0= media-libs/libjpeg-turbo:0/0.2= media-libs/libpng:0/16= virtual/zlib:0/1= media-libs/tiff:0/6= media-libs/libsdl >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libSDL-1.2.so.0 libboost_thread.so.1.91.0 libc.so.6 libgcc_s.so.1 libjpeg.so.62 libm.so.6 libpng16.so.16 libstdc++.so.6 libtiff.so.6 libz.so.1
 RESTRICT: test
-SHA1: b9a55eab3089bce3bfddf7535b7263e119aa9ac7
-SIZE: 11970560
+SHA1: c4a4c64d5d9c730263dc4a79d8b1c323bbce946f
+SIZE: 12052480
 USE: X abi_x86_64 amd64 elibc_glibc io-restrictions kernel_linux tiff
-MTIME: 1791437904
+MTIME: 1796098629
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -37662,6 +37704,27 @@ SHA1: 3af7f2e4b7b5b542695c3132d49eaf93bd64a9ae
 SIZE: 174080
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_single_target_python3_14
 MTIME: 1794369964
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: || ( dev-lang/python:3.14[threads(+)] dev-lang/python:3.13[threads(+)] dev-lang/python:3.12[threads(+)] ) virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1796098197
+CPV: media-libs/lvtk-1.2.0-r4
+DEFINED_PHASES: compile configure install setup unpack
+DEPEND: media-libs/lv2 dev-libs/boost dev-cpp/gtkmm:2.4
+EAPI: 8
+IUSE: debug doc examples +gtk2 +tools
+KEYWORDS: amd64 x86
+LICENSE: GPL-3+
+MD5: 0325a1645535139ae96ebe34425bd3d9
+PATH: pkgs-media-libs/lvtk-1.2.0-r4-1.gpkg.tar
+RDEPEND: media-libs/lv2 dev-libs/boost dev-cpp/gtkmm:2.4 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libgcc_s.so.1 libstdc++.so.6
+SHA1: 85c34991781c9ab08e17b41af200e56c0d5428be
+SIZE: 174080
+USE: abi_x86_64 amd64 elibc_glibc gtk2 kernel_linux tools
+MTIME: 1796098197
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -41072,25 +41135,24 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: dev-qt/qttools:6[linguist]
-BUILD_ID: 4
-BUILD_TIME: 1795665684
+BUILD_ID: 5
+BUILD_TIME: 1796098898
 CPV: media-video/smplayer-25.6.0_p20250903-r1
 DEFINED_PHASES: compile configure install postinst postrm preinst prepare
-DEPEND: dev-qt/qt5compat:6 dev-qt/qtbase:6/6.12.1=[dbus,gui,network,ssl,widgets,xml] dev-qt/qtdeclarative:6 virtual/zlib:0/1= x11-libs/libX11
+DEPEND: dev-qt/qt5compat:6 dev-qt/qtbase:6/6.11.3=[dbus,gui,network,ssl,widgets,xml] dev-qt/qtdeclarative:6 virtual/zlib:0/1= x11-libs/libX11
 EAPI: 8
 IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
 IUSE: bidi debug
 KEYWORDS: amd64 ~arm ~hppa ~ppc ~ppc64 x86
 LICENSE: GPL-2+ BSD-2
-MD5: 7fb3a4e94ae39fe74c4b8658ef9582f9
-PATH: pkgs-media-video/smplayer-25.6.0_p20250903-r1-4.gpkg.tar
-RDEPEND: dev-qt/qt5compat:6 dev-qt/qtbase:6/6.12.1=[dbus,gui,network,ssl,widgets,xml] dev-qt/qtdeclarative:6 virtual/zlib:0/1= x11-libs/libX11 || ( media-video/mpv[libass(+),X] media-video/mplayer[libass,png,X] ) >=sys-libs/glibc-2.43-r4
-REPO_REVISIONS: {"gentoo": "d198a7671c4290e9122b34d43984bc3109ee271d"}
+MD5: fa87915c31fd501454fcc4e628c779ed
+PATH: pkgs-media-video/smplayer-25.6.0_p20250903-r1-5.gpkg.tar
+RDEPEND: dev-qt/qt5compat:6 dev-qt/qtbase:6/6.11.3=[dbus,gui,network,ssl,widgets,xml] dev-qt/qtdeclarative:6 virtual/zlib:0/1= x11-libs/libX11 || ( media-video/mpv[libass(+),X] media-video/mplayer[libass,png,X] ) >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libQt6Core.so.6 libQt6Core5Compat.so.6 libQt6DBus.so.6 libQt6Gui.so.6 libQt6Network.so.6 libQt6Qml.so.6 libQt6Widgets.so.6 libQt6Xml.so.6 libX11.so.6 libc.so.6 libgcc_s.so.1 libstdc++.so.6 libz.so.1
-SHA1: 587e7d04579c929c9923adc1a96f9cfe5de6f739
+SHA1: 03aefd658140420abf8383c67fa10d458fc12f0a
 SIZE: 4628480
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1795665685
+MTIME: 1796098898
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -41864,27 +41926,26 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
-BUILD_ID: 7
-BUILD_TIME: 1795583139
+BUILD_ID: 8
+BUILD_TIME: 1796098811
 CPV: net-libs/libquotient-0.9.6.1
 DEFINED_PHASES: compile configure install prepare test
-DEPEND: dev-libs/olm dev-libs/openssl:0/4= >=dev-libs/qtkeychain-0.14.2:0/1=[qt6(+)] dev-qt/qtbase:6/6.12.1=[gui,network,sql,ssl] dev-qt/qtmultimedia:6
+DEPEND: dev-libs/olm dev-libs/openssl:0/4= >=dev-libs/qtkeychain-0.14.2:0/1=[qt6(+)] dev-qt/qtbase:6/6.11.3=[gui,network,sql,ssl] dev-qt/qtmultimedia:6
 EAPI: 8
 IUSE: test
 KEYWORDS: amd64 arm64 ~ppc64 ~x86
 LICENSE: LGPL-2+
-MD5: c56af81351e8c5b3fa624118e106fb7e
-PATH: pkgs-net-libs/libquotient-0.9.6.1-7.gpkg.tar
+MD5: 9c7daecd074e983a242a8ce1628fee30
+PATH: pkgs-net-libs/libquotient-0.9.6.1-8.gpkg.tar
 PROVIDES: x86_64: libQuotientQt6.so.0.9
-RDEPEND: dev-libs/olm dev-libs/openssl:0/4= >=dev-libs/qtkeychain-0.14.2:0/1=[qt6(+)] dev-qt/qtbase:6/6.12.1=[gui,network,sql,ssl] dev-qt/qtmultimedia:6 >=sys-libs/glibc-2.43-r4
-REPO_REVISIONS: {"gentoo": "72c292a26348fe3752c8792d99f52983dbf84b71"}
+RDEPEND: dev-libs/olm dev-libs/openssl:0/4= >=dev-libs/qtkeychain-0.14.2:0/1=[qt6(+)] dev-qt/qtbase:6/6.11.3=[gui,network,sql,ssl] dev-qt/qtmultimedia:6 >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libQt6Core.so.6 libQt6Gui.so.6 libQt6Network.so.6 libQt6Sql.so.6 libc.so.6 libcrypto.so.4 libm.so.6 libolm.so.3 libqt6keychain.so.1 libstdc++.so.6
 RESTRICT: test
-SHA1: 2c58c660dadf3387ee15a4fc893e91b9a885a0b4
+SHA1: 736e05fd44a0b82412c3d38c31189c832f309a25
 SIZE: 1341440
 SLOT: 0/0.9.6.1
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1795583139
+MTIME: 1796098812
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -42350,6 +42411,28 @@ SIZE: 112640
 SLOT: 1
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1793686926
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BUILD_ID: 1
+BUILD_TIME: 1796098165
+CPV: net-libs/signon-oauth2-0.25_p20210102-r2
+DEFINED_PHASES: configure install prepare
+DEPEND: dev-qt/qtbase:6[network,ssl] >=net-libs/signond-8.61-r100[qt6(+)]
+EAPI: 8
+IUSE: test
+KEYWORDS: amd64 arm64 ~loong ~ppc64 ~riscv ~x86
+LICENSE: LGPL-2.1
+MD5: 88712187cac41bac948b5347d13c067d
+PATH: pkgs-net-libs/signon-oauth2-0.25_p20210102-r2-1.gpkg.tar
+PROVIDES: x86_64: liboauth2plugin.so
+RDEPEND: dev-qt/qtbase:6[network,ssl] >=net-libs/signond-8.61-r100[qt6(+)] >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libQt6Core.so.6 libQt6Network.so.6 libc.so.6 libsignon-plugins.so.1 libstdc++.so.6
+RESTRICT: test
+SHA1: 9949d7bd1e6c8e54f634bfb6d69e8aa7d16e7991
+SIZE: 112640
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796098165
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
