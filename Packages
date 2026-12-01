@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796099689
-PACKAGES: 2265
+TIMESTAMP: 1796101148
+PACKAGES: 2270
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -9,7 +9,7 @@ ACCEPT_RESTRICT: *
 ARCH: amd64
 CBUILD: x86_64-pc-linux-gnu
 CHOST: x86_64-pc-linux-gnu
-CONFIG_PROTECT_MASK: /etc/ca-certificates.conf /etc/dconf /etc/env.d /etc/fonts/fonts.conf /etc/gconf /etc/gentoo-release /etc/sandbox.d
+CONFIG_PROTECT_MASK: /etc/ca-certificates.conf /etc/dconf /etc/env.d /etc/fonts/fonts.conf /etc/gconf /etc/gentoo-release /etc/sandbox.d /etc/texmf/language.dat.d /etc/texmf/language.def.d /etc/texmf/updmap.d /etc/texmf/web2c
 ELIBC: glibc
 FEATURES: assume-digests binpkg-docompress binpkg-dostrip binpkg-logs binpkg-multi-instance binpkg-signing buildpkg buildpkg-live ccache compress-index config-protect-if-modified distlocks ebuild-locks fixlafiles ipc-sandbox merge-wait multilib-strict network-sandbox parallel-fetch pid-sandbox pkgdir-index-trusted preserve-libs protect-owned qa-unresolved-soname-deps sandbox strict unknown-features-warn unmerge-logs unmerge-orphans userfetch userpriv usersandbox usersync xattr
 GENTOO_MIRRORS: http://distfiles.gentoo.org
@@ -3593,27 +3593,27 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: sys-devel/bison sys-devel/flex virtual/pkgconfig dev-lang/nasm sys-devel/gettext dev-util/wayland-scanner sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3 || ( sys-devel/binutils:* llvm-core/lld:* ) dev-lang/perl dev-util/mingw64-toolchain[abi_x86_32]
-BUILD_ID: 1
-BUILD_TIME: 1795845913
+BUILD_ID: 2
+BUILD_TIME: 1796100941
 CPV: app-emulation/wine-vanilla-11.23
 DEFINED_PHASES: compile configure install postinst postrm preinst prepare pretend
-DEPEND: x11-libs/libXcomposite[abi_x86_64(-)] x11-libs/libXcursor[abi_x86_64(-)] x11-libs/libXfixes[abi_x86_64(-)] x11-libs/libXi[abi_x86_64(-)] x11-libs/libXrandr[abi_x86_64(-)] x11-libs/libXrender[abi_x86_64(-)] x11-libs/libXxf86vm[abi_x86_64(-)] net-print/cups[abi_x86_64(-)] sys-apps/dbus[abi_x86_64(-)] media-libs/fontconfig[abi_x86_64(-)] media-libs/libglvnd[X,abi_x86_64(-)] media-libs/libsdl2[haptic,joystick,abi_x86_64(-)] net-libs/gnutls:0/30.30=[abi_x86_64(-)] media-libs/freetype[abi_x86_64(-)] media-libs/libv4l[abi_x86_64(-)] media-libs/vulkan-loader[X,wayland,abi_x86_64(-)] x11-libs/libX11[abi_x86_64(-)] x11-libs/libXext[abi_x86_64(-)] media-libs/alsa-lib[abi_x86_64(-)] media-video/ffmpeg:0/61.63.63=[abi_x86_64(-)] media-libs/libgphoto2:0/6=[abi_x86_64(-)] dev-libs/glib:2[abi_x86_64(-)] media-libs/gst-plugins-base:1.0[abi_x86_64(-)] media-libs/gstreamer:1.0[abi_x86_64(-)] virtual/opencl[abi_x86_64(-)] media-libs/libpulse[abi_x86_64(-)] virtual/libudev:0/1=[abi_x86_64(-)] dev-libs/libusb:1[abi_x86_64(-)] dev-libs/wayland[abi_x86_64(-)] x11-libs/libxkbcommon[abi_x86_64(-)] >=sys-kernel/linux-headers-6.14 x11-base/xorg-proto net-wireless/bluez dev-util/opencl-headers
+DEPEND: x11-libs/libXcomposite[abi_x86_64(-)] x11-libs/libXcursor[abi_x86_64(-)] x11-libs/libXfixes[abi_x86_64(-)] x11-libs/libXi[abi_x86_64(-)] x11-libs/libXrandr[abi_x86_64(-)] x11-libs/libXrender[abi_x86_64(-)] x11-libs/libXxf86vm[abi_x86_64(-)] net-print/cups[abi_x86_64(-)] sys-apps/dbus[abi_x86_64(-)] media-libs/fontconfig[abi_x86_64(-)] media-libs/libglvnd[X,abi_x86_64(-)] media-libs/libsdl2[haptic,joystick,abi_x86_64(-)] net-libs/gnutls:0/30.30=[abi_x86_64(-)] media-libs/freetype[abi_x86_64(-)] media-libs/libv4l[abi_x86_64(-)] media-libs/vulkan-loader[X,wayland,abi_x86_64(-)] x11-libs/libX11[abi_x86_64(-)] x11-libs/libXext[abi_x86_64(-)] media-libs/alsa-lib[abi_x86_64(-)] media-video/ffmpeg:0/60.62.62=[abi_x86_64(-)] media-libs/libgphoto2:0/6=[abi_x86_64(-)] dev-libs/glib:2[abi_x86_64(-)] media-libs/gst-plugins-base:1.0[abi_x86_64(-)] media-libs/gstreamer:1.0[abi_x86_64(-)] virtual/opencl[abi_x86_64(-)] media-libs/libpulse[abi_x86_64(-)] virtual/libudev:0/1=[abi_x86_64(-)] dev-libs/libusb:1[abi_x86_64(-)] dev-libs/wayland[abi_x86_64(-)] x11-libs/libxkbcommon[abi_x86_64(-)] >=sys-kernel/linux-headers-6.14 x11-base/xorg-proto net-wireless/bluez dev-util/opencl-headers
 EAPI: 8
 IDEPEND: >=app-eselect/eselect-wine-2
 IUSE: +X +alsa bluetooth cups +dbus dos ffmpeg +fontconfig +gecko gphoto2 +gstreamer kerberos +mono netapi nls odbc opencl +opengl pcap perl pulseaudio samba scanner +sdl selinux smartcard +ssl +truetype udev usb v4l vaapi +vulkan wayland xinerama +abi_x86_64 arm64ec crossdev-mingw custom-cflags +mingw +strip abi_x86_32 +wow64
 KEYWORDS: -* ~amd64 ~arm64 ~x86
 LICENSE: LGPL-2.1+ BSD BSD-2 IJG MIT OPENLDAP ZLIB gsm libpng2 libtiff public-domain
-MD5: 98775924093b182ae013e5b47b1fcfa5
-PATH: pkgs-app-emulation/wine-vanilla-11.23-1.gpkg.tar
+MD5: b25d04df2694706299f66bb94e51bc22
+PATH: pkgs-app-emulation/wine-vanilla-11.23-2.gpkg.tar
 PROVIDES: x86_64: avicap32.so crypt32.so ctapi32.so dnsapi.so dwrite.so gphoto2.so localspl.so mountmgr.so msv1_0.so netapi32.so nsiproxy.so ntdll.so odbc32.so opencl.so opengl32.so qcap.so secur32.so win32u.so winealsa.so winebth.so winebus.so wined3d.so winedmo.so winegstreamer.so wineps.so winepulse.so wineusb.so winevulkan.so winewayland.so winex11.so winspool.so ws2_32.so
-RDEPEND: x11-libs/libXcomposite[abi_x86_64(-)] x11-libs/libXcursor[abi_x86_64(-)] x11-libs/libXfixes[abi_x86_64(-)] x11-libs/libXi[abi_x86_64(-)] x11-libs/libXrandr[abi_x86_64(-)] x11-libs/libXrender[abi_x86_64(-)] x11-libs/libXxf86vm[abi_x86_64(-)] net-print/cups[abi_x86_64(-)] sys-apps/dbus[abi_x86_64(-)] media-libs/fontconfig[abi_x86_64(-)] media-libs/libglvnd[X,abi_x86_64(-)] media-libs/libsdl2[haptic,joystick,abi_x86_64(-)] net-libs/gnutls:0/30.30=[abi_x86_64(-)] media-libs/freetype[abi_x86_64(-)] media-libs/libv4l[abi_x86_64(-)] media-libs/vulkan-loader[X,wayland,abi_x86_64(-)] x11-libs/libX11[abi_x86_64(-)] x11-libs/libXext[abi_x86_64(-)] media-libs/alsa-lib[abi_x86_64(-)] media-video/ffmpeg:0/61.63.63=[abi_x86_64(-)] media-libs/libgphoto2:0/6=[abi_x86_64(-)] dev-libs/glib:2[abi_x86_64(-)] media-libs/gst-plugins-base:1.0[abi_x86_64(-)] media-libs/gstreamer:1.0[abi_x86_64(-)] virtual/opencl[abi_x86_64(-)] media-libs/libpulse[abi_x86_64(-)] virtual/libudev:0/1=[abi_x86_64(-)] dev-libs/libusb:1[abi_x86_64(-)] dev-libs/wayland[abi_x86_64(-)] x11-libs/libxkbcommon[abi_x86_64(-)] app-emulation/wine-desktop-common app-emulation/wine-gecko:2.47.4[abi_x86_64(-)] app-emulation/wine-gecko[abi_x86_32] media-plugins/gst-plugins-meta:1.0[abi_x86_64(-)] app-emulation/wine-mono:11.3.0 >=sys-libs/glibc-2.43-r4
-REQUIRES: x86_64: libOpenCL.so.1 libX11.so.6 libXext.so.6 libasound.so.2 libavcodec.so.63 libavformat.so.63 libavutil.so.61 libc.so.6 libgcc_s.so.1 libglib-2.0.so.0 libgobject-2.0.so.0 libgphoto2.so.6 libgphoto2_port.so.12 libgstaudio-1.0.so.0 libgstbase-1.0.so.0 libgstreamer-1.0.so.0 libgsttag-1.0.so.0 libgstvideo-1.0.so.0 libm.so.6 libpulse.so.0 libresolv.so.2 libudev.so.1 libusb-1.0.so.0 libwayland-client.so.0 libwayland-egl.so.1 libxkbcommon.so.0 libxkbregistry.so.0
+RDEPEND: x11-libs/libXcomposite[abi_x86_64(-)] x11-libs/libXcursor[abi_x86_64(-)] x11-libs/libXfixes[abi_x86_64(-)] x11-libs/libXi[abi_x86_64(-)] x11-libs/libXrandr[abi_x86_64(-)] x11-libs/libXrender[abi_x86_64(-)] x11-libs/libXxf86vm[abi_x86_64(-)] net-print/cups[abi_x86_64(-)] sys-apps/dbus[abi_x86_64(-)] media-libs/fontconfig[abi_x86_64(-)] media-libs/libglvnd[X,abi_x86_64(-)] media-libs/libsdl2[haptic,joystick,abi_x86_64(-)] net-libs/gnutls:0/30.30=[abi_x86_64(-)] media-libs/freetype[abi_x86_64(-)] media-libs/libv4l[abi_x86_64(-)] media-libs/vulkan-loader[X,wayland,abi_x86_64(-)] x11-libs/libX11[abi_x86_64(-)] x11-libs/libXext[abi_x86_64(-)] media-libs/alsa-lib[abi_x86_64(-)] media-video/ffmpeg:0/60.62.62=[abi_x86_64(-)] media-libs/libgphoto2:0/6=[abi_x86_64(-)] dev-libs/glib:2[abi_x86_64(-)] media-libs/gst-plugins-base:1.0[abi_x86_64(-)] media-libs/gstreamer:1.0[abi_x86_64(-)] virtual/opencl[abi_x86_64(-)] media-libs/libpulse[abi_x86_64(-)] virtual/libudev:0/1=[abi_x86_64(-)] dev-libs/libusb:1[abi_x86_64(-)] dev-libs/wayland[abi_x86_64(-)] x11-libs/libxkbcommon[abi_x86_64(-)] app-emulation/wine-desktop-common app-emulation/wine-gecko:2.47.4[abi_x86_64(-)] app-emulation/wine-gecko[abi_x86_32] media-plugins/gst-plugins-meta:1.0[abi_x86_64(-)] app-emulation/wine-mono:11.3.0 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libOpenCL.so.1 libX11.so.6 libXext.so.6 libasound.so.2 libavcodec.so.62 libavformat.so.62 libavutil.so.60 libc.so.6 libgcc_s.so.1 libglib-2.0.so.0 libgobject-2.0.so.0 libgphoto2.so.6 libgphoto2_port.so.12 libgstaudio-1.0.so.0 libgstbase-1.0.so.0 libgstreamer-1.0.so.0 libgsttag-1.0.so.0 libgstvideo-1.0.so.0 libm.so.6 libpulse.so.0 libresolv.so.2 libudev.so.1 libusb-1.0.so.0 libwayland-client.so.0 libwayland-egl.so.1 libxkbcommon.so.0 libxkbregistry.so.0
 RESTRICT: test
-SHA1: 9057d57417fcb12f4a8a93159610b0d0ba1108c6
-SIZE: 106004480
+SHA1: 33603ddcef378ab27c2c93c88281de24b9db1aa8
+SIZE: 105984000
 SLOT: 11.23
 USE: X abi_x86_64 alsa amd64 bluetooth cups dbus elibc_glibc ffmpeg fontconfig gecko gphoto2 gstreamer kernel_linux mingw mono nls opencl opengl pulseaudio sdl ssl strip truetype udev usb v4l vulkan wayland wow64
-MTIME: 1795845929
+MTIME: 1796100952
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -4660,26 +4660,26 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: >=dev-python/pyqt-builder-1.10.3[python_targets_python3_14(-)] >=dev-python/sip-5[python_targets_python3_14(-)] virtual/pkgconfig dev-lang/rapydscript-ng
-BUILD_ID: 30
-BUILD_TIME: 1795583224
+BUILD_ID: 31
+BUILD_TIME: 1796099593
 CPV: app-text/calibre-8.9.0
 DEFINED_PHASES: compile install postinst postrm preinst prepare setup test unpack
-DEPEND: dev-lang/python:3.14[sqlite,ssl] app-i18n/uchardet >=app-text/hunspell-1.7:0/1.7= >=app-text/podofo-0.10.0:0/2= app-text/poppler[utils] dev-libs/hyphen:0/0= >=dev-libs/icu-57.1:0/78= dev-libs/openssl:0/4= dev-libs/snowball-stemmer:0/3.1= >=dev-python/apsw-3.25.2_p1[python_targets_python3_14(-)] dev-python/beautifulsoup4[python_targets_python3_14(-)] >=dev-python/css-parser-1.0.4[python_targets_python3_14(-)] dev-python/dnspython[python_targets_python3_14(-)] >=dev-python/feedparser-5.2.1[python_targets_python3_14(-)] >=dev-python/html2text-2019.8.11[python_targets_python3_14(-)] >=dev-python/html5-parser-0.4.9[python_targets_python3_14(-)] dev-python/jeepney[python_targets_python3_14(-)] >=dev-python/lxml-3.8.0[python_targets_python3_14(-)] dev-python/lxml-html-clean[python_targets_python3_14(-)] >=dev-python/markdown-3.0.1[python_targets_python3_14(-)] >=dev-python/mechanize-0.3.5[python_targets_python3_14(-)] >=dev-python/msgpack-0.6.2[python_targets_python3_14(-)] >=dev-python/netifaces-0.10.5[python_targets_python3_14(-)] >=dev-python/pillow-3.2.0[jpeg,truetype,webp,zlib,python_targets_python3_14(-)] >=dev-python/psutil-4.3.0[python_targets_python3_14(-)] >=dev-python/pychm-0.8.6[python_targets_python3_14(-)] dev-python/pykakasi[python_targets_python3_14(-)] >=dev-python/pygments-2.3.1[python_targets_python3_14(-)] >=dev-python/python-dateutil-2.5.3[python_targets_python3_14(-)] dev-python/pyqt6[gui,network,opengl,printsupport,quick,svg,widgets,python_targets_python3_14(-)] dev-python/pyqt6-webengine[widgets,python_targets_python3_14(-)] dev-python/regex[python_targets_python3_14(-)] dev-python/xxhash[python_targets_python3_14(-)] >=dev-python/zeroconf-0.75.0[python_targets_python3_14(-)] dev-qt/qtbase:6/6.12.1=[gui,widgets] dev-qt/qtimageformats:6 dev-util/desktop-file-utils dev-util/gtk-update-icon-cache media-fonts/liberation-fonts media-libs/fontconfig:1.0/1.0= >=media-libs/freetype-2:2/2= >=media-libs/libmtp-1.1.11:0/9= >=media-gfx/optipng-0.7.6 >=media-video/ffmpeg-6:0/61.63.63= virtual/libusb:1/1= x11-misc/shared-mime-info >=x11-misc/xdg-utils-1.0.2-r2 dev-python/fonttools[python_targets_python3_14(-)] >=dev-libs/mathjax-3:0/3.2.2= virtual/libudev dev-python/unrardll
+DEPEND: dev-lang/python:3.14[sqlite,ssl] app-i18n/uchardet >=app-text/hunspell-1.7:0/1.7= >=app-text/podofo-0.10.0:0/2= app-text/poppler[utils] dev-libs/hyphen:0/0= >=dev-libs/icu-57.1:0/78= dev-libs/openssl:0/4= dev-libs/snowball-stemmer:0/3.1= >=dev-python/apsw-3.25.2_p1[python_targets_python3_14(-)] dev-python/beautifulsoup4[python_targets_python3_14(-)] >=dev-python/css-parser-1.0.4[python_targets_python3_14(-)] dev-python/dnspython[python_targets_python3_14(-)] >=dev-python/feedparser-5.2.1[python_targets_python3_14(-)] >=dev-python/html2text-2019.8.11[python_targets_python3_14(-)] >=dev-python/html5-parser-0.4.9[python_targets_python3_14(-)] dev-python/jeepney[python_targets_python3_14(-)] >=dev-python/lxml-3.8.0[python_targets_python3_14(-)] dev-python/lxml-html-clean[python_targets_python3_14(-)] >=dev-python/markdown-3.0.1[python_targets_python3_14(-)] >=dev-python/mechanize-0.3.5[python_targets_python3_14(-)] >=dev-python/msgpack-0.6.2[python_targets_python3_14(-)] >=dev-python/netifaces-0.10.5[python_targets_python3_14(-)] >=dev-python/pillow-3.2.0[jpeg,truetype,webp,zlib,python_targets_python3_14(-)] >=dev-python/psutil-4.3.0[python_targets_python3_14(-)] >=dev-python/pychm-0.8.6[python_targets_python3_14(-)] dev-python/pykakasi[python_targets_python3_14(-)] >=dev-python/pygments-2.3.1[python_targets_python3_14(-)] >=dev-python/python-dateutil-2.5.3[python_targets_python3_14(-)] dev-python/pyqt6[gui,network,opengl,printsupport,quick,svg,widgets,python_targets_python3_14(-)] dev-python/pyqt6-webengine[widgets,python_targets_python3_14(-)] dev-python/regex[python_targets_python3_14(-)] dev-python/xxhash[python_targets_python3_14(-)] >=dev-python/zeroconf-0.75.0[python_targets_python3_14(-)] dev-qt/qtbase:6/6.11.3=[gui,widgets] dev-qt/qtimageformats:6 dev-util/desktop-file-utils dev-util/gtk-update-icon-cache media-fonts/liberation-fonts media-libs/fontconfig:1.0/1.0= >=media-libs/freetype-2:2/2= >=media-libs/libmtp-1.1.11:0/9= >=media-gfx/optipng-0.7.6 >=media-video/ffmpeg-6:0/60.62.62= virtual/libusb:1/1= x11-misc/shared-mime-info >=x11-misc/xdg-utils-1.0.2-r2 dev-python/fonttools[python_targets_python3_14(-)] >=dev-libs/mathjax-3:0/3.2.2= virtual/libudev dev-python/unrardll
 EAPI: 8
 IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
 IUSE: +font-subsetting ios speech +system-mathjax test +udisks unrar python_single_target_python3_12 python_single_target_python3_13 python_single_target_python3_14 verify-sig
 KEYWORDS: amd64 ~arm64
 LICENSE: GPL-3+ GPL-3 GPL-2+ GPL-2 GPL-1+ LGPL-3+ LGPL-2.1+ LGPL-2.1 BSD MIT Old-MIT Apache-2.0 public-domain || ( Artistic GPL-1+ ) CC-BY-3.0 OFL-1.1 PSF-2
-MD5: f2def27b30c61a9ed6a15990a2608ff1
-PATH: pkgs-app-text/calibre-8.9.0-30.gpkg.tar
+MD5: 5de601ff491e5032cacc4ff5260c72d4
+PATH: pkgs-app-text/calibre-8.9.0-31.gpkg.tar
 PROVIDES: x86_64: _patiencediff_c.so bzzdec.so cPalmdoc.so certgen.so fast_css_transform.so fast_html_entities.so ffmpeg.so freetype.so html_as_json.so html_syntax_highlighter.so hunspell.so hyphen.so icu.so imageops.so libheadless.so libmtp.so libusb.so lzx.so matcher.so msdes.so pictureflow.so podofo.so progress_indicator.so rcc_backend.so speedup.so sqlite_custom.so sqlite_extension.so tokenizer.so uchardet.so unicode_names.so
-RDEPEND: dev-lang/python:3.14[sqlite,ssl] app-i18n/uchardet >=app-text/hunspell-1.7:0/1.7= >=app-text/podofo-0.10.0:0/2= app-text/poppler[utils] dev-libs/hyphen:0/0= >=dev-libs/icu-57.1:0/78= dev-libs/openssl:0/4= dev-libs/snowball-stemmer:0/3.1= >=dev-python/apsw-3.25.2_p1[python_targets_python3_14(-)] dev-python/beautifulsoup4[python_targets_python3_14(-)] >=dev-python/css-parser-1.0.4[python_targets_python3_14(-)] dev-python/dnspython[python_targets_python3_14(-)] >=dev-python/feedparser-5.2.1[python_targets_python3_14(-)] >=dev-python/html2text-2019.8.11[python_targets_python3_14(-)] >=dev-python/html5-parser-0.4.9[python_targets_python3_14(-)] dev-python/jeepney[python_targets_python3_14(-)] >=dev-python/lxml-3.8.0[python_targets_python3_14(-)] dev-python/lxml-html-clean[python_targets_python3_14(-)] >=dev-python/markdown-3.0.1[python_targets_python3_14(-)] >=dev-python/mechanize-0.3.5[python_targets_python3_14(-)] >=dev-python/msgpack-0.6.2[python_targets_python3_14(-)] >=dev-python/netifaces-0.10.5[python_targets_python3_14(-)] >=dev-python/pillow-3.2.0[jpeg,truetype,webp,zlib,python_targets_python3_14(-)] >=dev-python/psutil-4.3.0[python_targets_python3_14(-)] >=dev-python/pychm-0.8.6[python_targets_python3_14(-)] dev-python/pykakasi[python_targets_python3_14(-)] >=dev-python/pygments-2.3.1[python_targets_python3_14(-)] >=dev-python/python-dateutil-2.5.3[python_targets_python3_14(-)] dev-python/pyqt6[gui,network,opengl,printsupport,quick,svg,widgets,python_targets_python3_14(-)] dev-python/pyqt6-webengine[widgets,python_targets_python3_14(-)] dev-python/regex[python_targets_python3_14(-)] dev-python/xxhash[python_targets_python3_14(-)] >=dev-python/zeroconf-0.75.0[python_targets_python3_14(-)] dev-qt/qtbase:6/6.12.1=[gui,widgets] dev-qt/qtimageformats:6 dev-util/desktop-file-utils dev-util/gtk-update-icon-cache media-fonts/liberation-fonts media-libs/fontconfig:1.0/1.0= >=media-libs/freetype-2:2/2= >=media-libs/libmtp-1.1.11:0/9= >=media-gfx/optipng-0.7.6 >=media-video/ffmpeg-6:0/61.63.63= virtual/libusb:1/1= x11-misc/shared-mime-info >=x11-misc/xdg-utils-1.0.2-r2 dev-python/fonttools[python_targets_python3_14(-)] >=dev-libs/mathjax-3:0/3.2.2= virtual/libudev dev-python/unrardll sys-fs/udisks:2 >=sys-libs/glibc-2.43-r4
-REQUIRES: x86_64: libQt6Core.so.6 libQt6Gui.so.6 libQt6Widgets.so.6 libavcodec.so.63 libavformat.so.63 libavutil.so.61 libc.so.6 libcrypto.so.4 libfreetype.so.6 libgcc_s.so.1 libhunspell-1.7.so.0 libhyphen.so.0 libicui18n.so.78 libicuuc.so.78 libm.so.6 libmtp.so.9 libpodofo.so.2 libpython3.14.so.1.0 libstdc++.so.6 libstemmer.so.3.1 libswresample.so.7 libuchardet.so.0 libusb-1.0.so.0
+RDEPEND: dev-lang/python:3.14[sqlite,ssl] app-i18n/uchardet >=app-text/hunspell-1.7:0/1.7= >=app-text/podofo-0.10.0:0/2= app-text/poppler[utils] dev-libs/hyphen:0/0= >=dev-libs/icu-57.1:0/78= dev-libs/openssl:0/4= dev-libs/snowball-stemmer:0/3.1= >=dev-python/apsw-3.25.2_p1[python_targets_python3_14(-)] dev-python/beautifulsoup4[python_targets_python3_14(-)] >=dev-python/css-parser-1.0.4[python_targets_python3_14(-)] dev-python/dnspython[python_targets_python3_14(-)] >=dev-python/feedparser-5.2.1[python_targets_python3_14(-)] >=dev-python/html2text-2019.8.11[python_targets_python3_14(-)] >=dev-python/html5-parser-0.4.9[python_targets_python3_14(-)] dev-python/jeepney[python_targets_python3_14(-)] >=dev-python/lxml-3.8.0[python_targets_python3_14(-)] dev-python/lxml-html-clean[python_targets_python3_14(-)] >=dev-python/markdown-3.0.1[python_targets_python3_14(-)] >=dev-python/mechanize-0.3.5[python_targets_python3_14(-)] >=dev-python/msgpack-0.6.2[python_targets_python3_14(-)] >=dev-python/netifaces-0.10.5[python_targets_python3_14(-)] >=dev-python/pillow-3.2.0[jpeg,truetype,webp,zlib,python_targets_python3_14(-)] >=dev-python/psutil-4.3.0[python_targets_python3_14(-)] >=dev-python/pychm-0.8.6[python_targets_python3_14(-)] dev-python/pykakasi[python_targets_python3_14(-)] >=dev-python/pygments-2.3.1[python_targets_python3_14(-)] >=dev-python/python-dateutil-2.5.3[python_targets_python3_14(-)] dev-python/pyqt6[gui,network,opengl,printsupport,quick,svg,widgets,python_targets_python3_14(-)] dev-python/pyqt6-webengine[widgets,python_targets_python3_14(-)] dev-python/regex[python_targets_python3_14(-)] dev-python/xxhash[python_targets_python3_14(-)] >=dev-python/zeroconf-0.75.0[python_targets_python3_14(-)] dev-qt/qtbase:6/6.11.3=[gui,widgets] dev-qt/qtimageformats:6 dev-util/desktop-file-utils dev-util/gtk-update-icon-cache media-fonts/liberation-fonts media-libs/fontconfig:1.0/1.0= >=media-libs/freetype-2:2/2= >=media-libs/libmtp-1.1.11:0/9= >=media-gfx/optipng-0.7.6 >=media-video/ffmpeg-6:0/60.62.62= virtual/libusb:1/1= x11-misc/shared-mime-info >=x11-misc/xdg-utils-1.0.2-r2 dev-python/fonttools[python_targets_python3_14(-)] >=dev-libs/mathjax-3:0/3.2.2= virtual/libudev dev-python/unrardll sys-fs/udisks:2 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libQt6Core.so.6 libQt6Gui.so.6 libQt6Widgets.so.6 libavcodec.so.62 libavformat.so.62 libavutil.so.60 libc.so.6 libcrypto.so.4 libfreetype.so.6 libgcc_s.so.1 libhunspell-1.7.so.0 libhyphen.so.0 libicui18n.so.78 libicuuc.so.78 libm.so.6 libmtp.so.9 libpodofo.so.2 libpython3.14.so.1.0 libstdc++.so.6 libstemmer.so.3.1 libswresample.so.6 libuchardet.so.0 libusb-1.0.so.0
 RESTRICT: test
-SHA1: d79aa53d810d743a7d2a1693adcbeba644ce49eb
-SIZE: 42496000
+SHA1: be63f1b4a482a7b41bef2280e18e6acb45834888
+SIZE: 42516480
 USE: abi_x86_64 amd64 elibc_glibc font-subsetting kernel_linux python_single_target_python3_14 system-mathjax udisks unrar
-MTIME: 1795583230
+MTIME: 1796099600
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -46209,6 +46209,24 @@ MTIME: 1796096147
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BUILD_ID: 1
+BUILD_TIME: 1796101063
+CPV: sys-devel/bin86-0.16.21-r2
+DEFINED_PHASES: install prepare
+EAPI: 8
+KEYWORDS: amd64 ~arm ~arm64 ~ppc ~ppc64 x86
+LICENSE: GPL-2
+MD5: d02881412b272d38b5c7dd2c8d933ef6
+PATH: pkgs-sys-devel/bin86-0.16.21-r2-1.gpkg.tar
+RDEPEND: >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6
+SHA1: fbd9bd6c7c1c85ecee07f8985969293f14a24785
+SIZE: 112640
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796101064
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: >=app-portage/elt-patches-20250306
 BUILD_ID: 1
 BUILD_TIME: 1796066963
@@ -47284,6 +47302,28 @@ MTIME: 1794109612
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: app-alternatives/yacc app-alternatives/lex
+BUILD_ID: 1
+BUILD_TIME: 1796101095
+CPV: sys-power/iasl-20241212
+DEFINED_PHASES: compile install setup test
+EAPI: 8
+IUSE: examples test
+KEYWORDS: ~alpha amd64 arm arm64 ~loong ~mips ppc ppc64 ~riscv x86
+LICENSE: iASL
+MD5: e5aa94771c4614cc71c30e92db256d3c
+PATH: pkgs-sys-power/iasl-20241212-1.gpkg.tar
+RDEPEND: >=sys-libs/glibc-2.43-r4
+REPO_REVISIONS: {"gentoo": "f10863c4cc4fbe3ba44424f148cc2141e966d26f"}
+REQUIRES: x86_64: libc.so.6
+RESTRICT: test
+SHA1: f76cf8a2b9657b64ef5c728b69b415d4208245b8
+SIZE: 1044480
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796101096
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: dev-util/glib-utils >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
 BUILD_ID: 2
 BUILD_TIME: 1794393123
@@ -47676,6 +47716,22 @@ SHA1: d693b2363872accb6b8b74fb5a2b0fac3ddc07e3
 SIZE: 20480
 USE: abi_x86_64 amd64 elibc_glibc flexiblas kernel_linux
 MTIME: 1796093470
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BUILD_ID: 1
+BUILD_TIME: 1796101006
+CPV: virtual/latex-base-1.0
+DEFINED_PHASES: -
+EAPI: 7
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~x64-macos ~x64-solaris
+MD5: 78e1316506e1cd37a0eba866c0c5dc3c
+PATH: pkgs-virtual/latex-base-1.0-1.gpkg.tar
+RDEPEND: dev-texlive/texlive-latexrecommended dev-texlive/texlive-fontutils dev-texlive/texlive-fontsrecommended
+SHA1: 03601651c8ea090ecdd9b5ee4619da9a63544a14
+SIZE: 20480
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796101006
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -48104,6 +48160,38 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BUILD_ID: 1
+BUILD_TIME: 1796099604
+CPV: virtual/tex-base-0
+DEFINED_PHASES: -
+EAPI: 7
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~x64-macos ~x64-solaris
+MD5: b05cc5d9f2e5e3ffabf0ce8cd5c0b2ec
+PATH: pkgs-virtual/tex-base-0-1.gpkg.tar
+RDEPEND: app-text/texlive-core
+SHA1: 69b81083ee898c0b55278ae95238a51eb1a0528e
+SIZE: 20480
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796099604
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BUILD_ID: 1
+BUILD_TIME: 1796101010
+CPV: virtual/texi2dvi-0-r2
+DEFINED_PHASES: -
+EAPI: 7
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~x64-macos ~x64-solaris
+MD5: e5769b406485a7e41d5d65f9835ab638
+PATH: pkgs-virtual/texi2dvi-0-r2-1.gpkg.tar
+RDEPEND: dev-texlive/texlive-plaingeneric sys-apps/texinfo virtual/latex-base
+SHA1: 29b56d455642384b19684c72adad54a8eb0549c7
+SIZE: 20480
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796101010
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BUILD_ID: 1
 BUILD_TIME: 1791367895
 CPV: virtual/wine-0-r11
 DEFINED_PHASES: -
@@ -48210,26 +48298,26 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: >=dev-qt/qttools-6.11.2:6[linguist] app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.27.0:*
-BUILD_ID: 2
-BUILD_TIME: 1795584208
+BUILD_ID: 3
+BUILD_TIME: 1796100969
 CPV: www-client/falkon-26.08.3
 DEFINED_PHASES: compile configure info install nofetch postinst postrm preinst prepare setup test unpack
-DEPEND: dev-libs/openssl:0/4= >=dev-qt/qt5compat-6.11.2:6 >=dev-qt/qtbase-6.11.2:6[dbus,gui,network,sql,sqlite,ssl,widgets] >=dev-qt/qtdeclarative-6.11.2:6[widgets] >=dev-qt/qtwebchannel-6.11.2:6 >=dev-qt/qtwebengine-6.11.2:6/6.140.0=[widgets] >=kde-frameworks/karchive-6.27.0:6 virtual/libintl >=kde-frameworks/kcoreaddons-6.27.0:6 >=kde-frameworks/kcrash-6.27.0:6 >=kde-frameworks/kio-6.27.0:6 >=kde-frameworks/kjobwidgets-6.27.0:6 >=kde-frameworks/kwallet-6.27.0:6 >=kde-frameworks/purpose-6.27.0:6 x11-libs/libxcb:0/1.12= x11-libs/xcb-util >=dev-qt/qtbase-6.11.2:6[concurrent] >=kde-frameworks/ki18n-6.27.0:6 dev-qt/qtbase:6
+DEPEND: dev-libs/openssl:0/4= >=dev-qt/qt5compat-6.11.2:6 >=dev-qt/qtbase-6.11.2:6[dbus,gui,network,sql,sqlite,ssl,widgets] >=dev-qt/qtdeclarative-6.11.2:6[widgets] >=dev-qt/qtwebchannel-6.11.2:6 >=dev-qt/qtwebengine-6.11.2:6/6.11.3=[widgets] >=kde-frameworks/karchive-6.27.0:6 virtual/libintl >=kde-frameworks/kcoreaddons-6.27.0:6 >=kde-frameworks/kcrash-6.27.0:6 >=kde-frameworks/kio-6.27.0:6 >=kde-frameworks/kjobwidgets-6.27.0:6 >=kde-frameworks/kwallet-6.27.0:6 >=kde-frameworks/purpose-6.27.0:6 x11-libs/libxcb:0/1.12= x11-libs/xcb-util >=dev-qt/qtbase-6.11.2:6[concurrent] >=kde-frameworks/ki18n-6.27.0:6 dev-qt/qtbase:6
 EAPI: 8
 IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
 IUSE: dbus kde python +X debug test python_single_target_python3_12 python_single_target_python3_13 python_single_target_python3_14
 KEYWORDS: amd64 arm64
 LICENSE: GPL-3
-MD5: b8eedc74807edc18a4a70379bf7b89e7
-PATH: pkgs-www-client/falkon-26.08.3-2.gpkg.tar
+MD5: 0f79ae335d65d9f24a8e7caebe2bcfb0
+PATH: pkgs-www-client/falkon-26.08.3-3.gpkg.tar
 PROVIDES: x86_64: AutoScroll.so FlashCookieManager.so GreaseMonkey.so KDEFrameworksIntegration.so MouseGestures.so PIM.so StatusBarIcons.so TabManager.so VerticalTabs.so libFalkonPrivate.so.3
-RDEPEND: dev-libs/openssl:0/4= >=dev-qt/qt5compat-6.11.2:6 >=dev-qt/qtbase-6.11.2:6[dbus,gui,network,sql,sqlite,ssl,widgets] >=dev-qt/qtdeclarative-6.11.2:6[widgets] >=dev-qt/qtwebchannel-6.11.2:6 >=dev-qt/qtwebengine-6.11.2:6/6.140.0=[widgets] >=kde-frameworks/karchive-6.27.0:6 virtual/libintl >=kde-frameworks/kcoreaddons-6.27.0:6 >=kde-frameworks/kcrash-6.27.0:6 >=kde-frameworks/kio-6.27.0:6 >=kde-frameworks/kjobwidgets-6.27.0:6 >=kde-frameworks/kwallet-6.27.0:6 >=kde-frameworks/purpose-6.27.0:6 x11-libs/libxcb:0/1.12= x11-libs/xcb-util >=dev-qt/qtsvg-6.11.2:6 || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+RDEPEND: dev-libs/openssl:0/4= >=dev-qt/qt5compat-6.11.2:6 >=dev-qt/qtbase-6.11.2:6[dbus,gui,network,sql,sqlite,ssl,widgets] >=dev-qt/qtdeclarative-6.11.2:6[widgets] >=dev-qt/qtwebchannel-6.11.2:6 >=dev-qt/qtwebengine-6.11.2:6/6.11.3=[widgets] >=kde-frameworks/karchive-6.27.0:6 virtual/libintl >=kde-frameworks/kcoreaddons-6.27.0:6 >=kde-frameworks/kcrash-6.27.0:6 >=kde-frameworks/kio-6.27.0:6 >=kde-frameworks/kjobwidgets-6.27.0:6 >=kde-frameworks/kwallet-6.27.0:6 >=kde-frameworks/purpose-6.27.0:6 x11-libs/libxcb:0/1.12= x11-libs/xcb-util >=dev-qt/qtsvg-6.11.2:6 || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libKF6Archive.so.6 libKF6CoreAddons.so.6 libKF6Crash.so.6 libKF6JobWidgets.so.6 libKF6KIOCore.so.6 libKF6Purpose.so.6 libKF6PurposeWidgets.so.6 libKF6Wallet.so.6 libQt6Core.so.6 libQt6DBus.so.6 libQt6Gui.so.6 libQt6Network.so.6 libQt6PrintSupport.so.6 libQt6Qml.so.6 libQt6QuickWidgets.so.6 libQt6Sql.so.6 libQt6WebChannel.so.6 libQt6WebEngineCore.so.6 libQt6WebEngineWidgets.so.6 libQt6Widgets.so.6 libc.so.6 libcrypto.so.4 libgcc_s.so.1 libstdc++.so.6 libxcb.so.1
 RESTRICT: test test
-SHA1: a3be4774542054e2b4fa212a289be3f973ea0fa5
+SHA1: d2ab19bbe7b4c9f9d5b27c688cf8eecf8ce4829f
 SIZE: 3983360
 USE: X abi_x86_64 amd64 dbus elibc_glibc kde kernel_linux python_single_target_python3_14
-MTIME: 1795584210
+MTIME: 1796100970
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
