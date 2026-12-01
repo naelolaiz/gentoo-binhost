@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796083037
-PACKAGES: 1997
+TIMESTAMP: 1796087180
+PACKAGES: 1999
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -504,6 +504,29 @@ SIZE: 307200
 SLOT: 6
 USE: abi_x86_64 amd64 elibc_glibc handbook kernel_linux
 MTIME: 1793964987
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: sys-apps/help2man >=sys-devel/gettext-0.19.8 virtual/pkgconfig virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1796087007
+CPV: app-accessibility/speech-dispatcher-0.12.1
+DEFINED_PHASES: compile configure install postinst
+DEPEND: dev-lang/python:3.14 >=dev-libs/dotconf-1.3 >=dev-libs/glib-2.36:2 >=media-libs/libsndfile-1.0.2 media-libs/alsa-lib app-accessibility/espeak-ng media-libs/libpulse media-video/pipewire
+EAPI: 8
+IUSE: alsa ao +espeak flite nas pulseaudio pipewire +python systemd python_targets_python3_12 python_targets_python3_13 python_targets_python3_14
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ppc ppc64 ~riscv ~sparc x86
+LICENSE: GPL-2
+MD5: d8c98368848e1bb2ceca5f42a37c0581
+PATH: pkgs-app-accessibility/speech-dispatcher-0.12.1-1.gpkg.tar
+PROVIDES: x86_64: libspeechd.so.2 libspeechd_module.so.0 spd_alsa.so spd_oss.so spd_pipewire.so spd_pulse.so
+RDEPEND: dev-lang/python:3.14 >=dev-libs/dotconf-1.3 >=dev-libs/glib-2.36:2 >=media-libs/libsndfile-1.0.2 media-libs/alsa-lib app-accessibility/espeak-ng media-libs/libpulse media-video/pipewire dev-python/pyxdg[python_targets_python3_14(-)] >=sys-libs/glibc-2.43-r4
+REPO_REVISIONS: {"gentoo": "f10863c4cc4fbe3ba44424f148cc2141e966d26f"}
+REQUIRES: x86_64: libasound.so.2 libc.so.6 libdotconf.so.0 libespeak-ng.so.1 libglib-2.0.so.0 libgmodule-2.0.so.0 libm.so.6 libpipewire-0.3.so.0 libpulse.so.0 libsndfile.so.1
+SHA1: fa7d35dbc5a0c9be97c5464dd6664362023b42ec
+SIZE: 5560320
+USE: abi_x86_64 alsa amd64 elibc_glibc espeak kernel_linux pipewire pulseaudio python python_targets_python3_14
+MTIME: 1796087008
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -26098,26 +26121,26 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.32:*
-BUILD_ID: 6
-BUILD_TIME: 1794896062
+BUILD_ID: 7
+BUILD_TIME: 1796086985
 CPV: kde-frameworks/kfilemetadata-6.32.0
 DEFINED_PHASES: compile configure info install nofetch postinst prepare setup test unpack
-DEPEND: >=dev-qt/qtbase-6.10.1:6[gui,xml] =kde-frameworks/karchive-6.32*:6 =kde-frameworks/kcodecs-6.32*:6 =kde-frameworks/kcoreaddons-6.32*:6 =kde-frameworks/ki18n-6.32*:6 app-text/ebook-tools media-gfx/exiv2:0/0.28= media-video/ffmpeg:0/61.63.63= kde-apps/kdegraphics-mobipocket:6 app-text/poppler[qt6(-)] media-libs/taglib:0/2= sys-apps/attr dev-qt/qtbase:6
+DEPEND: >=dev-qt/qtbase-6.10.1:6[gui,xml] =kde-frameworks/karchive-6.32*:6 =kde-frameworks/kcodecs-6.32*:6 =kde-frameworks/kcoreaddons-6.32*:6 =kde-frameworks/ki18n-6.32*:6 app-text/ebook-tools media-gfx/exiv2:0/0.28= media-video/ffmpeg:0/60.62.62= kde-apps/kdegraphics-mobipocket:6 app-text/poppler[qt6(-)] media-libs/taglib:0/2= sys-apps/attr dev-qt/qtbase:6
 EAPI: 8
 IUSE: epub exif ffmpeg mobi pdf taglib debug test
 KEYWORDS: ~amd64 ~arm64 ~loong ~ppc64 ~riscv ~x86
 LICENSE: LGPL-2+
-MD5: db2bb1aceb7007f33696fcccb02ea0fd
-PATH: pkgs-kde-frameworks/kfilemetadata-6.32.0-6.gpkg.tar
+MD5: e20475ef87f3e6b97ad1f8d6677e775a
+PATH: pkgs-kde-frameworks/kfilemetadata-6.32.0-7.gpkg.tar
 PROVIDES: x86_64: kfilemetadata_epubextractor.so kfilemetadata_exiv2extractor.so kfilemetadata_fb2extractor.so kfilemetadata_ffmpegextractor.so kfilemetadata_krita.so kfilemetadata_mobiextractor.so kfilemetadata_odfextractor.so kfilemetadata_office2007extractor.so kfilemetadata_officeextractor.so kfilemetadata_plaintextextractor.so kfilemetadata_pngextractor.so kfilemetadata_poextractor.so kfilemetadata_popplerextractor.so kfilemetadata_postscriptdscextractor.so kfilemetadata_taglibextractor.so kfilemetadata_taglibwriter.so kfilemetadata_xmlextractor.so libKF6FileMetaData.so.3
-RDEPEND: >=dev-qt/qtbase-6.10.1:6[gui,xml] =kde-frameworks/karchive-6.32*:6 =kde-frameworks/kcodecs-6.32*:6 =kde-frameworks/kcoreaddons-6.32*:6 =kde-frameworks/ki18n-6.32*:6 app-text/ebook-tools media-gfx/exiv2:0/0.28= media-video/ffmpeg:0/61.63.63= kde-apps/kdegraphics-mobipocket:6 app-text/poppler[qt6(-)] media-libs/taglib:0/2= >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
-REQUIRES: x86_64: libKF6Archive.so.6 libKF6Codecs.so.6 libKF6CoreAddons.so.6 libKF6I18n.so.6 libQMobipocket6.so.3 libQt6Core.so.6 libQt6Gui.so.6 libQt6Xml.so.6 libavcodec.so.63 libavformat.so.63 libavutil.so.61 libc.so.6 libepub.so.0 libexiv2.so.28 libgcc_s.so.1 libm.so.6 libpoppler-qt6.so.3 libstdc++.so.6 libtag.so.2
+RDEPEND: >=dev-qt/qtbase-6.10.1:6[gui,xml] =kde-frameworks/karchive-6.32*:6 =kde-frameworks/kcodecs-6.32*:6 =kde-frameworks/kcoreaddons-6.32*:6 =kde-frameworks/ki18n-6.32*:6 app-text/ebook-tools media-gfx/exiv2:0/0.28= media-video/ffmpeg:0/60.62.62= kde-apps/kdegraphics-mobipocket:6 app-text/poppler[qt6(-)] media-libs/taglib:0/2= >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libKF6Archive.so.6 libKF6Codecs.so.6 libKF6CoreAddons.so.6 libKF6I18n.so.6 libQMobipocket6.so.3 libQt6Core.so.6 libQt6Gui.so.6 libQt6Xml.so.6 libavcodec.so.62 libavformat.so.62 libavutil.so.60 libc.so.6 libepub.so.0 libexiv2.so.28 libgcc_s.so.1 libm.so.6 libpoppler-qt6.so.3 libstdc++.so.6 libtag.so.2
 RESTRICT: test test
-SHA1: ba0f66b8a12eb54dcc7e34ca97c38cdd5c33afb5
+SHA1: 4e705c580c8e803b9c3bb593775d6ab61412a2c6
 SIZE: 368640
 SLOT: 6/6.32
 USE: abi_x86_64 amd64 elibc_glibc epub exif ffmpeg kernel_linux mobi pdf taglib
-MTIME: 1794896065
+MTIME: 1796086985
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -44029,6 +44052,30 @@ SIZE: 768000
 SLOT: 6/3.0
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux opengl svg
 MTIME: 1791284620
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=app-eselect/eselect-wxwidgets-20131230 virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1796086975
+CPV: x11-libs/wxGTK-3.2.8.1-r2
+DEFINED_PHASES: compile configure install postinst postrm test
+DEPEND: >=app-eselect/eselect-wxwidgets-20131230 dev-libs/expat[abi_x86_64(-)] dev-libs/libpcre2[pcre16,pcre32,unicode] media-libs/libsdl2[abi_x86_64(-)] app-arch/xz-utils >=dev-libs/glib-2.22:2[abi_x86_64(-)] media-libs/libjpeg-turbo:0/0.2=[abi_x86_64(-)] media-libs/libpng:0/16=[abi_x86_64(-)] virtual/zlib:0/1=[abi_x86_64(-)] x11-libs/cairo[abi_x86_64(-)] >=x11-libs/gtk+-3.24.41-r1:3[wayland,X,abi_x86_64(-)] x11-libs/gdk-pixbuf:2[abi_x86_64(-)] x11-libs/libSM[abi_x86_64(-)] x11-libs/libX11[abi_x86_64(-)] x11-libs/libXtst x11-libs/libXxf86vm[abi_x86_64(-)] media-libs/fontconfig x11-libs/pango[abi_x86_64(-)] app-crypt/libsecret media-libs/gstreamer:1.0[abi_x86_64(-)] media-libs/gst-plugins-base:1.0[abi_x86_64(-)] media-libs/gst-plugins-bad:1.0[abi_x86_64(-)] x11-libs/libnotify[abi_x86_64(-)] virtual/opengl[abi_x86_64(-)] dev-libs/wayland app-text/gspell:0/3= media-libs/tiff:0/6=[abi_x86_64(-)] net-libs/webkit-gtk:4.1/0= virtual/glu[abi_x86_64(-)] x11-base/xorg-proto
+EAPI: 8
+IUSE: +X curl doc debug keyring gstreamer libnotify +lzma opengl pch sdl +spell test tiff wayland webkit X abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~sparc x86
+LICENSE: wxWinLL-3 GPL-2
+MD5: 2c96da0bc9e80ee47db16b2f9dd2d7a2
+PATH: pkgs-x11-libs/wxGTK-3.2.8.1-r2-1.gpkg.tar
+PROVIDES: x86_64: libwx_baseu-3.2.so.0 libwx_baseu_net-3.2.so.0 libwx_baseu_xml-3.2.so.0 libwx_gtk3u_adv-3.2.so.0 libwx_gtk3u_aui-3.2.so.0 libwx_gtk3u_core-3.2.so.0 libwx_gtk3u_gl-3.2.so.0 libwx_gtk3u_html-3.2.so.0 libwx_gtk3u_media-3.2.so.0 libwx_gtk3u_propgrid-3.2.so.0 libwx_gtk3u_qa-3.2.so.0 libwx_gtk3u_ribbon-3.2.so.0 libwx_gtk3u_richtext-3.2.so.0 libwx_gtk3u_stc-3.2.so.0 libwx_gtk3u_webview-3.2.so.0 libwx_gtk3u_xrc-3.2.so.0 webkit2_extu-3.2.so
+RDEPEND: >=app-eselect/eselect-wxwidgets-20131230 dev-libs/expat[abi_x86_64(-)] dev-libs/libpcre2[pcre16,pcre32,unicode] media-libs/libsdl2[abi_x86_64(-)] app-arch/xz-utils >=dev-libs/glib-2.22:2[abi_x86_64(-)] media-libs/libjpeg-turbo:0/0.2=[abi_x86_64(-)] media-libs/libpng:0/16=[abi_x86_64(-)] virtual/zlib:0/1=[abi_x86_64(-)] x11-libs/cairo[abi_x86_64(-)] >=x11-libs/gtk+-3.24.41-r1:3[wayland,X,abi_x86_64(-)] x11-libs/gdk-pixbuf:2[abi_x86_64(-)] x11-libs/libSM[abi_x86_64(-)] x11-libs/libX11[abi_x86_64(-)] x11-libs/libXtst x11-libs/libXxf86vm[abi_x86_64(-)] media-libs/fontconfig x11-libs/pango[abi_x86_64(-)] app-crypt/libsecret media-libs/gstreamer:1.0[abi_x86_64(-)] media-libs/gst-plugins-base:1.0[abi_x86_64(-)] media-libs/gst-plugins-bad:1.0[abi_x86_64(-)] x11-libs/libnotify[abi_x86_64(-)] virtual/opengl[abi_x86_64(-)] dev-libs/wayland app-text/gspell:0/3= media-libs/tiff:0/6=[abi_x86_64(-)] net-libs/webkit-gtk:4.1/0= >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libGL.so.1 libSDL2-2.0.so.0 libSM.so.6 libX11.so.6 libXtst.so.6 libXxf86vm.so.1 libc.so.6 libcairo-gobject.so.2 libcairo.so.2 libexpat.so.1 libfontconfig.so.1 libgcc_s.so.1 libgdk-3.so.0 libgdk_pixbuf-2.0.so.0 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libgspell-1.so.3 libgstplayer-1.0.so.0 libgstreamer-1.0.so.0 libgtk-3.so.0 libjavascriptcoregtk-4.1.so.0 libjpeg.so.62 liblzma.so.5 libm.so.6 libnotify.so.4 libpango-1.0.so.0 libpangocairo-1.0.so.0 libpangoft2-1.0.so.0 libpcre2-32.so.0 libpng16.so.16 libsecret-1.so.0 libstdc++.so.6 libtiff.so.6 libwebkit2gtk-4.1.so.0 libxkbcommon.so.0 libz.so.1
+RESTRICT: test
+SHA1: 742ef95863eeca76b24fc62e1392559e081d44c0
+SIZE: 11417600
+SLOT: 3.2-gtk3/3.2
+USE: X abi_x86_64 amd64 elibc_glibc gstreamer kernel_linux keyring libnotify lzma opengl sdl spell tiff wayland webkit
+MTIME: 1796086976
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
