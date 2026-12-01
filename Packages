@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796102235
-PACKAGES: 2267
+TIMESTAMP: 1796102548
+PACKAGES: 2271
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -3977,6 +3977,25 @@ SHA1: 96e9f98fdbedfb3d0692b434119eb6a9c5d686cb
 SIZE: 153600
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1793764500
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: || ( dev-lang/python:3.15 dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 )
+BUILD_ID: 1
+BUILD_TIME: 1796102509
+CPV: app-misc/ca-certificates-20261123.3.134
+DEFINED_PHASES: compile install postinst prepare setup unpack
+EAPI: 8
+IUSE: cacert
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~arm64-macos ~x64-macos ~x64-solaris
+LICENSE: MPL-1.1
+MD5: ba17907fb0d87a619a9a4ba5a78b098e
+PATH: pkgs-app-misc/ca-certificates-20261123.3.134-1.gpkg.tar
+REPO_REVISIONS: {"gentoo": "496ddd6d475a08c5cf88eb0f99aec43d009f9c9b"}
+SHA1: 75a205668ffd711b66f8b89ffd3219887f09b5b7
+SIZE: 153600
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796102509
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -23483,6 +23502,27 @@ MTIME: 1793683951
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: || ( >=dev-lang/rust-bin-1.98.1:* >=dev-lang/rust-1.98.1:* )
+BUILD_ID: 1
+BUILD_TIME: 1796102421
+CPV: dev-util/cargo-c-0.10.28
+DEFINED_PHASES: compile configure install setup test unpack
+DEPEND: >=dev-libs/libgit2-1.9.7:0/1.9= dev-libs/openssl:0/4= net-libs/libssh2:0/0= net-misc/curl[ssl] virtual/zlib:0/1= dev-db/sqlite:3
+EAPI: 8
+IUSE: debug
+KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: MIT Apache-2.0 BSD-2 BSD ISC MIT MPL-2.0 MPL-2.0 Unicode-3.0 ZLIB
+MD5: fc418591b3ca476746e52b0b0e276c37
+PATH: pkgs-dev-util/cargo-c-0.10.28-1.gpkg.tar
+RDEPEND: >=dev-libs/libgit2-1.9.7:0/1.9= dev-libs/openssl:0/4= net-libs/libssh2:0/0= net-misc/curl[ssl] virtual/zlib:0/1= dev-db/sqlite:3 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: ld-linux-x86-64.so.2 libc.so.6 libcrypto.so.4 libcurl.so.4 libgcc_s.so.1 libgit2.so.1.9 libm.so.6 libsqlite3.so.0 libssh2.so.1 libssl.so.4
+SHA1: a8bc348d13090da711e1b32cdbc920f562d034c6
+SIZE: 35368960
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796102423
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
 BUILD_ID: 12
 BUILD_TIME: 1794112093
@@ -42700,6 +42740,28 @@ MTIME: 1794110142
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1796102487
+CPV: net-misc/dhcpcd-10.5.3
+DEFINED_PHASES: configure install postinst unpack
+DEPEND: app-crypt/libmd virtual/udev
+EAPI: 8
+IUSE: debug +embedded ipv6 privsep +udev verify-sig
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: BSD-2 BSD ISC MIT
+MD5: 1e0895e56e0fcc787829328e56742063
+PATH: pkgs-net-misc/dhcpcd-10.5.3-1.gpkg.tar
+PROVIDES: x86_64: udev.so
+RDEPEND: app-crypt/libmd virtual/udev >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libmd.so.0 libudev.so.1
+SHA1: 8644beea9b8cb4c03d643e3e69cbbd3187ff6cb1
+SIZE: 266240
+USE: abi_x86_64 amd64 elibc_glibc embedded ipv6 kernel_linux udev
+MTIME: 1796102488
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BUILD_ID: 1
 BUILD_TIME: 1796066383
 CPV: net-misc/ethertypes-0
@@ -45316,6 +45378,29 @@ SHA1: 5cefb2408380c7db3abab8623a8a37e999252beb
 SIZE: 389120
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux netifrc pam sysvinit unicode
 MTIME: 1796010589
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja
+BUILD_ID: 1
+BUILD_TIME: 1796102455
+CPV: sys-apps/openrc-0.64.4
+DEFINED_PHASES: compile configure install postinst preinst test
+DEPEND: sys-libs/libcap sys-process/psmisc sys-libs/pam virtual/os-headers
+EAPI: 8
+IUSE: audit bash debug pam newnet +netifrc selinux s6 +sysvinit sysv-utils unicode
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: BSD-2
+MD5: 7c2a46523615463820cf5bbae04c4e35
+PATH: pkgs-sys-apps/openrc-0.64.4-1.gpkg.tar
+PDEPEND: net-misc/netifrc
+PROVIDES: x86_64: libeinfo.so.1 librc.so.1 pam_openrc.so
+RDEPEND: sys-libs/libcap sys-process/psmisc sys-libs/pam >=sys-apps/sysvinit-2.86-r6 virtual/tmpfiles >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libcap.so.2 libpam.so.0
+SHA1: 65e1f140414549ec22b74274b3b0d103d7cbc6a3
+SIZE: 389120
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux netifrc pam sysvinit unicode
+MTIME: 1796102457
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
