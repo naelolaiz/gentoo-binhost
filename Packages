@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796101148
-PACKAGES: 2270
+TIMESTAMP: 1796101216
+PACKAGES: 2266
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -18926,48 +18926,6 @@ SHA1: 6fb8a031c95dd17376b441ec3b0f61919247876c
 SIZE: 440320
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1796097027
-REPO: gentoo
-CHOST: x86_64-pc-linux-gnu
-
-BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/hatchling[python_targets_python3_14(-)]
-BUILD_ID: 1
-BUILD_TIME: 1791277999
-CPV: dev-python/soupsieve-2.10
-DEFINED_PHASES: compile configure install prepare test
-DEPEND: dev-lang/python:3.14
-EAPI: 8
-IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14t python_targets_python3_14 python_targets_python3_15t python_targets_python3_15
-KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
-LICENSE: MIT
-MD5: 6a160ccb362928cc19d46ce314309f32
-PATH: pkgs-dev-python/soupsieve-2.10-1.gpkg.tar
-RDEPEND: dev-lang/python:3.14
-RESTRICT: test
-SHA1: 207e4b890f25b64c9668537912f7b4c3867cc2df
-SIZE: 174080
-USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
-MTIME: 1791278000
-REPO: gentoo
-CHOST: x86_64-pc-linux-gnu
-
-BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/hatchling[python_targets_python3_14(-)]
-BUILD_ID: 1
-BUILD_TIME: 1791696417
-CPV: dev-python/soupsieve-3.0.1
-DEFINED_PHASES: compile configure install prepare test
-DEPEND: dev-lang/python:3.14
-EAPI: 8
-IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14t python_targets_python3_14 python_targets_python3_15t python_targets_python3_15
-KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
-LICENSE: MIT
-MD5: f2769a60f4531ccaa17681c128423b67
-PATH: pkgs-dev-python/soupsieve-3.0.1-1.gpkg.tar
-RDEPEND: dev-lang/python:3.14
-RESTRICT: test
-SHA1: dab699fce497642a9799fc26763c6e1655c16810
-SIZE: 184320
-USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
-MTIME: 1791696419
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -42343,30 +42301,6 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: || ( dev-lang/python:3.14[threads(+)] dev-lang/python:3.13[threads(+)] dev-lang/python:3.12[threads(+)] ) app-alternatives/ninja sys-apps/coreutils virtual/pkgconfig
-BUILD_ID: 7
-BUILD_TIME: 1793693990
-CPV: net-libs/nodejs-26.12.1
-DEFINED_PHASES: compile configure install postinst prepare pretend setup test
-DEPEND: >=app-arch/brotli-1.2.1:0/1= dev-db/sqlite:3 >=dev-cpp/ada-4.0.0:0/4= >=dev-cpp/simdutf-9.2.1-r1:0/37=[atomic-base64(+)] >=dev-libs/libuv-1.52.1:0/1= >=dev-libs/simdjson-5.0.3:0/36= >=net-dns/c-ares-1.34.8:0/2= >=net-libs/nghttp2-1.70.0:0/1.14= >=net-libs/nghttp3-1.18.0:0/0= virtual/zlib:0/1= >=net-libs/ngtcp2-1.25.0:0/0= >=dev-libs/openssl-3.5.9:0/4= || ( sys-devel/gcc:* llvm-runtimes/libatomic-stub )
-EAPI: 8
-IUSE: cpu_flags_x86_sse2 debug doc +icu +inspector lto +npm pax-kernel +snapshot +ssl system-icu +system-ssl test temporal
-KEYWORDS: amd64 ~arm arm64 ~loong ~ppc64 ~riscv x86 ~x64-macos
-LICENSE: Apache-1.1 Apache-2.0 BlueOak-1.0.0 BSD BSD-2 MIT Artistic-2
-MD5: cec47867e0bee4e717b17cb65a967fdc
-PATH: pkgs-net-libs/nodejs-26.12.1-7.gpkg.tar
-RDEPEND: >=app-arch/brotli-1.2.1:0/1= dev-db/sqlite:3 >=dev-cpp/ada-4.0.0:0/4= >=dev-cpp/simdutf-9.2.1-r1:0/37=[atomic-base64(+)] >=dev-libs/libuv-1.52.1:0/1= >=dev-libs/simdjson-5.0.3:0/36= >=net-dns/c-ares-1.34.8:0/2= >=net-libs/nghttp2-1.70.0:0/1.14= >=net-libs/nghttp3-1.18.0:0/0= virtual/zlib:0/1= >=net-libs/ngtcp2-1.25.0:0/0= >=dev-libs/openssl-3.5.9:0/4= || ( sys-devel/gcc:* llvm-runtimes/libatomic-stub ) >=sys-libs/glibc-2.43-r4
-REPO_REVISIONS: {"gentoo": "6fc72ef788a30ef96193629c2e94d2be552dad1e"}
-REQUIRES: x86_64: ld-linux-x86-64.so.2 libada.so.4 libbrotlidec.so.1 libbrotlienc.so.1 libc.so.6 libcares.so.2 libcrypto.so.4 libgcc_s.so.1 libm.so.6 libnghttp2.so.14 libsimdjson.so.36 libsimdutf.so.37 libsqlite3.so.0 libssl.so.4 libstdc++.so.6 libuv.so.1 libz.so.1
-RESTRICT: test
-SHA1: 279a3a552ed30b7f508673f0d540f5162a05052a
-SIZE: 39567360
-SLOT: 0/26
-USE: abi_x86_64 amd64 cpu_flags_x86_sse2 elibc_glibc icu inspector kernel_linux npm snapshot ssl system-ssl
-MTIME: 1793694000
-REPO: gentoo
-CHOST: x86_64-pc-linux-gnu
-
-BDEPEND: || ( dev-lang/python:3.14[threads(+)] dev-lang/python:3.13[threads(+)] dev-lang/python:3.12[threads(+)] ) app-alternatives/ninja sys-apps/coreutils virtual/pkgconfig
 BUILD_ID: 2
 BUILD_TIME: 1795588098
 CPV: net-libs/nodejs-26.13.1-r1
@@ -49867,29 +49801,6 @@ SHA1: 0518eacbdbd28a4b981447e2aa9f6edb80ae7860
 SIZE: 17664000
 USE: X abi_x86_64 amd64 elibc_glibc kernel_linux nls wayland
 MTIME: 1791696898
-REPO: gentoo
-CHOST: x86_64-pc-linux-gnu
-
-BDEPEND: || ( >=dev-lang/zig-bin-0.17.1:0.17 >=dev-lang/zig-0.17.1:0.17 ) sys-devel/gettext || ( dev-lang/zig:0.17[llvm(+)] dev-lang/zig-bin:0.17 ) virtual/pkgconfig
-BUILD_ID: 1
-BUILD_TIME: 1794573696
-CPV: x11-terms/ghostty-1.4.0-r1
-DEFINED_PHASES: compile configure install postinst postrm preinst prepare setup test unpack
-DEPEND: >=dev-libs/oniguruma-6.9.9:0/5= >=dev-util/glslang-1.3.296.0:0/16.6= gui-libs/gtk:4/4=[X] gui-libs/libadwaita:1/1= media-libs/fontconfig:1.0/1.0= media-libs/freetype:2/2=[bzip2,harfbuzz,png] media-libs/harfbuzz:0/6.0.0=[truetype,introspection] dev-cpp/highway:0/0= >=dev-cpp/simdutf-9.0.0:0/37= x11-libs/libX11 dev-libs/wayland gui-libs/gtk4-layer-shell:0/0= virtual/libintl
-EAPI: 8
-IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
-IUSE: X wayland man nls
-KEYWORDS: ~amd64
-LICENSE: Apache-2.0 BSD BSD-2 BSD-4 Boost-1.0 MIT MPL-2.0 Unicode-3.0
-MD5: 15b59a75ec155009d8587c05e5c0d8bf
-PATH: pkgs-x11-terms/ghostty-1.4.0-r1-1.gpkg.tar
-RDEPEND: >=dev-libs/oniguruma-6.9.9:0/5= >=dev-util/glslang-1.3.296.0:0/16.6= gui-libs/gtk:4/4=[X] gui-libs/libadwaita:1/1= media-libs/fontconfig:1.0/1.0= media-libs/freetype:2/2=[bzip2,harfbuzz,png] media-libs/harfbuzz:0/6.0.0=[truetype,introspection] dev-cpp/highway:0/0= >=dev-cpp/simdutf-9.0.0:0/37= x11-libs/libX11 dev-libs/wayland gui-libs/gtk4-layer-shell:0/0= virtual/libintl ~x11-terms/ghostty-terminfo-1.4.0 >=sys-libs/glibc-2.43-r4
-REPO_REVISIONS: {"gentoo": "55ee54c9258da1fe15275e23176b05b41b3a4528"}
-REQUIRES: x86_64: ld-linux-x86-64.so.2 libEGL.so.1 libX11.so.6 libadwaita-1.so.0 libc.so.6 libfontconfig.so.1 libfreetype.so.6 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libgtk-4.so.1 libgtk4-layer-shell.so.0 libharfbuzz.so.0 libhwy.so.1 libm.so.6 libonig.so.5 libsimdutf.so.37 libwayland-client.so.0
-SHA1: 971385b120acb292b95de5614aa8c80e5235f030
-SIZE: 18995200
-USE: X abi_x86_64 amd64 elibc_glibc kernel_linux nls wayland
-MTIME: 1794573699
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
