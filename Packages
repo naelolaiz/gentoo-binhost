@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796093132
-PACKAGES: 2066
+TIMESTAMP: 1796093771
+PACKAGES: 2078
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -326,6 +326,23 @@ SHA1: 4c85cc57e90963c6d368f684489f3cced9cbe53d
 SIZE: 20480
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1791371087
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BUILD_ID: 1
+BUILD_TIME: 1796092901
+CPV: acct-user/avahi-0-r3
+DEFINED_PHASES: install postinst preinst prerm pretend
+EAPI: 8
+IDEPEND: >=sys-apps/shadow-4.6
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~arm64-macos ~x64-macos ~x64-solaris
+MD5: d26b1e1e474928f4ea88ef67147971dd
+PATH: pkgs-acct-user/avahi-0-r3-1.gpkg.tar
+RDEPEND: acct-group/avahi
+SHA1: 1ffea39245ab0817fe2d54ab00975e9157da97ec
+SIZE: 20480
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796092902
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -2069,6 +2086,24 @@ SHA1: aa04d5647de1efe79b1cca09068c4bce82fdcd93
 SIZE: 1515520
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1791263984
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BUILD_ID: 1
+BUILD_TIME: 1796092899
+CPV: app-dicts/aspell-es-1.11.2-r1
+DEFINED_PHASES: configure install
+DEPEND: app-text/aspell
+EAPI: 8
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86
+LICENSE: GPL-2
+MD5: 6393a5bb0729ed60830f983a4ae63c82
+PATH: pkgs-app-dicts/aspell-es-1.11.2-r1-1.gpkg.tar
+RDEPEND: app-text/aspell
+SHA1: c4f46698f02cde1c71e97b81882768fb19bba557
+SIZE: 593920
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796092900
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -4462,6 +4497,75 @@ SHA1: c750c14639c8ff289ea56bc915c135e019338f74
 SIZE: 1044480
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux kpathsea
 MTIME: 1793805974
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1796093018
+CPV: app-text/libspectre-0.2.12
+DEFINED_PHASES: compile configure install
+DEPEND: >=app-text/ghostscript-gpl-9.53.0:0/10.08=
+EAPI: 8
+IUSE: debug doc
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~sparc x86 ~x64-solaris
+LICENSE: GPL-2
+MD5: 19a28136a1f0ae7a36f452c6cbe00fe2
+PATH: pkgs-app-text/libspectre-0.2.12-1.gpkg.tar
+PROVIDES: x86_64: libspectre.so.1
+RDEPEND: >=app-text/ghostscript-gpl-9.53.0:0/10.08= >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libgs.so.10
+RESTRICT: test
+SHA1: 5555e2b1b3b7cdf8e11fd3a6efa2814d48ab431b
+SIZE: 71680
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796093018
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1796092979
+CPV: app-text/libwpd-0.10.3
+DEFINED_PHASES: configure install
+DEPEND: dev-libs/librevenge dev-libs/boost
+EAPI: 7
+IUSE: doc +tools
+KEYWORDS: ~alpha amd64 ~arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv x86
+LICENSE: || ( LGPL-2.1 MPL-2.0 )
+MD5: 1be047ae53ae576f4974718351d3330a
+PATH: pkgs-app-text/libwpd-0.10.3-1.gpkg.tar
+PROVIDES: x86_64: libwpd-0.10.so.10
+RDEPEND: dev-libs/librevenge >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libgcc_s.so.1 libm.so.6 librevenge-0.0.so.0 librevenge-generators-0.0.so.0 librevenge-stream-0.0.so.0 libstdc++.so.6
+SHA1: 16165ef2adf360bff84c26f8b39b9e1ebceb57ae
+SIZE: 358400
+SLOT: 0.10
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux tools
+MTIME: 1796092980
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1796093483
+CPV: app-text/libwpg-0.3.4
+DEFINED_PHASES: configure install
+DEPEND: app-text/libwpd:0.10[tools] dev-libs/librevenge dev-libs/boost
+EAPI: 8
+IUSE: doc
+KEYWORDS: ~alpha amd64 ~arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv x86
+LICENSE: || ( LGPL-2.1 MPL-2.0 )
+MD5: 87039f583cd0128e76cd0847d2741627
+PATH: pkgs-app-text/libwpg-0.3.4-1.gpkg.tar
+PROVIDES: x86_64: libwpg-0.3.so.3
+RDEPEND: app-text/libwpd:0.10[tools] dev-libs/librevenge >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libgcc_s.so.1 libm.so.6 librevenge-0.0.so.0 librevenge-generators-0.0.so.0 librevenge-stream-0.0.so.0 libstdc++.so.6 libwpd-0.10.so.10
+SHA1: a0b18ec32572c3fadd39ec48a5073a854d0b64aa
+SIZE: 112640
+SLOT: 0.3
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796093484
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -12720,6 +12824,27 @@ SHA1: 04ab7da9c1f2ee867b0268bc9f97590cd8e26659
 SIZE: 389120
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1796067176
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-python/pbr-1.9[python_targets_python3_14(-)] dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796093011
+CPV: dev-python/lockfile-0.12.2-r3
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test doc python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86
+LICENSE: MIT
+MD5: 25258ceb695f7c1cad3088f2e381fa95
+PATH: pkgs-dev-python/lockfile-0.12.2-r3-1.gpkg.tar
+RDEPEND: dev-lang/python:3.14
+RESTRICT: test
+SHA1: ba97e9ccdd94eff2848c3dc855da87f38d7027b1
+SIZE: 71680
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796093012
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -31197,9 +31322,9 @@ MTIME: 1795091405
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: acct-group/nullmail acct-user/nullmail sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.19:1.19 >=dev-build/automake-1.18.1:1.18 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3 virtual/pkgconfig
-BUILD_ID: 1
-BUILD_TIME: 1792307832
+BDEPEND: acct-group/nullmail acct-user/nullmail sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3 virtual/pkgconfig
+BUILD_ID: 2
+BUILD_TIME: 1796093483
 CPV: mail-mta/nullmailer-2.2-r2
 DEFINED_PHASES: compile config configure install postinst postrm prepare
 DEPEND: net-libs/gnutls:0/30.30=
@@ -31207,15 +31332,15 @@ EAPI: 7
 IUSE: ssl test
 KEYWORDS: amd64 arm arm64 ~hppa ~loong ppc ~ppc64 ~riscv x86
 LICENSE: GPL-2
-MD5: c3e34ab75d18408625032d82de62705f
-PATH: pkgs-mail-mta/nullmailer-2.2-r2-1.gpkg.tar
+MD5: e60d4cf66989af07aac95160be52b504
+PATH: pkgs-mail-mta/nullmailer-2.2-r2-2.gpkg.tar
 RDEPEND: acct-group/nullmail acct-user/nullmail virtual/logger sys-apps/shadow net-libs/gnutls:0/30.30= !mail-mta/courier !mail-mta/esmtp !mail-mta/exim !mail-mta/mini-qmail !mail-mta/msmtp[mta(+)] !mail-mta/netqmail !mail-mta/opensmtpd[mta(+)] !mail-mta/postfix !mail-mta/qmail-ldap !mail-mta/sendmail !mail-mta/ssmtp[mta(+)] >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libc.so.6 libgnutls.so.30 libstdc++.so.6
 RESTRICT: test
-SHA1: 535da804a3645da2365bb02f87e90bb3db50e9c3
+SHA1: cb2088a3d48a964272f165f666b7fa23d006a7d0
 SIZE: 174080
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux ssl
-MTIME: 1792307833
+MTIME: 1796093484
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -32881,6 +33006,29 @@ MTIME: 1796092158
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: dev-qt/qttools:6[linguist] app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1796093446
+CPV: media-libs/kimageannotator-0.7.2
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-qt/qtbase:6[gui,widgets] dev-qt/qtsvg:6 >=media-libs/kcolorpicker-0.3.1 x11-libs/libX11 x11-base/xorg-proto
+EAPI: 8
+IUSE: test
+KEYWORDS: amd64 arm64 ~loong ~ppc64 ~riscv ~x86
+LICENSE: LGPL-3+
+MD5: 8a8dbb8ee27f04223bb723dfddc0e06a
+PATH: pkgs-media-libs/kimageannotator-0.7.2-1.gpkg.tar
+PROVIDES: x86_64: libkImageAnnotator.so.0
+RDEPEND: dev-qt/qtbase:6[gui,widgets] dev-qt/qtsvg:6 >=media-libs/kcolorpicker-0.3.1 x11-libs/libX11 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libQt6Core.so.6 libQt6Gui.so.6 libQt6Svg.so.6 libQt6Widgets.so.6 libX11.so.6 libc.so.6 libgcc_s.so.1 libkColorPicker.so.0 libstdc++.so.6
+RESTRICT: test
+SHA1: 7c514f7ea410a3c1d305c35ebc6fc03dd1cdb0e7
+SIZE: 522240
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796093447
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.27.0:*
 BUILD_ID: 1
 BUILD_TIME: 1792306767
@@ -33137,6 +33285,29 @@ SHA1: 2d9386f9de391d1872902f1f76d016e43f7d62e6
 SIZE: 112640
 USE: abi_x86_64 alsa amd64 elibc_glibc kernel_linux pulseaudio udev
 MTIME: 1796078946
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-build/libtool virtual/pkgconfig >=app-portage/elt-patches-20250306
+BUILD_ID: 1
+BUILD_TIME: 1796093008
+CPV: media-libs/libcdr-0.1.9
+DEFINED_PHASES: configure install prepare
+DEPEND: >=dev-libs/icu-75:0/78= dev-libs/librevenge media-libs/lcms:2 virtual/zlib:0/1= dev-libs/boost
+EAPI: 9
+IUSE: doc test
+KEYWORDS: amd64 ~arm arm64 ~hppa ~loong ppc ppc64 ~riscv ~sparc x86
+LICENSE: MPL-2.0
+MD5: 762ac04ddedbff3e90488abc4f2dbe53
+PATH: pkgs-media-libs/libcdr-0.1.9-1.gpkg.tar
+PROVIDES: x86_64: libcdr-0.1.so.1
+RDEPEND: >=dev-libs/icu-75:0/78= dev-libs/librevenge media-libs/lcms:2 virtual/zlib:0/1= >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libgcc_s.so.1 libicui18n.so.78 libicuuc.so.78 liblcms2.so.2 libm.so.6 librevenge-0.0.so.0 librevenge-generators-0.0.so.0 librevenge-stream-0.0.so.0 libstdc++.so.6 libz.so.1
+RESTRICT: test
+SHA1: 537fb0de8a93885d97fb99bb6fda87da54ce5151
+SIZE: 501760
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796093008
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -39728,25 +39899,25 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: >=sys-devel/gettext-0.18.3 virtual/pkgconfig >=app-portage/elt-patches-20250306
-BUILD_ID: 4
-BUILD_TIME: 1791226946
+BUILD_ID: 5
+BUILD_TIME: 1796093041
 CPV: net-print/libcupsfilters-2.1.1-r1
 DEFINED_PHASES: configure install prepare
-DEPEND: >=app-text/qpdf-8.3.0:0/12.1= media-libs/fontconfig media-libs/lcms:2 >=net-print/cups-2 !<net-print/cups-filters-2.0.0 media-libs/libexif sys-apps/dbus media-libs/libjpeg-turbo:0/0.2= app-text/mupdf app-text/ghostscript-gpl[cups] >=app-text/poppler-0.32:0/164=[cxx] media-libs/libpng:0/16= media-libs/tiff:0/6=
+DEPEND: >=app-text/qpdf-8.3.0:0/12.2= media-libs/fontconfig media-libs/lcms:2 >=net-print/cups-2 !<net-print/cups-filters-2.0.0 media-libs/libexif sys-apps/dbus media-libs/libjpeg-turbo:0/0.2= app-text/mupdf app-text/ghostscript-gpl[cups] >=app-text/poppler-0.32:0/164=[cxx] media-libs/libpng:0/16= media-libs/tiff:0/6=
 EAPI: 8
 IUSE: dbus exif jpeg pdf +poppler +postscript png test tiff
 KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~s390 ~sparc x86
 LICENSE: Apache-2.0
-MD5: feb93e7fe0a964cdedffa2090e3ea1a5
-PATH: pkgs-net-print/libcupsfilters-2.1.1-r1-4.gpkg.tar
+MD5: 67b9daa1f75350ac47c7976951e0a6a1
+PATH: pkgs-net-print/libcupsfilters-2.1.1-r1-5.gpkg.tar
 PROVIDES: x86_64: libcupsfilters.so.2
-RDEPEND: >=app-text/qpdf-8.3.0:0/12.1= media-libs/fontconfig media-libs/lcms:2 >=net-print/cups-2 !<net-print/cups-filters-2.0.0 media-libs/libexif sys-apps/dbus media-libs/libjpeg-turbo:0/0.2= app-text/mupdf app-text/ghostscript-gpl[cups] >=app-text/poppler-0.32:0/164=[cxx] media-libs/libpng:0/16= media-libs/tiff:0/6= >=sys-libs/glibc-2.43-r2
+RDEPEND: >=app-text/qpdf-8.3.0:0/12.2= media-libs/fontconfig media-libs/lcms:2 >=net-print/cups-2 !<net-print/cups-filters-2.0.0 media-libs/libexif sys-apps/dbus media-libs/libjpeg-turbo:0/0.2= app-text/mupdf app-text/ghostscript-gpl[cups] >=app-text/poppler-0.32:0/164=[cxx] media-libs/libpng:0/16= media-libs/tiff:0/6= >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libc.so.6 libcups.so.2 libdbus-1.so.3 libexif.so.12 libfontconfig.so.1 libgcc_s.so.1 libjpeg.so.62 liblcms2.so.2 libm.so.6 libpng16.so.16 libpoppler-cpp.so.3 libqpdf.so.30 libstdc++.so.6 libtiff.so.6
 RESTRICT: test
-SHA1: 7addcb2d240ce4c0dd87e214bb60507787d22983
-SIZE: 737280
+SHA1: 75abde1bc0c2df5dda1a0adf57f7146b6a90cd66
+SIZE: 768000
 USE: abi_x86_64 amd64 dbus elibc_glibc exif jpeg kernel_linux pdf png poppler postscript tiff
-MTIME: 1791226948
+MTIME: 1796093042
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -40328,6 +40499,30 @@ SIZE: 3184640
 SLOT: 3.0/3
 USE: abi_x86_64 amd64 cpu_flags_x86_avx cpu_flags_x86_avx2 cpu_flags_x86_fma3 cpu_flags_x86_sse cpu_flags_x86_sse2 elibc_glibc kernel_linux openmp threads
 MTIME: 1796066705
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 virtual/fortran
+BUILD_ID: 1
+BUILD_TIME: 1796093430
+CPV: sci-libs/flexiblas-3.5.0
+DEFINED_PHASES: compile configure install postinst prepare pretend setup test
+DEPEND: sci-libs/lapack:0/0=[deprecated] sci-libs/openblas:0/0= sci-libs/lapack[flexiblas(-)] virtual/fortran
+EAPI: 8
+IUSE: blis index64 mkl openblas openmp system-blas tbb test
+KEYWORDS: amd64 arm arm64 ~loong ~mips ppc ppc64 ~riscv ~s390 x86
+LICENSE: LGPL-3+ BSD
+MD5: 597dd68b0203c09667d3cd8a269f7d6f
+PATH: pkgs-sci-libs/flexiblas-3.5.0-1.gpkg.tar
+PDEPEND: >=sci-libs/blas-lapack-aux-wrapper-0-r1
+PROVIDES: x86_64: libflexiblas.so.3 libflexiblas_api.so.3 libflexiblas_fallback_lapack.so libflexiblas_hook_dummy.so libflexiblas_hook_profile.so libflexiblas_mgmt.so.3 libflexiblas_netlib.so libflexiblas_openblas.so
+RDEPEND: sci-libs/lapack:0/0=[deprecated] sci-libs/openblas:0/0= sci-libs/lapack[flexiblas(-)] !app-eselect/eselect-blas !app-eselect/eselect-cblas !app-eselect/eselect-lapack !sci-libs/lapack[-flexiblas(-)] !=sci-libs/blas-lapack-aux-wrapper-0-r0 virtual/fortran >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libblas-reference.so.3 libc.so.6 libgcc_s.so.1 libgomp.so.1 liblapack-reference.so.3 libm.so.6 libopenblas.so.0
+RESTRICT: test
+SHA1: 1a1f8e04d66c412a939fca26cda7e8637fc7b806
+SIZE: 2549760
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux openblas openmp system-blas
+MTIME: 1796093433
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -42318,6 +42513,26 @@ MTIME: 1793957504
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1796092913
+CPV: sys-boot/efibootmgr-18-r2
+DEFINED_PHASES: compile configure prepare
+DEPEND: dev-libs/popt sys-apps/pciutils >=sys-libs/efivar-37:0/1=
+EAPI: 8
+KEYWORDS: amd64 arm arm64 ~loong ~riscv x86
+LICENSE: GPL-2
+MD5: 9d0a54c419d4a63b19465a14e0d9060c
+PATH: pkgs-sys-boot/efibootmgr-18-r2-1.gpkg.tar
+RDEPEND: dev-libs/popt sys-apps/pciutils >=sys-libs/efivar-37:0/1= >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libefiboot.so.1 libefivar.so.1 libpopt.so.0
+SHA1: 50879d7ef40eef28463da75dc667154a22be5249
+SIZE: 61440
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796092914
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: sys-devel/binutils
 BUILD_ID: 1
 BUILD_TIME: 1796091065
@@ -43609,6 +43824,23 @@ MTIME: 1791281861
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BUILD_ID: 1
+BUILD_TIME: 1796093468
+CPV: virtual/cblas-3.8-r1
+DEFINED_PHASES: -
+EAPI: 8
+IUSE: eselect-ldso flexiblas index64
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ~ppc ppc64 ~riscv ~s390 ~sparc x86 ~arm64-macos ~x64-macos
+MD5: 3043c5c2d6ae8e43f383a2f001344e7b
+PATH: pkgs-virtual/cblas-3.8-r1-1.gpkg.tar
+RDEPEND: sci-libs/flexiblas[system-blas(-)] sci-libs/blas-lapack-aux-wrapper
+SHA1: 57a2b76aeb73c49547df4967f649eb3b01631dc2
+SIZE: 20480
+USE: abi_x86_64 amd64 elibc_glibc flexiblas kernel_linux
+MTIME: 1796093469
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BUILD_ID: 2
 BUILD_TIME: 1794717445
 CPV: virtual/dist-kernel-7.3.4
@@ -43741,6 +43973,23 @@ SHA1: 33e3753df059218992e94ef956d7999b2aaeb5bb
 SIZE: 30720
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1792305527
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BUILD_ID: 1
+BUILD_TIME: 1796093470
+CPV: virtual/lapack-3.10-r1
+DEFINED_PHASES: -
+EAPI: 8
+IUSE: eselect-ldso flexiblas index64
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~arm64-macos ~x64-macos
+MD5: 9ba8445658f696b048d582f431ceb6a7
+PATH: pkgs-virtual/lapack-3.10-r1-1.gpkg.tar
+RDEPEND: sci-libs/flexiblas[system-blas(-)] sci-libs/blas-lapack-aux-wrapper
+SHA1: d693b2363872accb6b8b74fb5a2b0fac3ddc07e3
+SIZE: 20480
+USE: abi_x86_64 amd64 elibc_glibc flexiblas kernel_linux
+MTIME: 1796093470
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
