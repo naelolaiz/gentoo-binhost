@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796093771
-PACKAGES: 2078
+TIMESTAMP: 1796095003
+PACKAGES: 2082
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -22006,6 +22006,28 @@ MTIME: 1794395220
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: dev-python/docutils dev-qt/qttools[linguist] kde-frameworks/extra-cmake-modules:0 virtual/pkgconfig app-alternatives/ninja >=dev-build/cmake-3.28.5 virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1796094024
+CPV: gui-apps/sddm-0.21.0_p20260819-r1
+DEFINED_PHASES: compile configure install postinst prepare setup test unpack
+DEPEND: acct-group/sddm acct-user/sddm dev-qt/qtbase:6[dbus,gui,network] dev-qt/qtdeclarative:6 sys-libs/pam x11-libs/libXau x11-libs/libxcb:0/1.12= sys-auth/elogind[pam] sys-power/upower
+EAPI: 8
+IUSE: +elogind systemd test
+KEYWORDS: amd64 arm64 ~loong ~ppc64 ~riscv ~x86
+LICENSE: GPL-2+ MIT CC-BY-3.0 CC-BY-SA-3.0 public-domain
+MD5: beb748752363467906d55501327399fa
+PATH: pkgs-gui-apps/sddm-0.21.0_p20260819-r1-1.gpkg.tar
+RDEPEND: acct-group/sddm acct-user/sddm dev-qt/qtbase:6[dbus,gui,network] dev-qt/qtdeclarative:6 sys-libs/pam x11-libs/libXau x11-libs/libxcb:0/1.12= sys-auth/elogind[pam] sys-power/upower gui-apps/sddm-gentoo-config gui-libs/display-manager-init virtual/tmpfiles >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libQt6Core.so.6 libQt6DBus.so.6 libQt6Gui.so.6 libQt6Network.so.6 libQt6Qml.so.6 libQt6Quick.so.6 libXau.so.6 libc.so.6 libgcc_s.so.1 libpam.so.0 libstdc++.so.6 libxcb-xkb.so.1 libxcb.so.1
+RESTRICT: test
+SHA1: d3f1d897d23939afe305d1d0d629ea99b3877032
+SIZE: 3829760
+USE: abi_x86_64 amd64 elibc_glibc elogind kernel_linux
+MTIME: 1796094025
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BUILD_ID: 1
 BUILD_TIME: 1793803462
 CPV: gui-apps/sddm-gentoo-config-0-r2
@@ -25287,28 +25309,27 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 >=kde-frameworks/kdoctools-6.27.0:6 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.27.0:*
-BUILD_ID: 2
-BUILD_TIME: 1795574738
+BUILD_ID: 3
+BUILD_TIME: 1796094566
 CPV: kde-apps/okular-26.08.3
 DEFINED_PHASES: compile configure info install nofetch postinst postrm preinst prepare test unpack
-DEPEND: >=dev-qt/qtbase-6.11.2:6/6.12.1=[dbus,gui,widgets,X,xml] >=dev-qt/qtdeclarative-6.11.2:6 >=dev-qt/qtsvg-6.11.2:6 >=kde-apps/libkexiv2-26.08.3:6 >=kde-frameworks/karchive-6.27.0:6 >=kde-frameworks/kbookmarks-6.27.0:6 >=kde-frameworks/kcolorscheme-6.27.0:6 >=kde-frameworks/kcompletion-6.27.0:6 >=kde-frameworks/kconfig-6.27.0:6 >=kde-frameworks/kconfigwidgets-6.27.0:6 >=kde-frameworks/kcoreaddons-6.27.0:6 >=kde-frameworks/kcrash-6.27.0:6 >=kde-frameworks/ki18n-6.27.0:6 >=kde-frameworks/kiconthemes-6.27.0:6 >=kde-frameworks/kio-6.27.0:6 >=kde-frameworks/kparts-6.27.0:6 >=kde-frameworks/kpty-6.27.0:6 >=kde-frameworks/ktextwidgets-6.27.0:6 >=kde-frameworks/kwidgetsaddons-6.27.0:6 >=kde-frameworks/kwindowsystem-6.27.0:6[X] >=kde-frameworks/kxmlgui-6.27.0:6 >=kde-frameworks/threadweaver-6.27.0:6 media-libs/freetype virtual/zlib:0/1= >=kde-frameworks/kwallet-6.27.0:6 app-text/djvu app-text/ebook-tools >=app-text/discount-2.2.7-r1:0/3.0.0= >=kde-apps/kdegraphics-mobipocket-26.08.3:6 >=app-text/poppler-24.10.0[nss,qt6] app-text/libspectre media-libs/tiff:0/6= dev-qt/qtbase:6
+DEPEND: >=dev-qt/qtbase-6.11.2:6/6.11.3=[dbus,gui,widgets,X,xml] >=dev-qt/qtdeclarative-6.11.2:6 >=dev-qt/qtsvg-6.11.2:6 >=kde-apps/libkexiv2-26.08.3:6 >=kde-frameworks/karchive-6.27.0:6 >=kde-frameworks/kbookmarks-6.27.0:6 >=kde-frameworks/kcolorscheme-6.27.0:6 >=kde-frameworks/kcompletion-6.27.0:6 >=kde-frameworks/kconfig-6.27.0:6 >=kde-frameworks/kconfigwidgets-6.27.0:6 >=kde-frameworks/kcoreaddons-6.27.0:6 >=kde-frameworks/kcrash-6.27.0:6 >=kde-frameworks/ki18n-6.27.0:6 >=kde-frameworks/kiconthemes-6.27.0:6 >=kde-frameworks/kio-6.27.0:6 >=kde-frameworks/kparts-6.27.0:6 >=kde-frameworks/kpty-6.27.0:6 >=kde-frameworks/ktextwidgets-6.27.0:6 >=kde-frameworks/kwidgetsaddons-6.27.0:6 >=kde-frameworks/kwindowsystem-6.27.0:6[X] >=kde-frameworks/kxmlgui-6.27.0:6 >=kde-frameworks/threadweaver-6.27.0:6 media-libs/freetype virtual/zlib:0/1= >=kde-frameworks/kwallet-6.27.0:6 app-text/djvu app-text/ebook-tools >=app-text/discount-2.2.7-r1:0/3.0.0= >=kde-apps/kdegraphics-mobipocket-26.08.3:6 >=app-text/poppler-24.10.0[nss,qt6] app-text/libspectre media-libs/tiff:0/6= dev-qt/qtbase:6
 EAPI: 8
 IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
 IUSE: crypt djvu epub markdown mobi +pdf +postscript share speech +tiff debug +handbook test
 KEYWORDS: amd64 arm64 ~loong ~ppc64 ~riscv ~x86
 LICENSE: GPL-2
-MD5: d57fa88cc6c477f9e0205379605d4799
-PATH: pkgs-kde-apps/okular-26.08.3-2.gpkg.tar
+MD5: bcf194bfe51d1f576a9a519c6a40bcee
+PATH: pkgs-kde-apps/okular-26.08.3-3.gpkg.tar
 PROVIDES: x86_64: libOkular6Core.so.4 okularGenerator_comicbook.so okularGenerator_djvu.so okularGenerator_dvi.so okularGenerator_epub.so okularGenerator_fax.so okularGenerator_fb.so okularGenerator_ghostview.so okularGenerator_kimgio.so okularGenerator_md.so okularGenerator_mobi.so okularGenerator_poppler.so okularGenerator_tiff.so okularGenerator_txt.so okularGenerator_xps.so okularpart.so
-RDEPEND: >=dev-qt/qtbase-6.11.2:6/6.12.1=[dbus,gui,widgets,X,xml] >=dev-qt/qtdeclarative-6.11.2:6 >=dev-qt/qtsvg-6.11.2:6 >=kde-apps/libkexiv2-26.08.3:6 >=kde-frameworks/karchive-6.27.0:6 >=kde-frameworks/kbookmarks-6.27.0:6 >=kde-frameworks/kcolorscheme-6.27.0:6 >=kde-frameworks/kcompletion-6.27.0:6 >=kde-frameworks/kconfig-6.27.0:6 >=kde-frameworks/kconfigwidgets-6.27.0:6 >=kde-frameworks/kcoreaddons-6.27.0:6 >=kde-frameworks/kcrash-6.27.0:6 >=kde-frameworks/ki18n-6.27.0:6 >=kde-frameworks/kiconthemes-6.27.0:6 >=kde-frameworks/kio-6.27.0:6 >=kde-frameworks/kparts-6.27.0:6 >=kde-frameworks/kpty-6.27.0:6 >=kde-frameworks/ktextwidgets-6.27.0:6 >=kde-frameworks/kwidgetsaddons-6.27.0:6 >=kde-frameworks/kwindowsystem-6.27.0:6[X] >=kde-frameworks/kxmlgui-6.27.0:6 >=kde-frameworks/threadweaver-6.27.0:6 media-libs/freetype virtual/zlib:0/1= >=kde-frameworks/kwallet-6.27.0:6 app-text/djvu app-text/ebook-tools >=app-text/discount-2.2.7-r1:0/3.0.0= >=kde-apps/kdegraphics-mobipocket-26.08.3:6 >=app-text/poppler-24.10.0[nss,qt6] app-text/libspectre media-libs/tiff:0/6= >=kde-frameworks/kimageformats-6.27.0:6 || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
-REPO_REVISIONS: {"gentoo": "72c292a26348fe3752c8792d99f52983dbf84b71"}
+RDEPEND: >=dev-qt/qtbase-6.11.2:6/6.11.3=[dbus,gui,widgets,X,xml] >=dev-qt/qtdeclarative-6.11.2:6 >=dev-qt/qtsvg-6.11.2:6 >=kde-apps/libkexiv2-26.08.3:6 >=kde-frameworks/karchive-6.27.0:6 >=kde-frameworks/kbookmarks-6.27.0:6 >=kde-frameworks/kcolorscheme-6.27.0:6 >=kde-frameworks/kcompletion-6.27.0:6 >=kde-frameworks/kconfig-6.27.0:6 >=kde-frameworks/kconfigwidgets-6.27.0:6 >=kde-frameworks/kcoreaddons-6.27.0:6 >=kde-frameworks/kcrash-6.27.0:6 >=kde-frameworks/ki18n-6.27.0:6 >=kde-frameworks/kiconthemes-6.27.0:6 >=kde-frameworks/kio-6.27.0:6 >=kde-frameworks/kparts-6.27.0:6 >=kde-frameworks/kpty-6.27.0:6 >=kde-frameworks/ktextwidgets-6.27.0:6 >=kde-frameworks/kwidgetsaddons-6.27.0:6 >=kde-frameworks/kwindowsystem-6.27.0:6[X] >=kde-frameworks/kxmlgui-6.27.0:6 >=kde-frameworks/threadweaver-6.27.0:6 media-libs/freetype virtual/zlib:0/1= >=kde-frameworks/kwallet-6.27.0:6 app-text/djvu app-text/ebook-tools >=app-text/discount-2.2.7-r1:0/3.0.0= >=kde-apps/kdegraphics-mobipocket-26.08.3:6 >=app-text/poppler-24.10.0[nss,qt6] app-text/libspectre media-libs/tiff:0/6= >=kde-frameworks/kimageformats-6.27.0:6 || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libKExiv2Qt6.so.0 libKF6Archive.so.6 libKF6Bookmarks.so.6 libKF6ColorScheme.so.6 libKF6Completion.so.6 libKF6ConfigCore.so.6 libKF6ConfigGui.so.6 libKF6ConfigWidgets.so.6 libKF6CoreAddons.so.6 libKF6Crash.so.6 libKF6I18n.so.6 libKF6IconThemes.so.6 libKF6KIOCore.so.6 libKF6KIOGui.so.6 libKF6KIOWidgets.so.6 libKF6Parts.so.6 libKF6TextWidgets.so.6 libKF6ThreadWeaver.so.6 libKF6Wallet.so.6 libKF6WidgetsAddons.so.6 libKF6WindowSystem.so.6 libKF6XmlGui.so.6 libQMobipocket6.so.3 libQt6Core.so.6 libQt6DBus.so.6 libQt6Gui.so.6 libQt6PrintSupport.so.6 libQt6Qml.so.6 libQt6Svg.so.6 libQt6Widgets.so.6 libQt6Xml.so.6 libc.so.6 libdjvulibre.so.21 libepub.so.0 libfreetype.so.6 libm.so.6 libmarkdown.so.3 libpoppler-qt6.so.3 libspectre.so.1 libstdc++.so.6 libtiff.so.6 libz.so.1
 RESTRICT: test
-SHA1: c141f777e342abec3fbb8495be12403469b43a3c
-SIZE: 8488960
+SHA1: b33b567434f7fd855cf5dc1f70309f0f35749ccf
+SIZE: 8478720
 SLOT: 6
 USE: abi_x86_64 amd64 crypt djvu elibc_glibc epub handbook kernel_linux markdown mobi pdf postscript tiff
-MTIME: 1795574741
+MTIME: 1796094568
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -29685,27 +29706,27 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: >=dev-qt/qtbase-6.11.2:6[wayland] dev-util/wayland-scanner >=kde-frameworks/kcmutils-6.30.0:6 virtual/pkgconfig app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.30.0:*
-BUILD_ID: 2
-BUILD_TIME: 1795574018
+BUILD_ID: 3
+BUILD_TIME: 1796093777
 CPV: kde-plasma/kscreen-6.8.3
 DEFINED_PHASES: compile configure info install nofetch postinst postrm preinst prepare test unpack
-DEPEND: >=dev-qt/qtbase-6.11.2:6/6.12.1=[dbus,gui,wayland,widgets] >=dev-qt/qtdeclarative-6.11.2:6[widgets] >=kde-frameworks/kcmutils-6.30.0:6 >=kde-frameworks/kconfig-6.30.0:6 >=kde-frameworks/kcoreaddons-6.30.0:6 >=kde-frameworks/kcrash-6.30.0:6 >=kde-frameworks/kdbusaddons-6.30.0:6 >=kde-frameworks/ki18n-6.30.0:6 >=kde-frameworks/ksvg-6.30.0:6 >=kde-frameworks/kwindowsystem-6.30.0:6 >=kde-frameworks/kxmlgui-6.30.0:6 >=kde-plasma/layer-shell-qt-6.8.3:6 >=kde-plasma/libkscreen-6.8.3:6/8= >=kde-plasma/libplasma-6.8.3:6/8= >=dev-libs/wayland-protocols-1.41 dev-qt/qtbase:6
+DEPEND: >=dev-qt/qtbase-6.11.2:6/6.11.3=[dbus,gui,wayland,widgets] >=dev-qt/qtdeclarative-6.11.2:6[widgets] >=kde-frameworks/kcmutils-6.30.0:6 >=kde-frameworks/kconfig-6.30.0:6 >=kde-frameworks/kcoreaddons-6.30.0:6 >=kde-frameworks/kcrash-6.30.0:6 >=kde-frameworks/kdbusaddons-6.30.0:6 >=kde-frameworks/ki18n-6.30.0:6 >=kde-frameworks/ksvg-6.30.0:6 >=kde-frameworks/kwindowsystem-6.30.0:6 >=kde-frameworks/kxmlgui-6.30.0:6 >=kde-plasma/layer-shell-qt-6.8.3:6 >=kde-plasma/libkscreen-6.8.3:6/8= >=kde-plasma/libplasma-6.8.3:6/8= >=dev-libs/wayland-protocols-1.41 dev-qt/qtbase:6
 EAPI: 8
 IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
 IUSE: debug test
 KEYWORDS: ~amd64 ~arm64
 LICENSE: GPL-2
-MD5: 8c88027a36f7f6d2d0e09e42f10b8820
-PATH: pkgs-kde-plasma/kscreen-6.8.3-2.gpkg.tar
+MD5: 489a05dda52ca49f9100c2a92bef3dfb
+PATH: pkgs-kde-plasma/kscreen-6.8.3-3.gpkg.tar
 PROVIDES: x86_64: kcm_kscreen.so org.kde.kscreen.so
-RDEPEND: >=dev-qt/qtbase-6.11.2:6/6.12.1=[dbus,gui,wayland,widgets] >=dev-qt/qtdeclarative-6.11.2:6[widgets] >=kde-frameworks/kcmutils-6.30.0:6 >=kde-frameworks/kconfig-6.30.0:6 >=kde-frameworks/kcoreaddons-6.30.0:6 >=kde-frameworks/kcrash-6.30.0:6 >=kde-frameworks/kdbusaddons-6.30.0:6 >=kde-frameworks/ki18n-6.30.0:6 >=kde-frameworks/ksvg-6.30.0:6 >=kde-frameworks/kwindowsystem-6.30.0:6 >=kde-frameworks/kxmlgui-6.30.0:6 >=kde-plasma/layer-shell-qt-6.8.3:6 >=kde-plasma/libkscreen-6.8.3:6/8= >=kde-plasma/libplasma-6.8.3:6/8= >=kde-frameworks/kimageformats-6.30.0:6[avif] >=kde-frameworks/kitemmodels-6.30.0:6 >=kde-plasma/kglobalacceld-6.8.3:6 >=kde-plasma/plasma5support-6.8.3:6 || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 !kde-plasma/kscreen:5 >=sys-libs/glibc-2.43-r4
+RDEPEND: >=dev-qt/qtbase-6.11.2:6/6.11.3=[dbus,gui,wayland,widgets] >=dev-qt/qtdeclarative-6.11.2:6[widgets] >=kde-frameworks/kcmutils-6.30.0:6 >=kde-frameworks/kconfig-6.30.0:6 >=kde-frameworks/kcoreaddons-6.30.0:6 >=kde-frameworks/kcrash-6.30.0:6 >=kde-frameworks/kdbusaddons-6.30.0:6 >=kde-frameworks/ki18n-6.30.0:6 >=kde-frameworks/ksvg-6.30.0:6 >=kde-frameworks/kwindowsystem-6.30.0:6 >=kde-frameworks/kxmlgui-6.30.0:6 >=kde-plasma/layer-shell-qt-6.8.3:6 >=kde-plasma/libkscreen-6.8.3:6/8= >=kde-plasma/libplasma-6.8.3:6/8= >=kde-frameworks/kimageformats-6.30.0:6[avif] >=kde-frameworks/kitemmodels-6.30.0:6 >=kde-plasma/kglobalacceld-6.8.3:6 >=kde-plasma/plasma5support-6.8.3:6 || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 !kde-plasma/kscreen:5 >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libKF6ConfigCore.so.6 libKF6ConfigGui.so.6 libKF6CoreAddons.so.6 libKF6Crash.so.6 libKF6I18n.so.6 libKF6I18nQml.so.6 libKF6KCMUtilsCore.so.6 libKF6KCMUtilsQuick.so.6 libKF6Screen.so.8 libKF6ScreenDpms.so.8 libKF6WindowSystem.so.6 libLayerShellQtInterface.so.6 libPlasma.so.8 libQt6Core.so.6 libQt6DBus.so.6 libQt6Gui.so.6 libQt6Qml.so.6 libQt6Quick.so.6 libQt6WaylandClient.so.6 libc.so.6 libgcc_s.so.1 libm.so.6 libstdc++.so.6 libwayland-client.so.0
 RESTRICT: test
-SHA1: 6c295e3d44bd0057e5c9cd0674779d7569c78f72
-SIZE: 2222080
+SHA1: f7c3d42eed707bc2268bbe06031f66fec9dad422
+SIZE: 2181120
 SLOT: 6
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1795574019
+MTIME: 1796093778
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -30192,27 +30213,28 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: dev-util/intltool >=kde-frameworks/kcmutils-6.30.0:6 virtual/pkgconfig dev-util/wayland-scanner app-alternatives/ninja >=dev-build/cmake-3.28.5 >=kde-frameworks/kdoctools-6.30.0:6 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.30.0:*
-BUILD_ID: 2
-BUILD_TIME: 1795578921
+BUILD_ID: 3
+BUILD_TIME: 1796094883
 CPV: kde-plasma/plasma-desktop-6.8.3
 DEFINED_PHASES: compile configure info install nofetch postinst postrm preinst prepare test unpack
-DEPEND: >=dev-qt/qt5compat-6.11.2:6[qml] >=dev-qt/qtbase-6.11.2:6/6.12.1=[concurrent,dbus,gui,network,sql,wayland,widgets,xml,X] >=dev-qt/qtdeclarative-6.11.2:6 >=dev-qt/qtshadertools-6.11.2:6 >=dev-qt/qtsvg-6.11.2:6 >=kde-frameworks/attica-6.30.0:6 >=kde-frameworks/karchive-6.30.0:6 >=kde-frameworks/kauth-6.30.0:6 >=kde-frameworks/kbookmarks-6.30.0:6 >=kde-frameworks/kcmutils-6.30.0:6 >=kde-frameworks/kcodecs-6.30.0:6 >=kde-frameworks/kcompletion-6.30.0:6 >=kde-frameworks/kconfig-6.30.0:6 >=kde-frameworks/kconfigwidgets-6.30.0:6 >=kde-frameworks/kcoreaddons-6.30.0:6 >=kde-frameworks/kcrash-6.30.0:6 >=kde-frameworks/kdbusaddons-6.30.0:6 >=kde-frameworks/kded-6.30.0:6 >=kde-frameworks/kglobalaccel-6.30.0:6 >=kde-frameworks/kguiaddons-6.30.0:6 >=kde-frameworks/ki18n-6.30.0:6 >=kde-frameworks/kiconthemes-6.30.0:6 >=kde-frameworks/kio-6.30.0:6 >=kde-frameworks/kitemmodels-6.30.0:6 >=kde-frameworks/kitemviews-6.30.0:6 >=kde-frameworks/kjobwidgets-6.30.0:6 >=kde-frameworks/knewstuff-6.30.0:6 >=kde-frameworks/knotifications-6.30.0:6 >=kde-frameworks/knotifyconfig-6.30.0:6 >=kde-frameworks/kpackage-6.30.0:6 >=kde-frameworks/kparts-6.30.0:6 >=kde-frameworks/krunner-6.30.0:6 >=kde-frameworks/kservice-6.30.0:6 >=kde-frameworks/ksvg-6.30.0:6 >=kde-frameworks/kwidgetsaddons-6.30.0:6 >=kde-frameworks/kwindowsystem-6.30.0:6[X(-)] >=kde-frameworks/kxmlgui-6.30.0:6 >=kde-frameworks/solid-6.30.0:6 >=kde-frameworks/sonnet-6.30.0:6 >=kde-plasma/kwin-6.8.3:6 >=kde-plasma/libksysguard-6.8.3:6 >=kde-plasma/libplasma-6.8.3:6/8= >=kde-plasma/plasma-activities-6.8.3:6/7= >=kde-plasma/plasma-activities-stats-6.8.3:6 >=kde-plasma/plasma-workspace-6.8.3:6[screencast] >=kde-plasma/plasma5support-6.8.3:6 virtual/libudev:0/1= x11-libs/libX11 x11-libs/libxcb x11-libs/libxkbcommon x11-libs/libxkbfile dev-libs/libwacom:0/9= dev-libs/wayland media-libs/libcanberra media-libs/libsdl2[joystick] >=kde-frameworks/baloo-6.30.0:6 dev-libs/boost x11-base/xorg-proto >=dev-libs/wayland-protocols-1.44 dev-qt/qtbase:6
+DEPEND: >=dev-qt/qt5compat-6.11.2:6[qml] >=dev-qt/qtbase-6.11.2:6/6.11.3=[concurrent,dbus,gui,network,sql,wayland,widgets,xml,X] >=dev-qt/qtdeclarative-6.11.2:6 >=dev-qt/qtshadertools-6.11.2:6 >=dev-qt/qtsvg-6.11.2:6 >=kde-frameworks/attica-6.30.0:6 >=kde-frameworks/karchive-6.30.0:6 >=kde-frameworks/kauth-6.30.0:6 >=kde-frameworks/kbookmarks-6.30.0:6 >=kde-frameworks/kcmutils-6.30.0:6 >=kde-frameworks/kcodecs-6.30.0:6 >=kde-frameworks/kcompletion-6.30.0:6 >=kde-frameworks/kconfig-6.30.0:6 >=kde-frameworks/kconfigwidgets-6.30.0:6 >=kde-frameworks/kcoreaddons-6.30.0:6 >=kde-frameworks/kcrash-6.30.0:6 >=kde-frameworks/kdbusaddons-6.30.0:6 >=kde-frameworks/kded-6.30.0:6 >=kde-frameworks/kglobalaccel-6.30.0:6 >=kde-frameworks/kguiaddons-6.30.0:6 >=kde-frameworks/ki18n-6.30.0:6 >=kde-frameworks/kiconthemes-6.30.0:6 >=kde-frameworks/kio-6.30.0:6 >=kde-frameworks/kitemmodels-6.30.0:6 >=kde-frameworks/kitemviews-6.30.0:6 >=kde-frameworks/kjobwidgets-6.30.0:6 >=kde-frameworks/knewstuff-6.30.0:6 >=kde-frameworks/knotifications-6.30.0:6 >=kde-frameworks/knotifyconfig-6.30.0:6 >=kde-frameworks/kpackage-6.30.0:6 >=kde-frameworks/kparts-6.30.0:6 >=kde-frameworks/krunner-6.30.0:6 >=kde-frameworks/kservice-6.30.0:6 >=kde-frameworks/ksvg-6.30.0:6 >=kde-frameworks/kwidgetsaddons-6.30.0:6 >=kde-frameworks/kwindowsystem-6.30.0:6[X(-)] >=kde-frameworks/kxmlgui-6.30.0:6 >=kde-frameworks/solid-6.30.0:6 >=kde-frameworks/sonnet-6.30.0:6 >=kde-plasma/kwin-6.8.3:6 >=kde-plasma/libksysguard-6.8.3:6 >=kde-plasma/libplasma-6.8.3:6/8= >=kde-plasma/plasma-activities-6.8.3:6/7= >=kde-plasma/plasma-activities-stats-6.8.3:6 >=kde-plasma/plasma-workspace-6.8.3:6[screencast] >=kde-plasma/plasma5support-6.8.3:6 virtual/libudev:0/1= x11-libs/libX11 x11-libs/libxcb x11-libs/libxkbcommon x11-libs/libxkbfile dev-libs/libwacom:0/9= dev-libs/wayland media-libs/libcanberra media-libs/libsdl2[joystick] >=kde-frameworks/baloo-6.30.0:6 dev-libs/boost x11-base/xorg-proto >=dev-libs/wayland-protocols-1.44 dev-qt/qtbase:6
 EAPI: 8
 IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
 IUSE: ibus input_devices_wacom scim screencast sdl +semantic-desktop webengine debug +handbook test
 KEYWORDS: ~amd64 ~arm64
 LICENSE: GPL-2
-MD5: 942ba0622bfb8bcdf55068a0b1995496
-PATH: pkgs-kde-plasma/plasma-desktop-6.8.3-2.gpkg.tar
+MD5: 4a7b826f899584325b9fbee419111ce5
+PATH: pkgs-kde-plasma/plasma-desktop-6.8.3-3.gpkg.tar
 PROVIDES: x86_64: device_automounter.so kcm_access.so kcm_activities.so kcm_baloofile.so kcm_clock.so kcm_desktoppaths.so kcm_device_automounter.so kcm_gamecontroller.so kcm_kded.so kcm_keyboard.so kcm_keys.so kcm_krunnersettings.so kcm_landingpage.so kcm_mouse.so kcm_plasmasearch.so kcm_qtquicksettings.so kcm_recentFiles.so kcm_smserver.so kcm_solid_actions.so kcm_spellchecking.so kcm_splashscreen.so kcm_tablet.so kcm_touchpad.so kcm_touchscreen.so kcm_workspace.so krunner_keys.so krunner_kwin.so krunner_plasma-desktop.so libEmojierDeclarativePlugin.so libactivityswitcherextensionplugin.so libfolderplugin.so libkcm_keyboard_declarative.so libkglobalaccelmodel.so.6 org.kde.panel.so org.kde.plasma.dwellclicker.so org.kde.plasma.keyboardlayout.so org.kde.plasma.kicker.so org.kde.plasma.kickoff.so org.kde.plasma.kimpanel.so org.kde.plasma.pager.so org.kde.plasma.showActivityManager.so org.kde.plasma.showdesktop.so org.kde.plasma.taskmanager.so org.kde.plasma.trash.so org.kde.plasma.windowlist.so screenreader.so
-RDEPEND: >=dev-qt/qt5compat-6.11.2:6[qml] >=dev-qt/qtbase-6.11.2:6/6.12.1=[concurrent,dbus,gui,network,sql,wayland,widgets,xml,X] >=dev-qt/qtdeclarative-6.11.2:6 >=dev-qt/qtshadertools-6.11.2:6 >=dev-qt/qtsvg-6.11.2:6 >=kde-frameworks/attica-6.30.0:6 >=kde-frameworks/karchive-6.30.0:6 >=kde-frameworks/kauth-6.30.0:6 >=kde-frameworks/kbookmarks-6.30.0:6 >=kde-frameworks/kcmutils-6.30.0:6 >=kde-frameworks/kcodecs-6.30.0:6 >=kde-frameworks/kcompletion-6.30.0:6 >=kde-frameworks/kconfig-6.30.0:6 >=kde-frameworks/kconfigwidgets-6.30.0:6 >=kde-frameworks/kcoreaddons-6.30.0:6 >=kde-frameworks/kcrash-6.30.0:6 >=kde-frameworks/kdbusaddons-6.30.0:6 >=kde-frameworks/kded-6.30.0:6 >=kde-frameworks/kglobalaccel-6.30.0:6 >=kde-frameworks/kguiaddons-6.30.0:6 >=kde-frameworks/ki18n-6.30.0:6 >=kde-frameworks/kiconthemes-6.30.0:6 >=kde-frameworks/kio-6.30.0:6 >=kde-frameworks/kitemmodels-6.30.0:6 >=kde-frameworks/kitemviews-6.30.0:6 >=kde-frameworks/kjobwidgets-6.30.0:6 >=kde-frameworks/knewstuff-6.30.0:6 >=kde-frameworks/knotifications-6.30.0:6 >=kde-frameworks/knotifyconfig-6.30.0:6 >=kde-frameworks/kpackage-6.30.0:6 >=kde-frameworks/kparts-6.30.0:6 >=kde-frameworks/krunner-6.30.0:6 >=kde-frameworks/kservice-6.30.0:6 >=kde-frameworks/ksvg-6.30.0:6 >=kde-frameworks/kwidgetsaddons-6.30.0:6 >=kde-frameworks/kwindowsystem-6.30.0:6[X(-)] >=kde-frameworks/kxmlgui-6.30.0:6 >=kde-frameworks/solid-6.30.0:6 >=kde-frameworks/sonnet-6.30.0:6 >=kde-plasma/kwin-6.8.3:6 >=kde-plasma/libksysguard-6.8.3:6 >=kde-plasma/libplasma-6.8.3:6/8= >=kde-plasma/plasma-activities-6.8.3:6/7= >=kde-plasma/plasma-activities-stats-6.8.3:6 >=kde-plasma/plasma-workspace-6.8.3:6[screencast] >=kde-plasma/plasma5support-6.8.3:6 virtual/libudev:0/1= x11-libs/libX11 x11-libs/libxcb x11-libs/libxkbcommon x11-libs/libxkbfile dev-libs/libwacom:0/9= dev-libs/wayland media-libs/libcanberra media-libs/libsdl2[joystick] >=kde-frameworks/baloo-6.30.0:6 dev-libs/kirigami-addons:6 >=kde-frameworks/kirigami-6.30.0:6 >=kde-plasma/kwin-6.8.3:6[X(-)] >=kde-plasma/plasma-mimeapps-list-3 media-fonts/noto-emoji sys-apps/util-linux x11-apps/setxkbmap x11-misc/xdg-user-dirs >=kde-plasma/kpipewire-6.8.3:6 || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 !kde-plasma/plasma-desktop:5 >=sys-libs/glibc-2.43-r4
+RDEPEND: >=dev-qt/qt5compat-6.11.2:6[qml] >=dev-qt/qtbase-6.11.2:6/6.11.3=[concurrent,dbus,gui,network,sql,wayland,widgets,xml,X] >=dev-qt/qtdeclarative-6.11.2:6 >=dev-qt/qtshadertools-6.11.2:6 >=dev-qt/qtsvg-6.11.2:6 >=kde-frameworks/attica-6.30.0:6 >=kde-frameworks/karchive-6.30.0:6 >=kde-frameworks/kauth-6.30.0:6 >=kde-frameworks/kbookmarks-6.30.0:6 >=kde-frameworks/kcmutils-6.30.0:6 >=kde-frameworks/kcodecs-6.30.0:6 >=kde-frameworks/kcompletion-6.30.0:6 >=kde-frameworks/kconfig-6.30.0:6 >=kde-frameworks/kconfigwidgets-6.30.0:6 >=kde-frameworks/kcoreaddons-6.30.0:6 >=kde-frameworks/kcrash-6.30.0:6 >=kde-frameworks/kdbusaddons-6.30.0:6 >=kde-frameworks/kded-6.30.0:6 >=kde-frameworks/kglobalaccel-6.30.0:6 >=kde-frameworks/kguiaddons-6.30.0:6 >=kde-frameworks/ki18n-6.30.0:6 >=kde-frameworks/kiconthemes-6.30.0:6 >=kde-frameworks/kio-6.30.0:6 >=kde-frameworks/kitemmodels-6.30.0:6 >=kde-frameworks/kitemviews-6.30.0:6 >=kde-frameworks/kjobwidgets-6.30.0:6 >=kde-frameworks/knewstuff-6.30.0:6 >=kde-frameworks/knotifications-6.30.0:6 >=kde-frameworks/knotifyconfig-6.30.0:6 >=kde-frameworks/kpackage-6.30.0:6 >=kde-frameworks/kparts-6.30.0:6 >=kde-frameworks/krunner-6.30.0:6 >=kde-frameworks/kservice-6.30.0:6 >=kde-frameworks/ksvg-6.30.0:6 >=kde-frameworks/kwidgetsaddons-6.30.0:6 >=kde-frameworks/kwindowsystem-6.30.0:6[X(-)] >=kde-frameworks/kxmlgui-6.30.0:6 >=kde-frameworks/solid-6.30.0:6 >=kde-frameworks/sonnet-6.30.0:6 >=kde-plasma/kwin-6.8.3:6 >=kde-plasma/libksysguard-6.8.3:6 >=kde-plasma/libplasma-6.8.3:6/8= >=kde-plasma/plasma-activities-6.8.3:6/7= >=kde-plasma/plasma-activities-stats-6.8.3:6 >=kde-plasma/plasma-workspace-6.8.3:6[screencast] >=kde-plasma/plasma5support-6.8.3:6 virtual/libudev:0/1= x11-libs/libX11 x11-libs/libxcb x11-libs/libxkbcommon x11-libs/libxkbfile dev-libs/libwacom:0/9= dev-libs/wayland media-libs/libcanberra media-libs/libsdl2[joystick] >=kde-frameworks/baloo-6.30.0:6 dev-libs/kirigami-addons:6 >=kde-frameworks/kirigami-6.30.0:6 >=kde-plasma/kwin-6.8.3:6[X(-)] >=kde-plasma/plasma-mimeapps-list-3 media-fonts/noto-emoji sys-apps/util-linux x11-apps/setxkbmap x11-misc/xdg-user-dirs >=kde-plasma/kpipewire-6.8.3:6 || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 !kde-plasma/plasma-desktop:5 >=sys-libs/glibc-2.43-r4
+REPO_REVISIONS: {"gentoo": "f10863c4cc4fbe3ba44424f148cc2141e966d26f"}
 REQUIRES: x86_64: libKF6AuthCore.so.6 libKF6Baloo.so.6 libKF6Bookmarks.so.6 libKF6Codecs.so.6 libKF6Completion.so.6 libKF6ConfigCore.so.6 libKF6ConfigGui.so.6 libKF6ConfigWidgets.so.6 libKF6CoreAddons.so.6 libKF6Crash.so.6 libKF6DBusAddons.so.6 libKF6GlobalAccel.so.6 libKF6GuiAddons.so.6 libKF6I18n.so.6 libKF6IconWidgets.so.6 libKF6JobWidgets.so.6 libKF6KCMUtils.so.6 libKF6KCMUtilsCore.so.6 libKF6KCMUtilsQuick.so.6 libKF6KIOCore.so.6 libKF6KIOFileWidgets.so.6 libKF6KIOGui.so.6 libKF6KIOWidgets.so.6 libKF6NewStuffCore.so.6 libKF6Notifications.so.6 libKF6NotifyConfig.so.6 libKF6Package.so.6 libKF6Runner.so.6 libKF6Service.so.6 libKF6Solid.so.6 libKF6SonnetCore.so.6 libKF6SonnetUi.so.6 libKF6Svg.so.6 libKF6WidgetsAddons.so.6 libKF6WindowSystem.so.6 libKF6XmlGui.so.6 libPlasma.so.8 libPlasmaActivities.so.7 libPlasmaActivitiesStats.so.1 libPlasmaQuick.so.8 libQt6Core.so.6 libQt6DBus.so.6 libQt6Gui.so.6 libQt6Qml.so.6 libQt6Quick.so.6 libQt6QuickWidgets.so.6 libQt6Sql.so.6 libQt6WaylandClient.so.6 libQt6Widgets.so.6 libQt6Xml.so.6 libSDL2-2.0.so.0 libX11.so.6 libc.so.6 libcanberra.so.0 libklookandfeel.so.6 libkworkspace6.so.6 libm.so.6 libnotificationmanager.so.1 libpolkit-qt6-core-1.so.1 libprocesscore.so.11 libstdc++.so.6 libtaskmanager.so.6 libudev.so.1 libwacom.so.9 libwayland-client.so.0 libxkbcommon.so.0 libxkbfile.so.1 libxkbregistry.so.0
 RESTRICT: test test
-SHA1: 802380885338c52423f92eec33736d5c0ccf8499
-SIZE: 21811200
+SHA1: a3ce8b4658ed9b5375241f57ff48c75f39e08a4b
+SIZE: 21463040
 SLOT: 6
 USE: abi_x86_64 amd64 elibc_glibc handbook input_devices_wacom kernel_linux screencast sdl semantic-desktop
-MTIME: 1795578924
+MTIME: 1796094886
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -30615,27 +30637,26 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: >=dev-qt/qtbase-6.11.2:6[wayland] dev-util/wayland-scanner virtual/pkgconfig app-alternatives/ninja >=dev-build/cmake-3.28.5 >=kde-frameworks/kdoctools-6.30.0:6 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.30.0:*
-BUILD_ID: 2
-BUILD_TIME: 1795579262
+BUILD_ID: 3
+BUILD_TIME: 1796093837
 CPV: kde-plasma/spectacle-6.8.3
 DEFINED_PHASES: compile configure info install nofetch postinst postrm preinst prepare test unpack
-DEPEND: app-text/tesseract:0/5= dev-libs/wayland >=dev-qt/qtbase-6.11.2:6/6.12.1=[concurrent,dbus,gui,wayland,widgets] >=dev-qt/qtdeclarative-6.11.2:6 >=dev-qt/qtmultimedia-6.11.2:6[qml] >=kde-frameworks/kconfig-6.30.0:6 >=kde-frameworks/kconfigwidgets-6.30.0:6 >=kde-frameworks/kcoreaddons-6.30.0:6 >=kde-frameworks/kcrash-6.30.0:6 >=kde-frameworks/kdbusaddons-6.30.0:6 >=kde-frameworks/kglobalaccel-6.30.0:6 >=kde-frameworks/kguiaddons-6.30.0:6 >=kde-frameworks/ki18n-6.30.0:6 >=kde-frameworks/kio-6.30.0:6 >=kde-frameworks/kirigami-6.30.0:6 >=kde-frameworks/knotifications-6.30.0:6 >=kde-frameworks/kservice-6.30.0:6 >=kde-frameworks/kstatusnotifieritem-6.30.0:6 >=kde-frameworks/kwidgetsaddons-6.30.0:6 >=kde-frameworks/kwindowsystem-6.30.0:6[X] >=kde-frameworks/kxmlgui-6.30.0:6 >=kde-frameworks/prison-6.30.0:6 >=kde-plasma/kpipewire-6.8.3:6 >=kde-plasma/layer-shell-qt-6.8.3:6 >=media-libs/kquickimageeditor-0.7.0.1:6 >=dev-qt/qtbase-6.11.2:6[X] x11-libs/libxcb x11-libs/libXrandr x11-libs/xcb-util x11-libs/xcb-util-cursor x11-libs/xcb-util-image >=dev-libs/plasma-wayland-protocols-1.23.0 dev-qt/qtbase:6
+DEPEND: app-text/tesseract:0/5= dev-libs/wayland >=dev-qt/qtbase-6.11.2:6/6.11.3=[concurrent,dbus,gui,wayland,widgets] >=dev-qt/qtdeclarative-6.11.2:6 >=dev-qt/qtmultimedia-6.11.2:6[qml] >=kde-frameworks/kconfig-6.30.0:6 >=kde-frameworks/kconfigwidgets-6.30.0:6 >=kde-frameworks/kcoreaddons-6.30.0:6 >=kde-frameworks/kcrash-6.30.0:6 >=kde-frameworks/kdbusaddons-6.30.0:6 >=kde-frameworks/kglobalaccel-6.30.0:6 >=kde-frameworks/kguiaddons-6.30.0:6 >=kde-frameworks/ki18n-6.30.0:6 >=kde-frameworks/kio-6.30.0:6 >=kde-frameworks/kirigami-6.30.0:6 >=kde-frameworks/knotifications-6.30.0:6 >=kde-frameworks/kservice-6.30.0:6 >=kde-frameworks/kstatusnotifieritem-6.30.0:6 >=kde-frameworks/kwidgetsaddons-6.30.0:6 >=kde-frameworks/kwindowsystem-6.30.0:6[X] >=kde-frameworks/kxmlgui-6.30.0:6 >=kde-frameworks/prison-6.30.0:6 >=kde-plasma/kpipewire-6.8.3:6 >=kde-plasma/layer-shell-qt-6.8.3:6 >=media-libs/kquickimageeditor-0.7.0.1:6 >=dev-qt/qtbase-6.11.2:6[X] x11-libs/libxcb x11-libs/libXrandr x11-libs/xcb-util x11-libs/xcb-util-cursor x11-libs/xcb-util-image >=dev-libs/plasma-wayland-protocols-1.23.0 dev-qt/qtbase:6
 EAPI: 8
 IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
 IUSE: share X debug +handbook test
 KEYWORDS: ~amd64 ~arm64
 LICENSE: LGPL-2+ FDL-1.3
-MD5: 28056abe75f4495121f761cc968c74d7
-PATH: pkgs-kde-plasma/spectacle-6.8.3-2.gpkg.tar
-RDEPEND: app-text/tesseract:0/5= dev-libs/wayland >=dev-qt/qtbase-6.11.2:6/6.12.1=[concurrent,dbus,gui,wayland,widgets] >=dev-qt/qtdeclarative-6.11.2:6 >=dev-qt/qtmultimedia-6.11.2:6[qml] >=kde-frameworks/kconfig-6.30.0:6 >=kde-frameworks/kconfigwidgets-6.30.0:6 >=kde-frameworks/kcoreaddons-6.30.0:6 >=kde-frameworks/kcrash-6.30.0:6 >=kde-frameworks/kdbusaddons-6.30.0:6 >=kde-frameworks/kglobalaccel-6.30.0:6 >=kde-frameworks/kguiaddons-6.30.0:6 >=kde-frameworks/ki18n-6.30.0:6 >=kde-frameworks/kio-6.30.0:6 >=kde-frameworks/kirigami-6.30.0:6 >=kde-frameworks/knotifications-6.30.0:6 >=kde-frameworks/kservice-6.30.0:6 >=kde-frameworks/kstatusnotifieritem-6.30.0:6 >=kde-frameworks/kwidgetsaddons-6.30.0:6 >=kde-frameworks/kwindowsystem-6.30.0:6[X] >=kde-frameworks/kxmlgui-6.30.0:6 >=kde-frameworks/prison-6.30.0:6 >=kde-plasma/kpipewire-6.8.3:6 >=kde-plasma/layer-shell-qt-6.8.3:6 >=media-libs/kquickimageeditor-0.7.0.1:6 >=dev-qt/qtbase-6.11.2:6[X] x11-libs/libxcb x11-libs/libXrandr x11-libs/xcb-util x11-libs/xcb-util-cursor x11-libs/xcb-util-image >=dev-qt/qtimageformats-6.11.2:6 >=dev-qt/qtsvg-6.11.2:6 >=kde-frameworks/kimageformats-6.30.0:6 || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 !kde-plasma/spectacle:5 >=sys-libs/glibc-2.43-r4
-REPO_REVISIONS: {"gentoo": "72c292a26348fe3752c8792d99f52983dbf84b71"}
+MD5: 1844d2d86c823e0d5449fb4ac8c71e1c
+PATH: pkgs-kde-plasma/spectacle-6.8.3-3.gpkg.tar
+RDEPEND: app-text/tesseract:0/5= dev-libs/wayland >=dev-qt/qtbase-6.11.2:6/6.11.3=[concurrent,dbus,gui,wayland,widgets] >=dev-qt/qtdeclarative-6.11.2:6 >=dev-qt/qtmultimedia-6.11.2:6[qml] >=kde-frameworks/kconfig-6.30.0:6 >=kde-frameworks/kconfigwidgets-6.30.0:6 >=kde-frameworks/kcoreaddons-6.30.0:6 >=kde-frameworks/kcrash-6.30.0:6 >=kde-frameworks/kdbusaddons-6.30.0:6 >=kde-frameworks/kglobalaccel-6.30.0:6 >=kde-frameworks/kguiaddons-6.30.0:6 >=kde-frameworks/ki18n-6.30.0:6 >=kde-frameworks/kio-6.30.0:6 >=kde-frameworks/kirigami-6.30.0:6 >=kde-frameworks/knotifications-6.30.0:6 >=kde-frameworks/kservice-6.30.0:6 >=kde-frameworks/kstatusnotifieritem-6.30.0:6 >=kde-frameworks/kwidgetsaddons-6.30.0:6 >=kde-frameworks/kwindowsystem-6.30.0:6[X] >=kde-frameworks/kxmlgui-6.30.0:6 >=kde-frameworks/prison-6.30.0:6 >=kde-plasma/kpipewire-6.8.3:6 >=kde-plasma/layer-shell-qt-6.8.3:6 >=media-libs/kquickimageeditor-0.7.0.1:6 >=dev-qt/qtbase-6.11.2:6[X] x11-libs/libxcb x11-libs/libXrandr x11-libs/xcb-util x11-libs/xcb-util-cursor x11-libs/xcb-util-image >=dev-qt/qtimageformats-6.11.2:6 >=dev-qt/qtsvg-6.11.2:6 >=kde-frameworks/kimageformats-6.30.0:6 || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 !kde-plasma/spectacle:5 >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libKF6ConfigCore.so.6 libKF6ConfigGui.so.6 libKF6ConfigWidgets.so.6 libKF6CoreAddons.so.6 libKF6Crash.so.6 libKF6DBusAddons.so.6 libKF6GlobalAccel.so.6 libKF6GuiAddons.so.6 libKF6I18n.so.6 libKF6I18nQml.so.6 libKF6JobWidgets.so.6 libKF6KIOCore.so.6 libKF6KIOGui.so.6 libKF6KIOWidgets.so.6 libKF6Notifications.so.6 libKF6PrisonScanner.so.6 libKF6Service.so.6 libKF6StatusNotifierItem.so.6 libKF6WidgetsAddons.so.6 libKF6WindowSystem.so.6 libKF6XmlGui.so.6 libKPipeWireRecord.so.6 libKQuickImageEditor.so.1 libKirigamiPlatform.so.6 libLayerShellQtInterface.so.6 libQt6Core.so.6 libQt6DBus.so.6 libQt6Gui.so.6 libQt6PrintSupport.so.6 libQt6Qml.so.6 libQt6Quick.so.6 libQt6WaylandClient.so.6 libQt6Widgets.so.6 libc.so.6 libgcc_s.so.1 libm.so.6 libstdc++.so.6 libtesseract.so.5 libwayland-client.so.0 libxcb-cursor.so.0 libxcb-image.so.0 libxcb-randr.so.0 libxcb-util.so.1 libxcb-xfixes.so.0 libxcb.so.1
 RESTRICT: test
-SHA1: 5b2408c0f39f8048219e9d9f3234a3e4319ab586
-SIZE: 2631680
+SHA1: c214de1e3167596c6cf3d8b8b7a3f58998fedc30
+SIZE: 2529280
 SLOT: 6
 USE: X abi_x86_64 amd64 elibc_glibc handbook kernel_linux
-MTIME: 1795579263
+MTIME: 1796093838
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -37229,6 +37250,28 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: dev-qt/qttools:6[linguist] app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1796093540
+CPV: media-sound/qsampler-1.0.0-r1
+DEFINED_PHASES: compile configure install postinst postrm preinst prepare test
+DEPEND: dev-qt/qtbase:6[gui,network,widgets] dev-qt/qtsvg:6 media-libs/alsa-lib media-libs/liblscp:0/0= x11-libs/libX11 media-libs/libgig:0/0=
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: debug +libgig
+KEYWORDS: amd64 ~x86
+LICENSE: GPL-2
+MD5: 091736b14569a7b7cefe5e60e16006af
+PATH: pkgs-media-sound/qsampler-1.0.0-r1-1.gpkg.tar
+RDEPEND: dev-qt/qtbase:6[gui,network,widgets] dev-qt/qtsvg:6 media-libs/alsa-lib media-libs/liblscp:0/0= x11-libs/libX11 media-libs/libgig:0/0= media-sound/linuxsampler >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libQt6Core.so.6 libQt6Gui.so.6 libQt6Network.so.6 libQt6Widgets.so.6 libc.so.6 libgcc_s.so.1 libgig.so.11 liblscp.so.6 libm.so.6 libstdc++.so.6
+SHA1: 44d67b923f29ae32f2eb37229c48ad93975d2db1
+SIZE: 419840
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux libgig
+MTIME: 1796093541
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-qt/qttools:6[linguist] app-alternatives/ninja >=dev-build/cmake-3.28.5
 BUILD_ID: 3
 BUILD_TIME: 1791251201
 CPV: media-sound/qsynth-1.0.2-r1
@@ -42318,6 +42361,29 @@ MTIME: 1794369346
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
+BUILD_ID: 1
+BUILD_TIME: 1796093496
+CPV: sys-auth/nss-mdns-0.15.1
+DEFINED_PHASES: compile configure install postinst prepare test
+DEPEND: >=net-dns/avahi-0.6.31-r2[abi_x86_64(-)]
+EAPI: 8
+IUSE: test abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: amd64 ~arm arm64 ~hppa ~mips ppc ~ppc64 ~riscv x86
+LICENSE: GPL-2+
+MD5: 38b033973ea8ac7d4fd804bd92f95049
+PATH: pkgs-sys-auth/nss-mdns-0.15.1-1.gpkg.tar
+PROVIDES: x86_64: libnss_mdns.so.2 libnss_mdns4.so.2 libnss_mdns4_minimal.so.2 libnss_mdns6.so.2 libnss_mdns6_minimal.so.2 libnss_mdns_minimal.so.2
+RDEPEND: >=net-dns/avahi-0.6.31-r2[abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6
+RESTRICT: test
+SHA1: c5feed8c42febb8921d11c1a6a482c69a5a6802f
+SIZE: 51200
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796093497
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: || ( ( dev-lang/python:3.14 dev-python/jinja2[python_targets_python3_14(-)] ) ( dev-lang/python:3.13 dev-python/jinja2[python_targets_python3_13(-)] ) ( dev-lang/python:3.12 dev-python/jinja2[python_targets_python3_12(-)] ) )
 BUILD_ID: 1
 BUILD_TIME: 1791071264
@@ -46117,6 +46183,28 @@ SHA1: a4db74a5d2c7169562e5d34a5edc1d319de20843
 SIZE: 2897920
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1796091558
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-util/intltool-0.40 sys-devel/gettext virtual/pkgconfig app-arch/xz-utils
+BUILD_ID: 1
+BUILD_TIME: 1796093503
+CPV: x11-themes/gtk-engines-adwaita-3.28-r1
+DEFINED_PHASES: compile configure install test
+DEPEND: >=x11-libs/gtk+-2.24.15:2[abi_x86_64(-)]
+EAPI: 8
+IUSE: abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~x64-solaris
+LICENSE: LGPL-2.1+
+MD5: 49bde97de00cf206b0fc7bfbc09226a3
+PATH: pkgs-x11-themes/gtk-engines-adwaita-3.28-r1-1.gpkg.tar
+PROVIDES: x86_64: libadwaita.so
+RDEPEND: >=x11-libs/gtk+-2.24.15:2[abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libatk-1.0.so.0 libc.so.6 libcairo.so.2 libfontconfig.so.1 libfreetype.so.6 libgdk-x11-2.0.so.0 libgdk_pixbuf-2.0.so.0 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libgtk-x11-2.0.so.0 libharfbuzz.so.0 libpango-1.0.so.0 libpangocairo-1.0.so.0 libpangoft2-1.0.so.0
+SHA1: 4e64f303d33f87ec34d513e01ec282ed13c3188a
+SIZE: 368640
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796093505
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
