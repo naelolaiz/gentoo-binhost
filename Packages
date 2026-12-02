@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796197758
-PACKAGES: 2347
+TIMESTAMP: 1796198044
+PACKAGES: 2353
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -2398,6 +2398,27 @@ SHA1: b8d201511a87402460fc1ea635e0e3ba2416c0f1
 SIZE: 102400
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1794118122
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-perl/Locale-gettext sys-apps/help2man virtual/pkgconfig sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
+BUILD_ID: 1
+BUILD_TIME: 1796197994
+CPV: app-crypt/sbsigntools-0.9.5_p2
+DEFINED_PHASES: prepare
+DEPEND: dev-libs/openssl:0/4= sys-apps/util-linux sys-boot/gnu-efi sys-libs/binutils-libs
+EAPI: 8
+KEYWORDS: ~amd64 ~arm64 ~riscv ~x86
+LICENSE: GPL-3 LGPL-3 LGPL-2.1 CC0-1.0
+MD5: bb7f4ddfabd6e4e18146f1dc7c4b0468
+PATH: pkgs-app-crypt/sbsigntools-0.9.5_p2-1.gpkg.tar
+RDEPEND: dev-libs/openssl:0/4= sys-apps/util-linux >=sys-libs/glibc-2.43-r4
+REPO_REVISIONS: {"gentoo": "a4017361c0fdc11acd1aac84a06f1029f49c8001"}
+REQUIRES: x86_64: libc.so.6 libcrypto.so.4 libuuid.so.1
+SHA1: 72b933de94ca15c4c14815fc47bbbe1ec96a7502
+SIZE: 102400
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796197994
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -5273,6 +5294,27 @@ SHA1: 7cb3115b4364627fd4e9dc32d42eb133e6bb3a61
 SIZE: 133120
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1791278623
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-text/libpaper >=dev-python/puremagic-1.26[python_targets_python3_14(-)] >=dev-python/pypdf-4.3.0[python_targets_python3_14(-)] dev-python/argparse-manpage[python_targets_python3_14(-)] dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796197844
+CPV: app-text/psutils-3.3.17
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: app-text/libpaper dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15
+KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~ppc ~ppc64 ~riscv ~x86
+LICENSE: GPL-3+
+MD5: 2ba5f32f8dae6d416e161abcf632bfb2
+PATH: pkgs-app-text/psutils-3.3.17-1.gpkg.tar
+RDEPEND: app-text/libpaper >=dev-python/puremagic-1.26[python_targets_python3_14(-)] >=dev-python/pypdf-4.3.0[python_targets_python3_14(-)] dev-lang/python:3.14
+RESTRICT: test
+SHA1: f998e430ef10e99b608f541653b7913b21ca9fd9
+SIZE: 133120
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796197844
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -17220,6 +17262,29 @@ MTIME: 1795580693
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: dev-python/cffi[python_targets_python3_14(-)] app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-lang/python:3.14[threads(+)] >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796197852
+CPV: dev-python/pycryptodome-4.7.0
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-libs/gmp:0/10.4= dev-lang/python:3.14[threads(+)]
+EAPI: 8
+IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15 debug
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~arm64-macos ~x64-macos ~x64-solaris
+LICENSE: BSD-2 MIT Unlicense
+MD5: b8f263ddce09b5eb0dd9b30b42d870d9
+PATH: pkgs-dev-python/pycryptodome-4.7.0-1.gpkg.tar
+PROVIDES: x86_64: _ARC4.abi3.so _BLAKE2b.abi3.so _BLAKE2s.abi3.so _MD2.abi3.so _MD4.abi3.so _MD5.abi3.so _RIPEMD160.abi3.so _SHA1.abi3.so _SHA224.abi3.so _SHA224_shani.abi3.so _SHA256.abi3.so _SHA256_shani.abi3.so _SHA384.abi3.so _SHA512.abi3.so _Salsa20.abi3.so _Salsa20_avx2_bmi2.abi3.so _argon2_core.abi3.so _argon2_core_avx2_bmi2.abi3.so _base64.abi3.so _chacha20.abi3.so _chacha20_avx2_bmi2.abi3.so _cpuid_c.abi3.so _curve25519.abi3.so _ec_nat.abi3.so _ec_nat_bmi2_adx.abi3.so _ed25519.abi3.so _ghash_clmul.abi3.so _ghash_portable.abi3.so _k12.abi3.so _k12_avx2_bmi2.abi3.so _keccak.abi3.so _keccak_avx2_bmi2.abi3.so _mldsa.abi3.so _mldsa_avx2_bmi2.abi3.so _mlkem.abi3.so _mlkem_avx2_bmi2.abi3.so _nat.abi3.so _nat_bmi2_adx.abi3.so _pkcs1_decode.abi3.so _poly1305.abi3.so _raw_aegis.abi3.so _raw_aegis_aesni.abi3.so _raw_aes.abi3.so _raw_aesni.abi3.so _raw_arc2.abi3.so _raw_blowfish.abi3.so _raw_cast.abi3.so _raw_cbc.abi3.so _raw_cfb.abi3.so _raw_ctr.abi3.so _raw_des.abi3.so _raw_des3.abi3.so _raw_ecb.abi3.so _raw_eksblowfish.abi3.so _raw_ocb.abi3.so _raw_ofb.abi3.so _raw_xts.abi3.so _scrypt.abi3.so _slhdsa.abi3.so _slhdsa_avx2_bmi2.abi3.so _slhdsa_shani.abi3.so _strxor.abi3.so
+RDEPEND: dev-libs/gmp:0/10.4= dev-python/cffi[python_targets_python3_14(-)] dev-lang/python:3.14[threads(+)] >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6
+RESTRICT: test
+SHA1: c2a310b637103e2642f3f0e2e8375e3b69501c3a
+SIZE: 2641920
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796197853
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
 BUILD_ID: 1
 BUILD_TIME: 1792305952
@@ -17709,6 +17774,27 @@ SHA1: 2405cd066de7ff593412ab8f2d05d6a0aa280b22
 SIZE: 1525760
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1791277834
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/flit-core[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796197515
+CPV: dev-python/pyphen-0.19.0
+DEFINED_PHASES: compile configure install prepare test unpack
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15 verify-provenance
+KEYWORDS: ~amd64 ~arm64 ~riscv ~x86
+LICENSE: GPL-2+ LGPL-2+ MPL-1.1
+MD5: 8199857713069ca0841d8a4162c0cde4
+PATH: pkgs-dev-python/pyphen-0.19.0-1.gpkg.tar
+RDEPEND: dev-lang/python:3.14
+RESTRICT: test
+SHA1: 2f610117c44aedba72f11f8112c52e26980d7280
+SIZE: 1525760
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796197515
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -18561,6 +18647,28 @@ SHA1: 5341b9da062d28398687db868cc32052a9a74aa7
 SIZE: 573440
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1795755472
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796197528
+CPV: dev-python/regex-2026.11.30
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: doc python_targets_python3_12 python_targets_python3_13 python_targets_python3_14t python_targets_python3_14 python_targets_python3_15t python_targets_python3_15 debug
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~arm64-macos ~x64-macos
+LICENSE: Apache-2.0
+MD5: 088826feb99406c217e54b1a83cc9c64
+PATH: pkgs-dev-python/regex-2026.11.30-1.gpkg.tar
+PROVIDES: x86_64: _regex.cpython-314-x86_64-linux-gnu.so
+RDEPEND: dev-lang/python:3.14 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6
+SHA1: 84b7b3a29a9ef88a8ac3485c7c6b1809968c92bc
+SIZE: 573440
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796197529
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -27477,26 +27585,26 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 >=kde-frameworks/kdoctools-6.27.0:6 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.27.0:*
-BUILD_ID: 1
-BUILD_TIME: 1793958268
+BUILD_ID: 2
+BUILD_TIME: 1796197821
 CPV: kde-apps/kolourpaint-26.08.3
 DEFINED_PHASES: compile configure info install nofetch postinst postrm preinst prepare test unpack
 DEPEND: >=dev-qt/qtbase-6.11.2:6[gui,widgets] >=kde-frameworks/kconfig-6.27.0:6 >=kde-frameworks/kconfigwidgets-6.27.0:6 >=kde-frameworks/kcoreaddons-6.27.0:6 >=kde-frameworks/kcrash-6.27.0:6 >=kde-frameworks/kguiaddons-6.27.0:6 >=kde-frameworks/ki18n-6.27.0:6 >=kde-frameworks/kio-6.27.0:6 >=kde-frameworks/kjobwidgets-6.27.0:6 >=kde-frameworks/kservice-6.27.0:6 >=kde-frameworks/kwidgetsaddons-6.27.0:6 >=kde-frameworks/kxmlgui-6.27.0:6 dev-qt/qtbase:6
 EAPI: 8
 IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
 IUSE: scanner debug +handbook
-KEYWORDS: ~amd64 ~arm64 ~loong ~ppc64 ~riscv ~x86
+KEYWORDS: amd64 arm64 ~loong ~ppc64 ~riscv ~x86
 LICENSE: BSD-2 LGPL-2 LGPL-2+ || ( LGPL-2.1 LGPL-3 ) GPL-2 FDL-1.2
-MD5: 4e6dd3bbfa365ad40e3f1695add6a850
-PATH: pkgs-kde-apps/kolourpaint-26.08.3-1.gpkg.tar
+MD5: e220894a35defbf7db6bd51a357537e0
+PATH: pkgs-kde-apps/kolourpaint-26.08.3-2.gpkg.tar
 PROVIDES: x86_64: libkolourpaint_lgpl.so.5
-RDEPEND: >=dev-qt/qtbase-6.11.2:6[gui,widgets] >=kde-frameworks/kconfig-6.27.0:6 >=kde-frameworks/kconfigwidgets-6.27.0:6 >=kde-frameworks/kcoreaddons-6.27.0:6 >=kde-frameworks/kcrash-6.27.0:6 >=kde-frameworks/kguiaddons-6.27.0:6 >=kde-frameworks/ki18n-6.27.0:6 >=kde-frameworks/kio-6.27.0:6 >=kde-frameworks/kjobwidgets-6.27.0:6 >=kde-frameworks/kservice-6.27.0:6 >=kde-frameworks/kwidgetsaddons-6.27.0:6 >=kde-frameworks/kxmlgui-6.27.0:6 || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 !kde-apps/kolourpaint:5 >=sys-libs/glibc-2.43-r4
+RDEPEND: >=dev-qt/qtbase-6.11.2:6[gui,widgets] >=kde-frameworks/kconfig-6.27.0:6 >=kde-frameworks/kconfigwidgets-6.27.0:6 >=kde-frameworks/kcoreaddons-6.27.0:6 >=kde-frameworks/kcrash-6.27.0:6 >=kde-frameworks/kguiaddons-6.27.0:6 >=kde-frameworks/ki18n-6.27.0:6 >=kde-frameworks/kio-6.27.0:6 >=kde-frameworks/kjobwidgets-6.27.0:6 >=kde-frameworks/kservice-6.27.0:6 >=kde-frameworks/kwidgetsaddons-6.27.0:6 >=kde-frameworks/kxmlgui-6.27.0:6 !kde-apps/kolourpaint:5 || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libKF6ConfigCore.so.6 libKF6ConfigGui.so.6 libKF6ConfigWidgets.so.6 libKF6CoreAddons.so.6 libKF6Crash.so.6 libKF6GuiAddons.so.6 libKF6I18n.so.6 libKF6KIOCore.so.6 libKF6KIOFileWidgets.so.6 libKF6KIOGui.so.6 libKF6WidgetsAddons.so.6 libKF6XmlGui.so.6 libQt6Core.so.6 libQt6Gui.so.6 libQt6PrintSupport.so.6 libQt6Widgets.so.6 libc.so.6 libm.so.6 libstdc++.so.6
-SHA1: 64b1251d00a9a8222707333cf3c1e3ea084c8aa0
+SHA1: 80fd593d621558f01ea47b839ac8ff202442c64d
 SIZE: 5867520
 SLOT: 6
 USE: abi_x86_64 amd64 elibc_glibc handbook kernel_linux
-MTIME: 1793958271
+MTIME: 1796197823
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -28563,25 +28671,25 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.27.0:*
-BUILD_ID: 1
-BUILD_TIME: 1793956862
+BUILD_ID: 2
+BUILD_TIME: 1796197855
 CPV: kde-apps/signon-kwallet-extension-26.08.3
 DEFINED_PHASES: compile configure info install nofetch prepare test unpack
 DEPEND: >=kde-frameworks/kwallet-6.27.0:6 >=net-libs/signond-8.61-r100[qt6(+)] dev-qt/qtbase:6
 EAPI: 8
 IUSE: debug
-KEYWORDS: ~amd64 ~arm64
+KEYWORDS: amd64 arm64
 LICENSE: GPL-2+
-MD5: 44421cee411b4f67e3e80bcb793f75a5
-PATH: pkgs-kde-apps/signon-kwallet-extension-26.08.3-1.gpkg.tar
+MD5: fb6f35e810d233d69c2b31bff1fea6ff
+PATH: pkgs-kde-apps/signon-kwallet-extension-26.08.3-2.gpkg.tar
 PROVIDES: x86_64: libkeyring-kwallet.so
-RDEPEND: >=kde-frameworks/kwallet-6.27.0:6 >=net-libs/signond-8.61-r100[qt6(+)] || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 !kde-apps/signon-kwallet-extension:5 >=sys-libs/glibc-2.43-r4
+RDEPEND: >=kde-frameworks/kwallet-6.27.0:6 >=net-libs/signond-8.61-r100[qt6(+)] !kde-apps/signon-kwallet-extension:5 || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libKF6Wallet.so.6 libQt6Core.so.6 libc.so.6 libgcc_s.so.1 libsignon-extension.so.1 libstdc++.so.6
-SHA1: d4aadca316cff5b5a713fbafd1d1d96b100d2093
+SHA1: 0fdc4e3d1e59ba5b3a152de4e09a91b30eb4973d
 SIZE: 51200
 SLOT: 6
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1793956863
+MTIME: 1796197855
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -41491,25 +41599,25 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.27.0:*
-BUILD_ID: 1
-BUILD_TIME: 1793959601
+BUILD_ID: 2
+BUILD_TIME: 1796197934
 CPV: media-sound/audex-26.08.3
 DEFINED_PHASES: compile configure info install nofetch postinst postrm preinst prepare test unpack
 DEPEND: >=dev-qt/qtbase-6.11.2:6[dbus,gui,widgets,xml] >=dev-qt/qtdeclarative-6.11.2:6 >=kde-apps/libkcddb-26.08.3:6 >=kde-frameworks/kcmutils-6.27.0:6 >=kde-frameworks/kcompletion-6.27.0:6 >=kde-frameworks/kconfig-6.27.0:6 >=kde-frameworks/kconfigwidgets-6.27.0:6 >=kde-frameworks/kcoreaddons-6.27.0:6 >=kde-frameworks/kcrash-6.27.0:6 >=kde-frameworks/ki18n-6.27.0:6 >=kde-frameworks/kiconthemes-6.27.0:6 >=kde-frameworks/kio-6.27.0:6 >=kde-frameworks/ktextwidgets-6.27.0:6 >=kde-frameworks/kwidgetsaddons-6.27.0:6 >=kde-frameworks/kxmlgui-6.27.0:6 >=kde-frameworks/solid-6.27.0:6 dev-libs/libcdio:0/21= dev-libs/libcdio-paranoia:0/2= dev-qt/qtbase:6
 EAPI: 8
 IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
 IUSE: debug test
-KEYWORDS: ~amd64 ~arm64 ~loong ~ppc64 ~riscv ~x86
+KEYWORDS: amd64 arm64 ~loong ~ppc64 ~riscv ~x86
 LICENSE: GPL-3
-MD5: 7fd7dee8dc85b2b82b8d71a6e5eee992
-PATH: pkgs-media-sound/audex-26.08.3-1.gpkg.tar
-RDEPEND: >=dev-qt/qtbase-6.11.2:6[dbus,gui,widgets,xml] >=dev-qt/qtdeclarative-6.11.2:6 >=kde-apps/libkcddb-26.08.3:6 >=kde-frameworks/kcmutils-6.27.0:6 >=kde-frameworks/kcompletion-6.27.0:6 >=kde-frameworks/kconfig-6.27.0:6 >=kde-frameworks/kconfigwidgets-6.27.0:6 >=kde-frameworks/kcoreaddons-6.27.0:6 >=kde-frameworks/kcrash-6.27.0:6 >=kde-frameworks/ki18n-6.27.0:6 >=kde-frameworks/kiconthemes-6.27.0:6 >=kde-frameworks/kio-6.27.0:6 >=kde-frameworks/ktextwidgets-6.27.0:6 >=kde-frameworks/kwidgetsaddons-6.27.0:6 >=kde-frameworks/kxmlgui-6.27.0:6 >=kde-frameworks/solid-6.27.0:6 dev-libs/libcdio:0/21= dev-libs/libcdio-paranoia:0/2= || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 !media-sound/audex:5 >=sys-libs/glibc-2.43-r4
+MD5: fb587fa5db86f6275b8864ab2ea41491
+PATH: pkgs-media-sound/audex-26.08.3-2.gpkg.tar
+RDEPEND: >=dev-qt/qtbase-6.11.2:6[dbus,gui,widgets,xml] >=dev-qt/qtdeclarative-6.11.2:6 >=kde-apps/libkcddb-26.08.3:6 >=kde-frameworks/kcmutils-6.27.0:6 >=kde-frameworks/kcompletion-6.27.0:6 >=kde-frameworks/kconfig-6.27.0:6 >=kde-frameworks/kconfigwidgets-6.27.0:6 >=kde-frameworks/kcoreaddons-6.27.0:6 >=kde-frameworks/kcrash-6.27.0:6 >=kde-frameworks/ki18n-6.27.0:6 >=kde-frameworks/kiconthemes-6.27.0:6 >=kde-frameworks/kio-6.27.0:6 >=kde-frameworks/ktextwidgets-6.27.0:6 >=kde-frameworks/kwidgetsaddons-6.27.0:6 >=kde-frameworks/kxmlgui-6.27.0:6 >=kde-frameworks/solid-6.27.0:6 dev-libs/libcdio:0/21= dev-libs/libcdio-paranoia:0/2= !media-sound/audex:5 || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libKCddb6.so.5 libKF6ColorScheme.so.6 libKF6Completion.so.6 libKF6ConfigCore.so.6 libKF6ConfigGui.so.6 libKF6ConfigWidgets.so.6 libKF6CoreAddons.so.6 libKF6Crash.so.6 libKF6I18n.so.6 libKF6IconWidgets.so.6 libKF6KCMUtils.so.6 libKF6KIOCore.so.6 libKF6KIOWidgets.so.6 libKF6Solid.so.6 libKF6TextWidgets.so.6 libKF6WidgetsAddons.so.6 libKF6XmlGui.so.6 libQt6Core.so.6 libQt6DBus.so.6 libQt6Gui.so.6 libQt6Widgets.so.6 libQt6Xml.so.6 libc.so.6 libcdio_cdda.so.2 libcdio_paranoia.so.2 libstdc++.so.6
 RESTRICT: test
-SHA1: 35bff3e4d9da0243be4f1400d5f84b10f18c3d25
+SHA1: 89cc764a1ddf6ef6c90623751fb2b4b1bd996be4
 SIZE: 942080
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1793959602
+MTIME: 1796197935
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -48350,6 +48458,29 @@ SIZE: 757760
 SLOT: 0/92
 USE: abi_x86_64 acl amd64 elibc_glibc fuse kernel_linux mount-ntfs ntfsprogs xattr
 MTIME: 1796105208
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1796197509
+CPV: sys-fs/ntfs3g-2026.11.30-r1
+DEFINED_PHASES: configure install
+DEPEND: sys-apps/util-linux:0/0= sys-apps/attr
+EAPI: 8
+IUSE: acl debug +fuse +mount-ntfs ntfsdecrypt +ntfsprogs static-libs suid xattr
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~ppc ~ppc64 ~riscv ~sparc ~x86
+LICENSE: GPL-2
+MD5: 11a58aa8edeba1ae6238886d7889be0c
+PATH: pkgs-sys-fs/ntfs3g-2026.11.30-r1-1.gpkg.tar
+PROVIDES: x86_64: libntfs-3g.so.92
+RDEPEND: sys-apps/util-linux:0/0= >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libuuid.so.1
+SHA1: 96e0e766e155b02b28f94287ce0bce53bd8a49f6
+SIZE: 757760
+SLOT: 0/92
+USE: abi_x86_64 acl amd64 elibc_glibc fuse kernel_linux mount-ntfs ntfsprogs xattr
+MTIME: 1796197510
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
