@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796184055
-PACKAGES: 2291
+TIMESTAMP: 1796189490
+PACKAGES: 2296
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -32725,6 +32725,30 @@ MTIME: 1794377057
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.30.0:*
+BUILD_ID: 1
+BUILD_TIME: 1796189350
+CPV: kde-plasma/kdecoration-6.8.4
+DEFINED_PHASES: compile configure info install nofetch prepare test unpack
+DEPEND: >=dev-qt/qtbase-6.11.2:6[gui] >=kde-frameworks/ki18n-6.30.0:6 dev-qt/qtbase:6
+EAPI: 8
+IUSE: debug test
+KEYWORDS: ~amd64 ~arm64
+LICENSE: || ( LGPL-2.1 LGPL-3 )
+MD5: c6a28b2c493658d94c3038d38881c21e
+PATH: pkgs-kde-plasma/kdecoration-6.8.4-1.gpkg.tar
+PROVIDES: x86_64: libkdecorations3.so.6 libkdecorations3private.so.2
+RDEPEND: >=dev-qt/qtbase-6.11.2:6[gui] >=kde-frameworks/ki18n-6.30.0:6 || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 !kde-plasma/kdecoration:5 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libKF6I18n.so.6 libQt6Core.so.6 libQt6Gui.so.6 libc.so.6 libstdc++.so.6
+RESTRICT: test
+SHA1: 3d77dd074f62a0fc014ac77f9960c1e3091985fa
+SIZE: 153600
+SLOT: 6
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796189351
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 >=kde-frameworks/kdoctools-6.30.0:6 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.30.0:*
 BUILD_ID: 1
 BUILD_TIME: 1794391285
@@ -32768,6 +32792,28 @@ SHA1: 84bcd5f837d891e2509d0061f3500611a4eaa5fa
 SIZE: 61440
 USE: X abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1796082471
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.30.0:*
+BUILD_ID: 1
+BUILD_TIME: 1796189385
+CPV: kde-plasma/kdesu-gui-6.8.4
+DEFINED_PHASES: compile configure info install nofetch prepare test unpack
+DEPEND: >=dev-qt/qtbase-6.11.2:6/6.11.3=[gui,widgets] >=kde-frameworks/kconfig-6.30.0:6 >=kde-frameworks/kcoreaddons-6.30.0:6 >=kde-frameworks/kdesu-6.30.0:6 >=kde-frameworks/ki18n-6.30.0:6 >=kde-frameworks/kwidgetsaddons-6.30.0:6 >=kde-frameworks/kwindowsystem-6.30.0:6[X] dev-qt/qtbase:6
+EAPI: 8
+IUSE: X debug
+KEYWORDS: ~amd64 ~arm64
+LICENSE: GPL-2
+MD5: 12574f7be24ff27790b5535776f1425c
+PATH: pkgs-kde-plasma/kdesu-gui-6.8.4-1.gpkg.tar
+RDEPEND: >=dev-qt/qtbase-6.11.2:6/6.11.3=[gui,widgets] >=kde-frameworks/kconfig-6.30.0:6 >=kde-frameworks/kcoreaddons-6.30.0:6 >=kde-frameworks/kdesu-6.30.0:6 >=kde-frameworks/ki18n-6.30.0:6 >=kde-frameworks/kwidgetsaddons-6.30.0:6 >=kde-frameworks/kwindowsystem-6.30.0:6[X] !<kde-plasma/kde-cli-tools-6.1.4-r2:*[kdesu(+)] >=kde-plasma/kde-cli-tools-common-6.8.4 sys-apps/dbus[X] || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 !kde-plasma/kdesu-gui:5 >=sys-libs/glibc-2.43-r4
+REPO_REVISIONS: {"gentoo": "a4017361c0fdc11acd1aac84a06f1029f49c8001"}
+REQUIRES: x86_64: libKF6ConfigCore.so.6 libKF6CoreAddons.so.6 libKF6I18n.so.6 libKF6Su.so.6 libKF6WidgetsAddons.so.6 libKF6WindowSystem.so.6 libQt6Core.so.6 libQt6Gui.so.6 libQt6Widgets.so.6 libc.so.6 libstdc++.so.6
+SHA1: af467b44746eb84988bf6469d15921773cc33d8d
+SIZE: 61440
+USE: X abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796189385
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -33210,6 +33256,29 @@ MTIME: 1796082445
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: dev-util/wayland-scanner virtual/pkgconfig app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.30.0:*
+BUILD_ID: 1
+BUILD_TIME: 1796189330
+CPV: kde-plasma/layer-shell-qt-6.8.4
+DEFINED_PHASES: compile configure info install nofetch prepare test unpack
+DEPEND: >=dev-libs/wayland-1.15 >=dev-qt/qtbase-6.11.2:6/6.11.3=[gui,wayland] >=dev-qt/qtdeclarative-6.11.2:6 x11-libs/libxkbcommon dev-libs/wayland-protocols dev-qt/qtbase:6
+EAPI: 8
+IUSE: debug
+KEYWORDS: ~amd64 ~arm64
+LICENSE: LGPL-3+
+MD5: 9067aecc9bbe724fca839929a8d0a869
+PATH: pkgs-kde-plasma/layer-shell-qt-6.8.4-1.gpkg.tar
+PROVIDES: x86_64: libLayerShellQtInterface.so.6 libLayerShellQtQml.so liblayer-shell.so
+RDEPEND: >=dev-libs/wayland-1.15 >=dev-qt/qtbase-6.11.2:6/6.11.3=[gui,wayland] >=dev-qt/qtdeclarative-6.11.2:6 x11-libs/libxkbcommon || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 !kde-plasma/layer-shell-qt:5 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libQt6Core.so.6 libQt6Gui.so.6 libQt6Qml.so.6 libQt6WaylandClient.so.6 libc.so.6 libstdc++.so.6 libwayland-client.so.0
+SHA1: 35dcabfb9e221b333669905d8487304068495b7a
+SIZE: 81920
+SLOT: 6
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796189330
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: >=dev-qt/qttools-6.11.2:6[linguist] >=dev-qt/qtbase-6.11.2:6[wayland] dev-util/wayland-scanner app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.30.0:*
 BUILD_ID: 3
 BUILD_TIME: 1796082584
@@ -33469,6 +33538,30 @@ SIZE: 163840
 SLOT: 6
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1794377110
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.30.0:*
+BUILD_ID: 1
+BUILD_TIME: 1796189374
+CPV: kde-plasma/plasma-activities-stats-6.8.4
+DEFINED_PHASES: compile configure info install nofetch prepare test unpack
+DEPEND: >=dev-qt/qtbase-6.11.2:6[dbus,sql] >=kde-frameworks/kconfig-6.30.0:6 kde-plasma/plasma-activities:6/7= dev-qt/qtbase:6
+EAPI: 8
+IUSE: debug doc test
+KEYWORDS: ~amd64 ~arm64
+LICENSE: LGPL-2+
+MD5: b38920607dddcec6213f47ba977956ed
+PATH: pkgs-kde-plasma/plasma-activities-stats-6.8.4-1.gpkg.tar
+PROVIDES: x86_64: libPlasmaActivitiesStats.so.1
+RDEPEND: >=dev-qt/qtbase-6.11.2:6[dbus,sql] >=kde-frameworks/kconfig-6.30.0:6 kde-plasma/plasma-activities:6/7= || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libKF6ConfigCore.so.6 libPlasmaActivities.so.7 libQt6Core.so.6 libQt6DBus.so.6 libQt6Sql.so.6 libc.so.6 libstdc++.so.6
+RESTRICT: test
+SHA1: 6c7a1e7ff973daca960c75e49b25e2d736a45520
+SIZE: 163840
+SLOT: 6
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796189375
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -42735,6 +42828,29 @@ SIZE: 39567360
 SLOT: 0/26
 USE: abi_x86_64 amd64 cpu_flags_x86_sse2 elibc_glibc icu inspector kernel_linux npm snapshot ssl system-ssl
 MTIME: 1795588108
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: || ( dev-lang/python:3.14[threads(+)] dev-lang/python:3.13[threads(+)] dev-lang/python:3.12[threads(+)] ) app-alternatives/ninja sys-apps/coreutils virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1796189287
+CPV: net-libs/nodejs-26.14.0-r1
+DEFINED_PHASES: compile configure install postinst prepare pretend setup test
+DEPEND: >=app-arch/brotli-1.2.1:0/1= dev-db/sqlite:3 >=dev-cpp/ada-4.0.0:0/4= >=dev-cpp/simdutf-9.2.1-r1:0/37=[atomic-base64(+)] >=dev-libs/libuv-1.52.1:0/1= >=dev-libs/simdjson-5.1.1:0/38= >=net-dns/c-ares-1.34.9:0/2= >=net-libs/nghttp2-1.71.0:0/1.14= >=net-libs/nghttp3-1.19.0:0/0= virtual/zlib:0/1= >=net-libs/ngtcp2-1.26.0:0/0= >=dev-libs/openssl-3.5.9:0/4= || ( sys-devel/gcc:* llvm-runtimes/libatomic-stub )
+EAPI: 8
+IUSE: cpu_flags_x86_sse2 debug doc +icu +inspector lto +npm pax-kernel quic +snapshot +ssl system-icu +system-ssl test temporal
+KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~ppc64 ~riscv ~x86 ~x64-macos
+LICENSE: Apache-1.1 Apache-2.0 BlueOak-1.0.0 BSD BSD-2 MIT Artistic-2
+MD5: bd6203df3c594cdbe151ffc82c6e53ef
+PATH: pkgs-net-libs/nodejs-26.14.0-r1-1.gpkg.tar
+RDEPEND: >=app-arch/brotli-1.2.1:0/1= dev-db/sqlite:3 >=dev-cpp/ada-4.0.0:0/4= >=dev-cpp/simdutf-9.2.1-r1:0/37=[atomic-base64(+)] >=dev-libs/libuv-1.52.1:0/1= >=dev-libs/simdjson-5.1.1:0/38= >=net-dns/c-ares-1.34.9:0/2= >=net-libs/nghttp2-1.71.0:0/1.14= >=net-libs/nghttp3-1.19.0:0/0= virtual/zlib:0/1= >=net-libs/ngtcp2-1.26.0:0/0= >=dev-libs/openssl-3.5.9:0/4= || ( sys-devel/gcc:* llvm-runtimes/libatomic-stub ) >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: ld-linux-x86-64.so.2 libada.so.4 libbrotlidec.so.1 libbrotlienc.so.1 libc.so.6 libcares.so.2 libcrypto.so.4 libgcc_s.so.1 libm.so.6 libnghttp2.so.14 libsimdjson.so.38 libsimdutf.so.37 libsqlite3.so.0 libssl.so.4 libstdc++.so.6 libuv.so.1 libz.so.1
+RESTRICT: test
+SHA1: 1157fab6e4e4dc176084fbb98ba8fde5f54b748b
+SIZE: 39567360
+SLOT: 0/26
+USE: abi_x86_64 amd64 cpu_flags_x86_sse2 elibc_glibc icu inspector kernel_linux npm snapshot ssl system-ssl
+MTIME: 1796189290
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
