@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796193758
-PACKAGES: 2314
+TIMESTAMP: 1796194080
+PACKAGES: 2318
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -18889,6 +18889,27 @@ MTIME: 1792307830
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: >=dev-python/setuptools-62.4[python_targets_python3_14(-)] dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796193785
+CPV: dev-python/setuptools-rust-1.14.0
+DEFINED_PHASES: compile configure install prepare setup test unpack
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15 debug
+KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: MIT
+MD5: 2c24776b0e23f4837fff00372bc1423a
+PATH: pkgs-dev-python/setuptools-rust-1.14.0-1.gpkg.tar
+RDEPEND: || ( >=dev-lang/rust-bin-1.90.0:* >=dev-lang/rust-1.90.0:* ) <dev-python/semantic-version-3[python_targets_python3_14(-)] >=dev-python/semantic-version-2.8.2[python_targets_python3_14(-)] >=dev-python/setuptools-62.4[python_targets_python3_14(-)] dev-lang/python:3.14
+RESTRICT: test test
+SHA1: 111ddc8ff5b9ba5c8709a87be4d66ab954ce2d7f
+SIZE: 133120
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796193786
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: =dev-python/vcs-versioning-2*[python_targets_python3_14(-)] >=dev-python/vcs-versioning-2.5.0[python_targets_python3_14(-)] dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
 BUILD_ID: 1
 BUILD_TIME: 1791063143
@@ -33737,6 +33758,27 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.30.0:*
+BUILD_ID: 1
+BUILD_TIME: 1796193795
+CPV: kde-plasma/ocean-sound-theme-6.8.4
+DEFINED_PHASES: compile configure info install nofetch prepare test unpack
+DEPEND: dev-qt/qtbase:6
+EAPI: 8
+IUSE: debug
+KEYWORDS: ~amd64 ~arm64
+LICENSE: CC-BY-SA-4.0
+MD5: f5528a978df3738cfe71f930723cbd39
+PATH: pkgs-kde-plasma/ocean-sound-theme-6.8.4-1.gpkg.tar
+RDEPEND: >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 !kde-plasma/ocean-sound-theme:5
+SHA1: 8abf9112d637e61ad47e2f01c84a72ccac07ef80
+SIZE: 2088960
+SLOT: 6
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796193796
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.30.0:*
 BUILD_ID: 3
 BUILD_TIME: 1796092740
 CPV: kde-plasma/oxygen-6.8.3
@@ -33779,6 +33821,27 @@ SIZE: 1996800
 SLOT: 6
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1794387343
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.30.0:*
+BUILD_ID: 1
+BUILD_TIME: 1796193812
+CPV: kde-plasma/oxygen-sounds-6.8.4
+DEFINED_PHASES: compile configure info install nofetch prepare test unpack
+DEPEND: dev-qt/qtbase:6
+EAPI: 8
+IUSE: debug
+KEYWORDS: ~amd64 ~arm64
+LICENSE: GPL-2+
+MD5: a6cdc0155d763be231c50748c83f4d8a
+PATH: pkgs-kde-plasma/oxygen-sounds-6.8.4-1.gpkg.tar
+RDEPEND: || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 !kde-plasma/oxygen-sounds:5
+SHA1: 6415c8b13b6b25ddfc8c69b7ad2dbe7a42365690
+SIZE: 1996800
+SLOT: 6
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796193813
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -34231,6 +34294,25 @@ SIZE: 308531200
 SLOT: 6
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1794387324
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-qt/qtbase-6.11.2:6 kde-frameworks/extra-cmake-modules:0 app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1796193799
+CPV: kde-plasma/plasma-workspace-wallpapers-6.8.4
+DEFINED_PHASES: compile configure info install nofetch prepare test unpack
+EAPI: 8
+KEYWORDS: ~amd64 ~arm64
+LICENSE: GPL-2
+MD5: d61f73355b9da5349cd190a98ebb4d01
+PATH: pkgs-kde-plasma/plasma-workspace-wallpapers-6.8.4-1.gpkg.tar
+RDEPEND: !kde-plasma/plasma-workspace-wallpapers:5
+SHA1: b3d70dc9bbbdecfc83c22bbd1888b4a0af645854
+SIZE: 308531200
+SLOT: 6
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796193823
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
