@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796281468
-PACKAGES: 2359
+TIMESTAMP: 1796281803
+PACKAGES: 2361
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -4988,6 +4988,30 @@ SIZE: 112640
 SLOT: 2
 USE: abi_x86_64 amd64 elibc_glibc hunspell kernel_linux
 MTIME: 1796082351
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-text/doxygen sys-apps/groff virtual/pkgconfig >=app-portage/elt-patches-20250306
+BUILD_ID: 1
+BUILD_TIME: 1796281503
+CPV: app-text/enchant-2.8.21
+DEFINED_PHASES: configure install prepare
+DEPEND: >=dev-libs/glib-2.76:2 >=app-text/hunspell-1.2.1:0/1.7=
+EAPI: 9
+IUSE: aspell +hunspell nuspell test voikko
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: LGPL-2.1+
+MD5: e0091a0b35916e9af2a639b3531b6823
+PATH: pkgs-app-text/enchant-2.8.21-1.gpkg.tar
+PROVIDES: x86_64: enchant_hunspell.so libenchant-2.so.2
+RDEPEND: >=dev-libs/glib-2.76:2 >=app-text/hunspell-1.2.1:0/1.7= >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libgcc_s.so.1 libgio-2.0.so.0 libglib-2.0.so.0 libgmodule-2.0.so.0 libgobject-2.0.so.0 libhunspell-1.7.so.0 libstdc++.so.6
+RESTRICT: test
+SHA1: 8277adcd2d77a8b089bd79bb587f48e4daf92182
+SIZE: 112640
+SLOT: 2
+USE: abi_x86_64 amd64 elibc_glibc hunspell kernel_linux
+MTIME: 1796281503
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -36377,6 +36401,25 @@ SHA1: 8005d782048c39c2af0d32bd95eee930a357311b
 SIZE: 147742720
 USE: X abi_x86_64 amd64 elibc_glibc extra kernel_linux
 MTIME: 1793593530
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=x11-apps/mkfontscale-1.2.0 media-fonts/encodings
+BUILD_ID: 1
+BUILD_TIME: 1796281481
+CPV: media-fonts/noto-20261201
+DEFINED_PHASES: compile install postinst postrm setup
+EAPI: 9
+IUSE: +extra X
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~loong ~mips ~ppc ~ppc64 ~riscv ~sparc ~x86
+LICENSE: OFL-1.1
+MD5: 4e4611db7019c9ecc16a8a25d70ea0d1
+PATH: pkgs-media-fonts/noto-20261201-1.gpkg.tar
+RESTRICT: binchecks strip
+SHA1: 10a580700b4923779d59f51b83960f8cf22bf26d
+SIZE: 147742720
+USE: X abi_x86_64 amd64 elibc_glibc extra kernel_linux
+MTIME: 1796281484
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
