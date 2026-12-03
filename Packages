@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796281803
-PACKAGES: 2361
+TIMESTAMP: 1796282420
+PACKAGES: 2364
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -19217,6 +19217,27 @@ MTIME: 1796097027
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796281918
+CPV: dev-python/snowballstemmer-3.2.1
+DEFINED_PHASES: compile configure install prepare test unpack
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15 verify-provenance
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~x64-macos ~x64-solaris
+LICENSE: BSD
+MD5: 95afa63aa22c9902d54a1292d0b4f972
+PATH: pkgs-dev-python/snowballstemmer-3.2.1-1.gpkg.tar
+RDEPEND: dev-lang/python:3.14
+RESTRICT: test
+SHA1: 166668f387503a2f9b01c9ea5ce14e1febb2803c
+SIZE: 481280
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796281919
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/hatchling[python_targets_python3_14(-)]
 BUILD_ID: 1
 BUILD_TIME: 1791865803
@@ -19383,6 +19404,27 @@ SHA1: 857be76c0029cc75e8d82f523f3dd28e54577e2d
 SIZE: 215040
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1795322481
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/hatchling[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796281914
+CPV: dev-python/soupsieve-4.1.4
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14t python_targets_python3_14 python_targets_python3_15t python_targets_python3_15
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: MIT
+MD5: 1c351eb59e587c51c097bc7c287d7ebb
+PATH: pkgs-dev-python/soupsieve-4.1.4-1.gpkg.tar
+RDEPEND: dev-lang/python:3.14
+RESTRICT: test
+SHA1: 6497d29f9567eef6f69df77601870f23f61024ba
+SIZE: 225280
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796281914
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -19777,26 +19819,25 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
-BUILD_ID: 4
-BUILD_TIME: 1794975392
+BUILD_ID: 5
+BUILD_TIME: 1796282205
 CPV: dev-python/tree-sitter-0.26.1-r1
 DEFINED_PHASES: compile configure install prepare test unpack
-DEPEND: >=dev-libs/tree-sitter-0.26:0/0.27.1= <dev-libs/tree-sitter-0.28 dev-lang/python:3.14
+DEPEND: >=dev-libs/tree-sitter-0.26:0/0.26.13= <dev-libs/tree-sitter-0.28 dev-lang/python:3.14
 EAPI: 8
 IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15 debug
 KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~s390 ~sparc x86
 LICENSE: MIT
-MD5: 1c3f3dfd4b725ef3edcdb0538e63e265
-PATH: pkgs-dev-python/tree-sitter-0.26.1-r1-4.gpkg.tar
+MD5: 7295c19b14008998ca58d0511d5900a6
+PATH: pkgs-dev-python/tree-sitter-0.26.1-r1-5.gpkg.tar
 PROVIDES: x86_64: _binding.cpython-314-x86_64-linux-gnu.so
-RDEPEND: >=dev-libs/tree-sitter-0.26:0/0.27.1= <dev-libs/tree-sitter-0.28 dev-lang/python:3.14 >=sys-libs/glibc-2.43-r4
-REPO_REVISIONS: {"gentoo": "f6695dc6ba53e3bee1b77cdd2e6b797414c0b62b"}
-REQUIRES: x86_64: libc.so.6 libtree-sitter.so.0.27
+RDEPEND: >=dev-libs/tree-sitter-0.26:0/0.26.13= <dev-libs/tree-sitter-0.28 dev-lang/python:3.14 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libtree-sitter.so.0.26
 RESTRICT: test
-SHA1: f638f81ddcf596a97ad065bafd6f37ccc5f98fbb
+SHA1: ef911a456aa3245dacff8e97691a2d494da913e7
 SIZE: 102400
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
-MTIME: 1794975393
+MTIME: 1796282205
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -35728,6 +35769,31 @@ SIZE: 2918400
 SLOT: 23/23.1
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux llvm_targets_AArch64 llvm_targets_AMDGPU llvm_targets_ARM llvm_targets_AVR llvm_targets_BPF llvm_targets_Hexagon llvm_targets_Lanai llvm_targets_LoongArch llvm_targets_MSP430 llvm_targets_Mips llvm_targets_NVPTX llvm_targets_PowerPC llvm_targets_RISCV llvm_targets_SPIRV llvm_targets_Sparc llvm_targets_SystemZ llvm_targets_VE llvm_targets_WebAssembly llvm_targets_X86 llvm_targets_XCore zstd
 MTIME: 1795100886
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: llvm-core/llvm:23 app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1796282112
+CPV: llvm-core/lld-23.1.7
+DEFINED_PHASES: compile configure install prepare setup test unpack
+DEPEND: ~llvm-core/llvm-23.1.7[-debug,zstd] virtual/zlib:0/1= app-arch/zstd:0/1= ~llvm-core/llvm-23.1.7[llvm_targets_AArch64] ~llvm-core/llvm-23.1.7[llvm_targets_AMDGPU] ~llvm-core/llvm-23.1.7[llvm_targets_ARM] ~llvm-core/llvm-23.1.7[llvm_targets_AVR] ~llvm-core/llvm-23.1.7[llvm_targets_BPF] ~llvm-core/llvm-23.1.7[llvm_targets_Hexagon] ~llvm-core/llvm-23.1.7[llvm_targets_Lanai] ~llvm-core/llvm-23.1.7[llvm_targets_LoongArch] ~llvm-core/llvm-23.1.7[llvm_targets_Mips] ~llvm-core/llvm-23.1.7[llvm_targets_MSP430] ~llvm-core/llvm-23.1.7[llvm_targets_NVPTX] ~llvm-core/llvm-23.1.7[llvm_targets_PowerPC] ~llvm-core/llvm-23.1.7[llvm_targets_RISCV] ~llvm-core/llvm-23.1.7[llvm_targets_Sparc] ~llvm-core/llvm-23.1.7[llvm_targets_SPIRV] ~llvm-core/llvm-23.1.7[llvm_targets_SystemZ] ~llvm-core/llvm-23.1.7[llvm_targets_VE] ~llvm-core/llvm-23.1.7[llvm_targets_WebAssembly] ~llvm-core/llvm-23.1.7[llvm_targets_X86] ~llvm-core/llvm-23.1.7[llvm_targets_XCore]
+EAPI: 8
+IUSE: debug test zstd test llvm_targets_AArch64 llvm_targets_AMDGPU llvm_targets_ARM llvm_targets_AVR llvm_targets_BPF llvm_targets_Hexagon llvm_targets_Lanai llvm_targets_LoongArch llvm_targets_Mips llvm_targets_MSP430 llvm_targets_NVPTX llvm_targets_PowerPC llvm_targets_RISCV llvm_targets_Sparc llvm_targets_SPIRV llvm_targets_SystemZ llvm_targets_VE llvm_targets_WebAssembly llvm_targets_X86 llvm_targets_XCore llvm_targets_ARC llvm_targets_CSKY llvm_targets_DirectX llvm_targets_M68k llvm_targets_Xtensa verify-sig
+KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~mips ~ppc ~ppc64 ~riscv ~sparc ~x86 ~arm64-macos ~x64-macos
+LICENSE: Apache-2.0-with-LLVM-exceptions UoI-NCSA
+MD5: f87f28511c8a19551946c73a933264b2
+PATH: pkgs-llvm-core/lld-23.1.7-1.gpkg.tar
+PDEPEND: >=llvm-core/lld-toolchain-symlinks-16-r2:23
+PROVIDES: x86_64: liblldCOFF.so.23.1 liblldCommon.so.23.1 liblldELF.so.23.1 liblldMachO.so.23.1 liblldMinGW.so.23.1 liblldWasm.so.23.1
+RDEPEND: ~llvm-core/llvm-23.1.7[-debug,zstd] virtual/zlib:0/1= app-arch/zstd:0/1= !llvm-core/lld:0 ~llvm-core/llvm-23.1.7[llvm_targets_AArch64] ~llvm-core/llvm-23.1.7[llvm_targets_AMDGPU] ~llvm-core/llvm-23.1.7[llvm_targets_ARM] ~llvm-core/llvm-23.1.7[llvm_targets_AVR] ~llvm-core/llvm-23.1.7[llvm_targets_BPF] ~llvm-core/llvm-23.1.7[llvm_targets_Hexagon] ~llvm-core/llvm-23.1.7[llvm_targets_Lanai] ~llvm-core/llvm-23.1.7[llvm_targets_LoongArch] ~llvm-core/llvm-23.1.7[llvm_targets_Mips] ~llvm-core/llvm-23.1.7[llvm_targets_MSP430] ~llvm-core/llvm-23.1.7[llvm_targets_NVPTX] ~llvm-core/llvm-23.1.7[llvm_targets_PowerPC] ~llvm-core/llvm-23.1.7[llvm_targets_RISCV] ~llvm-core/llvm-23.1.7[llvm_targets_Sparc] ~llvm-core/llvm-23.1.7[llvm_targets_SPIRV] ~llvm-core/llvm-23.1.7[llvm_targets_SystemZ] ~llvm-core/llvm-23.1.7[llvm_targets_VE] ~llvm-core/llvm-23.1.7[llvm_targets_WebAssembly] ~llvm-core/llvm-23.1.7[llvm_targets_X86] ~llvm-core/llvm-23.1.7[llvm_targets_XCore] >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libLLVM.so.23.1 libc.so.6 libgcc_s.so.1 libstdc++.so.6 libz.so.1 libzstd.so.1
+RESTRICT: test test
+SHA1: dd851805f28f4e80b5e9ac8d03832b253b52302e
+SIZE: 2918400
+SLOT: 23/23.1
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux llvm_targets_AArch64 llvm_targets_AMDGPU llvm_targets_ARM llvm_targets_AVR llvm_targets_BPF llvm_targets_Hexagon llvm_targets_Lanai llvm_targets_LoongArch llvm_targets_MSP430 llvm_targets_Mips llvm_targets_NVPTX llvm_targets_PowerPC llvm_targets_RISCV llvm_targets_SPIRV llvm_targets_Sparc llvm_targets_SystemZ llvm_targets_VE llvm_targets_WebAssembly llvm_targets_X86 llvm_targets_XCore zstd
+MTIME: 1796282113
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
