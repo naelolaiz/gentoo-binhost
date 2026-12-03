@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796269980
-PACKAGES: 2353
+TIMESTAMP: 1796276024
+PACKAGES: 2355
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -670,6 +670,31 @@ SIZE: 839680
 SLOT: 2
 USE: X abi_x86_64 amd64 elibc_glibc introspection kernel_linux python_targets_python3_14
 MTIME: 1794371205
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-util/glib-utils dev-lang/python:3.14 >=sys-devel/gettext-0.19.8 virtual/pkgconfig app-arch/xz-utils >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1796269841
+CPV: app-accessibility/at-spi2-core-2.60.8
+DEFINED_PHASES: compile configure install postinst postrm preinst test
+DEPEND: >=sys-apps/dbus-1.5[abi_x86_64(-)] >=dev-libs/glib-2.67.4:2[abi_x86_64(-)] >=dev-libs/libxml2-2.9.1:2/16=[abi_x86_64(-)] >=dev-libs/gobject-introspection-1.82.0-r2:0/0= x11-libs/libX11[abi_x86_64(-)] x11-libs/libXtst[abi_x86_64(-)] x11-libs/libXi[abi_x86_64(-)] x11-libs/libXres !<dev-libs/atk-2.46.0
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: X dbus-broker dbus-glib gtk-doc +introspection systemd abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64 python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 test
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~x64-macos
+LICENSE: LGPL-2.1+
+MD5: f5f03bad36d0faa56638dd0d1057641b
+PATH: pkgs-app-accessibility/at-spi2-core-2.60.8-1.gpkg.tar
+PROVIDES: x86_64: libatk-1.0.so.0 libatk-bridge-2.0.so.0 libatk-bridge.so libatspi.so.0
+RDEPEND: >=sys-apps/dbus-1.5[abi_x86_64(-)] >=dev-libs/glib-2.67.4:2[abi_x86_64(-)] >=dev-libs/libxml2-2.9.1:2/16=[abi_x86_64(-)] >=dev-libs/gobject-introspection-1.82.0-r2:0/0= x11-libs/libX11[abi_x86_64(-)] x11-libs/libXtst[abi_x86_64(-)] x11-libs/libXi[abi_x86_64(-)] x11-libs/libXres !<dev-libs/atk-2.46.0 dev-lang/python:3.14 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libX11.so.6 libXRes.so.1 libXi.so.6 libXtst.so.6 libc.so.6 libdbus-1.so.3 libgio-2.0.so.0 libglib-2.0.so.0 libgmodule-2.0.so.0 libgobject-2.0.so.0
+RESTRICT: test
+SHA1: c9bb8bc8d21905378a0c2f852956f56726e327fc
+SIZE: 839680
+SLOT: 2
+USE: X abi_x86_64 amd64 elibc_glibc introspection kernel_linux python_targets_python3_14
+MTIME: 1796269842
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -35750,6 +35775,32 @@ SIZE: 105553920
 SLOT: 23/23.1
 USE: abi_x86_64 amd64 binutils-plugin elibc_glibc kernel_linux libffi llvm_targets_AArch64 llvm_targets_AMDGPU llvm_targets_ARM llvm_targets_AVR llvm_targets_BPF llvm_targets_Hexagon llvm_targets_Lanai llvm_targets_LoongArch llvm_targets_MSP430 llvm_targets_Mips llvm_targets_NVPTX llvm_targets_PowerPC llvm_targets_RISCV llvm_targets_SPIRV llvm_targets_Sparc llvm_targets_SystemZ llvm_targets_VE llvm_targets_WebAssembly llvm_targets_X86 llvm_targets_XCore xml zstd
 MTIME: 1795319900
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) dev-lang/perl sys-devel/gnuconfig virtual/pkgconfig app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1796275731
+CPV: llvm-core/llvm-23.1.7
+DEFINED_PHASES: compile configure install postinst prepare setup test unpack
+DEPEND: virtual/zlib:0/1=[abi_x86_64(-)] >=dev-libs/libffi-3.0.13-r1:0/8=[abi_x86_64(-)] dev-libs/libxml2:2/16=[abi_x86_64(-)] app-arch/zstd:0/1=[abi_x86_64(-)] sys-libs/binutils-libs
+EAPI: 8
+IUSE: +binutils-plugin debug debuginfod doc exegesis libedit +libffi test xml z3 zstd doc llvm_targets_AArch64 llvm_targets_AMDGPU llvm_targets_ARM llvm_targets_AVR llvm_targets_BPF llvm_targets_Hexagon llvm_targets_Lanai llvm_targets_LoongArch llvm_targets_Mips llvm_targets_MSP430 llvm_targets_NVPTX llvm_targets_PowerPC llvm_targets_RISCV llvm_targets_Sparc llvm_targets_SPIRV llvm_targets_SystemZ llvm_targets_VE llvm_targets_WebAssembly llvm_targets_X86 llvm_targets_XCore llvm_targets_ARC llvm_targets_CSKY llvm_targets_DirectX llvm_targets_M68k llvm_targets_Xtensa verify-sig abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~mips ~ppc ~ppc64 ~riscv ~sparc ~x86 ~arm64-macos ~x64-macos
+LICENSE: Apache-2.0-with-LLVM-exceptions UoI-NCSA BSD public-domain rc
+MD5: 0b743b21dd44daf1931f827781efe940
+PATH: pkgs-llvm-core/llvm-23.1.7-1.gpkg.tar
+PDEPEND: llvm-core/llvm-common llvm-core/llvm-toolchain-symlinks:23 >=llvm-core/llvmgold-23
+PROVIDES: x86_64: LLVMgold.so libLLVM.so.23.1 libLTO.so.23.1 libRemarks.so.23.1
+RDEPEND: virtual/zlib:0/1=[abi_x86_64(-)] >=dev-libs/libffi-3.0.13-r1:0/8=[abi_x86_64(-)] dev-libs/libxml2:2/16=[abi_x86_64(-)] app-arch/zstd:0/1=[abi_x86_64(-)] !llvm-core/llvm:0 >=sys-libs/glibc-2.43-r4
+REPO_REVISIONS: {"gentoo": "c85da85ad85f1c2ddbb98dfa60f2ec3607fe844c"}
+REQUIRES: x86_64: ld-linux-x86-64.so.2 libc.so.6 libffi.so.8 libgcc_s.so.1 libm.so.6 libstdc++.so.6 libxml2.so.16 libz.so.1 libzstd.so.1
+RESTRICT: test
+SHA1: de22a5f2830dbe84cce3c04ee365546bcfcd274e
+SIZE: 105543680
+SLOT: 23/23.1
+USE: abi_x86_64 amd64 binutils-plugin elibc_glibc kernel_linux libffi llvm_targets_AArch64 llvm_targets_AMDGPU llvm_targets_ARM llvm_targets_AVR llvm_targets_BPF llvm_targets_Hexagon llvm_targets_Lanai llvm_targets_LoongArch llvm_targets_MSP430 llvm_targets_Mips llvm_targets_NVPTX llvm_targets_PowerPC llvm_targets_RISCV llvm_targets_SPIRV llvm_targets_Sparc llvm_targets_SystemZ llvm_targets_VE llvm_targets_WebAssembly llvm_targets_X86 llvm_targets_XCore xml zstd
+MTIME: 1796275736
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
