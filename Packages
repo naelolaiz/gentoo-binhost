@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796282420
-PACKAGES: 2364
+TIMESTAMP: 1796282713
+PACKAGES: 2366
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -2805,6 +2805,29 @@ SHA1: 902d6cd86a67ca318f6162e8f1613cfb0e886293
 SIZE: 8407040
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux lua_single_target_luajit nvimpager
 MTIME: 1792736221
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/luajit:2/2.1.1787165859= >=dev-util/gperf-3.1 >=sys-devel/gettext-0.20.1 virtual/libiconv virtual/libintl virtual/pkgconfig app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1796282245
+CPV: app-editors/neovim-0.12.7
+DEFINED_PHASES: compile configure install postinst postrm preinst prepare setup test
+DEPEND: dev-lang/luajit:2/2.1.1787165859= >=dev-lua/luv-1.52.1[lua_single_target_luajit(-)] dev-lua/lpeg[lua_targets_luajit(-)] dev-lua/mpack[lua_targets_luajit(-)] >=dev-libs/libutf8proc-2.11.3:0/2.12.0=[-cjk] >=dev-libs/libuv-1.50.0:0/1= >=dev-libs/libvterm-0.3.3 >=dev-libs/msgpack-3.0.0:0/2-c= =dev-libs/tree-sitter-0.26*:0/0.26.13= =dev-libs/tree-sitter-c-0.24* =dev-libs/tree-sitter-lua-0.5* =dev-libs/tree-sitter-markdown-0.5* =dev-libs/tree-sitter-query-0.8.0* =dev-libs/tree-sitter-vim-0.8* =dev-libs/tree-sitter-vimdoc-4* >=dev-libs/unibilium-2.1.2:0/4=
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: +nvimpager test lua_single_target_luajit lua_single_target_lua5-1
+KEYWORDS: ~amd64 ~arm ~arm64 ~ppc ~ppc64 ~x86
+LICENSE: Apache-2.0 vim
+MD5: d5de36907bb8f17813e451a8cd0a0069
+PATH: pkgs-app-editors/neovim-0.12.7-1.gpkg.tar
+RDEPEND: dev-lang/luajit:2/2.1.1787165859= >=dev-lua/luv-1.52.1[lua_single_target_luajit(-)] dev-lua/lpeg[lua_targets_luajit(-)] dev-lua/mpack[lua_targets_luajit(-)] >=dev-libs/libutf8proc-2.11.3:0/2.12.0=[-cjk] >=dev-libs/libuv-1.50.0:0/1= >=dev-libs/libvterm-0.3.3 >=dev-libs/msgpack-3.0.0:0/2-c= =dev-libs/tree-sitter-0.26*:0/0.26.13= =dev-libs/tree-sitter-c-0.24* =dev-libs/tree-sitter-lua-0.5* =dev-libs/tree-sitter-markdown-0.5* =dev-libs/tree-sitter-query-0.8.0* =dev-libs/tree-sitter-vim-0.8* =dev-libs/tree-sitter-vimdoc-4* >=dev-libs/unibilium-2.1.2:0/4= app-eselect/eselect-vi >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: /usr/lib64/lua/5.1/lpeg.so libc.so.6 libluajit-5.1.so.2 libluv.so.1 libm.so.6 libtree-sitter.so.0.26 libunibilium.so.4 libutf8proc.so.3 libuv.so.1
+RESTRICT: test test
+SHA1: c70c7da81997815c81f4c70fe3650a6d75dcc96d
+SIZE: 8407040
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux lua_single_target_luajit nvimpager
+MTIME: 1796282246
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -46496,6 +46519,29 @@ SHA1: 5a988ae74f552eb7957bf789e60b2874ac262cff
 SIZE: 22159360
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1795933378
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-lang/go-1.26.10 dev-libs/stb app-alternatives/ninja >=dev-build/cmake-3.28.5 >=dev-lang/go-1.24.11:0/1.27.4= app-arch/unzip virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1796282660
+CPV: sci-ml/ollama-0.40.19-r1
+DEFINED_PHASES: compile configure install postinst preinst prepare test unpack
+DEPEND: acct-group/ollama acct-user/ollama >=sci-ml/ggml-1.1.0:0/1.1.1=
+EAPI: 8
+KEYWORDS: ~amd64
+LICENSE: MIT
+MD5: 69d9223d5f3f6d8f1f4bb542045c8ecb
+PATH: pkgs-sci-ml/ollama-0.40.19-r1-1.gpkg.tar
+PROVIDES: x86_64: libllama-common.so.1 libllama-quantize-impl.so libllama-server-impl.so libllama.so.1 libmtmd.so.1
+RDEPEND: acct-group/ollama acct-user/ollama >=sci-ml/ggml-1.1.0:0/1.1.1= net-misc/curl:0/0= >=sys-libs/glibc-2.43-r4
+REPO_REVISIONS: {"gentoo": "c85da85ad85f1c2ddbb98dfa60f2ec3607fe844c"}
+REQUIRES: x86_64: libc.so.6 libgcc_s.so.1 libggml-base.so.1 libggml.so.1 libm.so.6 libstdc++.so.6
+RESTRICT: mirror test
+SHA1: 5e7caea6f3b85e3f34d109e8c04be51c1aec7a20
+SIZE: 22159360
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796282661
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
