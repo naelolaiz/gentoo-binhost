@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796357488
-PACKAGES: 2376
+TIMESTAMP: 1796357544
+PACKAGES: 2371
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -4323,28 +4323,6 @@ CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: virtual/pkgconfig virtual/pkgconfig
 BUILD_ID: 1
-BUILD_TIME: 1794801630
-CPV: app-misc/spacenavd-1.4
-DEFINED_PHASES: compile configure install postinst postrm setup
-DEPEND: x11-apps/xdpyinfo x11-base/xorg-proto x11-libs/libX11 x11-libs/libXi x11-libs/libXtst
-EAPI: 8
-IUSE: X
-KEYWORDS: ~amd64 ~arm ~arm64 ~ppc64 ~riscv ~x86
-LICENSE: GPL-3
-MD5: b81911084ee185e42deda7ecb6fbaf51
-PATH: pkgs-app-misc/spacenavd-1.4-1.gpkg.tar
-RDEPEND: x11-apps/xdpyinfo x11-base/xorg-proto x11-libs/libX11 x11-libs/libXi x11-libs/libXtst >=sys-libs/glibc-2.43-r4
-REPO_REVISIONS: {"gentoo": "b95d0fd5376a62948d3fd7013b89d7fc8232828d"}
-REQUIRES: x86_64: libX11.so.6 libXext.so.6 libXi.so.6 libXtst.so.6 libc.so.6
-SHA1: 8adc6f2f3e56dd71d26c79830c30586c314dd5f9
-SIZE: 81920
-USE: X abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1794801631
-REPO: gentoo
-CHOST: x86_64-pc-linux-gnu
-
-BDEPEND: virtual/pkgconfig virtual/pkgconfig
-BUILD_ID: 1
 BUILD_TIME: 1795091842
 CPV: app-misc/spacenavd-1.4-r1
 DEFINED_PHASES: compile configure install postinst postrm setup
@@ -5408,30 +5386,6 @@ SHA1: f998e430ef10e99b608f541653b7913b21ca9fd9
 SIZE: 133120
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1796197844
-REPO: gentoo
-CHOST: x86_64-pc-linux-gnu
-
-BDEPEND: dev-lang/perl app-alternatives/ninja >=dev-build/cmake-3.28.5
-BUILD_ID: 2
-BUILD_TIME: 1793706084
-CPV: app-text/qpdf-12.4.2
-DEFINED_PHASES: compile configure install prepare test unpack
-DEPEND: media-libs/libjpeg-turbo:0/0.2= virtual/zlib:0/1= dev-libs/openssl:0/4=
-EAPI: 8
-IUSE: doc examples gnutls test zopfli verify-sig
-KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
-LICENSE: || ( Apache-2.0 Artistic-2 )
-MD5: 4d7806918eccae48196c44b8faf330b9
-PATH: pkgs-app-text/qpdf-12.4.2-2.gpkg.tar
-PROVIDES: x86_64: libqpdf.so.30
-RDEPEND: media-libs/libjpeg-turbo:0/0.2= virtual/zlib:0/1= dev-libs/openssl:0/4= >=sys-libs/glibc-2.43-r4
-REQUIRES: x86_64: libc.so.6 libcrypto.so.4 libgcc_s.so.1 libjpeg.so.62 libstdc++.so.6 libz.so.1
-RESTRICT: test
-SHA1: f50d87cf8435d70ea57dbfc26c1b01a701da6414
-SIZE: 3788800
-SLOT: 0/12.1
-USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1793706086
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -24586,50 +24540,6 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: dev-lang/python:3.14 >=app-arch/tar-1.34-r2 dev-python/setuptools[python_targets_python3_14(-)] app-alternatives/yacc app-alternatives/lex sys-apps/which virtual/pkgconfig app-text/asciidoc app-text/sgml-common app-text/xmlto sys-process/time
-BUILD_ID: 4
-BUILD_TIME: 1794117338
-CPV: dev-util/perf-7.2
-DEFINED_PHASES: compile install prepare setup test unpack
-DEPEND: dev-libs/openssl:0/4= x11-libs/gtk+:2 dev-libs/libtraceevent dev-libs/libtracefs dev-lang/python:3.14 sys-libs/slang app-arch/zstd:0/1= dev-libs/elfutils virtual/zlib:0/1= virtual/libcrypt >=sys-kernel/linux-headers-5.10
-EAPI: 8
-IUSE: abi_mips_o32 abi_mips_n32 abi_mips_n64 babeltrace capstone big-endian bpf caps crypt debug gtk java libpfm +libtraceevent +libtracefs lzma numa perl +python +slang systemtap tcmalloc +llvm_slot_22 llvm_slot_20 llvm_slot_21 python_single_target_python3_12 python_single_target_python3_13 python_single_target_python3_14t python_single_target_python3_14
-KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~loong ~ppc ~ppc64 ~riscv ~x86
-LICENSE: GPL-2
-MD5: d0e2e9e49567df2e6cf603cbe229a41d
-PATH: pkgs-dev-util/perf-7.2-4.gpkg.tar
-PROVIDES: x86_64: dlfilter-show-cycles.so dlfilter-test-api-v0.so dlfilter-test-api-v2.so libperf-gtk.so perf.cpython-314-x86_64-linux-gnu.so
-RDEPEND: dev-libs/openssl:0/4= x11-libs/gtk+:2 dev-libs/libtraceevent dev-libs/libtracefs dev-lang/python:3.14 sys-libs/slang app-arch/zstd:0/1= dev-libs/elfutils virtual/zlib:0/1= virtual/libcrypt >=sys-libs/glibc-2.43-r4
-REQUIRES: x86_32: libc.so.6 x86_64: ld-linux-x86-64.so.2 libc.so.6 libdebuginfod.so.1 libdw.so.1 libelf.so.1 libgcc_s.so.1 libgdk-x11-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libgtk-x11-2.0.so.0 libm.so.6 libpython3.14.so.1.0 libslang.so.2 libstdc++.so.6 libtraceevent.so.1 libz.so.1 libzstd.so.1
-SHA1: fd1ead1dbd4bdbd3064dc890444404c9bc2a0c22
-SIZE: 5273600
-USE: abi_x86_64 amd64 crypt elibc_glibc gtk kernel_linux libtraceevent libtracefs llvm_slot_22 python python_single_target_python3_14 slang
-MTIME: 1794117343
-REPO: gentoo
-CHOST: x86_64-pc-linux-gnu
-
-BDEPEND: dev-lang/python:3.14 >=app-arch/tar-1.34-r2 dev-python/setuptools[python_targets_python3_14(-)] app-alternatives/yacc app-alternatives/lex sys-apps/which virtual/pkgconfig app-text/asciidoc app-text/sgml-common app-text/xmlto sys-process/time
-BUILD_ID: 1
-BUILD_TIME: 1794394473
-CPV: dev-util/perf-7.3
-DEFINED_PHASES: compile install prepare setup test unpack
-DEPEND: dev-libs/openssl:0/4= x11-libs/gtk+:2 dev-libs/libtraceevent dev-lang/python:3.14 sys-libs/slang app-arch/zstd:0/1= dev-libs/elfutils virtual/zlib:0/1= virtual/libcrypt >=sys-kernel/linux-headers-5.10
-EAPI: 8
-IUSE: abi_mips_o32 abi_mips_n32 abi_mips_n64 babeltrace capstone big-endian bpf caps crypt debug gtk java libpfm +libtraceevent lzma numa perl +python +slang systemtap tcmalloc +llvm_slot_22 llvm_slot_20 llvm_slot_21 llvm_slot_23 python_single_target_python3_12 python_single_target_python3_13 python_single_target_python3_14t python_single_target_python3_14
-KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~loong ~ppc ~ppc64 ~riscv ~x86
-LICENSE: GPL-2
-MD5: 13b4411e3bc1fb3af4b93982d9b71c86
-PATH: pkgs-dev-util/perf-7.3-1.gpkg.tar
-PROVIDES: x86_64: dlfilter-show-cycles.so dlfilter-test-api-v0.so dlfilter-test-api-v2.so libperf-gtk.so perf.cpython-314-x86_64-linux-gnu.so
-RDEPEND: dev-libs/openssl:0/4= x11-libs/gtk+:2 dev-libs/libtraceevent dev-lang/python:3.14 sys-libs/slang app-arch/zstd:0/1= dev-libs/elfutils virtual/zlib:0/1= virtual/libcrypt >=sys-libs/glibc-2.43-r4
-REQUIRES: x86_32: libc.so.6 x86_64: ld-linux-x86-64.so.2 libc.so.6 libdebuginfod.so.1 libdw.so.1 libelf.so.1 libgcc_s.so.1 libgdk-x11-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libgtk-x11-2.0.so.0 libm.so.6 libpython3.14.so.1.0 libslang.so.2 libstdc++.so.6 libtraceevent.so.1 libz.so.1 libzstd.so.1
-SHA1: a5a9677b3dc8e75e260a6967f86921521ffa4099
-SIZE: 5335040
-USE: abi_x86_64 amd64 crypt elibc_glibc gtk kernel_linux libtraceevent llvm_slot_22 python python_single_target_python3_14 slang
-MTIME: 1794394478
-REPO: gentoo
-CHOST: x86_64-pc-linux-gnu
-
-BDEPEND: dev-lang/python:3.14 >=app-arch/tar-1.34-r2 dev-python/setuptools[python_targets_python3_14(-)] app-alternatives/yacc app-alternatives/lex sys-apps/which virtual/pkgconfig app-text/asciidoc app-text/sgml-common app-text/xmlto sys-process/time
 BUILD_ID: 2
 BUILD_TIME: 1795413048
 CPV: dev-util/perf-7.3-r1
@@ -32155,27 +32065,6 @@ SIZE: 35747840
 SLOT: 6
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1791616312
-REPO: gentoo
-CHOST: x86_64-pc-linux-gnu
-
-BDEPEND: >=dev-qt/qtbase-6.9.0:6 >=kde-frameworks/extra-cmake-modules-6.32:0 app-alternatives/ninja >=dev-build/cmake-3.28.5
-BUILD_ID: 1
-BUILD_TIME: 1794633372
-CPV: kde-frameworks/oxygen-icons-6.32.0
-DEFINED_PHASES: compile configure info install nofetch postinst postrm prepare test unpack
-EAPI: 8
-IUSE: test
-KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~ppc ~ppc64 ~riscv ~x86
-LICENSE: LGPL-3
-MD5: 33dd9c48a1e54b23cf83d71c03bab49f
-PATH: pkgs-kde-frameworks/oxygen-icons-6.32.0-1.gpkg.tar
-RDEPEND: !kde-frameworks/oxygen-icons:5
-RESTRICT: test
-SHA1: a655b77fa1530b58bf0ddc5a89509d6b65531c8f
-SIZE: 37160960
-SLOT: 6
-USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1794633382
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
