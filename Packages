@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796466894
-PACKAGES: 2380
+TIMESTAMP: 1796469298
+PACKAGES: 2383
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -20995,6 +20995,29 @@ SHA1: 2f4cc406f68c046678e7b148fadea36a3454f9c0
 SIZE: 942080
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux native-extensions python_targets_python3_14
 MTIME: 1795413012
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796469179
+CPV: dev-python/wcwidth-0.9.6
+DEFINED_PHASES: compile configure install prepare test unpack
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: +native-extensions test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15 debug verify-provenance
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~arm64-macos ~x64-macos
+LICENSE: MIT
+MD5: 6aa56203cd2f39bf5b7fbdc4d85d8bf8
+PATH: pkgs-dev-python/wcwidth-0.9.6-1.gpkg.tar
+PROVIDES: x86_64: _wcwidth_c.abi3.so
+RDEPEND: dev-lang/python:3.14 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6
+RESTRICT: test
+SHA1: 92246c2033883e66ea560be63ff1c78c2678f869
+SIZE: 952320
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux native-extensions python_targets_python3_14
+MTIME: 1796469180
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -42003,6 +42026,31 @@ CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: || ( dev-lang/python:3.15[threads(+)] dev-lang/python:3.14[threads(+)] dev-lang/python:3.13[threads(+)] dev-lang/python:3.12[threads(+)] ) dev-util/itstool sys-devel/gettext virtual/pkgconfig
 BUILD_ID: 1
+BUILD_TIME: 1796469082
+CPV: media-sound/ardour-9.11.0
+DEFINED_PHASES: compile configure install postinst postrm preinst prepare setup test
+DEPEND: app-arch/libarchive:0/13= dev-cpp/cairomm:0[X] dev-cpp/glibmm:2 dev-cpp/pangomm:1.4 dev-libs/glib:2 dev-libs/libsigc++:2 dev-libs/libxml2:2/16= media-libs/alsa-lib media-libs/aubio:0/5= media-libs/flac media-libs/fontconfig media-libs/freetype:2 media-libs/liblo media-libs/liblrdf media-libs/libpng:0/16= media-libs/libsamplerate media-libs/libsndfile media-libs/lilv media-libs/lv2 media-libs/raptor:2 media-libs/rubberband:0/3= media-libs/taglib:0/2= media-libs/vamp-plugin-sdk net-libs/libwebsockets:0/23= net-misc/curl sys-apps/dbus sys-libs/readline:0/8= sci-libs/fftw:3.0/3=[threads] virtual/libusb:1 x11-libs/cairo[X] x11-libs/libX11 x11-libs/libXext x11-libs/libXinerama x11-libs/libXrandr x11-libs/pango x11-themes/hicolor-icon-theme virtual/jack media-libs/libpulse dev-libs/boost dev-libs/sord media-libs/sratom x11-libs/libXi
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: doc jack phonehome pulseaudio test cpu_flags_x86_avx cpu_flags_x86_avx512f cpu_flags_x86_fma3 cpu_flags_x86_sse
+KEYWORDS: ~amd64 ~loong ~x86
+LICENSE: GPL-2
+MD5: 2df90e115af4a2fd4d3b0c19d0ec2cc3
+PATH: pkgs-media-sound/ardour-9.11.0-1.gpkg.tar
+PROVIDES: x86_64: a-comp.so a-delay.so a-eq.so a-exp.so a-fluidsynth.so a-reverb.so libaaf.so.0 libalsa_audiobackend.so libardour.so.3 libardour_cc121.so libardour_console1.so libardour_contourdesign.so libardour_faderport.so libardour_faderport16.so libardour_faderport2.so libardour_faderport8.so libardour_generic_midi.so libardour_launch_control_xl.so libardour_launchkey_4.so libardour_launchpad_mini.so libardour_launchpad_pro.so libardour_launchpad_x.so libardour_mcp.so libardour_mcp_http.so libardour_midisurface.so libardour_osc.so libardour_push2.so libardour_ssl_uf8.so libardour_us2400.so libardour_websockets.so libardouralsautil.so.0 libardourcp.so libardourvampplugins.so libardourvamppyin.so.0 libaudiographer.so.0 libcanvas.so.0 libclearlooks.so libdummy_audiobackend.so libevoral.so.0 libgtkmm2ext.so.0 libjack_audiobackend.so libmidipp.so.4 libpan1in2out.so libpan2in2out.so libpanbalance.so libpanvbap.so libpbd.so.4 libptformat.so.0 libpulseaudio_backend.so libsuil.so.0 libsuil_x11_in_gtk2.so libtemporal.so.0 libwaveview.so.0 libwidgets.so.0 libydk-pixbuf.so.2 libydk.so.2 libydkmm.so.2 libytk.so.2 libytkmm.so.2 libztk.so.2 libztkmm.so.2 reasonablesynth.so
+RDEPEND: app-arch/libarchive:0/13= dev-cpp/cairomm:0[X] dev-cpp/glibmm:2 dev-cpp/pangomm:1.4 dev-libs/glib:2 dev-libs/libsigc++:2 dev-libs/libxml2:2/16= media-libs/alsa-lib media-libs/aubio:0/5= media-libs/flac media-libs/fontconfig media-libs/freetype:2 media-libs/liblo media-libs/liblrdf media-libs/libpng:0/16= media-libs/libsamplerate media-libs/libsndfile media-libs/lilv media-libs/lv2 media-libs/raptor:2 media-libs/rubberband:0/3= media-libs/taglib:0/2= media-libs/vamp-plugin-sdk net-libs/libwebsockets:0/23= net-misc/curl sys-apps/dbus sys-libs/readline:0/8= sci-libs/fftw:3.0/3=[threads] virtual/libusb:1 x11-libs/cairo[X] x11-libs/libX11 x11-libs/libXext x11-libs/libXinerama x11-libs/libXrandr x11-libs/pango x11-themes/hicolor-icon-theme virtual/jack media-libs/libpulse >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libX11.so.6 libXext.so.6 libXinerama.so.1 libXrandr.so.2 libarchive.so.13 libasound.so.2 libaubio.so.5 libc.so.6 libcairo.so.2 libcairomm-1.0.so.1 libcurl.so.4 libdbus-1.so.3 libfftw3f.so.3 libfftw3f_threads.so.3 libfontconfig.so.1 libgcc_s.so.1 libgio-2.0.so.0 libgiomm-2.4.so.1 libglib-2.0.so.0 libglibmm-2.4.so.1 libgmodule-2.0.so.0 libgobject-2.0.so.0 libjack.so.0 libjpeg.so.62 liblilv-0.so.0 liblo.so.7 liblrdf.so.2 libm.so.6 libmvec.so.1 libpango-1.0.so.0 libpangocairo-1.0.so.0 libpangoft2-1.0.so.0 libpangomm-1.4.so.1 libpng16.so.16 libpulse.so.0 libreadline.so.8 librubberband.so.3 libsamplerate.so.0 libserd-0.so.0 libsigc-2.0.so.0 libsndfile.so.1 libstdc++.so.6 libtag.so.2 libusb-1.0.so.0 libvamp-hostsdk.so.3 libvamp-sdk.so.2 libwebsockets.so.23 libxml2.so.16
+RESTRICT: test
+SHA1: 4e8a638ef70a73b139d9bd50a3dd36a8580a4339
+SIZE: 30197760
+SLOT: 9
+USE: abi_x86_64 amd64 cpu_flags_x86_avx cpu_flags_x86_fma3 cpu_flags_x86_sse elibc_glibc jack kernel_linux pulseaudio
+MTIME: 1796469085
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: || ( dev-lang/python:3.15[threads(+)] dev-lang/python:3.14[threads(+)] dev-lang/python:3.13[threads(+)] dev-lang/python:3.12[threads(+)] ) dev-util/itstool sys-devel/gettext virtual/pkgconfig
+BUILD_ID: 1
 BUILD_TIME: 1791262166
 CPV: media-sound/ardour-9.8.0
 DEFINED_PHASES: compile configure install postinst postrm preinst prepare setup test
@@ -47682,6 +47730,24 @@ SHA1: 768edbeb1d2db3bf18861bf9e2630374899618ce
 SIZE: 153600
 USE: abi_x86_64 amd64 bios64 boot elibc_glibc kernel_linux uefi64
 MTIME: 1792469678
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: sys-devel/gcc:*
+BUILD_ID: 1
+BUILD_TIME: 1796469174
+CPV: sys-apps/memtest86+-9.10
+DEFINED_PHASES: compile install postinst postrm preinst prepare prerm pretend setup
+EAPI: 8
+IUSE: bios32 bios64 +boot uefi32 uefi64 iso32 iso64 secureboot
+KEYWORDS: ~amd64 ~loong ~x86
+LICENSE: GPL-2
+MD5: 2b7e811324a24501addc70df163543c6
+PATH: pkgs-sys-apps/memtest86_p_-9.10-1.gpkg.tar
+SHA1: 72b633b5d65756b72df87614df0e1a451850ac68
+SIZE: 153600
+USE: abi_x86_64 amd64 bios64 boot elibc_glibc kernel_linux uefi64
+MTIME: 1796469175
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
