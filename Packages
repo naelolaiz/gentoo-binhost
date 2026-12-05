@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796441897
-PACKAGES: 2372
+TIMESTAMP: 1796442206
+PACKAGES: 2374
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -44356,6 +44356,27 @@ MTIME: 1794714650
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1796441983
+CPV: net-libs/llhttp-9.5.0
+DEFINED_PHASES: compile configure install prepare test
+EAPI: 8
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: MIT
+MD5: 065bd932115e0815de51e7871416df90
+PATH: pkgs-net-libs/llhttp-9.5.0-1.gpkg.tar
+PROVIDES: x86_64: libllhttp.so.9.5
+RDEPEND: >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6
+SHA1: 57a237233407798002283319b1a870c58fa4cd28
+SIZE: 81920
+SLOT: 0/9.5
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796441984
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) app-alternatives/ninja >=dev-build/cmake-3.28.5
 BUILD_ID: 1
 BUILD_TIME: 1791122991
@@ -48699,6 +48720,30 @@ SIZE: 1177600
 SLOT: 0/12
 USE: abi_x86_64 amd64 argon2 elibc_glibc kernel_linux nls openssl udev
 MTIME: 1793683233
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1796442084
+CPV: sys-fs/cryptsetup-2.8.9
+DEFINED_PHASES: configure install postinst setup unpack
+DEPEND: dev-libs/json-c:0/5.1= dev-libs/popt >=sys-apps/util-linux-2.31-r1 app-crypt/argon2:0/1= dev-libs/openssl:0/4= sys-fs/lvm2 virtual/libudev:0/1=
+EAPI: 8
+IUSE: gcrypt kernel nettle +openssl +argon2 fips nls pwquality passwdqc ssh static static-libs test +udev urandom verify-sig
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~loong ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: GPL-2+
+MD5: 99b45b98dc5639ba065626a6a7e618fa
+PATH: pkgs-sys-fs/cryptsetup-2.8.9-1.gpkg.tar
+PROVIDES: x86_64: libcryptsetup.so.12
+RDEPEND: dev-libs/json-c:0/5.1= dev-libs/popt >=sys-apps/util-linux-2.31-r1 app-crypt/argon2:0/1= dev-libs/openssl:0/4= sys-fs/lvm2 virtual/libudev:0/1= virtual/tmpfiles >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libblkid.so.1 libc.so.6 libcrypto.so.4 libdevmapper.so.1.02 libjson-c.so.5 libpopt.so.0 libuuid.so.1
+RESTRICT: test
+SHA1: f83429f628aa66bbcc02af96560addad2a1f4977
+SIZE: 1208320
+SLOT: 0/12
+USE: abi_x86_64 amd64 argon2 elibc_glibc kernel_linux nls openssl udev
+MTIME: 1796442085
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
