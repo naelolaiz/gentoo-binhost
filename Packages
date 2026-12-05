@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796357544
-PACKAGES: 2371
+TIMESTAMP: 1796441897
+PACKAGES: 2372
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -9349,6 +9349,29 @@ SIZE: 307200
 SLOT: 0/8
 USE: abi_x86_32 abi_x86_64 amd64 elibc_glibc exec-static-trampoline kernel_linux
 MTIME: 1794800701
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=app-portage/elt-patches-20250306
+BUILD_ID: 1
+BUILD_TIME: 1796441811
+CPV: dev-libs/libffi-3.8.3
+DEFINED_PHASES: compile configure install postinst preinst prepare test
+EAPI: 8
+IUSE: debug +exec-static-trampoline pax-kernel static-libs test abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~arm64-macos ~x64-macos ~x64-solaris
+LICENSE: MIT
+MD5: 137ab88717a08fdac26d56e15e504650
+PATH: pkgs-dev-libs/libffi-3.8.3-1.gpkg.tar
+PROVIDES: x86_32: libffi.so.8 x86_64: libffi.so.8
+RDEPEND: >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_32: libc.so.6 x86_64: libc.so.6
+RESTRICT: test
+SHA1: f8ade642d164f73320006f891165db8e0dcfab2c
+SIZE: 358400
+SLOT: 0/8
+USE: abi_x86_32 abi_x86_64 amd64 elibc_glibc exec-static-trampoline kernel_linux
+MTIME: 1796441812
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
