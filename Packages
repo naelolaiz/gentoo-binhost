@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796528963
-PACKAGES: 2371
+TIMESTAMP: 1796529821
+PACKAGES: 2376
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -15061,6 +15061,27 @@ MTIME: 1795929582
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: >=dev-python/hatch-fancy-pypi-readme-25.1[python_targets_python3_14(-)] dev-python/hatch-vcs[python_targets_python3_14(-)] dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/hatchling[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796529597
+CPV: dev-python/filelock-4.3.3
+DEFINED_PHASES: compile configure install prepare test unpack
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_pypy3_12 python_targets_python3_12 python_targets_python3_13 python_targets_python3_14t python_targets_python3_14 python_targets_python3_15t python_targets_python3_15 verify-provenance
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~x64-macos
+LICENSE: MIT
+MD5: 1f47d60f48987d49c43807ae4747a8ee
+PATH: pkgs-dev-python/filelock-4.3.3-1.gpkg.tar
+RDEPEND: dev-lang/python:3.14
+RESTRICT: test
+SHA1: cf8f3b30d47247b13d56162dfd025e1cde20db74
+SIZE: 604160
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796529598
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)]
 BUILD_ID: 1
 BUILD_TIME: 1791062479
@@ -18284,6 +18305,27 @@ CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: >=dev-python/hatch-fancy-pypi-readme-25.1[python_targets_python3_14(-)] dev-python/hatch-vcs[python_targets_python3_14(-)] dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/hatchling[python_targets_python3_14(-)]
 BUILD_ID: 1
+BUILD_TIME: 1796529705
+CPV: dev-python/python-discovery-1.9.10
+DEFINED_PHASES: compile configure install prepare test unpack
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_pypy3_12 python_targets_python3_12 python_targets_python3_13 python_targets_python3_14t python_targets_python3_14 python_targets_python3_15t python_targets_python3_15 verify-provenance
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: MIT
+MD5: 817af73e0b8157ff88225197b70535f5
+PATH: pkgs-dev-python/python-discovery-1.9.10-1.gpkg.tar
+RDEPEND: >=dev-python/filelock-3.16.1[python_targets_python3_14(-)] dev-lang/python:3.14
+RESTRICT: test
+SHA1: 1ed484446cb5bc3aca5189ce19ad0556a0c2cb0d
+SIZE: 184320
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796529705
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-python/hatch-fancy-pypi-readme-25.1[python_targets_python3_14(-)] dev-python/hatch-vcs[python_targets_python3_14(-)] dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/hatchling[python_targets_python3_14(-)]
+BUILD_ID: 1
 BUILD_TIME: 1793805628
 CPV: dev-python/python-discovery-1.9.2
 DEFINED_PHASES: compile configure install prepare test unpack
@@ -20050,6 +20092,28 @@ MTIME: 1795664120
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: virtual/pkgconfig || ( >=dev-lang/rust-bin-1.98.1:* >=dev-lang/rust-1.98.1:* )
+BUILD_ID: 1
+BUILD_TIME: 1796529586
+CPV: dev-python/uv-0.13.13
+DEFINED_PHASES: compile configure install prepare pretend setup test unpack
+DEPEND: app-arch/zstd:0/1=
+EAPI: 8
+IUSE: test debug
+KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~ppc ~ppc64 ~riscv ~s390 ~x86
+LICENSE: || ( Apache-2.0 MIT ) Apache-2.0 Apache-2.0-with-LLVM-exceptions BSD-2 BSD CC0-1.0 CDLA-Permissive-2.0 ISC MIT MPL-2.0 Unicode-3.0 Unicode-DFS-2016 ZLIB openssl
+MD5: 386dbf79ee2145f6a885f7aa97105a7b
+PATH: pkgs-dev-python/uv-0.13.13-1.gpkg.tar
+RDEPEND: app-arch/zstd:0/1= >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: ld-linux-x86-64.so.2 libc.so.6 libgcc_s.so.1 libm.so.6 libzstd.so.1
+RESTRICT: test
+SHA1: efe41caf5529cacdd63bef54e3335ac62a75516a
+SIZE: 18094080
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796529589
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: virtual/pkgconfig || ( >=dev-lang/rust-bin-1.97.1:* >=dev-lang/rust-1.97.1:* )
 BUILD_ID: 1
 BUILD_TIME: 1792679930
@@ -20205,6 +20269,27 @@ SHA1: 5f0d5bfb133e236b7111a4b1104c89f1dd92fcce
 SIZE: 51200
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1795664126
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796529594
+CPV: dev-python/uv-build-0.13.13
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15
+KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~ppc ~ppc64 ~riscv ~s390 ~x86
+LICENSE: || ( Apache-2.0 MIT )
+MD5: 07eea1c2a61b61d04b8267c76940eeb6
+PATH: pkgs-dev-python/uv-build-0.13.13-1.gpkg.tar
+RDEPEND: >=dev-python/uv-0.13.13 dev-lang/python:3.14
+RESTRICT: test
+SHA1: d1070e6812aa6fd182ef9a434e597e7f1e051c35
+SIZE: 51200
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796529594
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -20610,6 +20695,28 @@ SHA1: fb6d05a2f8842978c80abe18a65d44df9c5194da
 SIZE: 430080
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1795151834
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-python/hatch-fancy-pypi-readme-25.1[python_targets_python3_14(-)] dev-python/hatch-vcs[python_targets_python3_14(-)] dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/hatchling[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796529771
+CPV: dev-python/virtualenv-21.16.0
+DEFINED_PHASES: compile configure install prepare test unpack
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_pypy3_12 python_targets_python3_12 python_targets_python3_13 python_targets_python3_14t python_targets_python3_14 python_targets_python3_15t python_targets_python3_15 verify-provenance
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: MIT
+MD5: 1024d02f39bee2eb06953ccdce42dffb
+PATH: pkgs-dev-python/virtualenv-21.16.0-1.gpkg.tar
+RDEPEND: >=dev-python/distlib-0.3.7[python_targets_python3_14(-)] >=dev-python/filelock-3.24.2[python_targets_python3_14(-)] >=dev-python/packaging-23.1[python_targets_python3_14(-)] >=dev-python/platformdirs-3.9.1[python_targets_python3_14(-)] >=dev-python/python-discovery-1.6[python_targets_python3_14(-)] dev-python/ensurepip-pip >=dev-python/ensurepip-setuptools-70.1 dev-python/ensurepip-wheel dev-lang/python:3.14
+REPO_REVISIONS: {"gentoo": "32956993fe7764b5105934a44f3c6bee45122120"}
+RESTRICT: test
+SHA1: a4fd8d88436dd952ecaf32050982b69597625836
+SIZE: 491520
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796529772
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
