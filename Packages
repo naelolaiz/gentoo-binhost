@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796616524
-PACKAGES: 2373
+TIMESTAMP: 1796616834
+PACKAGES: 2375
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -21058,6 +21058,26 @@ SHA1: eec69d07a26290edc16cc30b2dc501dec9bb81b4
 SIZE: 102400
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1791278284
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-arch/unzip dev-python/hatch-vcs[python_targets_python3_14(-)] dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/hatchling[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796616607
+CPV: dev-python/yt-dlp-ejs-0.9.0
+DEFINED_PHASES: compile configure install prepare test unpack
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15 verify-provenance
+KEYWORDS: amd64 arm arm64 ~hppa ppc ppc64 ~riscv x86 ~arm64-macos ~x64-macos
+LICENSE: Unlicense ISC MIT
+MD5: 23239e6841d443006db6d286e654ee44
+PATH: pkgs-dev-python/yt-dlp-ejs-0.9.0-1.gpkg.tar
+RDEPEND: dev-lang/python:3.14
+SHA1: 66d191dc0ea86806e52df59521e53d3ec3c0aca7
+SIZE: 102400
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796616608
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -45449,6 +45469,28 @@ SHA1: c18348e476f80b79b6a20258eca0f1b6052c988d
 SIZE: 7690240
 USE: abi_x86_64 amd64 deno elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1795606691
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/hatchling[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1796616719
+CPV: net-misc/yt-dlp-2026.12.06
+DEFINED_PHASES: compile configure install postinst prepare test
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: +deno test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15
+KEYWORDS: amd64 arm arm64 ~hppa ppc ppc64 ~riscv x86 ~arm64-macos ~x64-macos
+LICENSE: Unlicense
+MD5: b4c81f9483dedfe699c534f5229ab719
+PATH: pkgs-net-misc/yt-dlp-2026.12.06-1.gpkg.tar
+RDEPEND: dev-python/pycryptodome[python_targets_python3_14(-)] =dev-python/yt-dlp-ejs-0.9*[python_targets_python3_14(-)] >=dev-lang/deno-bin-2.9.8 dev-lang/python:3.14
+REPO_REVISIONS: {"gentoo": "93d46514810144be8f74e27cc765bb6bb3d41090"}
+RESTRICT: test
+SHA1: f1bfbb3de8696a8e8eb2dcd1c9fb11f89bc7c066
+SIZE: 7720960
+USE: abi_x86_64 amd64 deno elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796616721
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
