@@ -1,5 +1,5 @@
 VERSION: 0
-TIMESTAMP: 1796712626
+TIMESTAMP: 1796712655
 PACKAGES: 2383
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
@@ -9,7 +9,7 @@ ACCEPT_RESTRICT: *
 ARCH: amd64
 CBUILD: x86_64-pc-linux-gnu
 CHOST: x86_64-pc-linux-gnu
-CONFIG_PROTECT_MASK: /etc/ca-certificates.conf /etc/dconf /etc/env.d /etc/fonts/fonts.conf /etc/gconf /etc/gentoo-release /etc/sandbox.d
+CONFIG_PROTECT_MASK: /etc/ca-certificates.conf /etc/dconf /etc/env.d /etc/fonts/fonts.conf /etc/gconf /etc/gentoo-release /etc/revdep-rebuild /etc/sandbox.d
 ELIBC: glibc
 FEATURES: assume-digests binpkg-docompress binpkg-dostrip binpkg-logs binpkg-multi-instance binpkg-signing buildpkg buildpkg-live ccache compress-index config-protect-if-modified distlocks ebuild-locks fixlafiles ipc-sandbox merge-wait multilib-strict network-sandbox parallel-fetch pid-sandbox pkgdir-index-trusted preserve-libs protect-owned qa-unresolved-soname-deps sandbox strict unknown-features-warn unmerge-logs unmerge-orphans userfetch userpriv usersandbox usersync xattr
 GENTOO_MIRRORS: http://distfiles.gentoo.org
@@ -51227,23 +51227,24 @@ MTIME: 1796082309
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
-BUILD_ID: 2
-BUILD_TIME: 1794396396
+BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig virtual/pkgconfig
+BUILD_ID: 3
+BUILD_TIME: 1796712625
 CPV: x11-apps/xrandr-1.5.4
 DEFINED_PHASES: compile configure install test unpack
 DEPEND: >=x11-libs/libXrandr-1.5 x11-libs/libXrender x11-libs/libX11 x11-base/xorg-proto
 EAPI: 8
 KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~s390 ~sparc x86
 LICENSE: MIT
-MD5: 666ec9549d820de9e29ea2818cbb6b1b
-PATH: pkgs-x11-apps/xrandr-1.5.4-2.gpkg.tar
+MD5: b9aec9bfa87c3a9a496caedd68de12e7
+PATH: pkgs-x11-apps/xrandr-1.5.4-3.gpkg.tar
 RDEPEND: >=x11-libs/libXrandr-1.5 x11-libs/libXrender x11-libs/libX11 >=sys-libs/glibc-2.43-r4
+REPO_REVISIONS: {"gentoo": "f03f1fbf2d416b97379b951ed75ebd7510a9a587"}
 REQUIRES: x86_64: libX11.so.6 libXrandr.so.2 libc.so.6 libm.so.6
-SHA1: 7b2818f5a08ab065a3f98fed6a2340091add5300
+SHA1: 7253e8d6c892f929e38c07d8d7be8af5cae14f03
 SIZE: 112640
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1794396396
+MTIME: 1796712626
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
