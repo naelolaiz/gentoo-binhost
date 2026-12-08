@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796617098
-PACKAGES: 2369
+TIMESTAMP: 1796701539
+PACKAGES: 2370
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -9497,6 +9497,29 @@ MTIME: 1794109528
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
+BUILD_ID: 1
+BUILD_TIME: 1796701217
+CPV: dev-libs/libgcrypt-1.12.5
+DEFINED_PHASES: compile configure install prepare pretend setup test unpack
+DEPEND: >=dev-libs/libgpg-error-1.56[abi_x86_64(-)] >=sys-libs/glibc-2.25
+EAPI: 8
+IUSE: +asm doc +getentropy static-libs cpu_flags_arm_neon cpu_flags_arm_aes cpu_flags_arm_sha1 cpu_flags_arm_sha2 cpu_flags_arm_sve cpu_flags_ppc_altivec cpu_flags_ppc_vsx2 cpu_flags_ppc_vsx3 cpu_flags_x86_aes cpu_flags_x86_avx cpu_flags_x86_avx2 cpu_flags_x86_avx512f cpu_flags_x86_padlock cpu_flags_x86_sha cpu_flags_x86_sse4_1 abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64 verify-sig
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~arm64-macos ~x64-macos ~x64-solaris
+LICENSE: LGPL-2.1+ GPL-2+ MIT
+MD5: 14e24c6931b3a68662a21e5d57d931c1
+PATH: pkgs-dev-libs/libgcrypt-1.12.5-1.gpkg.tar
+PROVIDES: x86_64: libgcrypt.so.20
+RDEPEND: >=dev-libs/libgpg-error-1.56[abi_x86_64(-)] >=sys-libs/glibc-2.25 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libgpg-error.so.0
+SHA1: bd0f2b131908171783f5c95330404a5ba60b22f4
+SIZE: 1146880
+SLOT: 0/20
+USE: abi_x86_64 amd64 asm cpu_flags_x86_aes cpu_flags_x86_avx cpu_flags_x86_avx2 cpu_flags_x86_sse4_1 elibc_glibc getentropy kernel_linux
+MTIME: 1796701218
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: || ( dev-lang/python:3.15 dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig app-alternatives/ninja >=dev-build/cmake-3.28.5
 BUILD_ID: 3
 BUILD_TIME: 1796442187
@@ -10320,9 +10343,9 @@ MTIME: 1796096027
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja app-arch/xz-utils
-BUILD_ID: 10
-BUILD_TIME: 1794368847
+BDEPEND: virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig app-arch/xz-utils
+BUILD_ID: 11
+BUILD_TIME: 1796701248
 CPV: dev-libs/libxml2-2.15.4
 DEFINED_PHASES: compile configure install postinst prepare test unpack
 DEPEND: virtual/libiconv >=virtual/zlib-1.2.8-r1:0/1=[abi_x86_32(-),abi_x86_64(-)] >=dev-libs/icu-51.2-r1:0/78=[abi_x86_32(-),abi_x86_64(-)] sys-libs/readline:0/8=
@@ -10330,18 +10353,17 @@ EAPI: 8
 IUSE: doc icu python readline static-libs test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
 KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~arm64-macos ~x64-macos ~x64-solaris
 LICENSE: MIT
-MD5: 3be992a9f34d28114053d44767b79a01
-PATH: pkgs-dev-libs/libxml2-2.15.4-10.gpkg.tar
+MD5: e6539a5dbfd45ae90f6713eda5f301ec
+PATH: pkgs-dev-libs/libxml2-2.15.4-11.gpkg.tar
 PROVIDES: x86_32: libxml2.so.16 x86_64: libxml2.so.16
 RDEPEND: virtual/libiconv >=virtual/zlib-1.2.8-r1:0/1=[abi_x86_32(-),abi_x86_64(-)] >=dev-libs/icu-51.2-r1:0/78=[abi_x86_32(-),abi_x86_64(-)] sys-libs/readline:0/8= >=sys-libs/glibc-2.43-r4
-REPO_REVISIONS: {"gentoo": "316b0e558b5a96842ab292d3b12d96797ebe70b8"}
 REQUIRES: x86_32: libc.so.6 libicuuc.so.78 libm.so.6 x86_64: libc.so.6 libicuuc.so.78 libm.so.6 libreadline.so.8
 RESTRICT: test
-SHA1: c397ca44ee9f41aa3433b043544ebb72bfb68ee5
+SHA1: 2157eab835441612385f31f68958619db02e8c61
 SIZE: 1536000
 SLOT: 2/16
 USE: abi_x86_32 abi_x86_64 amd64 elibc_glibc icu kernel_linux python_targets_python3_14 readline
-MTIME: 1794368849
+MTIME: 1796701249
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -47800,9 +47822,9 @@ MTIME: 1792310933
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: app-text/docbook-xml-dtd:4.2 app-text/docbook-xml-dtd:4.5 app-text/docbook-xsl-stylesheets dev-libs/libxslt dev-util/gperf >=sys-apps/coreutils-8.16 sys-devel/gettext virtual/pkgconfig dev-python/jinja2[python_targets_python3_14(-)] >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
-BUILD_ID: 3
-BUILD_TIME: 1794369213
+BDEPEND: app-text/docbook-xml-dtd:4.2 app-text/docbook-xml-dtd:4.5 app-text/docbook-xsl-stylesheets dev-libs/libxslt dev-util/gperf >=sys-apps/coreutils-8.16 sys-devel/gettext virtual/pkgconfig dev-python/jinja2[python_targets_python3_14(-)] >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig virtual/pkgconfig
+BUILD_ID: 4
+BUILD_TIME: 1796701479
 CPV: sys-apps/systemd-utils-262
 DEFINED_PHASES: compile configure install postinst preinst setup test
 DEPEND: sys-apps/acl >=sys-apps/util-linux-2.37 sys-apps/acl >=sys-apps/kmod-15 >=sys-kernel/linux-headers-3.11
@@ -47810,17 +47832,17 @@ EAPI: 8
 IUSE: +acl boot +kmod kernel-install selinux split-usr +sysctl sysusers +tmpfiles test +udev ukify abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64 python_single_target_python3_12 python_single_target_python3_13 python_single_target_python3_14 secureboot
 KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
 LICENSE: GPL-2 LGPL-2.1 MIT public-domain
-MD5: 9dd055f6d85c5efb7284177d2be4e1b6
-PATH: pkgs-sys-apps/systemd-utils-262-3.gpkg.tar
+MD5: 25dc11d6973afff783f3d3646dd71317
+PATH: pkgs-sys-apps/systemd-utils-262-4.gpkg.tar
 PDEPEND: >=sys-fs/udev-init-scripts-34
 PROVIDES: x86_32: libudev.so.1 x86_64: libsystemd-shared-262.so libudev.so.1
 RDEPEND: sys-apps/acl >=sys-apps/util-linux-2.37 sys-apps/acl >=sys-apps/kmod-15 !<sys-apps/systemd-tmpfiles-250 acct-group/audio acct-group/cdrom acct-group/dialout acct-group/disk acct-group/floppy acct-group/input acct-group/kmem acct-group/kvm acct-group/lp acct-group/render acct-group/sgx acct-group/tape acct-group/tty acct-group/usb acct-group/video !sys-apps/gentoo-systemd-integration !<sys-fs/udev-250 !sys-fs/eudev !sys-apps/systemd >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_32: libc.so.6 x86_64: libc.so.6
 RESTRICT: test
-SHA1: 2a493ebd36abc924422d6869d4a09b9e52c4b161
+SHA1: 61a65cd6cb9e038e11a8df2379e97de1d8c75409
 SIZE: 5150720
 USE: abi_x86_32 abi_x86_64 acl amd64 elibc_glibc kernel_linux kmod python_single_target_python3_14 sysctl tmpfiles udev
-MTIME: 1794369215
+MTIME: 1796701480
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -49478,9 +49500,9 @@ MTIME: 1794369250
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: acct-group/shadow || ( sys-devel/bison dev-util/byacc ) app-text/docbook-xsl-ns-stylesheets dev-libs/libxslt sys-devel/flex virtual/pkgconfig sys-devel/gettext >=dev-build/meson-1.2.3 app-alternatives/ninja
-BUILD_ID: 1
-BUILD_TIME: 1796183340
+BDEPEND: acct-group/shadow || ( sys-devel/bison dev-util/byacc ) app-text/docbook-xsl-ns-stylesheets dev-libs/libxslt sys-devel/flex virtual/pkgconfig sys-devel/gettext >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 2
+BUILD_TIME: 1796701496
 CPV: sys-libs/pam-1.7.4
 DEFINED_PHASES: compile configure install postinst test unpack
 DEPEND: virtual/libcrypt:0/2=[abi_x86_64(-)] >=virtual/libintl-0-r1[abi_x86_64(-)] sys-libs/gdbm:0/6=[abi_x86_64(-)] >=sys-auth/elogind-254
@@ -49488,17 +49510,17 @@ EAPI: 8
 IUSE: audit berkdb elogind examples debug nis nls selinux systemd abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64 verify-sig
 KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
 LICENSE: || ( BSD GPL-2 )
-MD5: f692cc71479a9d83f9dac8a6d1e57312
-PATH: pkgs-sys-libs/pam-1.7.4-1.gpkg.tar
+MD5: 43d42ad41aa86078be9a5588b371f28b
+PATH: pkgs-sys-libs/pam-1.7.4-2.gpkg.tar
 PDEPEND: >=sys-auth/pambase-20200616
 PROVIDES: x86_64: libpam.so.0 libpam_misc.so.0 libpamc.so.0 pam_access.so pam_canonicalize_user.so pam_debug.so pam_deny.so pam_echo.so pam_env.so pam_exec.so pam_faildelay.so pam_faillock.so pam_filter.so pam_ftp.so pam_group.so pam_issue.so pam_keyinit.so pam_lastlog.so pam_limits.so pam_listfile.so pam_localuser.so pam_loginuid.so pam_mail.so pam_mkhomedir.so pam_motd.so pam_namespace.so pam_nologin.so pam_permit.so pam_pwhistory.so pam_rhosts.so pam_rootok.so pam_securetty.so pam_setquota.so pam_shells.so pam_stress.so pam_succeed_if.so pam_time.so pam_timestamp.so pam_umask.so pam_unix.so pam_userdb.so pam_usertype.so pam_warn.so pam_wheel.so pam_xauth.so
 RDEPEND: virtual/libcrypt:0/2=[abi_x86_64(-)] >=virtual/libintl-0-r1[abi_x86_64(-)] sys-libs/gdbm:0/6=[abi_x86_64(-)] >=sys-auth/elogind-254 acct-group/shadow >=sys-libs/glibc-2.43-r4
-REPO_REVISIONS: {"gentoo": "a4017361c0fdc11acd1aac84a06f1029f49c8001"}
+REPO_REVISIONS: {"gentoo": "f03f1fbf2d416b97379b951ed75ebd7510a9a587"}
 REQUIRES: x86_64: libc.so.6 libcrypt.so.2 libelogind.so.0 libgdbm.so.6
-SHA1: b92216628bc36e028f3503826c9a1ab29dd4bb06
+SHA1: 7082084422d6e34b9ffe75296467cf4469fb4273
 SIZE: 747520
 USE: abi_x86_64 amd64 elibc_glibc elogind kernel_linux nls
-MTIME: 1796183341
+MTIME: 1796701497
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
