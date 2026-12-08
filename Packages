@@ -1,5 +1,5 @@
 VERSION: 0
-TIMESTAMP: 1796705373
+TIMESTAMP: 1796705764
 PACKAGES: 2372
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
@@ -5016,28 +5016,28 @@ MTIME: 1796092050
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: dev-libs/libxml2:2 dev-util/glib-utils >=sys-devel/gettext-0.19.6 virtual/pkgconfig dev-lang/vala:0.56 >=app-portage/elt-patches-20250306 app-arch/xz-utils >=dev-build/meson-1.2.3 app-alternatives/ninja
-BUILD_ID: 2
-BUILD_TIME: 1794376789
+BDEPEND: dev-libs/libxml2:2 dev-util/glib-utils >=sys-devel/gettext-0.19.6 virtual/pkgconfig dev-lang/vala:0.56 >=app-portage/elt-patches-20250306 app-arch/xz-utils >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 3
+BUILD_TIME: 1796705513
 CPV: app-text/gspell-1.14.5
 DEFINED_PHASES: compile configure install postinst postrm preinst prepare test
 DEPEND: >=app-text/enchant-2.2:2 >=dev-libs/glib-2.44:2 >=x11-libs/gtk+-3.20:3[introspection] dev-libs/icu:0/78= >=dev-libs/gobject-introspection-1.82.0-r2:0/0=
 EAPI: 8
 IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
 IUSE: gtk-doc +introspection test +vala test
-KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~mips ~ppc ~ppc64 ~riscv ~sparc ~x86
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~sparc x86
 LICENSE: LGPL-2.1+
-MD5: e5e6926d33f406f9f9793e24bc3df5f4
-PATH: pkgs-app-text/gspell-1.14.5-2.gpkg.tar
+MD5: 9ee9790fd8bbda8f2f220f07db6644fa
+PATH: pkgs-app-text/gspell-1.14.5-3.gpkg.tar
 PROVIDES: x86_64: libgspell-1.so.3
 RDEPEND: >=app-text/enchant-2.2:2 >=dev-libs/glib-2.44:2 >=x11-libs/gtk+-3.20:3[introspection] dev-libs/icu:0/78= >=dev-libs/gobject-introspection-1.82.0-r2:0/0= >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libc.so.6 libenchant-2.so.2 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libgtk-3.so.0 libicuuc.so.78 libpango-1.0.so.0
 RESTRICT: test test
-SHA1: ed1877d09077552253717bebf863d1a77294fc9e
+SHA1: c84aa9edc8976c4edfc2b050fd2de34e5ec611d7
 SIZE: 174080
 SLOT: 0/3
 USE: abi_x86_64 amd64 elibc_glibc introspection kernel_linux vala
-MTIME: 1794376790
+MTIME: 1796705513
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -37743,9 +37743,9 @@ MTIME: 1791092206
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: dev-util/glib-utils dev-util/wayland-scanner >=dev-build/meson-1.2.3 app-alternatives/ninja || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig dev-util/glib-utils >=sys-devel/gettext-0.17
-BUILD_ID: 4
-BUILD_TIME: 1794376514
+BDEPEND: dev-util/glib-utils dev-util/wayland-scanner >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig dev-util/glib-utils >=sys-devel/gettext-0.17
+BUILD_ID: 5
+BUILD_TIME: 1796705334
 CPV: media-libs/gst-plugins-bad-1.26.11
 DEFINED_PHASES: compile configure install prepare setup test unpack
 DEPEND: !media-plugins/gst-plugins-va !media-plugins/gst-transcoder >=media-libs/gstreamer-1.26.11:1.0[abi_x86_64(-),introspection] >=media-libs/gst-plugins-base-1.26.11:1.0[abi_x86_64(-),introspection] >=dev-libs/gobject-introspection-1.82.0-r2:0/0= >=app-arch/bzip2-1.0.6-r4[abi_x86_64(-)] media-libs/vulkan-loader[abi_x86_64(-)] x11-libs/libxcb:0/1.12=[abi_x86_64(-)] x11-libs/libxkbcommon[abi_x86_64(-)] >=dev-libs/wayland-1.4.0[abi_x86_64(-)] >=x11-libs/libdrm-2.4.98[abi_x86_64(-)] >=dev-libs/wayland-protocols-1.26 >=dev-lang/orc-0.4.41[abi_x86_64(-)] >=dev-libs/glib-2.64.0:2[abi_x86_64(-)] >=media-libs/gstreamer-1.26:1.0[abi_x86_64(-)]
@@ -37753,17 +37753,17 @@ EAPI: 8
 IUSE: X bzip2 +introspection +orc udev vaapi vnc vulkan wayland abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64 test nls test verify-sig
 KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~sparc x86
 LICENSE: LGPL-2
-MD5: 0df9ca34379dcc648edf6269be25157a
-PATH: pkgs-media-libs/gst-plugins-bad-1.26.11-4.gpkg.tar
+MD5: 6dfe48ed2650b26037377aa0cbc98913
+PATH: pkgs-media-libs/gst-plugins-bad-1.26.11-5.gpkg.tar
 PROVIDES: x86_64: libgstaccurip.so libgstadaptivedemux-1.0.so.0 libgstadpcmdec.so libgstadpcmenc.so libgstaiff.so libgstanalytics-1.0.so.0 libgstasfmux.so libgstaudiobuffersplit.so libgstaudiofxbad.so libgstaudiolatency.so libgstaudiomixmatrix.so libgstaudiovisualizers.so libgstautoconvert.so libgstbadaudio-1.0.so.0 libgstbasecamerabinsrc-1.0.so.0 libgstbayer.so libgstbz2.so libgstcamerabin.so libgstcodecalpha.so libgstcodecparsers-1.0.so.0 libgstcodecs-1.0.so.0 libgstcodectimestamper.so libgstcoloreffects.so libgstcuda-1.0.so.0 libgstdebugutilsbad.so libgstdvbsubenc.so libgstdvbsuboverlay.so libgstdvdspu.so libgstdxva-1.0.so.0 libgstfaceoverlay.so libgstfestival.so libgstfieldanalysis.so libgstfreeverb.so libgstfrei0r.so libgstgaudieffects.so libgstgdp.so libgstgeometrictransform.so libgstid3tag.so libgstinsertbin-1.0.so.0 libgstinsertbin.so libgstinter.so libgstinterlace.so libgstipcpipeline.so libgstisoff-1.0.so.0 libgstivfparse.so libgstivtc.so libgstjp2kdecimator.so libgstjpegformat.so libgstlegacyrawparse.so libgstmidi.so libgstmpegpsdemux.so libgstmpegpsmux.so libgstmpegts-1.0.so.0 libgstmpegtsdemux.so libgstmpegtsmux.so libgstmse-1.0.so.0 libgstmse.so libgstmxf.so libgstnetsim.so libgstpcapparse.so libgstphotography-1.0.so.0 libgstplay-1.0.so.0 libgstplayer-1.0.so.0 libgstpnm.so libgstproxy.so libgstremovesilence.so libgstrist.so libgstrtmp2.so libgstrtpmanagerbad.so libgstrtponvif.so libgstsctp-1.0.so.0 libgstsdpelem.so libgstsegmentclip.so libgstshm.so libgstsiren.so libgstsmooth.so libgstspeed.so libgstsubenc.so libgstswitchbin.so libgsttensordecoders.so libgsttimecode.so libgsttranscoder-1.0.so.0 libgstunixfd.so libgsturidownloader-1.0.so.0 libgstvideofiltersbad.so libgstvideoframe_audiolevel.so libgstvideoparsersbad.so libgstvideosignal.so libgstvmnc.so libgstvulkan-1.0.so.0 libgstvulkan.so libgstwayland-1.0.so.0 libgstwaylandsink.so libgstwebrtc-1.0.so.0 libgsty4mdec.so
 RDEPEND: !media-plugins/gst-plugins-va !media-plugins/gst-transcoder >=media-libs/gstreamer-1.26.11:1.0[abi_x86_64(-),introspection] >=media-libs/gst-plugins-base-1.26.11:1.0[abi_x86_64(-),introspection] >=dev-libs/gobject-introspection-1.82.0-r2:0/0= >=app-arch/bzip2-1.0.6-r4[abi_x86_64(-)] media-libs/vulkan-loader[abi_x86_64(-)] x11-libs/libxcb:0/1.12=[abi_x86_64(-)] x11-libs/libxkbcommon[abi_x86_64(-)] >=dev-libs/wayland-1.4.0[abi_x86_64(-)] >=x11-libs/libdrm-2.4.98[abi_x86_64(-)] >=dev-libs/wayland-protocols-1.26 >=dev-lang/orc-0.4.41[abi_x86_64(-)] >=dev-libs/glib-2.64.0:2[abi_x86_64(-)] >=media-libs/gstreamer-1.26:1.0[abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libbz2.so.1 libc.so.6 libgcc_s.so.1 libgio-2.0.so.0 libglib-2.0.so.0 libgmodule-2.0.so.0 libgobject-2.0.so.0 libgstallocators-1.0.so.0 libgstapp-1.0.so.0 libgstaudio-1.0.so.0 libgstbase-1.0.so.0 libgstfft-1.0.so.0 libgstnet-1.0.so.0 libgstpbutils-1.0.so.0 libgstreamer-1.0.so.0 libgstrtp-1.0.so.0 libgstsdp-1.0.so.0 libgsttag-1.0.so.0 libgstvideo-1.0.so.0 libm.so.6 liborc-0.4.so.0 libstdc++.so.6 libvulkan.so.1 libwayland-client.so.0 libxcb.so.1 libxkbcommon-x11.so.0 libxkbcommon.so.0
 RESTRICT: test test
-SHA1: bccf173c0c3c8276aeefb71ace4af1d82865791d
+SHA1: c0b2c1c129f6a869f563bfee647771d32e5374f3
 SIZE: 3553280
 SLOT: 1.0
 USE: X abi_x86_64 amd64 bzip2 elibc_glibc introspection kernel_linux nls orc udev vulkan wayland
-MTIME: 1794376516
+MTIME: 1796705335
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -40941,9 +40941,9 @@ MTIME: 1791282710
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig
-BUILD_ID: 2
-BUILD_TIME: 1794376551
+BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig
+BUILD_ID: 3
+BUILD_TIME: 1796705358
 CPV: media-plugins/gst-plugins-a52dec-1.26.11
 DEFINED_PHASES: compile configure install setup test
 DEPEND: >=media-libs/a52dec-0.7.4-r6[abi_x86_64(-)] >=dev-lang/orc-0.4.41[abi_x86_64(-)] >=dev-libs/glib-2.64.0:2[abi_x86_64(-)] >=media-libs/gstreamer-1.26:1.0[abi_x86_64(-)] >=media-libs/gst-plugins-ugly-1.26.11:1.0[abi_x86_64(-)]
@@ -40951,23 +40951,23 @@ EAPI: 8
 IUSE: +orc abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
 KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~sparc x86
 LICENSE: GPL-2
-MD5: ca29614299a68232b2ce15f75f3512d6
-PATH: pkgs-media-plugins/gst-plugins-a52dec-1.26.11-2.gpkg.tar
+MD5: 21da0bb1c1bdde0aec87f08e91b36e6e
+PATH: pkgs-media-plugins/gst-plugins-a52dec-1.26.11-3.gpkg.tar
 PROVIDES: x86_64: libgsta52dec.so
 RDEPEND: >=media-libs/a52dec-0.7.4-r6[abi_x86_64(-)] >=dev-lang/orc-0.4.41[abi_x86_64(-)] >=dev-libs/glib-2.64.0:2[abi_x86_64(-)] >=media-libs/gstreamer-1.26:1.0[abi_x86_64(-)] >=media-libs/gst-plugins-ugly-1.26.11:1.0[abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: liba52.so.0 libc.so.6 libglib-2.0.so.0 libgobject-2.0.so.0 libgstaudio-1.0.so.0 libgstbase-1.0.so.0 libgstreamer-1.0.so.0 liborc-0.4.so.0
 RESTRICT: test
-SHA1: feb4d6d0c881a9777c8dad620097cd6307284ea0
+SHA1: e0de1b5144b09883e651f8bece7586c5dfc8516b
 SIZE: 61440
 SLOT: 1.0
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux orc
-MTIME: 1794376552
+MTIME: 1796705358
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig dev-util/glib-utils
-BUILD_ID: 2
-BUILD_TIME: 1794376544
+BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig dev-util/glib-utils
+BUILD_ID: 3
+BUILD_TIME: 1796705353
 CPV: media-plugins/gst-plugins-cdparanoia-1.26.11
 DEFINED_PHASES: compile configure install prepare setup test
 DEPEND: >=media-sound/cdparanoia-3.10.2-r6[abi_x86_64(-)] >=dev-libs/glib-2.64.0:2[abi_x86_64(-)] >=media-libs/gstreamer-1.26:1.0[abi_x86_64(-)] >=media-libs/gst-plugins-base-1.26.11:1.0[abi_x86_64(-)]
@@ -40975,23 +40975,23 @@ EAPI: 8
 IUSE: abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
 KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~sparc x86
 LICENSE: GPL-2
-MD5: 5b111995b353298f1def733f4af2cdb5
-PATH: pkgs-media-plugins/gst-plugins-cdparanoia-1.26.11-2.gpkg.tar
+MD5: 2623b968d54de3f4a19be278e182a6c2
+PATH: pkgs-media-plugins/gst-plugins-cdparanoia-1.26.11-3.gpkg.tar
 PROVIDES: x86_64: libgstcdparanoia.so
 RDEPEND: >=media-sound/cdparanoia-3.10.2-r6[abi_x86_64(-)] >=dev-libs/glib-2.64.0:2[abi_x86_64(-)] >=media-libs/gstreamer-1.26:1.0[abi_x86_64(-)] >=media-libs/gst-plugins-base-1.26.11:1.0[abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libc.so.6 libcdda_interface.so.0 libcdda_paranoia.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libgstaudio-1.0.so.0 libgstreamer-1.0.so.0
 RESTRICT: test
-SHA1: 8a5f458ef1502c01e05cc82d9699dc5a8b6e5409
+SHA1: 2709ec2176c082f8ab3b8ac9eafba1995d32abf8
 SIZE: 61440
 SLOT: 1.0
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1794376544
+MTIME: 1796705354
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig dev-util/glib-utils
-BUILD_ID: 2
-BUILD_TIME: 1794376573
+BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig dev-util/glib-utils
+BUILD_ID: 3
+BUILD_TIME: 1796705373
 CPV: media-plugins/gst-plugins-dts-1.26.11
 DEFINED_PHASES: compile configure install setup test
 DEPEND: >=media-libs/libdca-0.0.5-r3[abi_x86_64(-)] >=dev-lang/orc-0.4.41[abi_x86_64(-)] >=dev-libs/glib-2.64.0:2[abi_x86_64(-)] >=media-libs/gstreamer-1.26:1.0[abi_x86_64(-)] >=media-libs/gst-plugins-bad-1.26.11:1.0[abi_x86_64(-)]
@@ -40999,23 +40999,23 @@ EAPI: 8
 IUSE: +orc abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
 KEYWORDS: amd64 ~arm64 ~hppa ~loong ~mips ~ppc ~ppc64 ~riscv x86
 LICENSE: GPL-2
-MD5: 81dfd8540ebc0742186a5e706e5bed1c
-PATH: pkgs-media-plugins/gst-plugins-dts-1.26.11-2.gpkg.tar
+MD5: 1da2560dd0c63273f0ac7656afc8d910
+PATH: pkgs-media-plugins/gst-plugins-dts-1.26.11-3.gpkg.tar
 PROVIDES: x86_64: libgstdtsdec.so
 RDEPEND: >=media-libs/libdca-0.0.5-r3[abi_x86_64(-)] >=dev-lang/orc-0.4.41[abi_x86_64(-)] >=dev-libs/glib-2.64.0:2[abi_x86_64(-)] >=media-libs/gstreamer-1.26:1.0[abi_x86_64(-)] >=media-libs/gst-plugins-bad-1.26.11:1.0[abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libc.so.6 libdca.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libgstaudio-1.0.so.0 libgstbase-1.0.so.0 libgstreamer-1.0.so.0 liborc-0.4.so.0
 RESTRICT: test
-SHA1: a3526a9889219f99f1c8c9e587bfb85c0040790d
+SHA1: 730e92347cd71b51eea3ba538824e0ae9dffa08e
 SIZE: 61440
 SLOT: 1.0
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux orc
-MTIME: 1794376574
+MTIME: 1796705374
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig
-BUILD_ID: 2
-BUILD_TIME: 1794376581
+BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig
+BUILD_ID: 3
+BUILD_TIME: 1796705378
 CPV: media-plugins/gst-plugins-dvdread-1.26.11
 DEFINED_PHASES: compile configure install setup test
 DEPEND: >=media-libs/libdvdread-4.2.0-r1:0/8=[abi_x86_64(-)] >=dev-libs/glib-2.64.0:2[abi_x86_64(-)] >=media-libs/gstreamer-1.26:1.0[abi_x86_64(-)] >=media-libs/gst-plugins-ugly-1.26.11:1.0[abi_x86_64(-)]
@@ -41023,23 +41023,23 @@ EAPI: 8
 IUSE: abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
 KEYWORDS: ~alpha amd64 arm ~arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~sparc x86
 LICENSE: GPL-2
-MD5: 78706cf918518bff9fc49002a15bee12
-PATH: pkgs-media-plugins/gst-plugins-dvdread-1.26.11-2.gpkg.tar
+MD5: 320f1e31395f6e3efe73087d018803a4
+PATH: pkgs-media-plugins/gst-plugins-dvdread-1.26.11-3.gpkg.tar
 PROVIDES: x86_64: libgstdvdread.so
 RDEPEND: >=media-libs/libdvdread-4.2.0-r1:0/8=[abi_x86_64(-)] >=dev-libs/glib-2.64.0:2[abi_x86_64(-)] >=media-libs/gstreamer-1.26:1.0[abi_x86_64(-)] >=media-libs/gst-plugins-ugly-1.26.11:1.0[abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libc.so.6 libdvdread.so.8 libglib-2.0.so.0 libgmodule-2.0.so.0 libgobject-2.0.so.0 libgstbase-1.0.so.0 libgstreamer-1.0.so.0
 RESTRICT: test
-SHA1: 2f9fe5f8400be375c62c5aefe1d437e4d7ef0a0a
+SHA1: 655dcafa6e508302e36d19331d5192d82e2ced2c
 SIZE: 71680
 SLOT: 1.0
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1794376582
+MTIME: 1796705379
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig dev-util/glib-utils
-BUILD_ID: 2
-BUILD_TIME: 1794376562
+BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig dev-util/glib-utils
+BUILD_ID: 3
+BUILD_TIME: 1796705365
 CPV: media-plugins/gst-plugins-faad-1.26.11
 DEFINED_PHASES: compile configure install setup test
 DEPEND: >=media-libs/faad2-2.7-r3[abi_x86_64(-)] >=dev-libs/glib-2.64.0:2[abi_x86_64(-)] >=media-libs/gstreamer-1.26:1.0[abi_x86_64(-)] >=media-libs/gst-plugins-bad-1.26.11:1.0[abi_x86_64(-)]
@@ -41047,23 +41047,23 @@ EAPI: 8
 IUSE: abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
 KEYWORDS: ~alpha amd64 ~arm ~arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~sparc x86
 LICENSE: GPL-2
-MD5: 90d5eb3d6ae685dce7e6f24cf47b8d35
-PATH: pkgs-media-plugins/gst-plugins-faad-1.26.11-2.gpkg.tar
+MD5: c376f6902da5d6ed156c16d29c509408
+PATH: pkgs-media-plugins/gst-plugins-faad-1.26.11-3.gpkg.tar
 PROVIDES: x86_64: libgstfaad.so
 RDEPEND: >=media-libs/faad2-2.7-r3[abi_x86_64(-)] >=dev-libs/glib-2.64.0:2[abi_x86_64(-)] >=media-libs/gstreamer-1.26:1.0[abi_x86_64(-)] >=media-libs/gst-plugins-bad-1.26.11:1.0[abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libc.so.6 libfaad.so.2 libglib-2.0.so.0 libgobject-2.0.so.0 libgstaudio-1.0.so.0 libgstbase-1.0.so.0 libgstreamer-1.0.so.0
 RESTRICT: test
-SHA1: aedffe4c6a945ad3b426cae533f289cf30aba40b
+SHA1: cfdbc319e080cf81419704fb887192e14f7f67da
 SIZE: 61440
 SLOT: 1.0
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1794376563
+MTIME: 1796705366
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig
-BUILD_ID: 2
-BUILD_TIME: 1794376602
+BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig
+BUILD_ID: 3
+BUILD_TIME: 1796705393
 CPV: media-plugins/gst-plugins-flac-1.26.11
 DEFINED_PHASES: compile configure install setup test
 DEPEND: >=media-libs/flac-1.2.1-r5:0/11-14=[abi_x86_64(-)] >=dev-libs/glib-2.64.0:2[abi_x86_64(-)] >=media-libs/gstreamer-1.26:1.0[abi_x86_64(-)] >=media-libs/gst-plugins-good-1.26.11:1.0[abi_x86_64(-)]
@@ -41071,23 +41071,23 @@ EAPI: 8
 IUSE: abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
 KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~sparc x86
 LICENSE: GPL-2
-MD5: e7e72b92acb3711dc502ffaea48acbeb
-PATH: pkgs-media-plugins/gst-plugins-flac-1.26.11-2.gpkg.tar
+MD5: 5b239454260dddf35ceb7d2f7e0bcf21
+PATH: pkgs-media-plugins/gst-plugins-flac-1.26.11-3.gpkg.tar
 PROVIDES: x86_64: libgstflac.so
 RDEPEND: >=media-libs/flac-1.2.1-r5:0/11-14=[abi_x86_64(-)] >=dev-libs/glib-2.64.0:2[abi_x86_64(-)] >=media-libs/gstreamer-1.26:1.0[abi_x86_64(-)] >=media-libs/gst-plugins-good-1.26.11:1.0[abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libFLAC.so.14 libc.so.6 libglib-2.0.so.0 libgobject-2.0.so.0 libgstaudio-1.0.so.0 libgstbase-1.0.so.0 libgstreamer-1.0.so.0 libgsttag-1.0.so.0
 RESTRICT: test
-SHA1: 2d466b845749c06bdce010874db7c2e7eb263a74
+SHA1: d381301d2fd0c6186bc9af622a92240e2115d40e
 SIZE: 81920
 SLOT: 1.0
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1794376603
+MTIME: 1796705393
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig
-BUILD_ID: 2
-BUILD_TIME: 1794376772
+BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig
+BUILD_ID: 3
+BUILD_TIME: 1796705502
 CPV: media-plugins/gst-plugins-jack-1.26.11
 DEFINED_PHASES: compile configure install setup test
 DEPEND: >=dev-libs/glib-2.64.0:2[abi_x86_64(-)] >=media-libs/gstreamer-1.26:1.0[abi_x86_64(-)] >=media-libs/gst-plugins-good-1.26.11:1.0[abi_x86_64(-)]
@@ -41095,17 +41095,17 @@ EAPI: 8
 IUSE: abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
 KEYWORDS: amd64 arm arm64 ~loong ppc ppc64 ~riscv ~sparc x86
 LICENSE: GPL-2
-MD5: 1ac9c179c17a5ef4817473d05c1e2d3b
-PATH: pkgs-media-plugins/gst-plugins-jack-1.26.11-2.gpkg.tar
+MD5: b3dd8beb425a77cd1cd638c5ee683dc6
+PATH: pkgs-media-plugins/gst-plugins-jack-1.26.11-3.gpkg.tar
 PROVIDES: x86_64: libgstjack.so
 RDEPEND: || ( media-sound/jack2[abi_x86_64(-)] media-video/pipewire[jack-sdk(-),abi_x86_64(-)] ) >=dev-libs/glib-2.64.0:2[abi_x86_64(-)] >=media-libs/gstreamer-1.26:1.0[abi_x86_64(-)] >=media-libs/gst-plugins-good-1.26.11:1.0[abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libc.so.6 libglib-2.0.so.0 libgmodule-2.0.so.0 libgobject-2.0.so.0 libgstaudio-1.0.so.0 libgstreamer-1.0.so.0
 RESTRICT: test
-SHA1: 8300559509144f7072a331542a5e64c925862777
+SHA1: 33affef035752e5af2db3e446ac30354ffe95f7a
 SIZE: 71680
 SLOT: 1.0
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1794376773
+MTIME: 1796705502
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -41203,9 +41203,9 @@ MTIME: 1794384391
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig
-BUILD_ID: 2
-BUILD_TIME: 1794376610
+BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig
+BUILD_ID: 3
+BUILD_TIME: 1796705399
 CPV: media-plugins/gst-plugins-mpg123-1.26.11
 DEFINED_PHASES: compile configure install setup test
 DEPEND: >=media-sound/mpg123-base-1.23[abi_x86_64(-)] >=dev-libs/glib-2.64.0:2[abi_x86_64(-)] >=media-libs/gstreamer-1.26:1.0[abi_x86_64(-)] >=media-libs/gst-plugins-good-1.26.11:1.0[abi_x86_64(-)]
@@ -41213,23 +41213,23 @@ EAPI: 8
 IUSE: abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
 KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~sparc x86
 LICENSE: GPL-2
-MD5: 240e5b3a08e17471eb6b75331ab21ffb
-PATH: pkgs-media-plugins/gst-plugins-mpg123-1.26.11-2.gpkg.tar
+MD5: 19ec07411460242aa2bfa3bcfee113ae
+PATH: pkgs-media-plugins/gst-plugins-mpg123-1.26.11-3.gpkg.tar
 PROVIDES: x86_64: libgstmpg123.so
 RDEPEND: >=media-sound/mpg123-base-1.23[abi_x86_64(-)] >=dev-libs/glib-2.64.0:2[abi_x86_64(-)] >=media-libs/gstreamer-1.26:1.0[abi_x86_64(-)] >=media-libs/gst-plugins-good-1.26.11:1.0[abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libc.so.6 libglib-2.0.so.0 libgobject-2.0.so.0 libgstaudio-1.0.so.0 libgstreamer-1.0.so.0 libmpg123.so.0
 RESTRICT: test
-SHA1: ac663e4b27ca1024f48bbd77d0a3eaeb8fc15cc4
+SHA1: bcd1bd75271a032e4fed708f1bee663402392d3c
 SIZE: 61440
 SLOT: 1.0
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1794376611
+MTIME: 1796705399
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig dev-util/glib-utils
-BUILD_ID: 2
-BUILD_TIME: 1794376534
+BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig dev-util/glib-utils
+BUILD_ID: 3
+BUILD_TIME: 1796705347
 CPV: media-plugins/gst-plugins-opus-1.26.11
 DEFINED_PHASES: compile configure install prepare setup test
 DEPEND: >=media-libs/opus-1.1:0/0=[abi_x86_64(-)] >=dev-libs/glib-2.64.0:2[abi_x86_64(-)] >=media-libs/gstreamer-1.26:1.0[abi_x86_64(-)] >=media-libs/gst-plugins-base-1.26.11:1.0[abi_x86_64(-)]
@@ -41237,17 +41237,17 @@ EAPI: 8
 IUSE: abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
 KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~sparc x86
 LICENSE: GPL-2
-MD5: e87f6ead7a5ae1cc4c51e84c39be0709
-PATH: pkgs-media-plugins/gst-plugins-opus-1.26.11-2.gpkg.tar
+MD5: 006b313675923bb9a1a3a28e2737269b
+PATH: pkgs-media-plugins/gst-plugins-opus-1.26.11-3.gpkg.tar
 PROVIDES: x86_64: libgstopus.so libgstopusparse.so
 RDEPEND: >=media-libs/opus-1.1:0/0=[abi_x86_64(-)] >=media-libs/gst-plugins-base-1.26.11:1.0[abi_x86_64(-),ogg] >=dev-libs/glib-2.64.0:2[abi_x86_64(-)] >=media-libs/gstreamer-1.26:1.0[abi_x86_64(-)] >=media-libs/gst-plugins-base-1.26.11:1.0[abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libc.so.6 libglib-2.0.so.0 libgobject-2.0.so.0 libgstaudio-1.0.so.0 libgstbase-1.0.so.0 libgstpbutils-1.0.so.0 libgstreamer-1.0.so.0 libgsttag-1.0.so.0 libm.so.6 libopus.so.0
 RESTRICT: test
-SHA1: df2e4230ead4a108111c19179a24a193d6569f88
+SHA1: aab89deb0d557fa8ff8f173758719a2301558ebb
 SIZE: 81920
 SLOT: 1.0
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1794376535
+MTIME: 1796705348
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -41275,9 +41275,9 @@ MTIME: 1794377715
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig dev-util/glib-utils
-BUILD_ID: 2
-BUILD_TIME: 1794376594
+BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig dev-util/glib-utils
+BUILD_ID: 3
+BUILD_TIME: 1796705387
 CPV: media-plugins/gst-plugins-resindvd-1.26.11
 DEFINED_PHASES: compile configure install setup test
 DEPEND: >=media-libs/libdvdnav-4.2.0-r1:0/0=[abi_x86_64(-)] >=media-libs/libdvdread-4.2.0-r1:0/8=[abi_x86_64(-)] >=dev-libs/glib-2.64.0:2[abi_x86_64(-)] >=media-libs/gstreamer-1.26:1.0[abi_x86_64(-)] >=media-libs/gst-plugins-bad-1.26.11:1.0[abi_x86_64(-)]
@@ -41285,17 +41285,17 @@ EAPI: 8
 IUSE: abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
 KEYWORDS: ~alpha amd64 arm ~arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~sparc x86
 LICENSE: GPL-2
-MD5: 6161fd1b50c9e5340221ebe2865520f2
-PATH: pkgs-media-plugins/gst-plugins-resindvd-1.26.11-2.gpkg.tar
+MD5: c7bc680ece75d2cd706c2c81fc3c92d9
+PATH: pkgs-media-plugins/gst-plugins-resindvd-1.26.11-3.gpkg.tar
 PROVIDES: x86_64: libgstresindvd.so
 RDEPEND: >=media-libs/libdvdnav-4.2.0-r1:0/0=[abi_x86_64(-)] >=media-libs/libdvdread-4.2.0-r1:0/8=[abi_x86_64(-)] >=dev-libs/glib-2.64.0:2[abi_x86_64(-)] >=media-libs/gstreamer-1.26:1.0[abi_x86_64(-)] >=media-libs/gst-plugins-bad-1.26.11:1.0[abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libc.so.6 libdvdnav.so.4 libdvdread.so.8 libglib-2.0.so.0 libgmodule-2.0.so.0 libgobject-2.0.so.0 libgstbase-1.0.so.0 libgstpbutils-1.0.so.0 libgstreamer-1.0.so.0 libgsttag-1.0.so.0 libgstvideo-1.0.so.0
 RESTRICT: test
-SHA1: 1e6d284c509bcff5bf3017c14baad4b7910f1de7
+SHA1: 241fd301529f7e4d0bda1c7d919b2927c55d6db2
 SIZE: 133120
 SLOT: 1.0
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1794376595
+MTIME: 1796705388
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -41323,9 +41323,9 @@ MTIME: 1794377075
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig
-BUILD_ID: 2
-BUILD_TIME: 1794376618
+BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig
+BUILD_ID: 3
+BUILD_TIME: 1796705404
 CPV: media-plugins/gst-plugins-wavpack-1.26.11
 DEFINED_PHASES: compile configure install setup test
 DEPEND: >=media-sound/wavpack-4.60.1-r1[abi_x86_64(-)] >=dev-libs/glib-2.64.0:2[abi_x86_64(-)] >=media-libs/gstreamer-1.26:1.0[abi_x86_64(-)] >=media-libs/gst-plugins-good-1.26.11:1.0[abi_x86_64(-)]
@@ -41333,23 +41333,23 @@ EAPI: 8
 IUSE: abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
 KEYWORDS: ~alpha amd64 ~arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~sparc x86
 LICENSE: GPL-2
-MD5: 522070550fc4c2994abd675b5259f6c4
-PATH: pkgs-media-plugins/gst-plugins-wavpack-1.26.11-2.gpkg.tar
+MD5: 1a7b4a0b4529c0ae928d6634be8f7a5c
+PATH: pkgs-media-plugins/gst-plugins-wavpack-1.26.11-3.gpkg.tar
 PROVIDES: x86_64: libgstwavpack.so
 RDEPEND: >=media-sound/wavpack-4.60.1-r1[abi_x86_64(-)] >=dev-libs/glib-2.64.0:2[abi_x86_64(-)] >=media-libs/gstreamer-1.26:1.0[abi_x86_64(-)] >=media-libs/gst-plugins-good-1.26.11:1.0[abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libc.so.6 libglib-2.0.so.0 libgobject-2.0.so.0 libgstaudio-1.0.so.0 libgstreamer-1.0.so.0 libwavpack.so.1
 RESTRICT: test
-SHA1: 91fc56f7110e098cf69cfd1b0c0bfc2aacdd55c5
+SHA1: 98836d502aae00f35ae662a8d6850ccd8c9ca0c7
 SIZE: 71680
 SLOT: 1.0
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1794376619
+MTIME: 1796705405
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig
-BUILD_ID: 2
-BUILD_TIME: 1794376626
+BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig
+BUILD_ID: 3
+BUILD_TIME: 1796705410
 CPV: media-plugins/gst-plugins-x264-1.26.11
 DEFINED_PHASES: compile configure install setup test
 DEPEND: >=media-libs/x264-0.0.20130506:0/164=[abi_x86_64(-)] >=dev-libs/glib-2.64.0:2[abi_x86_64(-)] >=media-libs/gstreamer-1.26:1.0[abi_x86_64(-)] >=media-libs/gst-plugins-ugly-1.26.11:1.0[abi_x86_64(-)]
@@ -41357,17 +41357,17 @@ EAPI: 8
 IUSE: abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
 KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~sparc x86
 LICENSE: GPL-2
-MD5: 2ac0d40cbe4349579e7dcbb094cc30cd
-PATH: pkgs-media-plugins/gst-plugins-x264-1.26.11-2.gpkg.tar
+MD5: 45220021020986798469f2d085787404
+PATH: pkgs-media-plugins/gst-plugins-x264-1.26.11-3.gpkg.tar
 PROVIDES: x86_64: libgstx264.so
 RDEPEND: >=media-libs/x264-0.0.20130506:0/164=[abi_x86_64(-)] >=dev-libs/glib-2.64.0:2[abi_x86_64(-)] >=media-libs/gstreamer-1.26:1.0[abi_x86_64(-)] >=media-libs/gst-plugins-ugly-1.26.11:1.0[abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libc.so.6 libglib-2.0.so.0 libgobject-2.0.so.0 libgstbase-1.0.so.0 libgstpbutils-1.0.so.0 libgstreamer-1.0.so.0 libgstvideo-1.0.so.0 libx264.so.164
 RESTRICT: test
-SHA1: 1397c7450cf1e4cf77e749d8ec8f51920bbfe538
+SHA1: 4d80c54e174d86227a8cf54f20a347478b889222
 SIZE: 81920
 SLOT: 1.0
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1794376626
+MTIME: 1796705410
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -45110,9 +45110,9 @@ MTIME: 1796705060
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: dev-libs/libxslt >=dev-util/gdbus-codegen-2.80.5-r1 dev-util/glib-utils >=sys-devel/gettext-0.19.8 virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig virtual/pkgconfig
-BUILD_ID: 14
-BUILD_TIME: 1794376762
+BDEPEND: dev-libs/libxslt >=dev-util/gdbus-codegen-2.80.5-r1 dev-util/glib-utils >=sys-devel/gettext-0.19.8 virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig virtual/pkgconfig virtual/pkgconfig
+BUILD_ID: 15
+BUILD_TIME: 1796705495
 CPV: net-misc/modemmanager-1.24.2
 DEFINED_PHASES: compile configure install postinst postrm preinst prepare setup test
 DEPEND: >=dev-libs/glib-2.56.0:2 sys-apps/dbus >=dev-libs/libgudev-232:0/0= >=dev-libs/gobject-introspection-1.82.0-r2:0/0= >=net-libs/libmbim-1.32.0 >=sys-auth/polkit-0.106[introspection] >=net-libs/libqmi-1.36.0:0/5.11=[qrtr] >=net-libs/libqrtr-glib-1.0.0:0/0= sys-auth/elogind
@@ -45121,40 +45121,40 @@ IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
 IUSE: elogind gtk-doc +introspection +mbim policykit +qmi +qrtr selinux systemd test +udev vala
 KEYWORDS: ~alpha amd64 arm arm64 ~loong ~mips ppc ppc64 ~riscv ~sparc x86
 LICENSE: GPL-2+
-MD5: cb99acca28efa96e40d83851eba0c73f
-PATH: pkgs-net-misc/modemmanager-1.24.2-14.gpkg.tar
+MD5: cfc433879be3020ebadf14dc118620a7
+PATH: pkgs-net-misc/modemmanager-1.24.2-15.gpkg.tar
 PROVIDES: x86_64: libmm-glib.so.0 libmm-plugin-altair-lte.so libmm-plugin-anydata.so libmm-plugin-broadmobi.so libmm-plugin-cellient.so libmm-plugin-cinterion.so libmm-plugin-dell.so libmm-plugin-dlink.so libmm-plugin-ericsson-mbm.so libmm-plugin-fibocom.so libmm-plugin-foxconn.so libmm-plugin-generic.so libmm-plugin-gosuncn.so libmm-plugin-haier.so libmm-plugin-huawei.so libmm-plugin-intel.so libmm-plugin-iridium.so libmm-plugin-linktop.so libmm-plugin-longcheer.so libmm-plugin-motorola.so libmm-plugin-mtk-legacy.so libmm-plugin-mtk.so libmm-plugin-netprisma.so libmm-plugin-nokia-icera.so libmm-plugin-nokia.so libmm-plugin-novatel-lte.so libmm-plugin-novatel.so libmm-plugin-option-hso.so libmm-plugin-option.so libmm-plugin-pantech.so libmm-plugin-qcom-soc.so libmm-plugin-quectel.so libmm-plugin-rolling.so libmm-plugin-samsung.so libmm-plugin-sierra-legacy.so libmm-plugin-sierra.so libmm-plugin-simtech.so libmm-plugin-telit.so libmm-plugin-thuraya.so libmm-plugin-tplink.so libmm-plugin-ublox.so libmm-plugin-via.so libmm-plugin-wavecom.so libmm-plugin-x22x.so libmm-plugin-zte.so libmm-shared-fibocom.so libmm-shared-foxconn.so libmm-shared-icera.so libmm-shared-mtk.so libmm-shared-novatel.so libmm-shared-option.so libmm-shared-quectel.so libmm-shared-sierra.so libmm-shared-telit.so libmm-shared-xmm.so
 RDEPEND: >=dev-libs/glib-2.56.0:2 sys-apps/dbus >=dev-libs/libgudev-232:0/0= >=dev-libs/gobject-introspection-1.82.0-r2:0/0= >=net-libs/libmbim-1.32.0 >=sys-auth/polkit-0.106[introspection] >=net-libs/libqmi-1.36.0:0/5.11=[qrtr] >=net-libs/libqrtr-glib-1.0.0:0/0= sys-auth/elogind >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libc.so.6 libgio-2.0.so.0 libglib-2.0.so.0 libgmodule-2.0.so.0 libgobject-2.0.so.0 libgudev-1.0.so.0 libmbim-glib.so.4 libpolkit-gobject-1.so.0 libqmi-glib.so.5 libqrtr-glib.so.0
 RESTRICT: test
-SHA1: b7e3202fde3e8d23077a9eb004974948fe2648f2
+SHA1: 52f1030ba17d4a6e474289ae07cc3aba4c777ebc
 SIZE: 2283520
 SLOT: 0/1
 USE: abi_x86_64 amd64 elibc_glibc elogind introspection kernel_linux mbim policykit qmi qrtr udev
-MTIME: 1794376763
+MTIME: 1796705496
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: app-text/docbook-xsl-stylesheets >=dev-util/gdbus-codegen-2.80.5-r1 dev-util/glib-utils >=sys-devel/gettext-0.17 virtual/pkgconfig || ( ( dev-lang/python:3.15 dev-python/pygobject:3[python_targets_python3_15(-)] ) ( dev-lang/python:3.14 dev-python/pygobject:3[python_targets_python3_14(-)] ) ( dev-lang/python:3.13 dev-python/pygobject:3[python_targets_python3_13(-)] ) ( dev-lang/python:3.12 dev-python/pygobject:3[python_targets_python3_12(-)] ) ) dev-lang/perl dev-libs/libxslt >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig virtual/pkgconfig
-BUILD_ID: 3
-BUILD_TIME: 1794377028
+BDEPEND: app-text/docbook-xsl-stylesheets >=dev-util/gdbus-codegen-2.80.5-r1 dev-util/glib-utils >=sys-devel/gettext-0.17 virtual/pkgconfig || ( ( dev-lang/python:3.15 dev-python/pygobject:3[python_targets_python3_15(-)] ) ( dev-lang/python:3.14 dev-python/pygobject:3[python_targets_python3_14(-)] ) ( dev-lang/python:3.13 dev-python/pygobject:3[python_targets_python3_13(-)] ) ( dev-lang/python:3.12 dev-python/pygobject:3[python_targets_python3_12(-)] ) ) dev-lang/perl dev-libs/libxslt >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig virtual/pkgconfig virtual/pkgconfig
+BUILD_ID: 4
+BUILD_TIME: 1796705645
 CPV: net-misc/networkmanager-1.58.1-r3
 DEFINED_PHASES: compile configure install postinst postrm prepare setup test
 DEPEND: sys-apps/util-linux[abi_x86_64(-)] >=virtual/libudev-175:0/1=[abi_x86_64(-)] sys-apps/dbus[abi_x86_64(-)] net-libs/libndp >=dev-libs/glib-2.42:2[abi_x86_64(-)] >=net-wireless/bluez-5:0/3= net-misc/curl >=sys-auth/elogind-219 >=dev-libs/gobject-introspection-1.82.0-r2:0/0= net-misc/mobile-broadband-provider-info >=net-misc/modemmanager-0.7.991:0/1= dev-libs/nspr[abi_x86_64(-)] >=dev-libs/nss-3.11[abi_x86_64(-)] >=sys-auth/polkit-0.106 >=net-dialup/ppp-2.4.5:0/2.5.5=[ipv6(+)] >=dev-libs/jansson-2.7:0/4= >=dev-libs/newt-0.52.15 sys-libs/slang sys-libs/readline:0/8= >=sys-kernel/linux-headers-3.18 net-libs/libndp[abi_x86_64(-)]
 EAPI: 8
 IUSE: audit bluetooth clat +concheck connection-sharing debug dhcpcd elogind gnutls gtk-doc +introspection iptables iwd libedit +modemmanager nbft +nss nftables ofono ovs policykit +ppp psl resolvconf selinux syslog systemd teamd test +tools vala +wext +wifi abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64 test
-KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~ppc ~ppc64 ~riscv ~sparc ~x86
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ppc ppc64 ~riscv ~sparc x86
 LICENSE: GPL-2+ LGPL-2.1+
-MD5: d2fca364aeece012ce999b9e03d8d54d
-PATH: pkgs-net-misc/networkmanager-1.58.1-r3-3.gpkg.tar
+MD5: 2c9e92236386e283625ed26148d7fabf
+PATH: pkgs-net-misc/networkmanager-1.58.1-r3-4.gpkg.tar
 PROVIDES: x86_64: libnm-device-plugin-adsl.so libnm-device-plugin-bluetooth.so libnm-device-plugin-wifi.so libnm-device-plugin-wwan.so libnm-ppp-plugin.so libnm-wwan.so libnm.so.0 nm-pppd-plugin.so
 RDEPEND: sys-apps/util-linux[abi_x86_64(-)] >=virtual/libudev-175:0/1=[abi_x86_64(-)] sys-apps/dbus[abi_x86_64(-)] net-libs/libndp >=dev-libs/glib-2.42:2[abi_x86_64(-)] >=net-wireless/bluez-5:0/3= net-misc/curl >=sys-auth/elogind-219 >=dev-libs/gobject-introspection-1.82.0-r2:0/0= net-misc/mobile-broadband-provider-info >=net-misc/modemmanager-0.7.991:0/1= dev-libs/nspr[abi_x86_64(-)] >=dev-libs/nss-3.11[abi_x86_64(-)] >=sys-auth/polkit-0.106 >=net-dialup/ppp-2.4.5:0/2.5.5=[ipv6(+)] >=dev-libs/jansson-2.7:0/4= >=dev-libs/newt-0.52.15 sys-libs/slang sys-libs/readline:0/8= acct-group/plugdev || ( net-misc/iputils[arping(+)] net-analyzer/arping ) >=net-wireless/wpa_supplicant-0.7.3-r3[dbus] >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libbluetooth.so.3 libc.so.6 libcurl.so.4 libelogind.so.0 libgio-2.0.so.0 libglib-2.0.so.0 libgmodule-2.0.so.0 libgobject-2.0.so.0 libjansson.so.4 libmm-glib.so.0 libndp.so.0 libnewt.so.0.52 libnspr4.so libnss3.so libreadline.so.8 libslang.so.2 libsmime3.so libudev.so.1
 RESTRICT: test test
-SHA1: 79954f55a8dc291fe7cdf4f56f5d404e1437816c
+SHA1: 7c79768be06b86e0b3d0608e032b5b5102f12e1d
 SIZE: 7864320
 USE: abi_x86_64 amd64 bluetooth concheck elibc_glibc elogind introspection kernel_linux modemmanager nss policykit ppp tools wext wifi
-MTIME: 1794377030
+MTIME: 1796705646
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -46725,9 +46725,9 @@ MTIME: 1791228509
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: dev-libs/libxslt >=dev-util/gdbus-codegen-2.80.5-r1 dev-util/glib-utils sys-devel/gettext virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
-BUILD_ID: 5
-BUILD_TIME: 1794376636
+BDEPEND: dev-libs/libxslt >=dev-util/gdbus-codegen-2.80.5-r1 dev-util/glib-utils sys-devel/gettext virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig virtual/pkgconfig
+BUILD_ID: 6
+BUILD_TIME: 1796705417
 CPV: sys-apps/accountsservice-26.27.3
 DEFINED_PHASES: compile configure install prepare setup test
 DEPEND: >=dev-libs/glib-2.70:2 sys-auth/polkit >=dev-libs/json-c-0.15 virtual/libcrypt:0/2= >=sys-auth/elogind-229.4 >=dev-libs/gobject-introspection-1.82.0-r2:0/0= sys-apps/dbus
@@ -46735,18 +46735,17 @@ EAPI: 8
 IUSE: doc elogind gtk-doc +introspection selinux systemd test vala xcrypt
 KEYWORDS: ~alpha amd64 arm arm64 ~loong ppc ppc64 ~riscv ~sparc x86
 LICENSE: GPL-3+
-MD5: 00239ee848e1c0a8b110355581b6eeb0
-PATH: pkgs-sys-apps/accountsservice-26.27.3-5.gpkg.tar
+MD5: caae541d6cc356c326b74ca49e543f91
+PATH: pkgs-sys-apps/accountsservice-26.27.3-6.gpkg.tar
 PROVIDES: x86_64: libaccountsservice.so.1
 RDEPEND: >=dev-libs/glib-2.70:2 sys-auth/polkit >=dev-libs/json-c-0.15 virtual/libcrypt:0/2= >=sys-auth/elogind-229.4 >=dev-libs/gobject-introspection-1.82.0-r2:0/0= >=sys-libs/glibc-2.43-r4
-REPO_REVISIONS: {"gentoo": "316b0e558b5a96842ab292d3b12d96797ebe70b8"}
 REQUIRES: x86_64: libc.so.6 libcrypt.so.2 libelogind.so.0 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libjson-c.so.5 libpolkit-gobject-1.so.0
 RESTRICT: test
-SHA1: 78d2a4cadc7430110d24aa83c82fca2f411e8a03
+SHA1: 129f03326549cf55eb5cd1009b43282be31fd904
 SIZE: 225280
 SLOT: 0/1
 USE: abi_x86_64 amd64 elibc_glibc elogind introspection kernel_linux
-MTIME: 1794376637
+MTIME: 1796705417
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
