@@ -1,5 +1,5 @@
 VERSION: 0
-TIMESTAMP: 1796705764
+TIMESTAMP: 1796706090
 PACKAGES: 2372
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
@@ -4086,9 +4086,9 @@ MTIME: 1793960747
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: || ( dev-lang/python:3.14[xml(+)] dev-lang/python:3.13[xml(+)] dev-lang/python:3.12[xml(+)] ) >=dev-util/gdbus-codegen-2.80.5-r1 dev-util/glib-utils >=sys-devel/gettext-0.19.8 virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
-BUILD_ID: 3
-BUILD_TIME: 1794378871
+BDEPEND: || ( dev-lang/python:3.14[xml(+)] dev-lang/python:3.13[xml(+)] dev-lang/python:3.12[xml(+)] ) >=dev-util/gdbus-codegen-2.80.5-r1 dev-util/glib-utils >=sys-devel/gettext-0.19.8 virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig virtual/pkgconfig
+BUILD_ID: 4
+BUILD_TIME: 1796705840
 CPV: app-misc/geoclue-2.8.1
 DEFINED_PHASES: compile configure install postinst postrm preinst prepare setup test
 DEPEND: >=dev-libs/glib-2.74:2 >=dev-libs/json-glib-0.14.0 >=net-libs/libsoup-3.0.0:3.0 >=dev-libs/gobject-introspection-1.82.0-r2:0/0= x11-libs/libnotify
@@ -4097,16 +4097,16 @@ IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
 IUSE: +introspection gtk-doc modemmanager selinux vala zeroconf
 KEYWORDS: ~alpha amd64 arm arm64 ~loong ~mips ppc ppc64 ~riscv ~sparc x86
 LICENSE: LGPL-2.1+ GPL-2+
-MD5: ad417f62d8ca3f2524f5d54f0c448067
-PATH: pkgs-app-misc/geoclue-2.8.1-3.gpkg.tar
+MD5: 589078ac11a5dea619e5f43fcbcc02f6
+PATH: pkgs-app-misc/geoclue-2.8.1-4.gpkg.tar
 PROVIDES: x86_64: libgeoclue-2.so.0
 RDEPEND: >=dev-libs/glib-2.74:2 >=dev-libs/json-glib-0.14.0 >=net-libs/libsoup-3.0.0:3.0 >=dev-libs/gobject-introspection-1.82.0-r2:0/0= x11-libs/libnotify acct-user/geoclue sys-apps/dbus >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libc.so.6 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libjson-glib-1.0.so.0 libm.so.6 libnotify.so.4 libsoup-3.0.so.0
-SHA1: 37c0c40f9c3efb0ae7e64ba7c8be27bd3ca6a5d4
+SHA1: 45026b7f3da3cc1b6459a7bc89bbe9352b1660a6
 SIZE: 256000
 SLOT: 2.0
 USE: abi_x86_64 amd64 elibc_glibc introspection kernel_linux
-MTIME: 1794378872
+MTIME: 1796705841
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -25110,9 +25110,9 @@ MTIME: 1793687370
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: app-text/asciidoc app-text/docbook2X app-text/xmlto sys-apps/texinfo sys-devel/gettext || ( >=dev-lang/rust-bin-1.90.0:* >=dev-lang/rust-1.90.0:* ) virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja
-BUILD_ID: 1
-BUILD_TIME: 1794378347
+BDEPEND: app-text/asciidoc app-text/docbook2X app-text/xmlto sys-apps/texinfo sys-devel/gettext || ( >=dev-lang/rust-bin-1.90.0:* >=dev-lang/rust-1.90.0:* ) virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 2
+BUILD_TIME: 1796705816
 CPV: dev-vcs/git-2.56.1
 DEFINED_PHASES: compile configure install postinst prepare setup test unpack
 DEPEND: dev-libs/openssl:0/4= virtual/zlib:0/1= net-misc/curl dev-libs/expat virtual/libiconv dev-libs/libpcre2:0/3= dev-lang/perl:0/5.44=[-build(-)] dev-lang/tk:0/8.6=
@@ -25120,15 +25120,15 @@ EAPI: 8
 IUSE: +curl cgi cvs doc keyring +gpg highlight +iconv +nls +pcre perforce +perl +rust +safe-directory selinux subversion test tk +webdav xinetd debug python_single_target_python3_12 python_single_target_python3_13 python_single_target_python3_14
 KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~arm64-macos ~x64-macos ~x64-solaris
 LICENSE: GPL-2
-MD5: bbc7c954d2d30844ee5f6efa64dc66a7
-PATH: pkgs-dev-vcs/git-2.56.1-1.gpkg.tar
+MD5: 9d5f036556b8f1a71742df93a7b66421
+PATH: pkgs-dev-vcs/git-2.56.1-2.gpkg.tar
 RDEPEND: dev-libs/openssl:0/4= virtual/zlib:0/1= net-misc/curl dev-libs/expat virtual/libiconv dev-libs/libpcre2:0/3= dev-lang/perl:0/5.44=[-build(-)] dev-lang/tk:0/8.6= app-alternatives/gpg dev-perl/Error dev-perl/MailTools dev-perl/Authen-SASL >=virtual/perl-libnet-3.110.0-r4[ssl] dev-vcs/subversion[-dso(-),perl] dev-perl/libwww-perl dev-perl/TermReadKey >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: ld-linux-x86-64.so.2 libc.so.6 libcrypto.so.4 libcurl.so.4 libexpat.so.1 libgcc_s.so.1 libpcre2-8.so.0 libssl.so.4 libz.so.1
 RESTRICT: test
-SHA1: b196aec118a15aae32040d679740a7c7b33506fd
-SIZE: 26961920
+SHA1: df2c46f7b489a0ffb2bc22694df5815a0a28bd2d
+SIZE: 26951680
 USE: abi_x86_64 amd64 curl doc elibc_glibc gpg iconv kernel_linux nls pcre perl python_single_target_python3_14 rust safe-directory subversion tk webdav
-MTIME: 1794378352
+MTIME: 1796705819
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -41109,9 +41109,9 @@ MTIME: 1796705502
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig >=sys-devel/gettext-0.17
-BUILD_ID: 8
-BUILD_TIME: 1796089563
+BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig >=sys-devel/gettext-0.17
+BUILD_ID: 9
+BUILD_TIME: 1796705945
 CPV: media-plugins/gst-plugins-libav-1.26.11
 DEFINED_PHASES: compile configure install setup test
 DEPEND: >=dev-libs/glib-2.40.0:2[abi_x86_64(-)] >=media-libs/gstreamer-1.26.11:1.0[abi_x86_64(-)] >=media-libs/gst-plugins-base-1.26.11:1.0[abi_x86_64(-)] >=media-video/ffmpeg-4.4:0/60.62.62=[abi_x86_64(-)] >=dev-libs/glib-2.64.0:2[abi_x86_64(-)] >=media-libs/gstreamer-1.26:1.0[abi_x86_64(-)]
@@ -41119,18 +41119,17 @@ EAPI: 8
 IUSE: abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64 test nls test
 KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv x86
 LICENSE: LGPL-2+
-MD5: ae5144638a7d1d01de330de7d5c729d5
-PATH: pkgs-media-plugins/gst-plugins-libav-1.26.11-8.gpkg.tar
+MD5: a31e40f6c804f4bceaf706c9fcda9b12
+PATH: pkgs-media-plugins/gst-plugins-libav-1.26.11-9.gpkg.tar
 PROVIDES: x86_64: libgstlibav.so
 RDEPEND: >=dev-libs/glib-2.40.0:2[abi_x86_64(-)] >=media-libs/gstreamer-1.26.11:1.0[abi_x86_64(-)] >=media-libs/gst-plugins-base-1.26.11:1.0[abi_x86_64(-)] >=media-video/ffmpeg-4.4:0/60.62.62=[abi_x86_64(-)] >=dev-libs/glib-2.64.0:2[abi_x86_64(-)] >=media-libs/gstreamer-1.26:1.0[abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
-REPO_REVISIONS: {"gentoo": "f10863c4cc4fbe3ba44424f148cc2141e966d26f"}
 REQUIRES: x86_64: libavcodec.so.62 libavfilter.so.11 libavformat.so.62 libavutil.so.60 libc.so.6 libglib-2.0.so.0 libgobject-2.0.so.0 libgstaudio-1.0.so.0 libgstbase-1.0.so.0 libgstpbutils-1.0.so.0 libgstreamer-1.0.so.0 libgstvideo-1.0.so.0
 RESTRICT: test test
-SHA1: 079ced4166051183d2d5ec2350b453551033e72a
+SHA1: 90e78535a01706b57f0bbba4058e335c7f484901
 SIZE: 225280
 SLOT: 1.0
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux nls
-MTIME: 1796089564
+MTIME: 1796705946
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -41178,9 +41177,9 @@ MTIME: 1791214654
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig
-BUILD_ID: 2
-BUILD_TIME: 1794384391
+BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig
+BUILD_ID: 3
+BUILD_TIME: 1796705951
 CPV: media-plugins/gst-plugins-mpeg2dec-1.26.11
 DEFINED_PHASES: compile configure install setup test
 DEPEND: >=media-libs/libmpeg2-0.5.1-r2[abi_x86_64(-)] >=dev-libs/glib-2.64.0:2[abi_x86_64(-)] >=media-libs/gstreamer-1.26:1.0[abi_x86_64(-)] >=media-libs/gst-plugins-ugly-1.26.11:1.0[abi_x86_64(-)]
@@ -41188,18 +41187,17 @@ EAPI: 8
 IUSE: abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
 KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~sparc x86
 LICENSE: GPL-2
-MD5: 898514b982156cd218d9d82d79b470e6
-PATH: pkgs-media-plugins/gst-plugins-mpeg2dec-1.26.11-2.gpkg.tar
+MD5: 549844b307f37bdde0af9e5defbcdbe4
+PATH: pkgs-media-plugins/gst-plugins-mpeg2dec-1.26.11-3.gpkg.tar
 PROVIDES: x86_64: libgstmpeg2dec.so
 RDEPEND: >=media-libs/libmpeg2-0.5.1-r2[abi_x86_64(-)] >=dev-libs/glib-2.64.0:2[abi_x86_64(-)] >=media-libs/gstreamer-1.26:1.0[abi_x86_64(-)] >=media-libs/gst-plugins-ugly-1.26.11:1.0[abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
-REPO_REVISIONS: {"gentoo": "316b0e558b5a96842ab292d3b12d96797ebe70b8"}
 REQUIRES: x86_64: libc.so.6 libglib-2.0.so.0 libgobject-2.0.so.0 libgstreamer-1.0.so.0 libgstvideo-1.0.so.0 libmpeg2.so.0
 RESTRICT: test
-SHA1: 953bda1f8fb83e81222da231d91863080380b9d6
+SHA1: a13095fd8494426f24b0e9eed3dcef9329c82154
 SIZE: 61440
 SLOT: 1.0
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1794384391
+MTIME: 1796705952
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -41251,9 +41249,9 @@ MTIME: 1796705348
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig
-BUILD_ID: 2
-BUILD_TIME: 1794377714
+BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig
+BUILD_ID: 3
+BUILD_TIME: 1796705680
 CPV: media-plugins/gst-plugins-pulse-1.26.11
 DEFINED_PHASES: compile configure install setup test
 DEPEND: >=media-libs/gst-plugins-base-1.26.11:1.0[abi_x86_64(-)] >=media-libs/libpulse-2.1-r1[abi_x86_64(-)] >=dev-libs/glib-2.64.0:2[abi_x86_64(-)] >=media-libs/gstreamer-1.26:1.0[abi_x86_64(-)] >=media-libs/gst-plugins-good-1.26.11:1.0[abi_x86_64(-)]
@@ -41261,17 +41259,17 @@ EAPI: 8
 IUSE: abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
 KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~sparc x86
 LICENSE: GPL-2
-MD5: 1ac72c6bac12bdf0d6af253449d04d07
-PATH: pkgs-media-plugins/gst-plugins-pulse-1.26.11-2.gpkg.tar
+MD5: 68582cc3f33a66932072b626167492ad
+PATH: pkgs-media-plugins/gst-plugins-pulse-1.26.11-3.gpkg.tar
 PROVIDES: x86_64: libgstpulseaudio.so
 RDEPEND: >=media-libs/gst-plugins-base-1.26.11:1.0[abi_x86_64(-)] >=media-libs/libpulse-2.1-r1[abi_x86_64(-)] >=dev-libs/glib-2.64.0:2[abi_x86_64(-)] >=media-libs/gstreamer-1.26:1.0[abi_x86_64(-)] >=media-libs/gst-plugins-good-1.26.11:1.0[abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libc.so.6 libglib-2.0.so.0 libgobject-2.0.so.0 libgstaudio-1.0.so.0 libgstbase-1.0.so.0 libgstreamer-1.0.so.0 libpulse.so.0
 RESTRICT: test
-SHA1: 77e8fd360bad256b67f8e0f356f922184e00b768
+SHA1: 2dab52b09fae79cad12a66ff56af62298c9c7a76
 SIZE: 102400
 SLOT: 1.0
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1794377715
+MTIME: 1796705681
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -41299,9 +41297,9 @@ MTIME: 1796705388
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig
-BUILD_ID: 2
-BUILD_TIME: 1794377074
+BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig
+BUILD_ID: 3
+BUILD_TIME: 1796705660
 CPV: media-plugins/gst-plugins-v4l2-1.26.11
 DEFINED_PHASES: compile configure install setup test
 DEPEND: >=media-libs/libv4l-0.9.5[abi_x86_64(-)] >=media-libs/gst-plugins-base-1.26.11:1.0[abi_x86_64(-)] >=dev-libs/libgudev-208:0/0=[abi_x86_64(-)] virtual/os-headers >=dev-libs/glib-2.64.0:2[abi_x86_64(-)] >=media-libs/gstreamer-1.26:1.0[abi_x86_64(-)] >=media-libs/gst-plugins-good-1.26.11:1.0[abi_x86_64(-)]
@@ -41309,17 +41307,17 @@ EAPI: 8
 IUSE: udev abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
 KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~sparc x86
 LICENSE: GPL-2
-MD5: b0e61b919cc642813c76262e7dfc3647
-PATH: pkgs-media-plugins/gst-plugins-v4l2-1.26.11-2.gpkg.tar
+MD5: 06e911ad6058c26109e88822ae9243d6
+PATH: pkgs-media-plugins/gst-plugins-v4l2-1.26.11-3.gpkg.tar
 PROVIDES: x86_64: libgstvideo4linux2.so
 RDEPEND: >=media-libs/libv4l-0.9.5[abi_x86_64(-)] >=media-libs/gst-plugins-base-1.26.11:1.0[abi_x86_64(-)] >=dev-libs/libgudev-208:0/0=[abi_x86_64(-)] >=dev-libs/glib-2.64.0:2[abi_x86_64(-)] >=media-libs/gstreamer-1.26:1.0[abi_x86_64(-)] >=media-libs/gst-plugins-good-1.26.11:1.0[abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libc.so.6 libglib-2.0.so.0 libgobject-2.0.so.0 libgstallocators-1.0.so.0 libgstbase-1.0.so.0 libgstreamer-1.0.so.0 libgstvideo-1.0.so.0 libgudev-1.0.so.0 libv4l2.so.0
 RESTRICT: test
-SHA1: 4446200ff38276b74b9ba4c1c1349f8fdafc6405
+SHA1: 06a9d811d3bc1e7a6919b3a537af63901791900a
 SIZE: 225280
 SLOT: 1.0
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux udev
-MTIME: 1794377075
+MTIME: 1796705661
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -48081,9 +48079,9 @@ MTIME: 1791195776
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: || ( dev-lang/python:3.15 dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) dev-python/docutils >=dev-util/gdbus-codegen-2.80.5-r1 sys-devel/gettext virtual/pkgconfig sys-apps/bubblewrap >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
-BUILD_ID: 2
-BUILD_TIME: 1794378912
+BDEPEND: || ( dev-lang/python:3.15 dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) dev-python/docutils >=dev-util/gdbus-codegen-2.80.5-r1 sys-devel/gettext virtual/pkgconfig sys-apps/bubblewrap >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig virtual/pkgconfig
+BUILD_ID: 3
+BUILD_TIME: 1796705864
 CPV: sys-apps/xdg-desktop-portal-1.22.1-r1
 DEFINED_PHASES: compile configure install postinst setup test
 DEPEND: >=dev-libs/glib-2.76:2 dev-libs/json-glib >=media-video/pipewire-0.3:0/0.4= >=sys-fs/fuse-3.10.0:3/4=[suid] x11-libs/gdk-pixbuf sys-apps/bubblewrap dev-libs/libgudev
@@ -48091,16 +48089,15 @@ EAPI: 8
 IUSE: geolocation flatpak gstreamer seccomp systemd test udev
 KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~ppc ~ppc64 ~riscv ~x86
 LICENSE: LGPL-2.1
-MD5: 50bffd90efc205b103d5555fd6ac8770
-PATH: pkgs-sys-apps/xdg-desktop-portal-1.22.1-r1-2.gpkg.tar
+MD5: 9156622a04660feacc713b6bd6e91c03
+PATH: pkgs-sys-apps/xdg-desktop-portal-1.22.1-r1-3.gpkg.tar
 RDEPEND: >=dev-libs/glib-2.76:2 dev-libs/json-glib >=media-video/pipewire-0.3:0/0.4= >=sys-fs/fuse-3.10.0:3/4=[suid] x11-libs/gdk-pixbuf sys-apps/bubblewrap dev-libs/libgudev sys-apps/dbus >=sys-libs/glibc-2.43-r4
-REPO_REVISIONS: {"gentoo": "316b0e558b5a96842ab292d3b12d96797ebe70b8"}
 REQUIRES: x86_64: libc.so.6 libfuse3.so.4 libgdk_pixbuf-2.0.so.0 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libgudev-1.0.so.0 libjson-glib-1.0.so.0 libpipewire-0.3.so.0
 RESTRICT: test
-SHA1: 6fbeea7451f67b1e5c9afa269b9ca0b7b73d5112
+SHA1: 759de02dbee12090f8529711b59e9f4661bf2763
 SIZE: 634880
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux seccomp udev
-MTIME: 1794378913
+MTIME: 1796705865
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -51080,26 +51077,25 @@ MTIME: 1796701547
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: app-alternatives/lex dev-util/wayland-scanner >=dev-build/meson-1.2.3 app-alternatives/ninja
-BUILD_ID: 1
-BUILD_TIME: 1794379393
+BDEPEND: app-alternatives/lex dev-util/wayland-scanner >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 2
+BUILD_TIME: 1796705920
 CPV: x11-base/xwayland-24.1.15
 DEFINED_PHASES: compile configure install prepare test
 DEPEND: dev-libs/libbsd dev-libs/openssl:0/4= >=dev-libs/wayland-1.21.0 >=dev-libs/wayland-protocols-1.34 media-fonts/font-util >=media-libs/libepoxy-1.5.4[X,egl(+)] media-libs/libglvnd[X] >=media-libs/mesa-21.1[X(+),egl(+),gbm(+)] >=x11-libs/libdrm-2.4.116 >=x11-libs/libXau-1.0.4 x11-libs/libxcvt >=x11-libs/libXdmcp-1.0.2 >=x11-libs/libXfont2-2.0.1 x11-libs/libxkbfile >=x11-libs/libxshmfence-1.1 >=x11-libs/pixman-0.27.2 >=x11-misc/xkeyboard-config-2.4.1-r3 dev-libs/libei >=x11-base/xorg-proto-2024.1 >=x11-libs/xtrans-1.3.5
 EAPI: 8
 IUSE: libei selinux systemd test unwind xcsecurity
-KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ppc ppc64 ~riscv ~s390 ~sparc x86
 LICENSE: MIT
-MD5: cbf6902395dbe2e704210126973c91f9
-PATH: pkgs-x11-base/xwayland-24.1.15-1.gpkg.tar
+MD5: 437cdbca53a9df9b4d23c5770e111579
+PATH: pkgs-x11-base/xwayland-24.1.15-2.gpkg.tar
 RDEPEND: dev-libs/libbsd dev-libs/openssl:0/4= >=dev-libs/wayland-1.21.0 >=dev-libs/wayland-protocols-1.34 media-fonts/font-util >=media-libs/libepoxy-1.5.4[X,egl(+)] media-libs/libglvnd[X] >=media-libs/mesa-21.1[X(+),egl(+),gbm(+)] >=x11-libs/libdrm-2.4.116 >=x11-libs/libXau-1.0.4 x11-libs/libxcvt >=x11-libs/libXdmcp-1.0.2 >=x11-libs/libXfont2-2.0.1 x11-libs/libxkbfile >=x11-libs/libxshmfence-1.1 >=x11-libs/pixman-0.27.2 >=x11-misc/xkeyboard-config-2.4.1-r3 dev-libs/libei x11-apps/xkbcomp >=sys-apps/xdg-desktop-portal-1.18.0 >=sys-libs/glibc-2.43-r4
-REPO_REVISIONS: {"gentoo": "316b0e558b5a96842ab292d3b12d96797ebe70b8"}
 REQUIRES: x86_64: libGL.so.1 libXau.so.6 libXdmcp.so.6 libXfont2.so.2 libbsd.so.0 libc.so.6 libcrypto.so.4 libdrm.so.2 libei.so.1 libepoxy.so.0 libgbm.so.1 libm.so.6 liboeffis.so.1 libpixman-1.so.0 libwayland-client.so.0 libxcvt.so.0 libxshmfence.so.1
 RESTRICT: test
-SHA1: 23199453bde5d0dd2e844d26cd14a4cd97a631c6
+SHA1: f9d96156f2cc3673f3899466959e8765e55354ee
 SIZE: 1280000
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux libei
-MTIME: 1794379394
+MTIME: 1796705920
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -51783,28 +51779,28 @@ MTIME: 1795232900
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: dev-util/glib-utils virtual/pkgconfig app-text/docbook-xsl-ns-stylesheets dev-libs/libxslt app-arch/xz-utils >=dev-build/meson-1.2.3 app-alternatives/ninja
-BUILD_ID: 2
-BUILD_TIME: 1794378855
+BDEPEND: dev-util/glib-utils virtual/pkgconfig app-text/docbook-xsl-ns-stylesheets dev-libs/libxslt app-arch/xz-utils >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 3
+BUILD_TIME: 1796705829
 CPV: x11-libs/libnotify-0.8.9
 DEFINED_PHASES: compile configure install postinst postrm prepare setup test
 DEPEND: >=dev-libs/glib-2.62:2[abi_x86_64(-)] x11-libs/gdk-pixbuf:2[introspection,abi_x86_64(-)] >=dev-libs/gobject-introspection-1.82.0-r2:0/0=
 EAPI: 8
 IDEPEND: app-eselect/eselect-notify-send
 IUSE: gtk-doc +introspection test abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
-KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~loong ~mips ~ppc ~ppc64 ~riscv ~sparc ~x86
+KEYWORDS: ~alpha ~amd64 arm arm64 ~loong ~mips ppc ppc64 ~riscv ~sparc x86
 LICENSE: LGPL-2.1+
-MD5: 8ab46d823592d87dea203c5590b8c40e
-PATH: pkgs-x11-libs/libnotify-0.8.9-2.gpkg.tar
+MD5: d5fc42e19bad7998d5ae66a62f9ce1ad
+PATH: pkgs-x11-libs/libnotify-0.8.9-3.gpkg.tar
 PDEPEND: virtual/notification-daemon
 PROVIDES: x86_64: libnotify.so.4
 RDEPEND: >=dev-libs/glib-2.62:2[abi_x86_64(-)] x11-libs/gdk-pixbuf:2[introspection,abi_x86_64(-)] >=dev-libs/gobject-introspection-1.82.0-r2:0/0= >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libc.so.6 libgdk_pixbuf-2.0.so.0 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0
 RESTRICT: test
-SHA1: 15856b98ec79d4a8bb5622dd2c437fa302fbbed1
+SHA1: 44b5a3fc4446676aa3b60ae1e974ac74c85d14fb
 SIZE: 102400
 USE: abi_x86_64 amd64 elibc_glibc introspection kernel_linux
-MTIME: 1794378855
+MTIME: 1796705830
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
