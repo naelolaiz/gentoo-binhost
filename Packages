@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796706748
-PACKAGES: 2374
+TIMESTAMP: 1796709189
+PACKAGES: 2375
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -6332,9 +6332,9 @@ MTIME: 1795413320
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: virtual/pkgconfig || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) app-arch/xz-utils >=dev-build/meson-1.2.3 app-alternatives/ninja
-BUILD_ID: 7
-BUILD_TIME: 1794387441
+BDEPEND: virtual/pkgconfig || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) app-arch/xz-utils >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 8
+BUILD_TIME: 1796708881
 CPV: dev-cpp/atkmm-2.28.4
 DEFINED_PHASES: compile configure install setup test
 DEPEND: >=dev-cpp/glibmm-2.46.2:2[abi_x86_64(-)] >=dev-libs/atk-2.18.0[abi_x86_64(-)] >=dev-libs/libsigc++-2.3.2:2[abi_x86_64(-)]
@@ -6342,21 +6342,21 @@ EAPI: 8
 IUSE: gtk-doc abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
 KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ppc ppc64 ~riscv ~sparc x86
 LICENSE: LGPL-2.1+
-MD5: c5c1da6c4468d007e78e4f402b758e98
-PATH: pkgs-dev-cpp/atkmm-2.28.4-7.gpkg.tar
+MD5: f8038ef4879fc95c3e93af132a9a04fa
+PATH: pkgs-dev-cpp/atkmm-2.28.4-8.gpkg.tar
 PROVIDES: x86_64: libatkmm-1.6.so.1
 RDEPEND: >=dev-cpp/glibmm-2.46.2:2[abi_x86_64(-)] >=dev-libs/atk-2.18.0[abi_x86_64(-)] >=dev-libs/libsigc++-2.3.2:2[abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libatk-1.0.so.0 libc.so.6 libgcc_s.so.1 libglib-2.0.so.0 libglibmm-2.4.so.1 libgobject-2.0.so.0 libsigc-2.0.so.0 libstdc++.so.6
-SHA1: 9687af1cda0a876d9536b8bd13516e04a3be7035
+SHA1: e76657f98c593aa8bf99724d2c7ad6d471a1debb
 SIZE: 194560
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1794387442
+MTIME: 1796708881
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja
-BUILD_ID: 6
-BUILD_TIME: 1794387094
+BDEPEND: virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 7
+BUILD_TIME: 1796706987
 CPV: dev-cpp/cairomm-1.14.5
 DEFINED_PHASES: compile configure install setup test
 DEPEND: >=dev-libs/libsigc++-2.6.0:2[abi_x86_64(-)] >=x11-libs/cairo-1.12.0[X,abi_x86_64(-)]
@@ -6364,16 +6364,16 @@ EAPI: 8
 IUSE: gtk-doc test X abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
 KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ppc ppc64 ~riscv ~sparc x86
 LICENSE: LGPL-2+
-MD5: 795c142fdff484acb882d01bca39777b
-PATH: pkgs-dev-cpp/cairomm-1.14.5-6.gpkg.tar
+MD5: 20b794f7287e33648f46362fffb7945e
+PATH: pkgs-dev-cpp/cairomm-1.14.5-7.gpkg.tar
 PROVIDES: x86_64: libcairomm-1.0.so.1
 RDEPEND: >=dev-libs/libsigc++-2.6.0:2[abi_x86_64(-)] >=x11-libs/cairo-1.12.0[X,abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libc.so.6 libcairo.so.2 libgcc_s.so.1 libsigc-2.0.so.0 libstdc++.so.6
 RESTRICT: test
-SHA1: e48cacec307e70cb70b4a7909be51589b6539292
+SHA1: b93c8f66907c7fd100acefcb3ae3060d74a2fc95
 SIZE: 174080
 USE: X abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1794387095
+MTIME: 1796706988
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -6480,33 +6480,33 @@ MTIME: 1796091088
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) dev-cpp/mm-common dev-lang/perl dev-perl/XML-Parser virtual/pkgconfig app-arch/xz-utils >=dev-build/meson-1.2.3 app-alternatives/ninja
-BUILD_ID: 2
-BUILD_TIME: 1794387034
+BDEPEND: || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) dev-cpp/mm-common dev-lang/perl dev-perl/XML-Parser virtual/pkgconfig app-arch/xz-utils >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 3
+BUILD_TIME: 1796706815
 CPV: dev-cpp/glibmm-2.66.8-r1
 DEFINED_PHASES: compile configure install prepare setup test
 DEPEND: >=dev-libs/libsigc++-2.9.1:2[abi_x86_64(-)] >=dev-libs/glib-2.61.2:2[abi_x86_64(-)]
 EAPI: 8
 IUSE: gtk-doc debug test abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
-KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~mips ~ppc ~ppc64 ~riscv ~sparc ~x86
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~sparc x86
 LICENSE: LGPL-2.1+
-MD5: 96b04a86f1006e210bf708ef59b91f1c
-PATH: pkgs-dev-cpp/glibmm-2.66.8-r1-2.gpkg.tar
+MD5: 15420cf67370913821cd8bbc61588dff
+PATH: pkgs-dev-cpp/glibmm-2.66.8-r1-3.gpkg.tar
 PROVIDES: x86_64: libgiomm-2.4.so.1 libglibmm-2.4.so.1 libglibmm_generate_extra_defs-2.4.so.1
 RDEPEND: >=dev-libs/libsigc++-2.9.1:2[abi_x86_64(-)] >=dev-libs/glib-2.61.2:2[abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libc.so.6 libgcc_s.so.1 libgio-2.0.so.0 libglib-2.0.so.0 libgmodule-2.0.so.0 libgobject-2.0.so.0 libsigc-2.0.so.0 libstdc++.so.6
 RESTRICT: test
-SHA1: d3624d51131c5b34a9fc54e1f4c5d49d99b7b678
+SHA1: 6eec2229b6b6f91e5cac03360a918a28be5615c9
 SIZE: 1474560
 SLOT: 2
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1794387035
+MTIME: 1796706816
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) dev-cpp/mm-common dev-lang/perl dev-perl/XML-Parser virtual/pkgconfig app-arch/xz-utils >=dev-build/meson-1.2.3 app-alternatives/ninja
-BUILD_ID: 2
-BUILD_TIME: 1794387288
+BDEPEND: || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) dev-cpp/mm-common dev-lang/perl dev-perl/XML-Parser virtual/pkgconfig app-arch/xz-utils >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 3
+BUILD_TIME: 1796707066
 CPV: dev-cpp/glibmm-2.88.1
 DEFINED_PHASES: compile configure install prepare setup test
 DEPEND: >=dev-libs/glib-2.87.3:2[abi_x86_64(-)] dev-libs/libsigc++:3[abi_x86_64(-)]
@@ -6514,17 +6514,17 @@ EAPI: 8
 IUSE: gtk-doc debug test abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
 KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~sparc x86
 LICENSE: LGPL-2.1+
-MD5: dde4d37a100df9238ead96f4a9d01f30
-PATH: pkgs-dev-cpp/glibmm-2.88.1-2.gpkg.tar
+MD5: 76ee176beb62d3665e5de00d55e239fa
+PATH: pkgs-dev-cpp/glibmm-2.88.1-3.gpkg.tar
 PROVIDES: x86_64: libgiomm-2.68.so.1 libglibmm-2.68.so.1 libglibmm_generate_extra_defs-2.68.so.1
 RDEPEND: >=dev-libs/glib-2.87.3:2[abi_x86_64(-)] dev-libs/libsigc++:3[abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libc.so.6 libgcc_s.so.1 libgio-2.0.so.0 libglib-2.0.so.0 libgmodule-2.0.so.0 libgobject-2.0.so.0 libsigc-3.0.so.0 libstdc++.so.6
 RESTRICT: test
-SHA1: 6ff17ae4bae04292cfceb5ed3cbdf7c658d39981
+SHA1: 38f8f5b8225814399f82771e2abb6ef16f6bcc3b
 SIZE: 1607680
 SLOT: 2.68
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1794387290
+MTIME: 1796707067
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -6683,26 +6683,27 @@ MTIME: 1796081796
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: virtual/pkgconfig || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) app-arch/xz-utils >=dev-build/meson-1.2.3 app-alternatives/ninja
-BUILD_ID: 2
-BUILD_TIME: 1794387452
+BDEPEND: virtual/pkgconfig || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) app-arch/xz-utils >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 3
+BUILD_TIME: 1796708901
 CPV: dev-cpp/pangomm-2.46.5
 DEFINED_PHASES: compile configure install setup test
 DEPEND: >=dev-cpp/cairomm-1.2.2:0[abi_x86_64(-)] >=dev-cpp/glibmm-2.48.0:2[abi_x86_64(-)] dev-libs/libsigc++:2[abi_x86_64(-)] >=x11-libs/pango-1.45.1[abi_x86_64(-)]
 EAPI: 8
 IUSE: gtk-doc abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
-KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~ppc ~ppc64 ~riscv ~sparc ~x86
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ppc ppc64 ~riscv ~sparc x86
 LICENSE: LGPL-2.1+
-MD5: 887275ff41a73abf26507e3300a38057
-PATH: pkgs-dev-cpp/pangomm-2.46.5-2.gpkg.tar
+MD5: f1e7c45077a76a27aaa400ba5402dfc4
+PATH: pkgs-dev-cpp/pangomm-2.46.5-3.gpkg.tar
 PROVIDES: x86_64: libpangomm-1.4.so.1
 RDEPEND: >=dev-cpp/cairomm-1.2.2:0[abi_x86_64(-)] >=dev-cpp/glibmm-2.48.0:2[abi_x86_64(-)] dev-libs/libsigc++:2[abi_x86_64(-)] >=x11-libs/pango-1.45.1[abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
+REPO_REVISIONS: {"gentoo": "f03f1fbf2d416b97379b951ed75ebd7510a9a587"}
 REQUIRES: x86_64: libc.so.6 libcairomm-1.0.so.1 libgcc_s.so.1 libglib-2.0.so.0 libglibmm-2.4.so.1 libgobject-2.0.so.0 libpango-1.0.so.0 libpangocairo-1.0.so.0 libsigc-2.0.so.0 libstdc++.so.6
-SHA1: 740e2da6c99d3bde855b7ebeeaf09d4933138e54
+SHA1: 0197d30210b44a4b6b8e68bbbd1489eef5bdaef7
 SIZE: 163840
 SLOT: 1.4
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1794387452
+MTIME: 1796708901
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -7931,9 +7932,9 @@ MTIME: 1794392963
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: app-text/docbook-xsl-stylesheets dev-libs/appstream-glib dev-libs/libxslt dev-util/glib-utils dev-util/gperf dev-util/itstool >=sys-devel/gettext-0.19.8 >=dev-build/meson-1.2.3 app-alternatives/ninja
-BUILD_ID: 16
-BUILD_TIME: 1794387636
+BDEPEND: app-text/docbook-xsl-stylesheets dev-libs/appstream-glib dev-libs/libxslt dev-util/glib-utils dev-util/gperf dev-util/itstool >=sys-devel/gettext-0.19.8 >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 17
+BUILD_TIME: 1796707109
 CPV: dev-libs/appstream-1.0.6
 DEFINED_PHASES: compile configure install prepare test
 DEPEND: app-arch/zstd:0/1= >=dev-libs/glib-2.62:2 dev-libs/libxml2:2/16= >=dev-libs/libxmlb-0.3.14:0/2= dev-libs/libyaml dev-libs/snowball-stemmer:0/3.1= >=net-misc/curl-7.62 >=dev-libs/gobject-introspection-1.82.0-r2:0/0= dev-qt/qtbase:6
@@ -7941,17 +7942,17 @@ EAPI: 8
 IUSE: apt compose doc +introspection qt6 systemd test vala
 KEYWORDS: ~alpha amd64 arm arm64 ~loong ppc ppc64 ~riscv x86
 LICENSE: LGPL-2.1+ GPL-2+
-MD5: 17bcba9cf9a7b9d59321a5200659767b
-PATH: pkgs-dev-libs/appstream-1.0.6-16.gpkg.tar
+MD5: ba361f22364e6324423869776df05c14
+PATH: pkgs-dev-libs/appstream-1.0.6-17.gpkg.tar
 PROVIDES: x86_64: libAppStreamQt.so.3 libappstream.so.5
 RDEPEND: app-arch/zstd:0/1= >=dev-libs/glib-2.62:2 dev-libs/libxml2:2/16= >=dev-libs/libxmlb-0.3.14:0/2= dev-libs/libyaml dev-libs/snowball-stemmer:0/3.1= >=net-misc/curl-7.62 >=dev-libs/gobject-introspection-1.82.0-r2:0/0= dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libQt6Core.so.6 libc.so.6 libcurl.so.4 libgcc_s.so.1 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libstdc++.so.6 libstemmer.so.3.1 libxml2.so.16 libxmlb.so.2 libyaml-0.so.2 libzstd.so.1
 RESTRICT: test
-SHA1: d44c1a32f049ddb60d7cfbebbab0f6be8d457840
+SHA1: 1c855b56c821a111475d1c470e069e23631a1c76
 SIZE: 1351680
 SLOT: 0/5
 USE: abi_x86_64 amd64 elibc_glibc introspection kernel_linux qt6
-MTIME: 1794387637
+MTIME: 1796707110
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -16466,9 +16467,9 @@ MTIME: 1794387083
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: >=virtual/cblas-3.8 >=virtual/lapack-3.8 >=dev-build/meson-1.5.2 >=dev-python/cython-3.1.0[python_targets_python3_14(-)] virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja dev-lang/python:3.14[threads(+)] >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/meson-python[python_targets_python3_14(-)] virtual/fortran
-BUILD_ID: 1
-BUILD_TIME: 1794893010
+BDEPEND: >=virtual/cblas-3.8 >=virtual/lapack-3.8 >=dev-build/meson-1.5.2 >=dev-python/cython-3.1.0[python_targets_python3_14(-)] virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig dev-lang/python:3.14[threads(+)] >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/meson-python[python_targets_python3_14(-)] virtual/fortran
+BUILD_ID: 2
+BUILD_TIME: 1796706975
 CPV: dev-python/numpy-2.5.5
 DEFINED_PHASES: compile configure install prepare setup test unpack
 DEPEND: dev-lang/python:3.14[threads(+)] virtual/fortran
@@ -16476,18 +16477,17 @@ EAPI: 8
 IUSE: big-endian +cpudetection index64 +lapack cpu_flags_arm_neon cpu_flags_arm_neon-fp16 cpu_flags_arm_vfpv4 cpu_flags_arm_asimd cpu_flags_arm_asimdhp cpu_flags_arm_asimddp cpu_flags_arm_asimdfhm cpu_flags_arm_sve cpu_flags_ppc_vsx cpu_flags_ppc_vsx2 cpu_flags_ppc_vsx3 cpu_flags_ppc_vsx4 cpu_flags_x86_avx2 cpu_flags_x86_avx512bw cpu_flags_x86_avx512dq cpu_flags_x86_avx512vl cpu_flags_x86_avx512_bf16 cpu_flags_x86_avx512_bitalg cpu_flags_x86_avx512_fp16 cpu_flags_x86_avx512_vbmi2 cpu_flags_x86_sse4_2 test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15 debug verify-provenance
 KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
 LICENSE: BSD 0BSD MIT ZLIB CC0-1.0
-MD5: a727d062d38b31d073503c3ccbe0b798
-PATH: pkgs-dev-python/numpy-2.5.5-1.gpkg.tar
+MD5: 17e8a6371cb07be4177d07be80f26e5d
+PATH: pkgs-dev-python/numpy-2.5.5-2.gpkg.tar
 PROVIDES: x86_64: _bounded_integers.cpython-314-x86_64-linux-gnu.so _common.cpython-314-x86_64-linux-gnu.so _generator.cpython-314-x86_64-linux-gnu.so _mt19937.cpython-314-x86_64-linux-gnu.so _multiarray_tests.cpython-314-x86_64-linux-gnu.so _multiarray_umath.cpython-314-x86_64-linux-gnu.so _operand_flag_tests.cpython-314-x86_64-linux-gnu.so _pcg64.cpython-314-x86_64-linux-gnu.so _philox.cpython-314-x86_64-linux-gnu.so _pocketfft_umath.cpython-314-x86_64-linux-gnu.so _rational_tests.cpython-314-x86_64-linux-gnu.so _sfc64.cpython-314-x86_64-linux-gnu.so _simd.cpython-314-x86_64-linux-gnu.so _struct_ufunc_tests.cpython-314-x86_64-linux-gnu.so _umath_linalg.cpython-314-x86_64-linux-gnu.so _umath_tests.cpython-314-x86_64-linux-gnu.so bit_generator.cpython-314-x86_64-linux-gnu.so lapack_lite.cpython-314-x86_64-linux-gnu.so mtrand.cpython-314-x86_64-linux-gnu.so
 RDEPEND: >=virtual/cblas-3.8 >=virtual/lapack-3.8 dev-lang/python:3.14[threads(+)] virtual/fortran >=sys-libs/glibc-2.43-r4
-REPO_REVISIONS: {"gentoo": "db644d89d6a112832ed67c207221f914bfad8227"}
 REQUIRES: x86_64: libc.so.6 libcblas.so.3 libgcc_s.so.1 liblapack.so.3 libm.so.6 libstdc++.so.6
 RESTRICT: test
-SHA1: 8451a92ea535d97fc2012903de52bc513628a9e1
+SHA1: 8bcc2b8cda6d4482cde69def866207db1722c215
 SIZE: 10926080
 SLOT: 0/2
 USE: abi_x86_64 amd64 cpu_flags_x86_avx2 cpu_flags_x86_sse4_2 cpudetection elibc_glibc kernel_linux lapack python_targets_python3_14
-MTIME: 1794893014
+MTIME: 1796706977
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -42447,6 +42447,29 @@ MTIME: 1794895683
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: dev-qt/qttools:6[linguist] virtual/pkgconfig app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1796708853
+CPV: media-sound/musescore-4.7.8
+DEFINED_PHASES: compile configure install postinst postrm preinst prepare pretend setup test unpack
+DEPEND: dev-libs/pugixml dev-qt/qtbase:6[concurrent,dbus,gui,network,opengl,ssl,widgets,xml,X] dev-qt/qt5compat:6[qml] dev-qt/qtdeclarative:6 dev-qt/qtnetworkauth:6 dev-qt/qtsvg:6 media-libs/alsa-lib media-libs/flac:0/11-14= media-libs/freetype media-libs/harfbuzz:0/6.0.0= media-libs/libopusenc media-libs/libsndfile[-minimal] media-libs/opus media-sound/lame virtual/zlib:0/1= media-video/pipewire:0/0.4= dev-libs/utfcpp
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: jack pipewire test video websockets
+KEYWORDS: ~amd64 ~arm64 ~x86
+LICENSE: GPL-2
+MD5: 3f693ebc2ff4fd2f3ba589431f577215
+PATH: pkgs-media-sound/musescore-4.7.8-1.gpkg.tar
+RDEPEND: dev-libs/pugixml dev-qt/qtbase:6[concurrent,dbus,gui,network,opengl,ssl,widgets,xml,X] dev-qt/qt5compat:6[qml] dev-qt/qtdeclarative:6 dev-qt/qtnetworkauth:6 dev-qt/qtsvg:6 media-libs/alsa-lib media-libs/flac:0/11-14= media-libs/freetype media-libs/harfbuzz:0/6.0.0= media-libs/libopusenc media-libs/libsndfile[-minimal] media-libs/opus media-sound/lame virtual/zlib:0/1= media-video/pipewire:0/0.4= >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libFLAC++.so.11 libFLAC.so.14 libQt6Core.so.6 libQt6Core5Compat.so.6 libQt6DBus.so.6 libQt6Gui.so.6 libQt6Network.so.6 libQt6NetworkAuth.so.6 libQt6PrintSupport.so.6 libQt6Qml.so.6 libQt6Quick.so.6 libQt6Svg.so.6 libQt6Widgets.so.6 libasound.so.2 libc.so.6 libfreetype.so.6 libgcc_s.so.1 libharfbuzz.so.0 libm.so.6 libmp3lame.so.0 libopusenc.so.0 libpipewire-0.3.so.0 libpugixml.so.1 libstdc++.so.6 libz.so.1
+RESTRICT: test
+SHA1: f799f7c49dd4be81f9f6120a6b146686ce054497
+SIZE: 90142720
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux pipewire
+MTIME: 1796708855
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: virtual/pkgconfig sys-devel/gettext >=dev-build/meson-1.2.3 app-alternatives/ninja
 BUILD_ID: 2
 BUILD_TIME: 1794396333
@@ -47203,9 +47226,9 @@ MTIME: 1791226529
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: || ( ( dev-lang/python:3.14 dev-python/pefile[python_targets_python3_14(-)] ) ( dev-lang/python:3.13 dev-python/pefile[python_targets_python3_13(-)] ) ( dev-lang/python:3.12 dev-python/pefile[python_targets_python3_12(-)] ) ) sys-apps/uswid virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja
-BUILD_ID: 2
-BUILD_TIME: 1794387415
+BDEPEND: || ( ( dev-lang/python:3.14 dev-python/pefile[python_targets_python3_14(-)] ) ( dev-lang/python:3.13 dev-python/pefile[python_targets_python3_13(-)] ) ( dev-lang/python:3.12 dev-python/pefile[python_targets_python3_12(-)] ) ) sys-apps/uswid virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 3
+BUILD_TIME: 1796708870
 CPV: sys-apps/fwupd-efi-1.9
 DEFINED_PHASES: compile configure install prepare setup test unpack
 DEPEND: >=sys-boot/gnu-efi-3.0.18
@@ -47213,12 +47236,12 @@ EAPI: 8
 IUSE: secureboot verify-sig
 KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~riscv ~x86
 LICENSE: LGPL-2.1+
-MD5: 131a6de4c43605eb0819462957f77c6c
-PATH: pkgs-sys-apps/fwupd-efi-1.9-2.gpkg.tar
-SHA1: 26e32bb12ea5ac164099df5c88767a41e082ba36
+MD5: 9cc4dbecb586d32ba7d63a20623f37fe
+PATH: pkgs-sys-apps/fwupd-efi-1.9-3.gpkg.tar
+SHA1: db5e959812eee5ea2473e85ff610847c4e911090
 SIZE: 81920
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1794387416
+MTIME: 1796708870
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -52224,23 +52247,23 @@ MTIME: 1796706253
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: sys-devel/gettext virtual/pkgconfig app-arch/xz-utils >=dev-build/meson-1.2.3 app-alternatives/ninja
-BUILD_ID: 2
-BUILD_TIME: 1794388758
+BDEPEND: sys-devel/gettext virtual/pkgconfig app-arch/xz-utils >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 3
+BUILD_TIME: 1796707078
 CPV: x11-misc/xdg-user-dirs-gtk-0.16
 DEFINED_PHASES: compile configure install postinst prepare test
 DEPEND: dev-libs/glib:2 >=x11-libs/gtk+-3.5.1:3 >=x11-misc/xdg-user-dirs-0.14
 EAPI: 8
 KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~sparc x86
 LICENSE: GPL-2+
-MD5: 6395bfa0d81c0468185d5b057c769e21
-PATH: pkgs-x11-misc/xdg-user-dirs-gtk-0.16-2.gpkg.tar
+MD5: 61db1ee8db88d752acf2e680da8064e5
+PATH: pkgs-x11-misc/xdg-user-dirs-gtk-0.16-3.gpkg.tar
 RDEPEND: dev-libs/glib:2 >=x11-libs/gtk+-3.5.1:3 >=x11-misc/xdg-user-dirs-0.14 >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libc.so.6 libglib-2.0.so.0 libgobject-2.0.so.0 libgtk-3.so.0
-SHA1: c827151189feccf0483d0e107cbc1591fc804042
+SHA1: 60e02011457464c2d4a4a9c62cb9a745c12d0a92
 SIZE: 92160
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1794388759
+MTIME: 1796707080
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
