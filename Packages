@@ -1,5 +1,5 @@
 VERSION: 0
-TIMESTAMP: 1796701539
+TIMESTAMP: 1796701887
 PACKAGES: 2370
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
@@ -9063,27 +9063,26 @@ MTIME: 1793960445
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja
-BUILD_ID: 1
-BUILD_TIME: 1796528588
+BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 2
+BUILD_TIME: 1796701790
 CPV: dev-libs/leancrypto-1.9.1-r1
 DEFINED_PHASES: compile configure install test unpack
 EAPI: 8
 IUSE: +asm test tools abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64 verify-sig
 KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
 LICENSE: || ( GPL-2 BSD-2 )
-MD5: 996e4a25a3ef7822c0f692b4b97cd360
-PATH: pkgs-dev-libs/leancrypto-1.9.1-r1-1.gpkg.tar
+MD5: 71f74bf22a55badfaf958ef64d110d71
+PATH: pkgs-dev-libs/leancrypto-1.9.1-r1-2.gpkg.tar
 PROVIDES: x86_64: libleancrypto-fips.so.1.9 libleancrypto.so.1.9
 RDEPEND: >=sys-libs/glibc-2.43-r4
-REPO_REVISIONS: {"gentoo": "32956993fe7764b5105934a44f3c6bee45122120"}
 REQUIRES: x86_64: libc.so.6
 RESTRICT: test
-SHA1: 53f241f5f0fbf28fdb7bea5f01e3f2ea15aa61e8
+SHA1: f3e3674d636eb2142d2fb2b59091a2d22341847d
 SIZE: 6430720
 SLOT: 0/1.9
 USE: abi_x86_64 amd64 asm elibc_glibc kernel_linux
-MTIME: 1796528590
+MTIME: 1796701792
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -11362,25 +11361,25 @@ MTIME: 1791277772
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja
-BUILD_ID: 3
-BUILD_TIME: 1794369499
+BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 4
+BUILD_TIME: 1796701666
 CPV: dev-libs/serd-0.32.4
 DEFINED_PHASES: compile configure install prepare test
 EAPI: 8
 IUSE: doc test +tools abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
 KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~sparc x86
 LICENSE: ISC
-MD5: b1a47f73fae653cc8a59dd63050570a8
-PATH: pkgs-dev-libs/serd-0.32.4-3.gpkg.tar
+MD5: dcd577b35025ebd2dc099d609cac6a24
+PATH: pkgs-dev-libs/serd-0.32.4-4.gpkg.tar
 PROVIDES: x86_64: libserd-0.so.0
 RDEPEND: >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libc.so.6 libm.so.6
 RESTRICT: test
-SHA1: 2118c879be900a1ba21011f254d2b32b83113ebf
+SHA1: 3e5588eda830a4297417a06cbc7f0b2f58bb523b
 SIZE: 122880
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux tools
-MTIME: 1794369500
+MTIME: 1796701667
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -11612,9 +11611,9 @@ MTIME: 1794802312
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja
-BUILD_ID: 3
-BUILD_TIME: 1794369571
+BDEPEND: virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 4
+BUILD_TIME: 1796701717
 CPV: dev-libs/sord-0.16.18
 DEFINED_PHASES: compile configure install prepare test
 DEPEND: >=dev-libs/serd-0.30.10[abi_x86_64(-)] >=dev-libs/zix-0.4.0[abi_x86_64(-)]
@@ -11622,16 +11621,16 @@ EAPI: 8
 IUSE: doc test tools abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
 KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~sparc x86
 LICENSE: ISC
-MD5: 59dc6234bbf248b77e20aa68d03b43ac
-PATH: pkgs-dev-libs/sord-0.16.18-3.gpkg.tar
+MD5: a47fada516572750367eb56e7e064707
+PATH: pkgs-dev-libs/sord-0.16.18-4.gpkg.tar
 PROVIDES: x86_64: libsord-0.so.0
 RDEPEND: >=dev-libs/serd-0.30.10[abi_x86_64(-)] >=dev-libs/zix-0.4.0[abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libc.so.6 libserd-0.so.0 libzix-0.so.0
 RESTRICT: test
-SHA1: 9dc9749629f56d40134a6caf1cf2ad9e39271feb
+SHA1: aa76954267faa310e9bef73d6c7da6da29ce110b
 SIZE: 71680
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1794369572
+MTIME: 1796701717
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -11991,9 +11990,9 @@ MTIME: 1792387525
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: ~dev-util/wayland-scanner-1.26.0 virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja
-BUILD_ID: 3
-BUILD_TIME: 1794369392
+BDEPEND: ~dev-util/wayland-scanner-1.26.0 virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 4
+BUILD_TIME: 1796701566
 CPV: dev-libs/wayland-1.26.0
 DEFINED_PHASES: compile configure install test
 DEPEND: >=dev-libs/libffi-3.0.13-r1:0/8=[abi_x86_32(-),abi_x86_64(-)]
@@ -12001,35 +12000,35 @@ EAPI: 8
 IUSE: doc test selinux abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
 KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86
 LICENSE: MIT
-MD5: 91bcbce35ae8816edfb7146c51e2b521
-PATH: pkgs-dev-libs/wayland-1.26.0-3.gpkg.tar
+MD5: 934e64db1ba82bfac79dcb7c3d566fa8
+PATH: pkgs-dev-libs/wayland-1.26.0-4.gpkg.tar
 PROVIDES: x86_32: libwayland-client.so.0 libwayland-cursor.so.0 libwayland-egl.so.1 libwayland-server.so.0 x86_64: libwayland-client.so.0 libwayland-cursor.so.0 libwayland-egl.so.1 libwayland-server.so.0
 RDEPEND: >=dev-libs/libffi-3.0.13-r1:0/8=[abi_x86_32(-),abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_32: libc.so.6 libffi.so.8 x86_64: libc.so.6 libffi.so.8
 RESTRICT: test
-SHA1: 051f9531fa5a0eec0f9f95d0595293d2c46c0351
+SHA1: 60668eb569710867c43eb94df7852fd71ccf6a70
 SIZE: 256000
 USE: abi_x86_32 abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1794369393
+MTIME: 1796701567
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: >=dev-util/wayland-scanner-1.25.0 virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja
-BUILD_ID: 2
-BUILD_TIME: 1794369396
+BDEPEND: >=dev-util/wayland-scanner-1.25.0 virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 3
+BUILD_TIME: 1796701570
 CPV: dev-libs/wayland-protocols-1.50
 DEFINED_PHASES: compile configure install test
 EAPI: 8
 IUSE: test
 KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
 LICENSE: MIT
-MD5: 3a492d2945176d1bb9a4592861748bb2
-PATH: pkgs-dev-libs/wayland-protocols-1.50-2.gpkg.tar
+MD5: 10fbb3d1e20decbe11ed309b031093e5
+PATH: pkgs-dev-libs/wayland-protocols-1.50-3.gpkg.tar
 RESTRICT: test
-SHA1: 284132fe646df53a924957594b07d828e43fa328
+SHA1: c26f47a0744f96917d099edfe6c7bc1b2e61afac
 SIZE: 225280
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1794369397
+MTIME: 1796701570
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -12143,25 +12142,25 @@ MTIME: 1794368651
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja
-BUILD_ID: 2
-BUILD_TIME: 1794369566
+BDEPEND: virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 3
+BUILD_TIME: 1796701713
 CPV: dev-libs/zix-0.7.0_pre20250801
 DEFINED_PHASES: compile configure install prepare test
 EAPI: 8
 IUSE: doc test abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
 KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~mips ~ppc ~ppc64 ~riscv ~sparc ~x86
 LICENSE: ISC
-MD5: 406ed50a070cf5660b80f106d1aaaaaa
-PATH: pkgs-dev-libs/zix-0.7.0_pre20250801-2.gpkg.tar
+MD5: fa13720c146e906f02c919bfe36d31b8
+PATH: pkgs-dev-libs/zix-0.7.0_pre20250801-3.gpkg.tar
 PROVIDES: x86_64: libzix-0.so.0
 RDEPEND: >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libc.so.6
 RESTRICT: test
-SHA1: 502103d7298dc38fbaf586a5d132f751011f4a02
+SHA1: 9a39278a4b9374021eb6191aca73c6393edf640d
 SIZE: 92160
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1794369567
+MTIME: 1796701714
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -37490,30 +37489,29 @@ MTIME: 1794369441
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) >=dev-build/meson-1.11.0 dev-util/gperf virtual/pkgconfig >=sys-devel/gettext-0.19.8 >=dev-build/meson-1.2.3 app-alternatives/ninja
-BUILD_ID: 1
-BUILD_TIME: 1795076829
+BDEPEND: || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) >=dev-build/meson-1.11.0 dev-util/gperf virtual/pkgconfig >=sys-devel/gettext-0.19.8 >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 2
+BUILD_TIME: 1796701601
 CPV: media-libs/fontconfig-2.18.4
 DEFINED_PHASES: compile configure install postinst preinst prepare setup test
 DEPEND: >=dev-libs/expat-2.1.0-r3[abi_x86_32(-),abi_x86_64(-)] >=media-libs/freetype-2.9.1[abi_x86_32(-),abi_x86_64(-)] virtual/libintl[abi_x86_32(-),abi_x86_64(-)] sys-apps/util-linux[abi_x86_32(-),abi_x86_64(-)]
 EAPI: 8
 IDEPEND: app-eselect/eselect-fontconfig
 IUSE: doc nls test abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
-KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~mips ~ppc ~ppc64 ~riscv ~x86
+KEYWORDS: ~alpha amd64 arm arm64 ~mips ppc ppc64 ~riscv x86
 LICENSE: MIT
-MD5: 7ecb2615f079a023aa54520f72e58437
-PATH: pkgs-media-libs/fontconfig-2.18.4-1.gpkg.tar
+MD5: d4b741ac832ebdac2fb08176f129af13
+PATH: pkgs-media-libs/fontconfig-2.18.4-2.gpkg.tar
 PDEPEND: virtual/ttf-fonts
 PROVIDES: x86_32: libfontconfig.so.1 x86_64: libfontconfig.so.1
 RDEPEND: >=dev-libs/expat-2.1.0-r3[abi_x86_32(-),abi_x86_64(-)] >=media-libs/freetype-2.9.1[abi_x86_32(-),abi_x86_64(-)] virtual/libintl[abi_x86_32(-),abi_x86_64(-)] sys-apps/util-linux[abi_x86_32(-),abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
-REPO_REVISIONS: {"gentoo": "8767e70feadfc7a3eeaf40f35864547e312430a5"}
 REQUIRES: x86_32: libc.so.6 libexpat.so.1 libfreetype.so.6 x86_64: libc.so.6 libexpat.so.1 libfreetype.so.6
 RESTRICT: test
-SHA1: faa04b584ecb6bd7e8f0658c9d68f6970681b26d
+SHA1: dad6b2df9a114a274a3e6ec97a4ab547bfee00d5
 SIZE: 819200
 SLOT: 1.0
 USE: abi_x86_32 abi_x86_64 amd64 elibc_glibc kernel_linux nls
-MTIME: 1795076832
+MTIME: 1796701603
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -38333,25 +38331,25 @@ MTIME: 1791198648
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) sys-apps/hwdata virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja
-BUILD_ID: 2
-BUILD_TIME: 1794369750
+BDEPEND: || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) sys-apps/hwdata virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 3
+BUILD_TIME: 1796701780
 CPV: media-libs/libdisplay-info-0.4.0
 DEFINED_PHASES: compile configure install setup test unpack
 EAPI: 8
 IUSE: abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64 verify-sig
 KEYWORDS: ~amd64 ~arm ~arm64 ~hppa ~loong ~mips ~ppc ~ppc64 ~riscv ~sparc ~x86
 LICENSE: MIT
-MD5: 46f0300bbf8a1c5ea00e2684a86d4d2d
-PATH: pkgs-media-libs/libdisplay-info-0.4.0-2.gpkg.tar
+MD5: 3d2f0a886047d4c0acf8c3c955dafe9d
+PATH: pkgs-media-libs/libdisplay-info-0.4.0-3.gpkg.tar
 PROVIDES: x86_32: libdisplay-info.so.4 x86_64: libdisplay-info.so.4
 RDEPEND: >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_32: libc.so.6 libm.so.6 x86_64: libc.so.6 libm.so.6
-SHA1: 4d19f7f8aafa858d23aef76ff387866514aab82b
+SHA1: 8719b66fb77e2386ff08f62507bec5ba713b9b59
 SIZE: 256000
 SLOT: 0/4
 USE: abi_x86_32 abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1794369751
+MTIME: 1796701780
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -38550,9 +38548,9 @@ MTIME: 1796091380
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) >=dev-build/meson-1.2.3 app-alternatives/ninja
-BUILD_ID: 13
-BUILD_TIME: 1794369478
+BDEPEND: || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 14
+BUILD_TIME: 1796701626
 CPV: media-libs/libglvnd-1.7.0
 DEFINED_PHASES: compile configure install prepare setup test
 DEPEND: !media-libs/mesa[-libglvnd(+)] x11-libs/libX11[abi_x86_32(-),abi_x86_64(-)] x11-libs/libXext[abi_x86_32(-),abi_x86_64(-)] x11-base/xorg-proto
@@ -38560,16 +38558,16 @@ EAPI: 8
 IUSE: test X abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
 KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86
 LICENSE: MIT
-MD5: 3da1aa6e64f23f068751e737c63f95ce
-PATH: pkgs-media-libs/libglvnd-1.7.0-13.gpkg.tar
+MD5: b74ac793607bd4b0f3d93bbfa889b104
+PATH: pkgs-media-libs/libglvnd-1.7.0-14.gpkg.tar
 PROVIDES: x86_32: libEGL.so.1 libGL.so.1 libGLESv1_CM.so.1 libGLESv2.so.2 libGLX.so.0 libGLdispatch.so.0 libOpenGL.so.0 x86_64: libEGL.so.1 libGL.so.1 libGLESv1_CM.so.1 libGLESv2.so.2 libGLX.so.0 libGLdispatch.so.0 libOpenGL.so.0
 RDEPEND: !media-libs/mesa[-libglvnd(+)] x11-libs/libX11[abi_x86_32(-),abi_x86_64(-)] x11-libs/libXext[abi_x86_32(-),abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_32: libX11.so.6 libc.so.6 x86_64: libX11.so.6 libc.so.6
 RESTRICT: test
-SHA1: 544237fd5cabe6dafe536476c83069ebc16fac6c
+SHA1: a010bafd26a442493faf39a89294af022fe60133
 SIZE: 727040
 USE: X abi_x86_32 abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1794369479
+MTIME: 1796701627
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -39978,25 +39976,25 @@ MTIME: 1796091127
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) >=dev-build/meson-1.2.3 app-alternatives/ninja
-BUILD_ID: 2
-BUILD_TIME: 1794369558
+BDEPEND: || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 3
+BUILD_TIME: 1796701708
 CPV: media-libs/opus-1.6.1
 DEFINED_PHASES: compile configure install setup test
 EAPI: 8
 IUSE: custom-modes debug deep-plc dred doc hardened osce static-libs test cpu_flags_x86_sse cpu_flags_arm_neon abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
 KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~sparc ~x86
 LICENSE: BSD
-MD5: b1925264cbe95934c5a434feb6f7f012
-PATH: pkgs-media-libs/opus-1.6.1-2.gpkg.tar
+MD5: 8b81279b732c0f75b052496447e4c579
+PATH: pkgs-media-libs/opus-1.6.1-3.gpkg.tar
 PROVIDES: x86_32: libopus.so.0 x86_64: libopus.so.0
 RDEPEND: >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_32: libc.so.6 libm.so.6 x86_64: libc.so.6 libm.so.6
 RESTRICT: test
-SHA1: ed726e4a417621176b9102a07939645d21640c37
+SHA1: 8df9a4a5a54300d576da5c2704b64d258ccb339d
 SIZE: 593920
 USE: abi_x86_32 abi_x86_64 amd64 cpu_flags_x86_sse elibc_glibc kernel_linux
-MTIME: 1794369559
+MTIME: 1796701708
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -42224,25 +42222,25 @@ MTIME: 1794110766
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja
-BUILD_ID: 2
-BUILD_TIME: 1794369766
+BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 3
+BUILD_TIME: 1796701804
 CPV: media-sound/liblc3-1.1.3
 DEFINED_PHASES: compile configure install prepare setup test
 EAPI: 8
 IUSE: test tools abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
 KEYWORDS: amd64 arm arm64 ~loong ~mips ppc ppc64 ~riscv ~sparc x86
 LICENSE: Apache-2.0
-MD5: 4f043f5f0bdba677f317d78036ad4696
-PATH: pkgs-media-sound/liblc3-1.1.3-2.gpkg.tar
+MD5: 206552295d7d9709256149c5cdec5fa9
+PATH: pkgs-media-sound/liblc3-1.1.3-3.gpkg.tar
 PROVIDES: x86_64: liblc3.so.1
 RDEPEND: >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libc.so.6
 RESTRICT: test
-SHA1: 8a4fef5090b9b81f902421d68fecb4b331889027
+SHA1: 1603943a9eddab73cd50ccaaf5eba277ff30822e
 SIZE: 163840
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1794369767
+MTIME: 1796701804
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -46879,9 +46877,9 @@ MTIME: 1794369859
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) app-text/xmlto app-text/docbook-xml-dtd:4.4 acct-user/messagebus dev-build/autoconf-archive virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
-BUILD_ID: 1
-BUILD_TIME: 1794714839
+BDEPEND: || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) app-text/xmlto app-text/docbook-xml-dtd:4.4 acct-user/messagebus dev-build/autoconf-archive virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig virtual/pkgconfig
+BUILD_ID: 2
+BUILD_TIME: 1796701660
 CPV: sys-apps/dbus-1.16.4-r1
 DEFINED_PHASES: compile configure install postinst setup test
 DEPEND: >=dev-libs/expat-2.1.0 sys-auth/elogind x11-libs/libX11 x11-libs/libXt x11-base/xorg-proto
@@ -46889,17 +46887,16 @@ EAPI: 8
 IUSE: apparmor audit debug doc elogind selinux static-libs systemd test valgrind X abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
 KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~x64-macos ~x64-solaris
 LICENSE: || ( AFL-2.1 GPL-2+ ) Apache-2.0 BSD GPL-2+ LGPL-2.1+ MIT tcltk
-MD5: ae4c7a48a9676ae97491c956840a586c
-PATH: pkgs-sys-apps/dbus-1.16.4-r1-1.gpkg.tar
+MD5: bf98cde6189fec0ef238886f25a8cb31
+PATH: pkgs-sys-apps/dbus-1.16.4-r1-2.gpkg.tar
 PROVIDES: x86_32: libdbus-1.so.3 x86_64: libdbus-1.so.3
 RDEPEND: >=dev-libs/expat-2.1.0 sys-auth/elogind x11-libs/libX11 x11-libs/libXt acct-user/messagebus >=sys-libs/glibc-2.43-r4
-REPO_REVISIONS: {"gentoo": "f768db9050c0cfb1f932bb41dd398f250b5acde0"}
 REQUIRES: x86_32: libc.so.6 x86_64: libX11.so.6 libc.so.6 libelogind.so.0 libexpat.so.1
 RESTRICT: test
-SHA1: 4494192e075678a478145dd76dffa4025be8f5e2
+SHA1: 0cd4b6452800e611b611b5b503bdb22a8607fafc
 SIZE: 829440
 USE: X abi_x86_32 abi_x86_64 amd64 elibc_glibc elogind kernel_linux
-MTIME: 1794714840
+MTIME: 1796701661
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -48084,9 +48081,9 @@ MTIME: 1794388676
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: app-text/docbook-xml-dtd:4.2 app-text/docbook-xml-dtd:4.5 app-text/docbook-xsl-stylesheets dev-util/gperf virtual/pkgconfig || ( ( dev-lang/python:3.14 dev-python/jinja2[python_targets_python3_14(-)] ) ( dev-lang/python:3.13 dev-python/jinja2[python_targets_python3_13(-)] ) ( dev-lang/python:3.12 dev-python/jinja2[python_targets_python3_12(-)] ) ) || ( ( dev-lang/python:3.14 dev-python/lxml[python_targets_python3_14(-)] ) ( dev-lang/python:3.13 dev-python/lxml[python_targets_python3_13(-)] ) ( dev-lang/python:3.12 dev-python/lxml[python_targets_python3_12(-)] ) ) >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
-BUILD_ID: 2
-BUILD_TIME: 1794369344
+BDEPEND: app-text/docbook-xml-dtd:4.2 app-text/docbook-xml-dtd:4.5 app-text/docbook-xsl-stylesheets dev-util/gperf virtual/pkgconfig || ( ( dev-lang/python:3.14 dev-python/jinja2[python_targets_python3_14(-)] ) ( dev-lang/python:3.13 dev-python/jinja2[python_targets_python3_13(-)] ) ( dev-lang/python:3.12 dev-python/jinja2[python_targets_python3_12(-)] ) ) || ( ( dev-lang/python:3.14 dev-python/lxml[python_targets_python3_14(-)] ) ( dev-lang/python:3.13 dev-python/lxml[python_targets_python3_13(-)] ) ( dev-lang/python:3.12 dev-python/lxml[python_targets_python3_12(-)] ) ) >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig virtual/pkgconfig
+BUILD_ID: 3
+BUILD_TIME: 1796701542
 CPV: sys-auth/elogind-257.16
 DEFINED_PHASES: compile configure install postinst postrm prepare setup test
 DEPEND: sys-apps/util-linux sys-libs/libcap virtual/libudev:0/1= sys-apps/acl sys-libs/pam
@@ -48094,17 +48091,17 @@ EAPI: 8
 IUSE: +acl audit cgroup-hybrid debug doc +pam +policykit selinux test
 KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
 LICENSE: CC0-1.0 LGPL-2.1+ public-domain
-MD5: f7cd685a0716e862068f40886bc3e7a3
-PATH: pkgs-sys-auth/elogind-257.16-2.gpkg.tar
+MD5: 34c1b249701eea638986ed641042ec07
+PATH: pkgs-sys-auth/elogind-257.16-3.gpkg.tar
 PDEPEND: sys-apps/dbus sys-auth/polkit
 PROVIDES: x86_64: libelogind-shared-257.so libelogind.so.0 libnss_elogind.so.2 pam_elogind.so
 RDEPEND: sys-apps/util-linux sys-libs/libcap virtual/libudev:0/1= sys-apps/acl sys-libs/pam !sys-apps/systemd >=sys-apps/systemd-utils-255.7-r4[udev] >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libacl.so.1 libc.so.6 libcap.so.2 libm.so.6 libmount.so.1 libpam.so.0 libpam_misc.so.0
 RESTRICT: test
-SHA1: aabd019dd9ef7b7cdf293f0b7d4589fd5d93bb2f
+SHA1: 8979fe166156d18c53dd629ec83771753ea0e4b9
 SIZE: 2437120
 USE: abi_x86_64 acl amd64 elibc_glibc kernel_linux pam policykit
-MTIME: 1794369346
+MTIME: 1796701543
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -49294,9 +49291,9 @@ MTIME: 1796091338
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja
-BUILD_ID: 9
-BUILD_TIME: 1794369870
+BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 10
+BUILD_TIME: 1796701770
 CPV: sys-libs/libnvme-1.16.2
 DEFINED_PHASES: compile configure install prepare test
 DEPEND: dev-libs/json-c:0/5.1= sys-apps/dbus:0/0= >=dev-libs/openssl-1.1:0/4=
@@ -49304,17 +49301,17 @@ EAPI: 8
 IUSE: dbus examples io-uring +json keyutils python ssl test test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 debug
 KEYWORDS: ~alpha amd64 arm arm64 ~loong ~mips ppc ppc64 ~riscv ~sparc x86
 LICENSE: LGPL-2.1+
-MD5: f8b1c2614bd345a6f60eb560e989f2d9
-PATH: pkgs-sys-libs/libnvme-1.16.2-9.gpkg.tar
+MD5: d915ab81e6661ee9dcfe8e03bf7d8e4e
+PATH: pkgs-sys-libs/libnvme-1.16.2-10.gpkg.tar
 PROVIDES: x86_64: libnvme-mi.so.1 libnvme.so.1
 RDEPEND: dev-libs/json-c:0/5.1= sys-apps/dbus:0/0= >=dev-libs/openssl-1.1:0/4= >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libc.so.6 libcrypto.so.4 libdbus-1.so.3 libjson-c.so.5
 RESTRICT: test test
-SHA1: e84f989b1b27264099201179a5618a53d2b8a4d6
+SHA1: c6210e3a0a57006f1cf7b99d45d87fdfae32676f
 SIZE: 337920
 SLOT: 0/1
 USE: abi_x86_64 amd64 dbus elibc_glibc json kernel_linux python_targets_python3_14 ssl
-MTIME: 1794369871
+MTIME: 1796701770
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -51021,22 +51018,22 @@ MTIME: 1791216740
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja
-BUILD_ID: 2
-BUILD_TIME: 1794369370
+BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 3
+BUILD_TIME: 1796701546
 CPV: x11-base/xorg-proto-2026.1
 DEFINED_PHASES: compile configure install setup test
 EAPI: 8
 IUSE: test
 KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~x64-macos ~x64-solaris
 LICENSE: MIT
-MD5: f93f0b7b651c115c081990c13400f735
-PATH: pkgs-x11-base/xorg-proto-2026.1-2.gpkg.tar
+MD5: 1b8a8301289b1cfa22e83464457f4373
+PATH: pkgs-x11-base/xorg-proto-2026.1-3.gpkg.tar
 RESTRICT: test
-SHA1: bf661e769562c4572ec3f32809379baa876418ce
+SHA1: 01e7970643ab7c31fffb957794855fa86e7650ae
 SIZE: 337920
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1794369371
+MTIME: 1796701547
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -51433,9 +51430,9 @@ MTIME: 1791064691
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
-BUILD_ID: 8
-BUILD_TIME: 1794369381
+BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig virtual/pkgconfig
+BUILD_ID: 9
+BUILD_TIME: 1796701555
 CPV: x11-libs/libXfixes-6.0.2
 DEFINED_PHASES: compile configure install test unpack
 DEPEND: >=x11-libs/libX11-1.6.2[abi_x86_32(-),abi_x86_64(-)] >=x11-base/xorg-proto-2021.4
@@ -51443,15 +51440,15 @@ EAPI: 8
 IUSE: abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64 doc
 KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~x64-macos ~x64-solaris
 LICENSE: HPND MIT
-MD5: afe1c7790000f2746935519ace0bfe9b
-PATH: pkgs-x11-libs/libXfixes-6.0.2-8.gpkg.tar
+MD5: 9f43fcfde79a8166cf61447247f52f0b
+PATH: pkgs-x11-libs/libXfixes-6.0.2-9.gpkg.tar
 PROVIDES: x86_32: libXfixes.so.3 x86_64: libXfixes.so.3
 RDEPEND: >=x11-libs/libX11-1.6.2[abi_x86_32(-),abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_32: libX11.so.6 libc.so.6 x86_64: libX11.so.6 libc.so.6
-SHA1: 47f982e4f15f6794d4f0ed8a03d8bd67a93fe833
+SHA1: 50888cdca5c8bacfe88af1d45b39fe3463246a2b
 SIZE: 81920
 USE: abi_x86_32 abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1794369382
+MTIME: 1796701556
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -51544,9 +51541,9 @@ MTIME: 1794376080
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
-BUILD_ID: 3
-BUILD_TIME: 1794369489
+BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig virtual/pkgconfig
+BUILD_ID: 4
+BUILD_TIME: 1796701637
 CPV: x11-libs/libXrandr-1.5.5
 DEFINED_PHASES: compile configure install test unpack
 DEPEND: >=x11-libs/libX11-1.6.2[abi_x86_32(-),abi_x86_64(-)] >=x11-libs/libXext-1.3.2[abi_x86_32(-),abi_x86_64(-)] >=x11-libs/libXrender-0.9.8[abi_x86_32(-),abi_x86_64(-)] x11-base/xorg-proto
@@ -51554,15 +51551,15 @@ EAPI: 8
 IUSE: doc abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
 KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~x64-macos ~x64-solaris
 LICENSE: MIT
-MD5: eb08d2801addb7551bb0acefc81c8f12
-PATH: pkgs-x11-libs/libXrandr-1.5.5-3.gpkg.tar
+MD5: c545c5ac1ef65c78372aa22c6b355c5c
+PATH: pkgs-x11-libs/libXrandr-1.5.5-4.gpkg.tar
 PROVIDES: x86_32: libXrandr.so.2 x86_64: libXrandr.so.2
 RDEPEND: >=x11-libs/libX11-1.6.2[abi_x86_32(-),abi_x86_64(-)] >=x11-libs/libXext-1.3.2[abi_x86_32(-),abi_x86_64(-)] >=x11-libs/libXrender-0.9.8[abi_x86_32(-),abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_32: libX11.so.6 libXext.so.6 libXrender.so.1 libc.so.6 x86_64: libX11.so.6 libXext.so.6 libXrender.so.1 libc.so.6
-SHA1: 3e2ce7f84f2fb6e676923bf04b1d4703446ac0d7
+SHA1: ddbc1152bd8c51e2ae6f4811296347e50a370df0
 SIZE: 112640
 USE: abi_x86_32 abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1794369489
+MTIME: 1796701638
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -51656,9 +51653,9 @@ MTIME: 1796066780
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
-BUILD_ID: 3
-BUILD_TIME: 1794369515
+BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig virtual/pkgconfig
+BUILD_ID: 4
+BUILD_TIME: 1796701674
 CPV: x11-libs/libXxf86vm-1.1.7
 DEFINED_PHASES: compile configure install test unpack
 DEPEND: >=x11-libs/libX11-1.6.2[abi_x86_32(-),abi_x86_64(-)] >=x11-libs/libXext-1.3.2[abi_x86_32(-),abi_x86_64(-)] x11-base/xorg-proto
@@ -51666,21 +51663,21 @@ EAPI: 8
 IUSE: abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64 doc
 KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~x64-solaris
 LICENSE: MIT
-MD5: 50dc7acfe631b623c85c29d224c03e37
-PATH: pkgs-x11-libs/libXxf86vm-1.1.7-3.gpkg.tar
+MD5: 0ab20c100193f68d2fab7642e9482efa
+PATH: pkgs-x11-libs/libXxf86vm-1.1.7-4.gpkg.tar
 PROVIDES: x86_32: libXxf86vm.so.1 x86_64: libXxf86vm.so.1
 RDEPEND: >=x11-libs/libX11-1.6.2[abi_x86_32(-),abi_x86_64(-)] >=x11-libs/libXext-1.3.2[abi_x86_32(-),abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_32: libX11.so.6 libXext.so.6 libc.so.6 x86_64: libX11.so.6 libXext.so.6 libc.so.6
-SHA1: 53c3b08d50077c11327d535a53a481ef4896de1d
-SIZE: 71680
+SHA1: 78235a355954a9596052f36044b36e58ffae082e
+SIZE: 81920
 USE: abi_x86_32 abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1794369516
+MTIME: 1796701675
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) >=dev-build/meson-1.2.3 app-alternatives/ninja
-BUILD_ID: 4
-BUILD_TIME: 1794369644
+BDEPEND: || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 5
+BUILD_TIME: 1796701762
 CPV: x11-libs/libdrm-2.4.134
 DEFINED_PHASES: compile configure install prepare setup test
 DEPEND: >=x11-libs/libpciaccess-0.13.1-r1:0/0=[abi_x86_32(-),abi_x86_64(-)]
@@ -51688,16 +51685,16 @@ EAPI: 8
 IUSE: video_cards_amdgpu video_cards_exynos video_cards_freedreno video_cards_intel video_cards_nouveau video_cards_omap video_cards_radeon video_cards_tegra video_cards_vc4 video_cards_vivante video_cards_vmware doc test tools udev valgrind abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
 KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86
 LICENSE: MIT
-MD5: d323bd1d57cfd82d45ff4a73006f1c7f
-PATH: pkgs-x11-libs/libdrm-2.4.134-4.gpkg.tar
+MD5: cddad6a077118ae8e1ca6ffcd08f722c
+PATH: pkgs-x11-libs/libdrm-2.4.134-5.gpkg.tar
 PROVIDES: x86_32: libdrm.so.2 libdrm_amdgpu.so.1 libdrm_intel.so.1 libdrm_nouveau.so.2 libdrm_radeon.so.1 x86_64: libdrm.so.2 libdrm_amdgpu.so.1 libdrm_intel.so.1 libdrm_nouveau.so.2 libdrm_radeon.so.1
 RDEPEND: >=x11-libs/libpciaccess-0.13.1-r1:0/0=[abi_x86_32(-),abi_x86_64(-)] virtual/udev >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_32: libc.so.6 libpciaccess.so.0 x86_64: libc.so.6 libpciaccess.so.0
 RESTRICT: test
-SHA1: e4ed8c50fe97d731ce32ab95c76c102c82ecc7de
+SHA1: 3c70b23d8542601d09a5d6effb45bbe79d4e1f59
 SIZE: 563200
 USE: abi_x86_32 abi_x86_64 amd64 elibc_glibc kernel_linux udev video_cards_amdgpu video_cards_intel video_cards_nouveau video_cards_radeon
-MTIME: 1794369645
+MTIME: 1796701763
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -51769,9 +51766,9 @@ MTIME: 1794378855
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
-BUILD_ID: 3
-BUILD_TIME: 1794369624
+BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig virtual/pkgconfig
+BUILD_ID: 4
+BUILD_TIME: 1796701749
 CPV: x11-libs/libpciaccess-0.19
 DEFINED_PHASES: compile configure install test unpack
 DEPEND: >=virtual/zlib-1.2.8-r1:0/1=[abi_x86_32(-),abi_x86_64(-)]
@@ -51779,15 +51776,15 @@ EAPI: 8
 IUSE: zlib static-libs abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
 KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~x64-solaris
 LICENSE: MIT
-MD5: d2570a19671083bd71afa863ed2060e2
-PATH: pkgs-x11-libs/libpciaccess-0.19-3.gpkg.tar
+MD5: b17ed40439f73ee5533353e21d947159
+PATH: pkgs-x11-libs/libpciaccess-0.19-4.gpkg.tar
 PROVIDES: x86_32: libpciaccess.so.0 x86_64: libpciaccess.so.0
 RDEPEND: >=virtual/zlib-1.2.8-r1:0/1=[abi_x86_32(-),abi_x86_64(-)] sys-apps/hwdata >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_32: libc.so.6 libz.so.1 x86_64: libc.so.6 libz.so.1
-SHA1: 9fe44e42e588ff50eee5efd0614dc1a161a17e16
+SHA1: e76713381acfaa6668cc4311e285dc132a3a7a02
 SIZE: 92160
 USE: abi_x86_32 abi_x86_64 amd64 elibc_glibc kernel_linux zlib
-MTIME: 1794369625
+MTIME: 1796701750
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -51903,25 +51900,25 @@ MTIME: 1794371121
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja
-BUILD_ID: 8
-BUILD_TIME: 1794369615
+BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 9
+BUILD_TIME: 1796701741
 CPV: x11-libs/pixman-0.46.4
 DEFINED_PHASES: compile configure install pretend setup test
 EAPI: 8
 IUSE: cpu_flags_ppc_altivec cpu_flags_arm_neon loongson2f cpu_flags_x86_mmxext cpu_flags_x86_sse2 cpu_flags_x86_ssse3 static-libs test abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
 KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~arm64-macos ~x64-macos ~x64-solaris
 LICENSE: MIT
-MD5: 7ce892393ef387625b82d0cdfa96470a
-PATH: pkgs-x11-libs/pixman-0.46.4-8.gpkg.tar
+MD5: 56de606d8e1cfa525dcecbbb19bb935a
+PATH: pkgs-x11-libs/pixman-0.46.4-9.gpkg.tar
 PROVIDES: x86_32: libpixman-1.so.0 x86_64: libpixman-1.so.0
 RDEPEND: >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_32: libc.so.6 libm.so.6 x86_64: libc.so.6 libm.so.6
 RESTRICT: test
-SHA1: ac870a1768ba64ca35144cb4c14bf48d4a18f141
+SHA1: ed94d0f59ca96d2859d93a906b77a3f690031e86
 SIZE: 716800
 USE: abi_x86_32 abi_x86_64 amd64 cpu_flags_x86_mmxext cpu_flags_x86_sse2 cpu_flags_x86_ssse3 elibc_glibc kernel_linux
-MTIME: 1794369615
+MTIME: 1796701742
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
