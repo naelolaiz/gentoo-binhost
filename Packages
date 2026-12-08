@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796711091
-PACKAGES: 2381
+TIMESTAMP: 1796711702
+PACKAGES: 2382
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -6620,27 +6620,27 @@ MTIME: 1796709308
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: virtual/pkgconfig || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) app-arch/xz-utils >=dev-build/meson-1.2.3 app-alternatives/ninja
-BUILD_ID: 2
-BUILD_TIME: 1794395994
+BDEPEND: virtual/pkgconfig || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) app-arch/xz-utils >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 3
+BUILD_TIME: 1796711653
 CPV: dev-cpp/gtkmm-4.22.0
 DEFINED_PHASES: compile configure install setup test
 DEPEND: >=dev-cpp/glibmm-2.75.0:2.68 >=gui-libs/gtk-4.22.0:4[vulkan] >=dev-cpp/cairomm-1.15.4:1.16 >=dev-cpp/pangomm-2.50.0:2.48 >=x11-libs/gdk-pixbuf-2.35.5:2 >=media-libs/libepoxy-1.2 media-libs/vulkan-loader
 EAPI: 8
 IUSE: gtk-doc test vulkan test
-KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~ppc ~ppc64 ~riscv ~sparc ~x86
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ppc ppc64 ~riscv ~sparc x86
 LICENSE: LGPL-2.1+
-MD5: cfe6b7997281a47a35b3eee02fa9bec7
-PATH: pkgs-dev-cpp/gtkmm-4.22.0-2.gpkg.tar
+MD5: dd5c80304b7119de3b5bd1bfa124cf6f
+PATH: pkgs-dev-cpp/gtkmm-4.22.0-3.gpkg.tar
 PROVIDES: x86_64: libgtkmm-4.0.so.0
 RDEPEND: >=dev-cpp/glibmm-2.75.0:2.68 >=gui-libs/gtk-4.22.0:4[vulkan] >=dev-cpp/cairomm-1.15.4:1.16 >=dev-cpp/pangomm-2.50.0:2.48 >=x11-libs/gdk-pixbuf-2.35.5:2 >=media-libs/libepoxy-1.2 media-libs/vulkan-loader >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libc.so.6 libcairo-gobject.so.2 libcairomm-1.16.so.1 libgcc_s.so.1 libgdk_pixbuf-2.0.so.0 libgio-2.0.so.0 libgiomm-2.68.so.1 libglib-2.0.so.0 libglibmm-2.68.so.1 libgobject-2.0.so.0 libgraphene-1.0.so.0 libgtk-4.so.1 libpangomm-2.48.so.1 libsigc-3.0.so.0 libstdc++.so.6
 RESTRICT: test test
-SHA1: 853c287fc87415c03bd50068cd98a78cc9832590
+SHA1: 0c2d85e3b8e4bf17a3b58b1267e524c62db63ab3
 SIZE: 2252800
 SLOT: 4.0
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux vulkan
-MTIME: 1794395996
+MTIME: 1796711654
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -46902,6 +46902,28 @@ SHA1: 5e7caea6f3b85e3f34d109e8c04be51c1aec7a20
 SIZE: 22159360
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1796282661
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-lang/go-1.26.11 dev-libs/stb app-alternatives/ninja >=dev-build/cmake-3.28.5 >=dev-lang/go-1.24.11:0/1.27.4= app-arch/unzip virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1796711651
+CPV: sci-ml/ollama-0.40.21
+DEFINED_PHASES: compile configure install postinst preinst prepare test unpack
+DEPEND: acct-group/ollama acct-user/ollama >=sci-ml/ggml-1.2.0:0/1.2.0=
+EAPI: 8
+KEYWORDS: ~amd64
+LICENSE: MIT
+MD5: 7fb2784c305c2a9206114083d7a4df01
+PATH: pkgs-sci-ml/ollama-0.40.21-1.gpkg.tar
+PROVIDES: x86_64: libllama-common.so.1 libllama-quantize-impl.so libllama-server-impl.so libllama.so.1 libmtmd.so.1
+RDEPEND: acct-group/ollama acct-user/ollama >=sci-ml/ggml-1.2.0:0/1.2.0= net-misc/curl:0/0= >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libgcc_s.so.1 libggml-base.so.1 libggml.so.1 libm.so.6 libstdc++.so.6
+RESTRICT: mirror test
+SHA1: 8052b363a4c3cc343d3b61d9713d3d0d80df4889
+SIZE: 22456320
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796711652
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
