@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796788896
-PACKAGES: 2385
+TIMESTAMP: 1796789209
+PACKAGES: 2388
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -9,7 +9,7 @@ ACCEPT_RESTRICT: *
 ARCH: amd64
 CBUILD: x86_64-pc-linux-gnu
 CHOST: x86_64-pc-linux-gnu
-CONFIG_PROTECT_MASK: /etc/ca-certificates.conf /etc/dconf /etc/env.d /etc/fonts/fonts.conf /etc/gconf /etc/gentoo-release /etc/sandbox.d
+CONFIG_PROTECT_MASK: /etc/ca-certificates.conf /etc/dconf /etc/env.d /etc/fonts/fonts.conf /etc/gconf /etc/gentoo-release /etc/sandbox.d /etc/texmf/language.dat.d /etc/texmf/language.def.d /etc/texmf/updmap.d /etc/texmf/web2c
 ELIBC: glibc
 FEATURES: assume-digests binpkg-docompress binpkg-dostrip binpkg-logs binpkg-multi-instance binpkg-signing buildpkg buildpkg-live ccache compress-index config-protect-if-modified distlocks ebuild-locks fixlafiles ipc-sandbox merge-wait multilib-strict network-sandbox parallel-fetch pid-sandbox pkgdir-index-trusted preserve-libs protect-owned qa-unresolved-soname-deps sandbox strict unknown-features-warn unmerge-logs unmerge-orphans userfetch userpriv usersandbox usersync xattr
 GENTOO_MIRRORS: http://distfiles.gentoo.org
@@ -5617,6 +5617,30 @@ SHA1: 91e52efbcdc097798d531140a034706fe0ff77c4
 SIZE: 23500800
 USE: X abi_x86_64 amd64 elibc_glibc kernel_linux luajittex xetex
 MTIME: 1793804038
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: sys-apps/ed sys-devel/flex virtual/pkgconfig >=app-portage/elt-patches-20250306
+BLAKE2B: a3b057bc95ba0a56bead24b55cb37f90dfe3b82246c4bd07201e007eb1c76f4141b9911529533d4f73627c8f4007ff2d0f7e1dd63587d20afefdf00eb23de984
+BUILD_ID: 1
+BUILD_TIME: 1796789013
+CPV: app-text/texlive-core-2026-r3
+DEFINED_PHASES: compile configure install postinst postrm prepare test
+DEPEND: x11-libs/libX11 sci-libs/mpfi virtual/zlib:0/1= >=media-libs/harfbuzz-1.4.5:0/6.0.0=[icu,graphite] >=media-libs/libpng-1.2.43-r2:0/16= media-libs/gd[png] media-gfx/graphite2:0/0= media-gfx/potrace:0/0= >=x11-libs/cairo-1.12 >=x11-libs/pixman-0.18 dev-libs/zziplib:0/13= app-text/libpaper:0/2= dev-libs/gmp:0/10.4= dev-libs/mpfr:0/6= >=dev-libs/ptexenc-1.5.2 >=app-text/teckit-2.5.10 media-libs/fontconfig media-libs/freetype:2 >=dev-libs/icu-50:0/78= >=dev-libs/kpathsea-6.4.2:0/6.4.2=
+EAPI: 9
+IUSE: cjk X doc source tk +luajittex xetex xindy
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: BSD CC-BY-SA-4.0 GPL-1+ GPL-2 GPL-2+ GPL-3+ MIT TeX-other-free
+MD5: 7b9ac3b1f5945d91284e279c904184bf
+PATH: pkgs-app-text/texlive-core-2026-r3-1.gpkg.tar
+PROVIDES: x86_64: libsynctex.so.2 libtexlua53.so.5 libtexluajit.so.2
+RDEPEND: x11-libs/libX11 sci-libs/mpfi virtual/zlib:0/1= >=media-libs/harfbuzz-1.4.5:0/6.0.0=[icu,graphite] >=media-libs/libpng-1.2.43-r2:0/16= media-libs/gd[png] media-gfx/graphite2:0/0= media-gfx/potrace:0/0= >=x11-libs/cairo-1.12 >=x11-libs/pixman-0.18 dev-libs/zziplib:0/13= app-text/libpaper:0/2= dev-libs/gmp:0/10.4= dev-libs/mpfr:0/6= >=dev-libs/ptexenc-1.5.2 >=app-text/teckit-2.5.10 media-libs/fontconfig media-libs/freetype:2 >=dev-libs/icu-50:0/78= >=dev-libs/kpathsea-6.4.2:0/6.4.2= app-misc/ca-certificates dev-lang/perl !<dev-texlive/texlive-basic-2023 !<dev-texlive/texlive-mathscience-2023 !<dev-texlive/texlive-langother-2023 !<dev-texlive/texlive-music-2023 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libTECkit.so.0 libX11.so.6 libc.so.6 libcairo.so.2 libfontconfig.so.1 libfreetype.so.6 libgcc_s.so.1 libgraphite2.so.3 libharfbuzz-subset.so.0 libharfbuzz.so.0 libicui18n.so.78 libicuuc.so.78 libkpathsea.so.6 libm.so.6 libmpfi.so.0 libmpfr.so.6 libpaper.so.2 libpixman-1.so.0 libpng16.so.16 libpotrace.so.0 libptexenc.so.1 libstdc++.so.6 libz.so.1 libzzip.so.13
+SHA1: 8e38ef5679370df32ffc29dd7726badf64620bf6
+SHA512: edcd81b300337d37c726a4d3f39ff85169a9f5c10cd0557e68c044bb8082dcdd45562c5c24480ee2d77b693f9d72fdee0c3865645baa59d90456b1808a5538d0
+SIZE: 23500800
+USE: X abi_x86_64 amd64 elibc_glibc kernel_linux luajittex xetex
+MTIME: 1796789015
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -23681,6 +23705,28 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: >=app-text/texlive-core-2026 app-arch/xz-utils
+BLAKE2B: 74c1999b57b07d019c83defb7d4f52817c9cc7744e3a8e7e2cca6aed920492f52aef20d3e2063233991c8e952ded934aa530d8c88566e2759f9a89716ae9ef5c
+BUILD_ID: 1
+BUILD_TIME: 1796789020
+CPV: dev-texlive/texlive-basic-2026_p72890-r1
+DEFINED_PHASES: compile install postinst postrm prepare unpack
+DEPEND: >=app-text/texlive-core-2026[luajittex]
+EAPI: 9
+IUSE: doc source +luajittex
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: GPL-1+ GPL-2+ LPPL-1.0 LPPL-1.3 LPPL-1.3c MIT OFL-1.1 TeX TeX-other-free public-domain
+MD5: b91d51616e1ef37b096185b062a15853
+PATH: pkgs-dev-texlive/texlive-basic-2026_p72890-r1-1.gpkg.tar
+RDEPEND: >=app-text/texlive-core-2026[luajittex] >=app-text/dvipsk-2026.03.01_p77830 >=app-text/texlive-core-2026
+SHA1: c63d71f14473d61ef9590734c4b4e508bab5398e
+SHA512: 7d97a0f91c8e9a7c34a4004aeca5d19bbbaa2181ba76e90bd3769c17a322561ddd69beb1a5811c386e33e555c99aa4fa4ee415bab49a46ddb1b0ec587f0a59fd
+SIZE: 9103360
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux luajittex
+MTIME: 1796789021
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=app-text/texlive-core-2026 app-arch/xz-utils
 BUILD_ID: 1
 BUILD_TIME: 1793805678
 CPV: dev-texlive/texlive-fontsrecommended-2026_p54074
@@ -23860,6 +23906,28 @@ SHA1: 59c5af18083f31517b6b3160a2348741492f50bc
 SIZE: 747520
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1793804057
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=app-text/texlive-core-2026 app-arch/xz-utils
+BLAKE2B: c3697ad2e528bba6b74c6806d801a76d2d8406ca23b7f9a4aca1a3d66e4ffee6cb7af6345167b5fd15b05419f3172b9495b2d16987d762111ae5e645589084dc
+BUILD_ID: 1
+BUILD_TIME: 1796789025
+CPV: dev-texlive/texlive-metapost-2026_p78867
+DEFINED_PHASES: compile install postinst postrm unpack
+DEPEND: >=dev-texlive/texlive-basic-2026
+EAPI: 9
+IUSE: doc source
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: CC-BY-SA-4.0 EUPL-1.2 GPL-1+ GPL-2+ GPL-3+ LGPL-2+ LPPL-1.2 LPPL-1.3 LPPL-1.3c MIT TeX-other-free public-domain
+MD5: 7b190da7cf2efa044434fe1a37040bf6
+PATH: pkgs-dev-texlive/texlive-metapost-2026_p78867-1.gpkg.tar
+RDEPEND: >=dev-texlive/texlive-basic-2026 >=app-text/texlive-core-2026
+SHA1: 8f59d6c51384103b39346aba76ef8a6e8f26f0ce
+SHA512: 39e42888fdd647b674e5262ad0a959f4c617ad4c2cf582c8128cdb2eb9ebb822a225fabdd1e296c8322a5f4655d4c6afefbfedd71a0a4db78ecffd87d63ae12a
+SIZE: 747520
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796789026
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
