@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796789209
-PACKAGES: 2388
+TIMESTAMP: 1796789542
+PACKAGES: 2398
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -12263,6 +12263,31 @@ MTIME: 1796710487
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: virtual/pkgconfig
+BLAKE2B: 5fde77e1955079833e40739e7bd0fbb1c905ca5cea689a7f9b62cc30d7def181a81ca45986e77888cc265b0e63aa912f6fa631cecc25bfcff4af8c12c6ee3975
+BUILD_ID: 1
+BUILD_TIME: 1796789233
+CPV: dev-libs/xapian-2.2.1
+DEFINED_PHASES: configure install test unpack
+DEPEND: >=dev-libs/icu-54.1:0/78= virtual/zlib:0/1= sys-apps/util-linux
+EAPI: 8
+IUSE: cpu_flags_x86_sse cpu_flags_x86_sse2 debug static-libs verify-sig
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~x64-macos ~x64-solaris
+LICENSE: GPL-2
+MD5: be4a9f9b4dd0bf362bcef8263682f03e
+PATH: pkgs-dev-libs/xapian-2.2.1-1.gpkg.tar
+PROVIDES: x86_64: libxapian.so.45
+RDEPEND: >=dev-libs/icu-54.1:0/78= virtual/zlib:0/1= sys-apps/util-linux >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libgcc_s.so.1 libicuuc.so.78 libm.so.6 libstdc++.so.6 libuuid.so.1 libz.so.1
+SHA1: da14cc996a4b3e3a1b5aa831c4acbf0047b4d0b1
+SHA512: b7353d0fa3f762666305b42466a7d0c2c849c97bf78fe15484215b026c3a0389fde3a6834ab95952e03a21ab632dbc48734f92422294a394ab1fd1a6d307f96b
+SIZE: 3205120
+SLOT: 0/45
+USE: abi_x86_64 amd64 cpu_flags_x86_sse cpu_flags_x86_sse2 elibc_glibc kernel_linux
+MTIME: 1796789234
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
 BUILD_ID: 1
 BUILD_TIME: 1796081866
@@ -23747,6 +23772,28 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: >=app-text/texlive-core-2026 app-arch/xz-utils
+BLAKE2B: eb777552f721ff6fb52304a8426a69d39a26203a72014fd56dc3893b1aac2e49f1e0496635a0cd82a6ab35c347c5588fbab1ed45f089b778c753e83a2bcfec28
+BUILD_ID: 1
+BUILD_TIME: 1796789270
+CPV: dev-texlive/texlive-fontsrecommended-2026_p54074-r1
+DEFINED_PHASES: compile install postinst postrm unpack
+DEPEND: >=dev-texlive/texlive-basic-2026
+EAPI: 9
+IUSE: doc source
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: BSD GPL-1+ GPL-2 LPPL-1.0 LPPL-1.1 LPPL-1.2 LPPL-1.3 LPPL-1.3c OFL-1.1 TeX TeX-other-free public-domain
+MD5: 40e140551f950c3478773d371a1a7035
+PATH: pkgs-dev-texlive/texlive-fontsrecommended-2026_p54074-r1-1.gpkg.tar
+RDEPEND: >=dev-texlive/texlive-basic-2026 >=app-text/texlive-core-2026
+SHA1: e0d61e1a11bf4d3a65e47fe15974c52ea48b530c
+SHA512: cd619a476b7a5b8945f321c8a8bf5967ce82f80fe3c5c8eb776248ea83a5501a41b029b154d3b8604015c317268810082cffe74de7b09f4432ce279096e84942
+SIZE: 100413440
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796789272
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=app-text/texlive-core-2026 app-arch/xz-utils
 BUILD_ID: 1
 BUILD_TIME: 1793805921
 CPV: dev-texlive/texlive-fontutils-2026_p61207
@@ -23763,6 +23810,28 @@ SHA1: abd57a732cc67756d0ff95dd3915a1d5e351bc76
 SIZE: 5345280
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1793805922
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=app-text/texlive-core-2026 app-arch/xz-utils
+BLAKE2B: 3d7202091b3108137deea3703e8cb8202f7ffc55547f7cf36d2bf24c117f1da4ab6c2b9b86b246757bac51d909483ecd667782b52d3c549cbd60c688e8f1089a
+BUILD_ID: 1
+BUILD_TIME: 1796789261
+CPV: dev-texlive/texlive-fontutils-2026_p61207-r1
+DEFINED_PHASES: compile install postinst postrm unpack
+DEPEND: >=dev-texlive/texlive-basic-2026
+EAPI: 9
+IUSE: doc source
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: Artistic BSD GPL-1+ GPL-2 LPPL-1.1 LPPL-1.3c TeX TeX-other-free public-domain
+MD5: a3f9e0df43162b70975fff584b5e9cdf
+PATH: pkgs-dev-texlive/texlive-fontutils-2026_p61207-r1-1.gpkg.tar
+RDEPEND: >=dev-texlive/texlive-basic-2026 >=app-text/ps2pkm-1.8_p20260301 >=app-text/ttf2pk2-2.0_p20260301 >=app-text/texlive-core-2026
+SHA1: 6538de3a4498764688932ab4476193df0677c788
+SHA512: ce9d23e46860fe8084dddef8a4f3eced8e34182c655a2800508db1635d750269e49e312ed063f227128a2637fb5f8f139416555736020d0632f2ff8afcb4fbf1
+SIZE: 5345280
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796789261
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -23828,6 +23897,28 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: >=app-text/texlive-core-2026 app-arch/xz-utils
+BLAKE2B: 5ee6720c4150bc8f37c87b79ea1a0f9f3d7165090c1aa198de81e392e53144e60e502d8d735f0362884fc655cb2f62f9e2aec07fde9c59967615064ac1c6898d
+BUILD_ID: 1
+BUILD_TIME: 1796789274
+CPV: dev-texlive/texlive-langenglish-2026_p78607
+DEFINED_PHASES: compile install postinst postrm unpack
+DEPEND: >=dev-texlive/texlive-basic-2026
+EAPI: 9
+IUSE: doc source
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: CC-BY-3.0 CC-BY-SA-4.0 FDL-1.1+ GPL-1+ GPL-2 GPL-2+ LPPL-1.2 LPPL-1.3 LPPL-1.3c OPL TeX TeX-other-free public-domain
+MD5: 0ef76f65906f320e17d64b46e39fb248
+PATH: pkgs-dev-texlive/texlive-langenglish-2026_p78607-1.gpkg.tar
+RDEPEND: >=dev-texlive/texlive-basic-2026 >=app-text/texlive-core-2026
+SHA1: 4b40139afc3edada673fbe6e6c0c4889245e92c0
+SHA512: bfb02d9884d14dffa57e2e0f73aae6e568db8cdba9fb6abef68a89e063cfc411572a9653c110c61858f3d37ea38e7fdbfecaa87a4f33cc3bfd2d1ed79813ea70
+SIZE: 4597760
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796789274
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=app-text/texlive-core-2026 app-arch/xz-utils
 BUILD_ID: 1
 BUILD_TIME: 1793805680
 CPV: dev-texlive/texlive-langspanish-2026_p72203
@@ -23844,6 +23935,28 @@ SHA1: 14eb2d9373ea05673c9c50ebf0cf998f76c6daa5
 SIZE: 972800
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1793805682
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=app-text/texlive-core-2026 app-arch/xz-utils
+BLAKE2B: 5ea6e4156904ed87b0727d2f4e13fb31b9c1c952a20fd6c88283a0e4fa38a06edfa872ce2f714568047bb1591d82d68d34bb7aaac3f68ee8a30c2f50e73262a1
+BUILD_ID: 1
+BUILD_TIME: 1796789277
+CPV: dev-texlive/texlive-langspanish-2026_p72203-r1
+DEFINED_PHASES: compile install postinst postrm unpack
+DEPEND: >=dev-texlive/texlive-basic-2026
+EAPI: 9
+IUSE: doc source
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: CC-BY-4.0 GPL-2+ LPPL-1.3 LPPL-1.3c MIT TeX-other-free public-domain
+MD5: 5c12b56d8bd28ecffcc744cca8b91c6b
+PATH: pkgs-dev-texlive/texlive-langspanish-2026_p72203-r1-1.gpkg.tar
+RDEPEND: >=dev-texlive/texlive-basic-2026 >=app-text/texlive-core-2026
+SHA1: 17b805928d6e5df086570cc58f3f60c49e9762f4
+SHA512: 96c5cafa5d9367d2d55353462803cf9b78f93547fe731631a7abe61fa9a17400c5d8872187738008b92e2811e6fe0fb12dfc1daed6cdde18d1c89a92ded18c31
+SIZE: 972800
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796789278
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -23868,6 +23981,28 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: >=app-text/texlive-core-2026 app-arch/xz-utils
+BLAKE2B: 93e981b385ed7349d6c8305fd58264a451c93adc08cfe3b966e512da04f1815023ba7f9a1f23c2a2bb482032748a6010876e550a9a09154dc07f1558f5a4d4ba
+BUILD_ID: 1
+BUILD_TIME: 1796789218
+CPV: dev-texlive/texlive-latex-2026_p78733
+DEFINED_PHASES: compile install postinst postrm unpack
+DEPEND: >=dev-texlive/texlive-basic-2026
+EAPI: 9
+IUSE: doc source
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: GPL-1+ GPL-2 LPPL-1.0 LPPL-1.2 LPPL-1.3 LPPL-1.3c public-domain
+MD5: 9128565ad16ffeb36b67171b94b339b3
+PATH: pkgs-dev-texlive/texlive-latex-2026_p78733-1.gpkg.tar
+RDEPEND: >=dev-texlive/texlive-basic-2026 !<dev-texlive/texlive-latexextra-2026 !<dev-texlive/texlive-latexrecommended-2026 !<dev-texlive/texlive-luatex-2026 >=app-text/texlive-core-2026
+SHA1: d9a8c76684f66653f683e3751a49a8fbcec3a45f
+SHA512: c59886b73afdeabf4b9b5ab7d21abfb7e10f6097270e2edef3887f4605126c588226e96c4b16e955a832cab05fc82fe57c4709feba3495b926c0dc5ae32de908
+SIZE: 15206400
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796789219
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=app-text/texlive-core-2026 app-arch/xz-utils
 BUILD_ID: 1
 BUILD_TIME: 1793805981
 CPV: dev-texlive/texlive-latexrecommended-2026_p77082
@@ -23885,6 +24020,29 @@ SHA1: 1b2bd8ae8911bcc321c0f419ff8c13b721b1c3cc
 SIZE: 3041280
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1793805983
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=app-text/texlive-core-2026 app-arch/xz-utils
+BLAKE2B: 5e8331088e407a0a620e23a64a2b78eb1eb0d57314c1f62fe78865171e7ee9e302bda407039c22703be121ac661b7442d1ecfbb525c6f0d71cb223068770f119
+BUILD_ID: 1
+BUILD_TIME: 1796789294
+CPV: dev-texlive/texlive-latexrecommended-2026_p78568
+DEFINED_PHASES: compile install postinst postrm unpack
+DEPEND: >=dev-texlive/texlive-latex-2026
+EAPI: 9
+IUSE: doc source
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: CC0-1.0 GPL-1+ LPPL-1.0 LPPL-1.1 LPPL-1.2 LPPL-1.3 LPPL-1.3c MIT TeX-other-free public-domain
+MD5: 2a11aa1ec834d3180d18c1e58c2affd5
+PATH: pkgs-dev-texlive/texlive-latexrecommended-2026_p78568-1.gpkg.tar
+PDEPEND: >=dev-tex/latex-beamer-3.77
+RDEPEND: >=dev-texlive/texlive-latex-2026 >=app-text/texlive-core-2026
+SHA1: 11a4a6f2848c723ae0c62d8fa2ef98b805ccff99
+SHA512: e4686fd33d83a58f3dfdf776549744d6d0dbd51008690c907a5c4758e64bf58062427998bd5549664224a9b8a290e4e25591205f2694d5b72b5d74c5ceeed647
+SIZE: 3041280
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796789295
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -23951,6 +24109,28 @@ MTIME: 1793805671
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: >=app-text/texlive-core-2026 app-arch/xz-utils
+BLAKE2B: 6384a4c604ec57c3101b6292da4119107fc0c92f8d49a3c57e1c1b9df23dc4e6f9d14ffcca2024207a5c9f4408a7818516ea763ee9784de05accdb502d98682c
+BUILD_ID: 1
+BUILD_TIME: 1796789257
+CPV: dev-texlive/texlive-plaingeneric-2026_p79318
+DEFINED_PHASES: compile install postinst postrm unpack
+DEPEND: >=dev-texlive/texlive-basic-2026
+EAPI: 9
+IUSE: doc source
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: CC0-1.0 FDL-1.1+ GPL-1+ GPL-2 GPL-3 GPL-3+ LPPL-1.0 LPPL-1.3 LPPL-1.3a LPPL-1.3c MIT TeX TeX-other-free public-domain
+MD5: 30029ce7dd680fe969223b0068352f13
+PATH: pkgs-dev-texlive/texlive-plaingeneric-2026_p79318-1.gpkg.tar
+RDEPEND: >=dev-texlive/texlive-basic-2026 >=app-text/texlive-core-2026
+SHA1: 00fedefef07ba6de7ba6a40e4b55f68533ec9c39
+SHA512: 2ea3f607e1c99117c04e46d1a1658ed0b5ed973dd3d143a43fcc164ff3dce5dd114589bfeb71369eeb0a64a11a5c4a1d142db3a0a6daa54ca6d3f0aaf2b9edfd
+SIZE: 1310720
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796789258
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: >=x11-apps/mkfontscale-1.2.0 media-fonts/encodings >=app-text/texlive-core-2026 app-arch/xz-utils
 BUILD_ID: 1
 BUILD_TIME: 1793805995
@@ -23969,6 +24149,28 @@ SHA1: edd8740178e13240197e9598a7fcd692852cc008
 SIZE: 6717440
 USE: X abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1793805996
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=x11-apps/mkfontscale-1.2.0 media-fonts/encodings >=app-text/texlive-core-2026 app-arch/xz-utils
+BLAKE2B: 3c328bcef690522af47655c1dd2a93f7d4f6e9e2bab5360f2935af8081032b8b6c750fe34bd11f7565c524060e999f3fd0dcf53461ee232e227cc489f962a6e2
+BUILD_ID: 1
+BUILD_TIME: 1796789292
+CPV: dev-texlive/texlive-xetex-2026_p78834
+DEFINED_PHASES: compile install postinst postrm setup unpack
+DEPEND: >=app-text/texlive-core-2026[xetex] >=dev-texlive/texlive-basic-2026 >=dev-texlive/texlive-latex-2026 !!<dev-texlive/texlive-latexextra-2023
+EAPI: 9
+IUSE: X doc source
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: Apache-2.0 CC-BY-4.0 CC-BY-SA-4.0 FDL-1.1+ GPL-1+ GPL-3 LGPL-2+ LPPL-1.2 LPPL-1.3 LPPL-1.3c MIT TeX-other-free public-domain
+MD5: bf9261671c5dd766f34e36fb92575a4d
+PATH: pkgs-dev-texlive/texlive-xetex-2026_p78834-1.gpkg.tar
+RDEPEND: >=app-text/texlive-core-2026[xetex] >=dev-texlive/texlive-basic-2026 >=dev-texlive/texlive-latex-2026 !<dev-texlive/texlive-publishers-2026 >=app-text/texlive-core-2026
+SHA1: 4309e2b7cc8dd0e6c43a98c0ecf23bf88654ea3d
+SHA512: 291b99cf87094e987842d95e731c492bf5a7848b89d053fee127951de2a62a03bc3cab5cbf3bafc95936175a5f0ee05a99ecb7a1106eb0984ed540149bc5d278
+SIZE: 6502400
+USE: X abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796789292
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -48822,6 +49024,31 @@ SIZE: 22364160
 SLOT: 2/2.16-r2
 USE: abi_x86_64 amd64 branding device-mapper elibc_glibc fonts grub_platforms_efi-64 grub_platforms_pc kernel_linux mount nls sdl themes truetype
 MTIME: 1795605786
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: || ( dev-lang/python:3.15 dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) >=sys-devel/flex-2.5.35 sys-devel/bison sys-apps/help2man sys-apps/texinfo media-libs/freetype:2 virtual/pkgconfig media-libs/freetype:2 virtual/pkgconfig virtual/pkgconfig
+BLAKE2B: 43ec29ad38ff309eccc0a75788061ddeabfb44c04b44c1674085a0a8a3e428a26305819289357ed38f30fdeb2e4bb9c09fb529d750adc5da10c56b1dcb592404
+BUILD_ID: 1
+BUILD_TIME: 1796789398
+CPV: sys-boot/grub-2.18_rc1
+DEFINED_PHASES: compile configure install postinst prepare setup test unpack
+DEPEND: app-arch/xz-utils >=sys-libs/ncurses-5.2-r5:0/6= >=sys-fs/lvm2-2.02.45 sys-fs/fuse:3/4= media-libs/freetype:2/2=
+EAPI: 8
+IUSE: +branding +device-mapper doc efiemu +fonts mount nls protect sdl test +themes truetype libzfs grub_platforms_coreboot grub_platforms_efi-32 grub_platforms_efi-64 grub_platforms_emu grub_platforms_ieee1275 grub_platforms_loongson grub_platforms_multiboot grub_platforms_qemu grub_platforms_qemu-mips grub_platforms_pc grub_platforms_uboot grub_platforms_xen grub_platforms_xen-32 grub_platforms_xen-pvh secureboot verify-sig
+KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~ppc ~ppc64 ~riscv ~sparc ~x86
+LICENSE: GPL-3+ BSD MIT GPL-2-with-font-exception CC-BY-SA-3.0 BitstreamVera
+MD5: 18e224133132fb560d3753c04fb51ec6
+PATH: pkgs-sys-boot/grub-2.18_rc1-1.gpkg.tar
+RDEPEND: app-arch/xz-utils >=sys-libs/ncurses-5.2-r5:0/6= >=sys-fs/lvm2-2.02.45 sys-fs/fuse:3/4= media-libs/freetype:2/2= >=sys-boot/grub-themes-gentoo-1.0-r1 sys-boot/efibootmgr !sys-boot/grub:0 sys-devel/gettext >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libdevmapper.so.1.02 libfreetype.so.6 libfuse3.so.4 liblzma.so.5
+RESTRICT: test
+SHA1: fe2d9e6818b49c2c9585648662c3348bd9465cf0
+SHA512: 7f684f507ebb0414e275503c324e69c6d726bd625d54ae105c01c6d40d60bc6732f4f26c1d547a44594f0611b9e4a8bdccc4a7cbe5533d641a95300f21801c62
+SIZE: 22824960
+SLOT: 2/2.18_rc1
+USE: abi_x86_64 amd64 branding device-mapper elibc_glibc fonts grub_platforms_efi-64 grub_platforms_pc kernel_linux mount nls sdl themes truetype
+MTIME: 1796789400
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
