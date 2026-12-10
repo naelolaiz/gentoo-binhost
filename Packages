@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796876366
-PACKAGES: 2408
+TIMESTAMP: 1796876687
+PACKAGES: 2411
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -2108,9 +2108,10 @@ MTIME: 1794461200
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: >=dev-lang/go-1.26.0:0/1.27.4= virtual/pkgconfig >=dev-lang/go-1.24.11:0/1.27.4= app-arch/unzip
-BUILD_ID: 1
-BUILD_TIME: 1795148602
+BDEPEND: >=dev-lang/go-1.26.0:0/1.27.5= virtual/pkgconfig >=dev-lang/go-1.24.11:0/1.27.5= app-arch/unzip
+BLAKE2B: de8a6ab2ef8ca8cbb66437bcefb42a03ed75d6a66b4066089e61b13036b14b9fcc1be935eea3b93fc227af16238892498d0a869700ca0358e56508d24d1c32f1
+BUILD_ID: 2
+BUILD_TIME: 1796876375
 CPV: app-crypt/gocryptfs-2.7.0
 DEFINED_PHASES: compile configure install prepare test unpack
 DEPEND: dev-libs/openssl:0/4=
@@ -2118,17 +2119,17 @@ EAPI: 9
 IUSE: test selinux verify-sig
 KEYWORDS: ~amd64 ~arm64 ~ppc64 ~riscv ~x86
 LICENSE: MIT Apache-2.0 BSD MIT
-MD5: a0a619d70363453637bac644b30c0195
-PATH: pkgs-app-crypt/gocryptfs-2.7.0-1.gpkg.tar
+MD5: eec4d7db45b97a1ff79a86bd24ceb964
+PATH: pkgs-app-crypt/gocryptfs-2.7.0-2.gpkg.tar
 PROPERTIES: test_privileged
 RDEPEND: dev-libs/openssl:0/4= >=sys-libs/glibc-2.43-r4
-REPO_REVISIONS: {"gentoo": "60b041b4ca9a52aa37fc29a60d4a48c87f3f8af9"}
 REQUIRES: x86_64: libc.so.6 libcrypto.so.4
 RESTRICT: test test
-SHA1: 29e1efa3c3775ca28f2f8c384b7abad18a11549e
+SHA1: 506f5e2a3a554cb926bd34f369df37b097ecbed1
+SHA512: f0575afd3e1ec2f4f1616195352f81b9fd07e668fb51346a1af8b32fdca1304e697e791e29b816a9bd67eed52fadbdac38e79c4eaee81b032230aebba680c996
 SIZE: 5642240
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1795148603
+MTIME: 1796876376
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -4405,6 +4406,30 @@ SHA1: 76b9f1c9f6536295920ade4991bcdca8fbf62ac1
 SIZE: 768000
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux vim-syntax
 MTIME: 1794116457
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: virtual/pkgconfig app-alternatives/yacc sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3 virtual/pkgconfig
+BLAKE2B: 8bb33224136e04c5d8fc5bfd7847278041b91c39f41e7da34a536fe3657fffa25d54412a45ae7dcfb5f3e029f9b14ce5d29ee97ce302a9f783c56901da4c4176
+BUILD_ID: 1
+BUILD_TIME: 1796876601
+CPV: app-misc/tmux-3.8a
+DEFINED_PHASES: configure install postinst prepare
+DEPEND: dev-libs/libevent:0/2.1-7= sys-libs/ncurses:0/6=
+EAPI: 8
+IUSE: debug jemalloc selinux sixel systemd utempter vim-syntax
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~x64-macos
+LICENSE: ISC
+MD5: 664b7eb2a8f79c5750da101e68594f25
+PATH: pkgs-app-misc/tmux-3.8a-1.gpkg.tar
+RDEPEND: dev-libs/libevent:0/2.1-7= sys-libs/ncurses:0/6= app-vim/vim-tmux >=sys-libs/glibc-2.43-r4
+REPO_REVISIONS: {"gentoo": "d27fe970604cf030771434ab75ff8fc6a9a70b19"}
+REQUIRES: x86_64: libc.so.6 libevent_core-2.1.so.7 libm.so.6 libresolv.so.2 libtinfow.so.6
+SHA1: 6190063f4835fd94776423cfec409f357230a688
+SHA512: d676bba07f44542228430c07ff722b21c85ee76449b337142e657d7f1996f8b0c7a46684c105b3cd3b656fd048faad94aecc7e97e84d89ee10465454c8121477
+SIZE: 768000
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux vim-syntax
+MTIME: 1796876602
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -7438,6 +7463,29 @@ SIZE: 60446720
 SLOT: 0/1.27.4
 USE: abi_x86_64 amd64 cpu_flags_x86_sse2 elibc_glibc kernel_linux
 MTIME: 1794461108
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: || ( >=dev-lang/go-1.24.6 >=dev-lang/go-bootstrap-1.24.6 )
+BLAKE2B: 9b8312a6f538e2b1bf040ca6f0b9d44e15c5aed9fb7adc7fe6c50b31b1741b0aa947e7bb51de33caa1caa095c5420eca4424c463269d3c70351ed78ddcafc8a7
+BUILD_ID: 1
+BUILD_TIME: 1796876335
+CPV: dev-lang/go-1.27.5
+DEFINED_PHASES: compile install test
+EAPI: 9
+IUSE: cpu_flags_x86_sse2
+KEYWORDS: -* ~amd64 ~arm ~arm64 ~loong ~mips ~ppc64 ~riscv ~s390 ~x86 ~x64-macos ~x64-solaris
+LICENSE: BSD
+MD5: 23612cb4de1fb3433b3ce23a5f97118c
+PATH: pkgs-dev-lang/go-1.27.5-1.gpkg.tar
+RDEPEND: >=sys-libs/glibc-2.43-r4
+RESTRICT: strip
+SHA1: 31df4c8f56bc1895554efefff7e3f614373aba11
+SHA512: 9bec8e4e69b902aee367aa84a364e586c0c318858f1d7d68570dd619628d3f0551d76485bc768eec728cc988d3b374bb104ba99cedf4d21116cd1bd846b13403
+SIZE: 60518400
+SLOT: 0/1.27.5
+USE: abi_x86_64 amd64 cpu_flags_x86_sse2 elibc_glibc kernel_linux
+MTIME: 1796876344
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -15408,6 +15456,29 @@ SHA1: cf8f3b30d47247b13d56162dfd025e1cde20db74
 SIZE: 604160
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1796529598
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-python/hatch-fancy-pypi-readme-25.1[python_targets_python3_14(-)] dev-python/hatch-vcs[python_targets_python3_14(-)] dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/hatchling[python_targets_python3_14(-)]
+BLAKE2B: 13c057c250d362575e041caa217cd8dc4bf1a429d9219cbd09380227a3100f0a74261e2aefeee0a0c4f8e2a1c386edb3ac9214cd21ead63ba49825f3acb8f130
+BUILD_ID: 1
+BUILD_TIME: 1796876159
+CPV: dev-python/filelock-4.4.1
+DEFINED_PHASES: compile configure install prepare test unpack
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_pypy3_12 python_targets_python3_12 python_targets_python3_13 python_targets_python3_14t python_targets_python3_14 python_targets_python3_15t python_targets_python3_15 verify-provenance
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~x64-macos
+LICENSE: MIT
+MD5: 584d4c4582acb1b47dbd92541fab20f1
+PATH: pkgs-dev-python/filelock-4.4.1-1.gpkg.tar
+RDEPEND: dev-lang/python:3.14
+RESTRICT: test
+SHA1: 6f756db8e46bf9f5922d7fce99685d65edd8a0f2
+SHA512: 1efa553a8a743b57cb4c2c551c9bd411de6918bcdc10e1f14f0fb12668052b80f06ff7968225d0cdcc3c3532a1daf7dcc93007a262d0448b30cca4167ba75a68
+SIZE: 593920
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796876162
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -51525,9 +51596,10 @@ MTIME: 1794461313
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: >=dev-lang/go-1.27.4:0/1.27.4= >=dev-lang/go-1.24.11:0/1.27.4= app-arch/unzip virtual/pkgconfig
-BUILD_ID: 1
-BUILD_TIME: 1795753526
+BDEPEND: >=dev-lang/go-1.27.4:0/1.27.5= >=dev-lang/go-1.24.11:0/1.27.5= app-arch/unzip virtual/pkgconfig
+BLAKE2B: f249d9389031b29ed68f906490eada28c54ec2643c02ec7b742e64e06cc275b1f1f3a3013519ca31015926108d22e1e28bb976133cc1e38006e894dac7d42f80
+BUILD_ID: 2
+BUILD_TIME: 1796876552
 CPV: www-apps/gitea-28.4.0
 DEFINED_PHASES: compile configure install postinst prepare unpack
 DEPEND: acct-group/git acct-user/git[gitea] sys-libs/pam
@@ -51536,16 +51608,16 @@ IDEPEND: sys-libs/libcap
 IUSE: +acct gogit pam pie +filecaps
 KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~riscv ~x86
 LICENSE: Apache-2.0 BSD BSD-2 CC0-1.0 ISC MIT MPL-2.0
-MD5: ae2c1ea76add933fc1365d1c319ee8ad
-PATH: pkgs-www-apps/gitea-28.4.0-1.gpkg.tar
+MD5: 2f7592a37fd624861f0b9defe2c01c98
+PATH: pkgs-www-apps/gitea-28.4.0-2.gpkg.tar
 RDEPEND: acct-group/git acct-user/git[gitea] sys-libs/pam virtual/tmpfiles >=sys-libs/glibc-2.43-r4
-REPO_REVISIONS: {"gentoo": "ede60eef9b8d07fc45fbf1c06f2ee2cab3f6a586"}
 REQUIRES: x86_64: libc.so.6 libpam.so.0
 RESTRICT: test
-SHA1: d1d61f4e53bfb830851c50fe7c8ec4cb8d95a1ca
-SIZE: 46080000
+SHA1: a015ab4d82cff1b7079d93573b6570ba01d0af23
+SHA512: 4e81c603799291764ce2249daac8735704ffe19390e8aa6e11da4bc0f0b76422af85a3a9ef8ee6887b0fc4cec86b4401eaefb42bb271ec1fa3e3016f03801dd6
+SIZE: 46090240
 USE: abi_x86_64 acct amd64 elibc_glibc filecaps gogit kernel_linux pam
-MTIME: 1795753530
+MTIME: 1796876556
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
