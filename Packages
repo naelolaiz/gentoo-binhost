@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796877629
-PACKAGES: 2416
+TIMESTAMP: 1796877696
+PACKAGES: 2404
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -2134,30 +2134,6 @@ SHA512: f0575afd3e1ec2f4f1616195352f81b9fd07e668fb51346a1af8b32fdca1304e697e791e
 SIZE: 5642240
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1796876376
-REPO: gentoo
-CHOST: x86_64-pc-linux-gnu
-
-BDEPEND: >=app-portage/elt-patches-20250306
-BUILD_ID: 1
-BUILD_TIME: 1791060026
-CPV: app-crypt/gpgme-2.2.0
-DEFINED_PHASES: compile configure install prepare test unpack
-DEPEND: || ( app-alternatives/gpg[reference] app-alternatives/gpg[freepg(-)] ) >=dev-libs/libassuan-2.5.3:0/3.0= >=dev-libs/libgpg-error-1.46-r1:0/0=
-EAPI: 8
-IUSE: common-lisp static-libs test verify-sig
-KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~arm64-macos ~x64-macos ~x64-solaris
-LICENSE: GPL-2 LGPL-2.1
-MD5: 1cd641b2f1a241d713ca1deb020c12b0
-PATH: pkgs-app-crypt/gpgme-2.2.0-1.gpkg.tar
-PROVIDES: x86_64: libgpgme.so.45
-RDEPEND: || ( app-alternatives/gpg[reference] app-alternatives/gpg[freepg(-)] ) >=dev-libs/libassuan-2.5.3:0/3.0= >=dev-libs/libgpg-error-1.46-r1:0/0= >=sys-libs/glibc-2.43-r2
-REQUIRES: x86_64: ld-linux-x86-64.so.2 libassuan.so.9 libc.so.6 libgpg-error.so.0 libm.so.6
-RESTRICT: test
-SHA1: cd8927b7153aa79916510672a2fa46a5a942c09c
-SIZE: 563200
-SLOT: 1/45.0
-USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1791060027
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -4724,29 +4700,6 @@ SHA1: 7364f224919744b272219f7c6c7d45601c355dbc
 SIZE: 450560
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_single_target_python3_14
 MTIME: 1796079524
-REPO: gentoo
-CHOST: x86_64-pc-linux-gnu
-
-BDEPEND: virtual/pkgconfig sys-devel/gettext sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
-BUILD_ID: 4
-BUILD_TIME: 1794115785
-CPV: app-text/aspell-0.60.8.2
-DEFINED_PHASES: configure install prepare
-DEPEND: sys-libs/ncurses:0/6=[unicode(+)] virtual/libintl
-EAPI: 8
-IUSE: nls unicode l10n_af l10n_am l10n_ar l10n_ast l10n_az l10n_be l10n_bg l10n_bn l10n_br l10n_ca l10n_cs l10n_csb l10n_cy l10n_da l10n_de l10n_de-1901 l10n_el l10n_en l10n_eo l10n_es l10n_et l10n_fa l10n_fi l10n_fo l10n_fr l10n_fy l10n_ga l10n_gd l10n_gl l10n_grc l10n_gu l10n_gv l10n_he l10n_hi l10n_hil l10n_hr l10n_hsb l10n_hu l10n_hus l10n_hy l10n_ia l10n_id l10n_is l10n_it l10n_kn l10n_ku l10n_ky l10n_la l10n_lt l10n_lv l10n_mg l10n_mi l10n_mk l10n_ml l10n_mn l10n_mr l10n_ms l10n_mt l10n_nb l10n_nds l10n_nl l10n_nn l10n_no l10n_ny l10n_or l10n_pa l10n_pl l10n_pt-PT l10n_pt-BR l10n_qu l10n_ro l10n_ru l10n_rw l10n_sc l10n_sk l10n_sl l10n_sr l10n_sv l10n_sw l10n_ta l10n_te l10n_tet l10n_tk l10n_tl l10n_tn l10n_tr l10n_uk l10n_uz l10n_vi l10n_wa l10n_yi l10n_zu
-KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~x64-macos
-LICENSE: LGPL-2.1
-MD5: 0b22fc789a26b6dc7384b1c3f4363bb6
-PATH: pkgs-app-text/aspell-0.60.8.2-4.gpkg.tar
-PDEPEND: app-dicts/aspell-en app-dicts/aspell-es
-PROVIDES: x86_64: context-filter.so email-filter.so libaspell.so.15 libpspell.so.15 markdown-filter.so nroff-filter.so sgml-filter.so tex-filter.so texinfo-filter.so
-RDEPEND: sys-libs/ncurses:0/6=[unicode(+)] virtual/libintl >=sys-libs/glibc-2.43-r4
-REQUIRES: x86_64: libc.so.6 libm.so.6 libncursesw.so.6 libstdc++.so.6 libtinfow.so.6
-SHA1: c5a7a6daab40552b9270e6e1954445e294de5918
-SIZE: 1003520
-USE: abi_x86_64 amd64 elibc_glibc kernel_linux l10n_en l10n_es nls unicode
-MTIME: 1794115786
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -8741,28 +8694,6 @@ MTIME: 1795492417
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.19:1.19 >=dev-build/automake-1.18.1:1.18 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
-BUILD_ID: 2
-BUILD_TIME: 1791389887
-CPV: dev-libs/expat-2.9.0
-DEFINED_PHASES: compile configure install prepare test
-EAPI: 8
-IUSE: examples static-libs test unicode abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
-KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~arm64-macos ~x64-macos ~x64-solaris
-LICENSE: MIT
-MD5: a374a8bb95d50c883536c852ab21b0ff
-PATH: pkgs-dev-libs/expat-2.9.0-2.gpkg.tar
-PROVIDES: x86_32: libexpat.so.1 libexpatw.so.1 x86_64: libexpat.so.1 libexpatw.so.1
-RDEPEND: >=sys-libs/glibc-2.43-r2
-REQUIRES: x86_32: libc.so.6 libm.so.6 x86_64: libc.so.6 libm.so.6
-RESTRICT: test
-SHA1: d44e7756e0422458ecfa5dcaa36e5ae323702c7f
-SIZE: 368640
-USE: abi_x86_32 abi_x86_64 amd64 elibc_glibc kernel_linux unicode
-MTIME: 1791389889
-REPO: gentoo
-CHOST: x86_64-pc-linux-gnu
-
 BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
 BUILD_ID: 1
 BUILD_TIME: 1796081937
@@ -11711,99 +11642,6 @@ SIZE: 870400
 SLOT: 0/34
 USE: abi_x86_64 all-impls amd64 elibc_glibc kernel_linux
 MTIME: 1791611104
-REPO: gentoo
-CHOST: x86_64-pc-linux-gnu
-
-BDEPEND: sys-apps/file sys-apps/grep virtual/pkgconfig app-alternatives/ninja >=dev-build/cmake-3.28.5
-BUILD_ID: 1
-BUILD_TIME: 1791950896
-CPV: dev-libs/simdjson-5.0.4
-DEFINED_PHASES: compile configure install prepare test
-EAPI: 8
-IUSE: +all-impls nan test tools
-KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~ppc64 ~riscv ~x86
-LICENSE: Apache-2.0 Boost-1.0 BSD MIT
-MD5: 29fcf1949fa2008c4ef3d6eade6bb6c0
-PATH: pkgs-dev-libs/simdjson-5.0.4-1.gpkg.tar
-PROVIDES: x86_64: libsimdjson.so.34
-RDEPEND: >=sys-libs/glibc-2.43-r4
-REPO_REVISIONS: {"gentoo": "296470c8459f227c1f284ab699daef8ae4713075"}
-REQUIRES: x86_64: libc.so.6 libgcc_s.so.1 libstdc++.so.6
-RESTRICT: test
-SHA1: 8f0541d7427db6d4003117387cf478b3c7eacb2d
-SIZE: 890880
-SLOT: 0/34
-USE: abi_x86_64 all-impls amd64 elibc_glibc kernel_linux
-MTIME: 1791950896
-REPO: gentoo
-CHOST: x86_64-pc-linux-gnu
-
-BDEPEND: sys-apps/file sys-apps/grep virtual/pkgconfig app-alternatives/ninja >=dev-build/cmake-3.28.5
-BUILD_ID: 1
-BUILD_TIME: 1792037336
-CPV: dev-libs/simdjson-5.0.5
-DEFINED_PHASES: compile configure install prepare test
-EAPI: 8
-IUSE: +all-impls nan test tools
-KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~ppc64 ~riscv ~x86
-LICENSE: Apache-2.0 Boost-1.0 BSD MIT
-MD5: ad8f66eed300de05d74592a4be11408d
-PATH: pkgs-dev-libs/simdjson-5.0.5-1.gpkg.tar
-PROVIDES: x86_64: libsimdjson.so.34
-RDEPEND: >=sys-libs/glibc-2.43-r4
-REQUIRES: x86_64: libc.so.6 libgcc_s.so.1 libstdc++.so.6
-RESTRICT: test
-SHA1: 123f04436a5bbaabe5ce93a780679221685367f8
-SIZE: 890880
-SLOT: 0/34
-USE: abi_x86_64 all-impls amd64 elibc_glibc kernel_linux
-MTIME: 1792037337
-REPO: gentoo
-CHOST: x86_64-pc-linux-gnu
-
-BDEPEND: sys-apps/file sys-apps/grep virtual/pkgconfig app-alternatives/ninja >=dev-build/cmake-3.28.5
-BUILD_ID: 1
-BUILD_TIME: 1793332712
-CPV: dev-libs/simdjson-5.0.8
-DEFINED_PHASES: compile configure install prepare test
-EAPI: 8
-IUSE: +all-impls nan test tools
-KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~ppc64 ~riscv ~x86
-LICENSE: Apache-2.0 Boost-1.0 BSD MIT
-MD5: 9a37e6937da670f0aa78200d5ddcd4a4
-PATH: pkgs-dev-libs/simdjson-5.0.8-1.gpkg.tar
-PROVIDES: x86_64: libsimdjson.so.35
-RDEPEND: >=sys-libs/glibc-2.43-r4
-REQUIRES: x86_64: libc.so.6 libgcc_s.so.1 libstdc++.so.6
-RESTRICT: test
-SHA1: 1ecbf25bc6a3aee204b2ce9b19f9b4cbb8fb2ec9
-SIZE: 931840
-SLOT: 0/35
-USE: abi_x86_64 all-impls amd64 elibc_glibc kernel_linux
-MTIME: 1793332713
-REPO: gentoo
-CHOST: x86_64-pc-linux-gnu
-
-BDEPEND: sys-apps/file sys-apps/grep virtual/pkgconfig app-alternatives/ninja >=dev-build/cmake-3.28.5
-BUILD_ID: 1
-BUILD_TIME: 1793418786
-CPV: dev-libs/simdjson-5.1.0
-DEFINED_PHASES: compile configure install prepare test
-EAPI: 8
-IUSE: +all-impls nan test tools
-KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~ppc64 ~riscv ~x86
-LICENSE: Apache-2.0 Boost-1.0 BSD MIT
-MD5: eac5dcf219701299dc92f09db6773a14
-PATH: pkgs-dev-libs/simdjson-5.1.0-1.gpkg.tar
-PROVIDES: x86_64: libsimdjson.so.36
-RDEPEND: >=sys-libs/glibc-2.43-r4
-REQUIRES: x86_64: libc.so.6 libgcc_s.so.1 libstdc++.so.6
-RESTRICT: test
-SHA1: e9d1c6ba6fcc6e9944a119b20c8fb8c829ec456d
-SIZE: 911360
-SLOT: 0/36
-USE: abi_x86_64 all-impls amd64 elibc_glibc kernel_linux
-MTIME: 1793418787
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -20346,27 +20184,6 @@ SHA1: e9e5e975a35fbb982f68b119671da66794dd957e
 SIZE: 61440
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1791277841
-REPO: gentoo
-CHOST: x86_64-pc-linux-gnu
-
-BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/flit-core[python_targets_python3_14(-)]
-BUILD_ID: 3
-BUILD_TIME: 1791065127
-CPV: dev-python/tomlkit-0.15.1
-DEFINED_PHASES: compile configure install prepare test
-DEPEND: dev-lang/python:3.14
-EAPI: 8
-IUSE: test python_targets_pypy3_12 python_targets_python3_12 python_targets_python3_13 python_targets_python3_14t python_targets_python3_14 python_targets_python3_15t python_targets_python3_15
-KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~arm64-macos ~x64-macos ~x64-solaris
-LICENSE: MIT
-MD5: 05ca2ea850452ecda48dab1a5fe7a3cf
-PATH: pkgs-dev-python/tomlkit-0.15.1-3.gpkg.tar
-RDEPEND: dev-lang/python:3.14
-RESTRICT: test
-SHA1: 532f840c92e5d8ae2bf21aa8f3bb2bd5f1150deb
-SIZE: 215040
-USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
-MTIME: 1791065128
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -36218,30 +36035,6 @@ CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.30.0:*
 BUILD_ID: 1
-BUILD_TIME: 1794377516
-CPV: kde-plasma/union-6.8.3
-DEFINED_PHASES: compile configure info install nofetch prepare test unpack
-DEPEND: >=dev-libs/cxx-rust-cssparser-1.1.0 >=dev-qt/qtbase-6.11.2:6[dbus,gui,widgets] >=dev-qt/qtdeclarative-6.11.2:6 >=dev-qt/qtshadertools-6.11.2:6 >=kde-frameworks/kcolorscheme-6.30.0:6 >=kde-frameworks/kconfig-6.30.0:6 >=kde-frameworks/kcoreaddons-6.30.0:6 >=kde-frameworks/kguiaddons-6.30.0:6 >=kde-frameworks/kiconthemes-6.30.0:6 >=kde-frameworks/kirigami-6.30.0:6 dev-qt/qtbase:6
-EAPI: 8
-IUSE: doc tools +widgets debug examples test
-KEYWORDS: ~amd64 ~arm64 ~ppc64 ~riscv ~x86
-LICENSE: || ( LGPL-2.1 LGPL-3 ) GPL-3 BSD-2
-MD5: 872618c4969a62c0c2fffbe9e38146a5
-PATH: pkgs-kde-plasma/union-6.8.3-1.gpkg.tar
-PROVIDES: x86_64: UnionWidgetsStyle.so libUnion.so.6 libUnionQuickImpl.so.6 libUnionQuickImplplugin.so libUnionQuickStyle.so.6 libUnionQuickStyleplugin.so org.kde.union.so union-colorprovider-kcolorscheme.so union-input-css.so union-platform-plasma.so
-RDEPEND: >=dev-libs/cxx-rust-cssparser-1.1.0 >=dev-qt/qtbase-6.11.2:6[dbus,gui,widgets] >=dev-qt/qtdeclarative-6.11.2:6 >=dev-qt/qtshadertools-6.11.2:6 >=kde-frameworks/kcolorscheme-6.30.0:6 >=kde-frameworks/kconfig-6.30.0:6 >=kde-frameworks/kcoreaddons-6.30.0:6 >=kde-frameworks/kguiaddons-6.30.0:6 >=kde-frameworks/kiconthemes-6.30.0:6 >=kde-frameworks/kirigami-6.30.0:6 || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 !kde-plasma/union:5 >=sys-libs/glibc-2.43-r4
-REQUIRES: x86_64: libKF6ColorScheme.so.6 libKF6ConfigCore.so.6 libKF6CoreAddons.so.6 libKF6GuiAddons.so.6 libKF6IconThemes.so.6 libKirigamiPlatform.so.6 libQt6Core.so.6 libQt6DBus.so.6 libQt6Gui.so.6 libQt6Qml.so.6 libQt6Quick.so.6 libQt6QuickControls2.so.6 libQt6Widgets.so.6 libc.so.6 libcxx-rust-cssparser.so.1 libgcc_s.so.1 libm.so.6 libstdc++.so.6
-RESTRICT: test
-SHA1: cdbbe4d00a565b96c0bfb790e8a273984b33b8c6
-SIZE: 1269760
-SLOT: 6
-USE: abi_x86_64 amd64 elibc_glibc kernel_linux widgets
-MTIME: 1794377517
-REPO: gentoo
-CHOST: x86_64-pc-linux-gnu
-
-BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.30.0:*
-BUILD_ID: 1
 BUILD_TIME: 1795502757
 CPV: kde-plasma/union-6.8.3-r1
 DEFINED_PHASES: compile configure info install nofetch prepare test unpack
@@ -40509,30 +40302,6 @@ SHA1: 110064b0aa21bf96e4b806bd88e5f1b3f32dc7b8
 SIZE: 55633920
 USE: X abi_x86_32 abi_x86_64 amd64 cpu_flags_x86_sse2 elibc_glibc kernel_linux llvm llvm_slot_22 opengl proprietary-codecs video_cards_intel video_cards_nouveau video_cards_radeon video_cards_radeonsi vulkan wayland zstd
 MTIME: 1796703304
-REPO: gentoo
-CHOST: x86_64-pc-linux-gnu
-
-BDEPEND: virtual/pkgconfig app-alternatives/ninja >=dev-build/cmake-3.28.5
-BUILD_ID: 5
-BUILD_TIME: 1791267746
-CPV: media-libs/mlt-7.40.0
-DEFINED_PHASES: compile configure install prepare setup test
-DEPEND: >=media-libs/libebur128-1.2.2:0/1= sci-libs/fftw:3.0/3= media-video/ffmpeg:0/60.62.62= media-plugins/frei0r-plugins media-libs/fontconfig media-libs/libexif x11-libs/gdk-pixbuf:2 x11-libs/pango dev-libs/glib:2 >=dev-libs/libxml2-2.5:2/16= media-libs/ladspa-sdk virtual/jack >=media-libs/libsamplerate-0.1.2 media-libs/libglvnd media-video/movit dev-qt/qtbase:6[gui,network,opengl,widgets,xml] dev-qt/qtsvg:6 media-libs/libexif x11-libs/libX11 media-libs/rubberband:0/3= media-libs/libsdl2[X,opengl,video] media-libs/sdl2-image media-libs/libvorbis >=dev-libs/libxml2-2.5:2/16=
-EAPI: 8
-IUSE: debug ffmpeg frei0r gtk jack libsamplerate opencv opengl python qt6 rtaudio rnnoise rubberband sdl sox test vdpau vidstab vorbis xine xml python_single_target_python3_12 python_single_target_python3_13 python_single_target_python3_14 python_single_target_python3_15
-KEYWORDS: amd64 arm64 ~loong ~ppc64 ~riscv ~x86
-LICENSE: GPL-3
-MD5: b79a277b819bbce4e636eee66cd59d65
-PATH: pkgs-media-libs/mlt-7.40.0-5.gpkg.tar
-PROVIDES: x86_64: libmlt++-7.so.7 libmlt-7.so.7 libmltavformat.so libmltcore.so libmltdecklink.so libmltfrei0r.so libmltgdk.so libmltglaxnimate-qt6.so libmltjackrack.so libmltkdenlive.so libmltladspa.so libmltmovit.so libmltnormalize.so libmltoldfilm.so libmltopenfx.so libmltplus.so libmltplusgpl.so libmltqt6.so libmltresample.so libmltrubberband.so libmltsdl2.so libmltvorbis.so libmltxml.so
-RDEPEND: >=media-libs/libebur128-1.2.2:0/1= sci-libs/fftw:3.0/3= media-video/ffmpeg:0/60.62.62= media-plugins/frei0r-plugins media-libs/fontconfig media-libs/libexif x11-libs/gdk-pixbuf:2 x11-libs/pango dev-libs/glib:2 >=dev-libs/libxml2-2.5:2/16= media-libs/ladspa-sdk virtual/jack >=media-libs/libsamplerate-0.1.2 media-libs/libglvnd media-video/movit dev-qt/qtbase:6[gui,network,opengl,widgets,xml] dev-qt/qtsvg:6 media-libs/libexif x11-libs/libX11 media-libs/rubberband:0/3= media-libs/libsdl2[X,opengl,video] media-libs/sdl2-image media-libs/libvorbis >=dev-libs/libxml2-2.5:2/16= >=sys-libs/glibc-2.43-r2
-REQUIRES: x86_64: ld-linux-x86-64.so.2 libGLX.so.0 libOpenGL.so.0 libQt6Core.so.6 libQt6Gui.so.6 libQt6Network.so.6 libQt6Svg.so.6 libQt6SvgWidgets.so.6 libQt6Widgets.so.6 libQt6Xml.so.6 libSDL2-2.0.so.0 libX11.so.6 libavcodec.so.62 libavdevice.so.62 libavfilter.so.11 libavformat.so.62 libavutil.so.60 libc.so.6 libebur128.so.1 libepoxy.so.0 libexif.so.12 libfftw3.so.3 libfontconfig.so.1 libgcc_s.so.1 libgdk_pixbuf-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libgomp.so.1 libjack.so.0 libm.so.6 libmovit.so.8 libpango-1.0.so.0 libpangoft2-1.0.so.0 librubberband.so.3 libsamplerate.so.0 libstdc++.so.6 libswresample.so.6 libswscale.so.9 libvorbisfile.so.3 libxml2.so.16 libz.so.1
-RESTRICT: test
-SHA1: b2bc410f6a76f21fda794bdb1b994e7e823212d1
-SIZE: 2734080
-SLOT: 0/7
-USE: abi_x86_64 amd64 elibc_glibc ffmpeg frei0r gtk jack kernel_linux libsamplerate opengl python_single_target_python3_14 qt6 rubberband sdl vorbis xml
-MTIME: 1791267748
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -47508,29 +47277,6 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: >=dev-lang/go-1.26.10 dev-libs/stb app-alternatives/ninja >=dev-build/cmake-3.28.5 >=dev-lang/go-1.24.11:0/1.27.4= app-arch/unzip virtual/pkgconfig
-BUILD_ID: 1
-BUILD_TIME: 1795323390
-CPV: sci-ml/ollama-0.40.17
-DEFINED_PHASES: compile configure install postinst preinst prepare test unpack
-DEPEND: acct-group/ollama acct-user/ollama >=sci-ml/ggml-0.29.0:0/1.0.0=
-EAPI: 8
-KEYWORDS: ~amd64
-LICENSE: MIT
-MD5: 4e190e1d9a7361131f984d0227616ff8
-PATH: pkgs-sci-ml/ollama-0.40.17-1.gpkg.tar
-PROVIDES: x86_64: libllama-common.so.0 libllama-quantize-impl.so libllama-server-impl.so libllama.so.0 libmtmd.so.0
-RDEPEND: acct-group/ollama acct-user/ollama >=sci-ml/ggml-0.29.0:0/1.0.0= net-misc/curl:0/0= >=sys-libs/glibc-2.43-r4
-REPO_REVISIONS: {"gentoo": "fd1ee866d2b9e6a54305741dd1457c79ac3f2ebe"}
-REQUIRES: x86_64: libc.so.6 libgcc_s.so.1 libggml-base.so.1 libggml.so.1 libm.so.6 libstdc++.so.6
-RESTRICT: mirror test
-SHA1: ef9f5ba714f5ad6d7c9a1ece61739cc86fc494fc
-SIZE: 21524480
-USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1795323395
-REPO: gentoo
-CHOST: x86_64-pc-linux-gnu
-
-BDEPEND: >=dev-lang/go-1.26.10 dev-libs/stb app-alternatives/ninja >=dev-build/cmake-3.28.5 >=dev-lang/go-1.24.11:0/1.27.4= app-arch/unzip virtual/pkgconfig
 BUILD_ID: 2
 BUILD_TIME: 1795843532
 CPV: sci-ml/ollama-0.40.18
@@ -49414,29 +49160,6 @@ SHA1: 4ca17859b4dab145c32d90520e321273562befa1
 SIZE: 583680
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1796091065
-REPO: gentoo
-CHOST: x86_64-pc-linux-gnu
-
-BDEPEND: || ( dev-lang/python:3.15 dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) >=sys-devel/flex-2.5.35 sys-devel/bison sys-apps/help2man sys-apps/texinfo media-libs/freetype:2 virtual/pkgconfig media-libs/freetype:2 virtual/pkgconfig virtual/pkgconfig
-BUILD_ID: 1
-BUILD_TIME: 1791278151
-CPV: sys-boot/grub-2.16-r1
-DEFINED_PHASES: compile configure install postinst prepare setup test unpack
-DEPEND: app-arch/xz-utils >=sys-libs/ncurses-5.2-r5:0/6= >=sys-fs/lvm2-2.02.45 sys-fs/fuse:3/4= media-libs/freetype:2/2=
-EAPI: 8
-IUSE: +branding +device-mapper doc efiemu +fonts mount nls protect sdl test +themes truetype libzfs grub_platforms_coreboot grub_platforms_efi-32 grub_platforms_efi-64 grub_platforms_emu grub_platforms_ieee1275 grub_platforms_loongson grub_platforms_multiboot grub_platforms_qemu grub_platforms_qemu-mips grub_platforms_pc grub_platforms_uboot grub_platforms_xen grub_platforms_xen-32 grub_platforms_xen-pvh secureboot verify-sig
-KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~ppc ~ppc64 ~riscv ~sparc ~x86
-LICENSE: GPL-3+ BSD MIT GPL-2-with-font-exception CC-BY-SA-3.0 BitstreamVera
-MD5: 8e7c09f3526358c560bbf45392cbb8ee
-PATH: pkgs-sys-boot/grub-2.16-r1-1.gpkg.tar
-RDEPEND: app-arch/xz-utils >=sys-libs/ncurses-5.2-r5:0/6= >=sys-fs/lvm2-2.02.45 sys-fs/fuse:3/4= media-libs/freetype:2/2= >=sys-boot/grub-themes-gentoo-1.0-r1 sys-boot/efibootmgr !sys-boot/grub:0 sys-devel/gettext >=sys-libs/glibc-2.43-r2
-REQUIRES: x86_64: libc.so.6 libdevmapper.so.1.02 libfreetype.so.6 libfuse3.so.4 liblzma.so.5
-RESTRICT: test
-SHA1: 37652c0faab29f4ad7cb0a3df2c747adc45e670e
-SIZE: 22169600
-SLOT: 2/2.16-r1
-USE: abi_x86_64 amd64 branding device-mapper elibc_glibc fonts grub_platforms_efi-64 grub_platforms_pc kernel_linux mount nls sdl themes truetype
-MTIME: 1791278158
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
