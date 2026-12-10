@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796876995
-PACKAGES: 2411
+TIMESTAMP: 1796877307
+PACKAGES: 2412
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -18259,6 +18259,29 @@ SHA1: de7d045e2542f2290f63065a7f8668d0381b19d1
 SIZE: 1351680
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1796710478
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/flit-core[python_targets_python3_14(-)]
+BLAKE2B: 8068750b6eec53986b446223378edb54b6096307ac89da5f49abe580782fafe658ee8496b6391106e054ce933c0e7c2f90025b6349bdd62afe9b75bd2c6106ca
+BUILD_ID: 1
+BUILD_TIME: 1796877192
+CPV: dev-python/pypdf-7.3.1
+DEFINED_PHASES: compile configure install prepare test unpack
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15 verify-provenance
+KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~ppc ~ppc64 ~riscv ~x86
+LICENSE: BSD
+MD5: 7ea5937bc5730fa299db933cf6b1abfb
+PATH: pkgs-dev-python/pypdf-7.3.1-1.gpkg.tar
+RDEPEND: dev-lang/python:3.14
+RESTRICT: test
+SHA1: 98397b9ae597e3f077366f9b109dbec873d0b2c9
+SHA512: 8c9188e6cda27e24fb615d7c989a6924a10c24421287370f284490a6bdaf3a775c4e24b7bbf3c5381efa3fb89cb88913a35ec8edd7436aa7c1b5d2d440b73fb5
+SIZE: 1351680
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1796877193
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -47476,25 +47499,27 @@ MTIME: 1796282661
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: >=dev-lang/go-1.26.11 dev-libs/stb app-alternatives/ninja >=dev-build/cmake-3.28.5 >=dev-lang/go-1.24.11:0/1.27.4= app-arch/unzip virtual/pkgconfig
-BUILD_ID: 1
-BUILD_TIME: 1796711651
+BDEPEND: >=dev-lang/go-1.26.11 dev-libs/stb app-alternatives/ninja >=dev-build/cmake-3.28.5 >=dev-lang/go-1.24.11:0/1.27.5= app-arch/unzip virtual/pkgconfig
+BLAKE2B: 2813e6c8293747e0636a7146f0c0c88cbf15f253d835cd00438742956f23532bc751920140199fc717797ec9e21e6f1ceba0e0a6aa55cfee0aa5cb52790e09a7
+BUILD_ID: 2
+BUILD_TIME: 1796877176
 CPV: sci-ml/ollama-0.40.21
 DEFINED_PHASES: compile configure install postinst preinst prepare test unpack
 DEPEND: acct-group/ollama acct-user/ollama >=sci-ml/ggml-1.2.0:0/1.2.0=
 EAPI: 8
 KEYWORDS: ~amd64
 LICENSE: MIT
-MD5: 7fb2784c305c2a9206114083d7a4df01
-PATH: pkgs-sci-ml/ollama-0.40.21-1.gpkg.tar
+MD5: af423d8668353ba238199348fbaf61e6
+PATH: pkgs-sci-ml/ollama-0.40.21-2.gpkg.tar
 PROVIDES: x86_64: libllama-common.so.1 libllama-quantize-impl.so libllama-server-impl.so libllama.so.1 libmtmd.so.1
 RDEPEND: acct-group/ollama acct-user/ollama >=sci-ml/ggml-1.2.0:0/1.2.0= net-misc/curl:0/0= >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libc.so.6 libgcc_s.so.1 libggml-base.so.1 libggml.so.1 libm.so.6 libstdc++.so.6
 RESTRICT: mirror test
-SHA1: 8052b363a4c3cc343d3b61d9713d3d0d80df4889
-SIZE: 22456320
+SHA1: 7fc930a79bcd65d462c9dade58ee4654573163de
+SHA512: bd0a7d69a6bbe65e2d8657a2896325336515c5f61a335244fe30c94176579e2381b17f6ea8f79955ec12db09a937ac5689e01bf8ca06c3d1e352d91f4ac308fa
+SIZE: 22466560
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1796711652
+MTIME: 1796877180
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
