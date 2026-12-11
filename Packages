@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796966281
-PACKAGES: 2433
+TIMESTAMP: 1796966608
+PACKAGES: 2444
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -26471,6 +26471,25 @@ MTIME: 1793956272
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 >=dev-build/cmake-3.31.9-r1 dev-qt/qtbase:6 >=kde-frameworks/extra-cmake-modules-6.22.0:* kde-frameworks/ki18n:6
+BLAKE2B: d34a6f5f406c18db32d1b6dd95e534fcc071a849804b939047a1aa1d1097f834f01fc183e3848ba2720635e6ca870e485ea2c1b50e085b50c127cd94211765ae
+BUILD_ID: 1
+BUILD_TIME: 1796966082
+CPV: kde-apps/dolphin-plugins-common-26.12.0
+DEFINED_PHASES: compile configure info install nofetch prepare setup test unpack
+EAPI: 8
+KEYWORDS: ~amd64 ~arm64 ~loong ~ppc64 ~riscv ~x86
+LICENSE: GPL-2
+MD5: 9f8c637ba1136321b4da14b6be1db61b
+PATH: pkgs-kde-apps/dolphin-plugins-common-26.12.0-1.gpkg.tar
+SHA1: 5442939a5c4c4a2434dedb190584b2c39ddf6b36
+SHA512: 997a66f27c8873aa30356815ddef6d3933d329120f46853049ada816ba44226611b130654bc8f8a816632e32a92bbd96c4d8fe1e75171a5c289b077c39aa75f6
+SIZE: 358400
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796966084
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.27.0:*
 BUILD_ID: 1
 BUILD_TIME: 1793981624
@@ -27230,6 +27249,31 @@ MTIME: 1793956690
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 >=kde-frameworks/kdoctools-6.31.0:6 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.31.0:*
+BLAKE2B: c962dcacbd7b73b8fb71012815ac72a9d77349c49881579d5b6e31da7ea86f433bad46bb0e8d57f55742232948becd22817b7433446fe9186720ec4398199dec
+BUILD_ID: 1
+BUILD_TIME: 1796966277
+CPV: kde-apps/kbruch-26.12.0
+DEFINED_PHASES: compile configure info install nofetch postinst postrm preinst prepare test unpack
+DEPEND: >=dev-qt/qtbase-6.11.2:6[gui,widgets] >=kde-frameworks/kconfig-6.31.0:6 >=kde-frameworks/kconfigwidgets-6.31.0:6 >=kde-frameworks/kcoreaddons-6.31.0:6 >=kde-frameworks/kcrash-6.31.0:6 >=kde-frameworks/ki18n-6.31.0:6 >=kde-frameworks/kwidgetsaddons-6.31.0:6 >=kde-frameworks/kxmlgui-6.31.0:6 dev-qt/qtbase:6
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: debug +handbook
+KEYWORDS: ~amd64 ~arm64 ~riscv ~x86
+LICENSE: GPL-2
+MD5: 802acf542573ee96cc9a666e8ac40a90
+PATH: pkgs-kde-apps/kbruch-26.12.0-1.gpkg.tar
+RDEPEND: >=dev-qt/qtbase-6.11.2:6[gui,widgets] >=kde-frameworks/kconfig-6.31.0:6 >=kde-frameworks/kconfigwidgets-6.31.0:6 >=kde-frameworks/kcoreaddons-6.31.0:6 >=kde-frameworks/kcrash-6.31.0:6 >=kde-frameworks/ki18n-6.31.0:6 >=kde-frameworks/kwidgetsaddons-6.31.0:6 >=kde-frameworks/kxmlgui-6.31.0:6 || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libKF6ConfigCore.so.6 libKF6ConfigGui.so.6 libKF6ConfigWidgets.so.6 libKF6CoreAddons.so.6 libKF6Crash.so.6 libKF6I18n.so.6 libKF6WidgetsAddons.so.6 libKF6XmlGui.so.6 libQt6Core.so.6 libQt6Gui.so.6 libQt6Widgets.so.6 libc.so.6 libgcc_s.so.1 libm.so.6 libstdc++.so.6
+SHA1: fc9fa101f13c7143b54dd01917692d1e4137d6b5
+SHA512: 54df7d0f75e6be89da13210313a038fd47c6a8c212aa5fb31da4e87fe33abf3330f8981dc5483ca6267bb9fe715f199ce0469472c3ab2aaa0ca1a8e99f192dbd
+SIZE: 4915200
+SLOT: 6
+USE: abi_x86_64 amd64 elibc_glibc handbook kernel_linux
+MTIME: 1796966280
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: >=dev-qt/qttools-6.11.2:6[linguist] app-alternatives/ninja >=dev-build/cmake-3.28.5 >=kde-frameworks/kdoctools-6.27.0:6 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.27.0:*
 BUILD_ID: 1
 BUILD_TIME: 1793983689
@@ -27298,6 +27342,30 @@ MTIME: 1793956706
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 >=kde-frameworks/kdoctools-6.31.0:6 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.31.0:*
+BLAKE2B: 26ca6e8294cb37115818c4b720300d8f94c79402f260ac20861d4f7cfdacf4c646c15ea30a64a1ab467367a14fa2544542050492e531df797a60d4e03e027bea
+BUILD_ID: 1
+BUILD_TIME: 1796966330
+CPV: kde-apps/kcharselect-26.12.0
+DEFINED_PHASES: compile configure info install nofetch prepare test unpack
+DEPEND: >=dev-qt/qtbase-6.11.2:6[gui,widgets] >=kde-frameworks/kbookmarks-6.31.0:6 >=kde-frameworks/kconfig-6.31.0:6 >=kde-frameworks/kconfigwidgets-6.31.0:6 >=kde-frameworks/kcoreaddons-6.31.0:6 >=kde-frameworks/kcrash-6.31.0:6 >=kde-frameworks/ki18n-6.31.0:6 >=kde-frameworks/kiconthemes-6.31.0:6 >=kde-frameworks/kwidgetsaddons-6.31.0:6 >=kde-frameworks/kxmlgui-6.31.0:6 dev-qt/qtbase:6
+EAPI: 8
+IUSE: debug +handbook
+KEYWORDS: ~amd64 ~arm64 ~loong ~ppc64 ~riscv ~x86
+LICENSE: GPL-2
+MD5: 1f737f05b1035aaf8059ab2c91064f4a
+PATH: pkgs-kde-apps/kcharselect-26.12.0-1.gpkg.tar
+RDEPEND: >=dev-qt/qtbase-6.11.2:6[gui,widgets] >=kde-frameworks/kbookmarks-6.31.0:6 >=kde-frameworks/kconfig-6.31.0:6 >=kde-frameworks/kconfigwidgets-6.31.0:6 >=kde-frameworks/kcoreaddons-6.31.0:6 >=kde-frameworks/kcrash-6.31.0:6 >=kde-frameworks/ki18n-6.31.0:6 >=kde-frameworks/kiconthemes-6.31.0:6 >=kde-frameworks/kwidgetsaddons-6.31.0:6 >=kde-frameworks/kxmlgui-6.31.0:6 || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libKF6Bookmarks.so.6 libKF6BookmarksWidgets.so.6 libKF6ColorScheme.so.6 libKF6ConfigCore.so.6 libKF6ConfigGui.so.6 libKF6ConfigWidgets.so.6 libKF6CoreAddons.so.6 libKF6Crash.so.6 libKF6I18n.so.6 libKF6IconThemes.so.6 libKF6WidgetsAddons.so.6 libKF6XmlGui.so.6 libQt6Core.so.6 libQt6Gui.so.6 libQt6Widgets.so.6 libc.so.6 libstdc++.so.6
+SHA1: 06e2a6ba2c70e4db57a7c00683fcc9c2babc8f39
+SHA512: 63138e6205593610ae89ef713b7f4db9a174b0ebd5cfcab428d124776fa454f0dbaf80be3589d1b4d73df1ab229a770df3d3a82c6eeeff708b59bf3a13ac3677
+SIZE: 512000
+SLOT: 6
+USE: abi_x86_64 amd64 elibc_glibc handbook kernel_linux
+MTIME: 1796966331
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.27.0:*
 BUILD_ID: 1
 BUILD_TIME: 1793956616
@@ -27318,6 +27386,31 @@ SIZE: 81920
 SLOT: 6
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1793956617
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.31.0:*
+BLAKE2B: 94ffaacde664ab3d24787295a60e197b08bd7fd5d69f0d12af4cf564e7c2982e5a12821169ffceae390c98da93227dc0aa1aef59d66e46da421c7230318d95cb
+BUILD_ID: 1
+BUILD_TIME: 1796966187
+CPV: kde-apps/kcolorchooser-26.12.0
+DEFINED_PHASES: compile configure info install nofetch postinst postrm preinst prepare test unpack
+DEPEND: >=dev-qt/qtbase-6.11.2:6[gui,widgets] >=kde-frameworks/kcoreaddons-6.31.0:6 >=kde-frameworks/ki18n-6.31.0:6 >=kde-frameworks/kxmlgui-6.31.0:6 dev-qt/qtbase:6
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: debug
+KEYWORDS: ~amd64 ~arm64 ~loong ~ppc64 ~riscv ~x86
+LICENSE: MIT
+MD5: 404f628ee2a47bfdafc38149a540382d
+PATH: pkgs-kde-apps/kcolorchooser-26.12.0-1.gpkg.tar
+RDEPEND: >=dev-qt/qtbase-6.11.2:6[gui,widgets] >=kde-frameworks/kcoreaddons-6.31.0:6 >=kde-frameworks/ki18n-6.31.0:6 >=kde-frameworks/kxmlgui-6.31.0:6 || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libKF6CoreAddons.so.6 libKF6I18n.so.6 libKF6XmlGui.so.6 libQt6Core.so.6 libQt6Gui.so.6 libQt6Widgets.so.6 libc.so.6 libstdc++.so.6
+SHA1: d59fc03ef884cd76e5d94f175420511d8b51c21d
+SHA512: 9cac9f225c3022a45b60778b18cafee75bdd76acc7c9a4dc701df2a80afd31d8a42f067f17b18b39e3acc1963859306751e8fa67f3394bf3e45816bb01bef545
+SIZE: 81920
+SLOT: 6
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796966188
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -27381,6 +27474,29 @@ SIZE: 368640
 SLOT: 6
 USE: abi_x86_64 amd64 elibc_glibc handbook kernel_linux
 MTIME: 1793956416
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 >=kde-frameworks/kdoctools-6.31.0:6 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.31.0:*
+BLAKE2B: dfea3844306eb7bd9435e0ee6e79e344e94320c5fca736ecd4d545894dcd7cf31d7d723f13cc3bee7caadd3f771ed28d2975baac323f36b923f9d129cadf192d
+BUILD_ID: 1
+BUILD_TIME: 1796966147
+CPV: kde-apps/kde-dev-scripts-26.12.0
+DEFINED_PHASES: compile configure info install nofetch prepare test unpack
+DEPEND: dev-qt/qtbase:6
+EAPI: 8
+IUSE: debug +handbook
+KEYWORDS: ~amd64 ~arm64 ~riscv ~x86
+LICENSE: GPL-2
+MD5: 5876dfa6cefa38fe2940556b0a6944f3
+PATH: pkgs-kde-apps/kde-dev-scripts-26.12.0-1.gpkg.tar
+RDEPEND: app-arch/advancecomp dev-perl/XML-DOM media-gfx/optipng || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6
+SHA1: e8fb7bf67483d12501082965c4f24066f5196162
+SHA512: 7e5cd6a8f34f7243a65137d7abd20ed19af2739ef902336d501122d325e6a7c3c4cd4b4a2070e2bd69a5433d0d64a29541cff3834282f9a041faeccf15cf2b95
+SIZE: 389120
+SLOT: 6
+USE: abi_x86_64 amd64 elibc_glibc handbook kernel_linux
+MTIME: 1796966149
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -27937,6 +28053,31 @@ SIZE: 13332480
 SLOT: 6
 USE: abi_x86_64 amd64 elibc_glibc handbook kernel_linux
 MTIME: 1793956706
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 >=kde-frameworks/kdoctools-6.31.0:6 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.31.0:*
+BLAKE2B: 766213ce9dc96f79b974ede3a3a2504704b0efc867aa4e41c8b1de664f0d1fd8aa5815c5982863d8e4087e407c759b6334c63c4bc55409b39ee2008cfe3b262a
+BUILD_ID: 1
+BUILD_TIME: 1796966344
+CPV: kde-apps/kgeography-26.12.0
+DEFINED_PHASES: compile configure info install nofetch postinst postrm preinst prepare test unpack
+DEPEND: >=dev-qt/qtbase-6.11.2:6[gui,widgets,xml] >=kde-frameworks/kconfig-6.31.0:6 >=kde-frameworks/kconfigwidgets-6.31.0:6 >=kde-frameworks/kcoreaddons-6.31.0:6 >=kde-frameworks/kcrash-6.31.0:6 >=kde-frameworks/ki18n-6.31.0:6 >=kde-frameworks/kiconthemes-6.31.0:6 >=kde-frameworks/kitemviews-6.31.0:6 >=kde-frameworks/kwidgetsaddons-6.31.0:6 >=kde-frameworks/kxmlgui-6.31.0:6 dev-qt/qtbase:6
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: debug +handbook
+KEYWORDS: ~amd64 ~arm64 ~riscv ~x86
+LICENSE: GPL-2
+MD5: 7005da7f0cc4de72a0a3b9d93f2fed01
+PATH: pkgs-kde-apps/kgeography-26.12.0-1.gpkg.tar
+RDEPEND: >=dev-qt/qtbase-6.11.2:6[gui,widgets,xml] >=kde-frameworks/kconfig-6.31.0:6 >=kde-frameworks/kconfigwidgets-6.31.0:6 >=kde-frameworks/kcoreaddons-6.31.0:6 >=kde-frameworks/kcrash-6.31.0:6 >=kde-frameworks/ki18n-6.31.0:6 >=kde-frameworks/kiconthemes-6.31.0:6 >=kde-frameworks/kitemviews-6.31.0:6 >=kde-frameworks/kwidgetsaddons-6.31.0:6 >=kde-frameworks/kxmlgui-6.31.0:6 || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libKF6ConfigCore.so.6 libKF6ConfigGui.so.6 libKF6ConfigWidgets.so.6 libKF6CoreAddons.so.6 libKF6Crash.so.6 libKF6I18n.so.6 libKF6ItemViews.so.6 libKF6WidgetsAddons.so.6 libKF6XmlGui.so.6 libQt6Core.so.6 libQt6Gui.so.6 libQt6Widgets.so.6 libQt6Xml.so.6 libc.so.6 libm.so.6 libstdc++.so.6
+SHA1: 21237b73eb47f21df82d5e80509fabb3be28aadb
+SHA512: 40322e80e9cfa02382967dad58a79dba519fa39cc4222a24dc91f2637bae2d0d5b90ef35f704a0b9fe624aee9ed9dca2420adbdc2daaa58230e7e8ba6407c24c
+SIZE: 13414400
+SLOT: 6
+USE: abi_x86_64 amd64 elibc_glibc handbook kernel_linux
+MTIME: 1796966347
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -28793,6 +28934,31 @@ MTIME: 1793956303
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.31.0:*
+BLAKE2B: 0a1fdb2ccf6dd2f1ebb7aefbab5a9823e2a4368b14f1245f9c4cae0b83b241504c991faaa6fda972f088ec9391c22f61fa19a433486828dcd473188b0a317de7
+BUILD_ID: 1
+BUILD_TIME: 1796966091
+CPV: kde-apps/kqtquickcharts-26.12.0
+DEFINED_PHASES: compile configure info install nofetch prepare test unpack
+DEPEND: >=dev-qt/qtbase-6.11.2:6[gui] >=dev-qt/qtdeclarative-6.11.2:6 dev-qt/qtbase:6
+EAPI: 8
+IUSE: debug
+KEYWORDS: ~amd64 ~arm64 ~riscv ~x86
+LICENSE: GPL-2
+MD5: ff07d557225fbbee871289ac866b4430
+PATH: pkgs-kde-apps/kqtquickcharts-26.12.0-1.gpkg.tar
+PROVIDES: x86_64: libkqtquickcharts.so
+RDEPEND: >=dev-qt/qtbase-6.11.2:6[gui] >=dev-qt/qtdeclarative-6.11.2:6 || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 !kde-apps/kqtquickcharts:5 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libQt6Core.so.6 libQt6Gui.so.6 libQt6Qml.so.6 libQt6Quick.so.6 libc.so.6 libm.so.6 libstdc++.so.6
+SHA1: b4a0dc99f7ffd5346a0166289ea9ca09b89831c5
+SHA512: 5249658d62a7c49431f890b716100085650e68865eff13864bbaa52ccb3b1f0b998896997aa363932b0846e36fb3dc01ee16d6f971830e8e0261be6f3016eee4
+SIZE: 112640
+SLOT: 6
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796966092
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: x11-misc/shared-mime-info app-alternatives/ninja >=dev-build/cmake-3.28.5 >=kde-frameworks/kdoctools-6.27.0:6 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.27.0:*
 BUILD_ID: 1
 BUILD_TIME: 1793981328
@@ -29498,6 +29664,31 @@ MTIME: 1793956482
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: app-alternatives/gzip app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.31.0:*
+BLAKE2B: c8e021ac8019f8bc2727019be56f56b5827805064253119aba83d3c7c2b6282f82cf86edc0488ba9d9f091b33270dd193fd16d64b42e7a9ca81cff341e0325cf
+BUILD_ID: 1
+BUILD_TIME: 1796966181
+CPV: kde-apps/libkmahjongg-26.12.0
+DEFINED_PHASES: compile configure info install nofetch prepare test unpack
+DEPEND: >=dev-qt/qtbase-6.11.2:6[gui,widgets] >=dev-qt/qtsvg-6.11.2:6 >=kde-frameworks/kconfig-6.31.0:6 >=kde-frameworks/kconfigwidgets-6.31.0:6 >=kde-frameworks/ki18n-6.31.0:6 >=kde-frameworks/kwidgetsaddons-6.31.0:6 dev-qt/qtbase:6
+EAPI: 8
+IUSE: debug
+KEYWORDS: ~amd64 ~arm64 ~loong ~riscv ~x86
+LICENSE: GPL-2
+MD5: a2950c1f2dcae50880ffc60f36d9242b
+PATH: pkgs-kde-apps/libkmahjongg-26.12.0-1.gpkg.tar
+PROVIDES: x86_64: libKMahjongg6.so.6
+RDEPEND: >=dev-qt/qtbase-6.11.2:6[gui,widgets] >=dev-qt/qtsvg-6.11.2:6 >=kde-frameworks/kconfig-6.31.0:6 >=kde-frameworks/kconfigwidgets-6.31.0:6 >=kde-frameworks/ki18n-6.31.0:6 >=kde-frameworks/kwidgetsaddons-6.31.0:6 || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libKF6ConfigCore.so.6 libKF6ConfigWidgets.so.6 libKF6CoreAddons.so.6 libKF6I18n.so.6 libKF6WidgetsAddons.so.6 libQt6Core.so.6 libQt6Gui.so.6 libQt6Svg.so.6 libQt6Widgets.so.6 libc.so.6 libstdc++.so.6
+SHA1: 7bdb68ec8216ab784ee99db4f414f55b95c9476f
+SHA512: d205c1607db3a9e2f1b842953ebca0aaf58290e98c5461eea40d52edaef905181c71c5adebf04f179c787d8685099c0eadb3248c5c389ca95da238c8644c3944
+SIZE: 2211840
+SLOT: 6
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796966182
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.27.0:*
 BUILD_ID: 1
 BUILD_TIME: 1793957072
@@ -29764,6 +29955,30 @@ MTIME: 1793956444
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 >=kde-frameworks/kdoctools-6.31.0:6 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.31.0:*
+BLAKE2B: 44d83487a1f37ac578da7770a94c032dfcb53307df9f7e2846835f439b1f6a62981a5f74c92d42c75ae5640dac945a1f90852331365398e5673a03dcf7d2783e
+BUILD_ID: 1
+BUILD_TIME: 1796966115
+CPV: kde-apps/poxml-26.12.0
+DEFINED_PHASES: compile configure info install nofetch prepare test unpack
+DEPEND: >=dev-qt/qtbase-6.11.2:6[xml] sys-devel/gettext dev-qt/qtbase:6
+EAPI: 8
+IUSE: debug +handbook
+KEYWORDS: ~amd64 ~arm64 ~riscv ~x86
+LICENSE: GPL-2
+MD5: be806143c1f8a24377e1aaba08d31576
+PATH: pkgs-kde-apps/poxml-26.12.0-1.gpkg.tar
+RDEPEND: >=dev-qt/qtbase-6.11.2:6[xml] sys-devel/gettext || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libQt6Core.so.6 libc.so.6 libgettextpo.so.0 libstdc++.so.6
+SHA1: 427f3e4ae65a223604558adf971054fd9b6346b2
+SHA512: 193b233e2845cce294c19daff0cfcfe873691461ea6f66b77c703ef525178b99aee4057978b6396c1fb0cef7f290d401b86b51867a043db694db541987f52b9c
+SIZE: 184320
+SLOT: 6
+USE: abi_x86_64 amd64 elibc_glibc handbook kernel_linux
+MTIME: 1796966116
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 >=kde-frameworks/kdoctools-6.27.0:6 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.27.0:*
 BUILD_ID: 1
 BUILD_TIME: 1793964501
@@ -29879,6 +30094,31 @@ SIZE: 481280
 SLOT: 6
 USE: abi_x86_64 amd64 elibc_glibc handbook kernel_linux
 MTIME: 1793956733
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 >=kde-frameworks/kdoctools-6.31.0:6 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.31.0:*
+BLAKE2B: e5a6bd9457b2efe25761b336c4feff8f9670f1c9e2d554c9de5a5f8d8a380ec85591e11109b15aa565eb6dcc8e91e23a9cb76623dea59a7cbe04211acc5de3de
+BUILD_ID: 1
+BUILD_TIME: 1796966354
+CPV: kde-apps/sweeper-26.12.0
+DEFINED_PHASES: compile configure info install nofetch postinst postrm preinst prepare test unpack
+DEPEND: >=dev-qt/qtbase-6.11.2:6[dbus,gui,widgets,xml] >=kde-frameworks/kbookmarks-6.31.0:6 >=kde-frameworks/kconfig-6.31.0:6 >=kde-frameworks/kconfigwidgets-6.31.0:6 >=kde-frameworks/kcoreaddons-6.31.0:6 >=kde-frameworks/kcrash-6.31.0:6 >=kde-frameworks/ki18n-6.31.0:6 >=kde-frameworks/ktextwidgets-6.31.0:6 >=kde-frameworks/kwidgetsaddons-6.31.0:6 >=kde-frameworks/kxmlgui-6.31.0:6 kde-plasma/plasma-activities-stats:6 dev-qt/qtbase:6
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: debug +handbook
+KEYWORDS: ~amd64 ~arm64 ~ppc64 ~riscv ~x86
+LICENSE: GPL-2
+MD5: 771997772f2967a15fa821859d5d8cb2
+PATH: pkgs-kde-apps/sweeper-26.12.0-1.gpkg.tar
+RDEPEND: >=dev-qt/qtbase-6.11.2:6[dbus,gui,widgets,xml] >=kde-frameworks/kbookmarks-6.31.0:6 >=kde-frameworks/kconfig-6.31.0:6 >=kde-frameworks/kconfigwidgets-6.31.0:6 >=kde-frameworks/kcoreaddons-6.31.0:6 >=kde-frameworks/kcrash-6.31.0:6 >=kde-frameworks/ki18n-6.31.0:6 >=kde-frameworks/ktextwidgets-6.31.0:6 >=kde-frameworks/kwidgetsaddons-6.31.0:6 >=kde-frameworks/kxmlgui-6.31.0:6 kde-plasma/plasma-activities-stats:6 || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libKF6Bookmarks.so.6 libKF6ConfigCore.so.6 libKF6ConfigWidgets.so.6 libKF6CoreAddons.so.6 libKF6Crash.so.6 libKF6I18n.so.6 libKF6TextWidgets.so.6 libKF6WidgetsAddons.so.6 libKF6XmlGui.so.6 libPlasmaActivitiesStats.so.1 libQt6Core.so.6 libQt6DBus.so.6 libQt6Gui.so.6 libQt6Widgets.so.6 libQt6Xml.so.6 libc.so.6 libstdc++.so.6
+SHA1: 268771e145aac8c96bf9666c4a5eb2b9c26fe89f
+SHA512: c9dae3aa08cf75adf94d622ab7296c846ea9a56a10c9eb792942ab88bcde0268924cb4b8f477bb2ee16ce63462237454e534229c0c94669178a651895232b08e
+SIZE: 481280
+SLOT: 6
+USE: abi_x86_64 amd64 elibc_glibc handbook kernel_linux
+MTIME: 1796966355
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -50738,6 +50978,32 @@ SIZE: 1095680
 SLOT: 6/10
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1793956635
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: virtual/pkgconfig app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.31.0:*
+BLAKE2B: bec03bac18916489ac1a477eaa39f13e4c24fcf1da57d5e22d99f1100788637efd6a15f1fbe54a31806aa711853b2fc8c246d6792e3077c89c9d6b05b90927f3
+BUILD_ID: 1
+BUILD_TIME: 1796966318
+CPV: sys-libs/kpmcore-26.12.0
+DEFINED_PHASES: compile configure info install nofetch prepare test unpack
+DEPEND: >=dev-qt/qtbase-6.11.2:6[dbus,gui,widgets] >=kde-frameworks/kcoreaddons-6.31.0:6 >=kde-frameworks/ki18n-6.31.0:6 >=kde-frameworks/kwidgetsaddons-6.31.0:6 >=sys-apps/util-linux-2.33.2 >=sys-auth/polkit-qt-0.200.0-r1 dev-qt/qtbase:6
+EAPI: 8
+IUSE: debug
+KEYWORDS: ~amd64 ~arm64 ~loong ~ppc64 ~x86
+LICENSE: GPL-3
+MD5: f450b937b84091ddae5adddfbcf3908b
+PATH: pkgs-sys-libs/kpmcore-26.12.0-1.gpkg.tar
+PROVIDES: x86_64: libkpmcore.so.14 pmdummybackendplugin.so pmsfdiskbackendplugin.so
+RDEPEND: >=dev-qt/qtbase-6.11.2:6[dbus,gui,widgets] >=kde-frameworks/kcoreaddons-6.31.0:6 >=kde-frameworks/ki18n-6.31.0:6 >=kde-frameworks/kwidgetsaddons-6.31.0:6 >=sys-apps/util-linux-2.33.2 >=sys-auth/polkit-qt-0.200.0-r1 >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libKF6CoreAddons.so.6 libKF6I18n.so.6 libKF6WidgetsAddons.so.6 libQt6Core.so.6 libQt6DBus.so.6 libQt6Gui.so.6 libQt6Widgets.so.6 libblkid.so.1 libc.so.6 libgcc_s.so.1 libpolkit-qt6-core-1.so.1 libstdc++.so.6
+RESTRICT: test
+SHA1: 03ee0f6134d339a7290cfacacf6872d2ed1be19e
+SHA512: 1a4835252b6e9428cb6a61bda4214638dcdd9a71d011b1f17d18227c5838e9ee3589369ffff55ad67f720192b15444b610511db5fa5a032297a08d4f3e97f7e7
+SIZE: 1187840
+SLOT: 6/10
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796966319
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
