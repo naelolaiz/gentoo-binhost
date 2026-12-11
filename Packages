@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796979630
-PACKAGES: 2577
+TIMESTAMP: 1796982660
+PACKAGES: 2582
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -25144,6 +25144,33 @@ MTIME: 1794204305
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 >=kde-frameworks/kdoctools-6.31.0:6 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.31.0:*
+BLAKE2B: 3326f10bb4903df4feaffb1923d2e63c3f4918bbbe2eec3efee4899da48900edb27a6bdb96d192751f1716c36e73ad956de8bd88832245e317b81cf8e015e6ce
+BUILD_ID: 1
+BUILD_TIME: 1796982510
+CPV: dev-util/kdevelop-26.12.0
+DEFINED_PHASES: compile configure info install nofetch postinst postrm preinst prepare setup test unpack
+DEPEND: >=dev-qt/qt5compat-6.11.2:6 >=dev-qt/qtbase-6.11.2:6[dbus,gui,network,widgets,xml] >=dev-qt/qtdeclarative-6.11.2:6[widgets] >=dev-qt/qttools-6.11.2:6[assistant] >=dev-util/astyle-3.1:0/3.6.13= kde-apps/libkomparediff2:6 >=kde-frameworks/karchive-6.31.0:6 >=kde-frameworks/kbookmarks-6.31.0:6 >=kde-frameworks/kcmutils-6.31.0:6 >=kde-frameworks/kcodecs-6.31.0:6 >=kde-frameworks/kcompletion-6.31.0:6 >=kde-frameworks/kconfig-6.31.0:6 >=kde-frameworks/kconfigwidgets-6.31.0:6 >=kde-frameworks/kcoreaddons-6.31.0:6 >=kde-frameworks/kcrash-6.31.0:6 >=kde-frameworks/kguiaddons-6.31.0:6 >=kde-frameworks/ki18n-6.31.0:6 >=kde-frameworks/kiconthemes-6.31.0:6 >=kde-frameworks/kio-6.31.0:6 >=kde-frameworks/kitemmodels-6.31.0:6 >=kde-frameworks/kitemviews-6.31.0:6 >=kde-frameworks/kjobwidgets-6.31.0:6 >=kde-frameworks/knewstuff-6.31.0:6 >=kde-frameworks/knotifications-6.31.0:6 >=kde-frameworks/knotifyconfig-6.31.0:6 >=kde-frameworks/kparts-6.31.0:6 >=kde-frameworks/kservice-6.31.0:6 >=kde-frameworks/ktexteditor-6.31.0:6 >=kde-frameworks/ktexttemplate-6.31.0:6 >=kde-frameworks/ktextwidgets-6.31.0:6 >=kde-frameworks/kwidgetsaddons-6.31.0:6 >=kde-frameworks/kwindowsystem-6.31.0:6 >=kde-frameworks/kxmlgui-6.31.0:6 >=kde-frameworks/sonnet-6.31.0:6 >=kde-frameworks/threadweaver-6.31.0:6 llvm-core/clang:23 >=kde-frameworks/krunner-6.31.0:6 kde-plasma/libplasma:6/8= >=dev-util/kdevelop-pg-qt-2.4.0:0 >=kde-frameworks/purpose-6.31.0:6 >=dev-qt/qtwebengine-6.11.2:6[widgets] dev-libs/boost >=dev-qt/qtbase-6.11.2:6[concurrent] dev-qt/qtbase:6
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: gdbui plasma +qmake +share subversion +webengine debug +handbook test +llvm_slot_23 llvm_slot_20 llvm_slot_21 llvm_slot_22
+KEYWORDS: ~amd64 ~arm64
+LICENSE: GPL-2 LGPL-2
+MD5: c27de536da0374e808cfdee79b2722a1
+PATH: pkgs-dev-util/kdevelop-26.12.0-1.gpkg.tar
+PROVIDES: x86_64: KDevCMakeBuilder.so KDevCMakeDocumentation.so KDevCMakeManager.so KDevCustomBuildSystem.so KDevCustomMakeManager.so KDevDefinesAndIncludesManager.so KDevGenericManager.so KDevMakeBuilder.so KDevManPage.so KDevMesonManager.so KDevNinjaBuilder.so KDevOutlineView.so KDevProjectFilter.so KDevProjectManagerView.so KDevQMakeBuilder.so KDevQMakeManager.so KDevStandardOutputView.so KDevWelcomePage.so kdev_filters.so kdevandroid.so kdevappwizard.so kdevastyle.so kdevbazaar.so kdevclangsupport.so kdevclangtidy.so kdevclassbrowser.so kdevclazy.so kdevcodeutils.so kdevcontextbrowser.so kdevcppcheck.so kdevcraft.so kdevcustomscript.so kdevdocker.so kdevdocumentswitcher.so kdevdocumentview.so kdevelopsessions.so kdevexecute.so kdevexecuteplasmoid.so kdevexecutescript.so kdevexternalscript.so kdevfilemanager.so kdevfiletemplates.so kdevflatpak.so kdevgdb.so kdevghprovider.so kdevgit.so kdevgrepview.so kdevheaptrack.so kdevkonsoleview.so kdevlldb.so kdevopenwith.so kdevpatchreview.so kdevperforce.so kdevproblemreporter.so kdevqthelp.so kdevquickopen.so kdevsourceformatter.so kdevswitchtobuddy.so kdevtestview.so kdevvcschangesviewplugin.so libKDevCMakeCommon.so.67 libKDevClangPrivate.so.67 libKDevCompileAnalyzerCommon.so.67 libKDevPlatformDebugger.so.67 libKDevPlatformDocumentation.so.67 libKDevPlatformInterfaces.so.67 libKDevPlatformLanguage.so.67 libKDevPlatformOutputView.so.67 libKDevPlatformProject.so.67 libKDevPlatformSerialization.so.67 libKDevPlatformShell.so.67 libKDevPlatformSublime.so.67 libKDevPlatformUtil.so.67 libKDevPlatformVcs.so.67 libKDevelopSessionsWatch.so libkdevelopsessionsplugin.so scratchpad.so
+RDEPEND: >=dev-qt/qt5compat-6.11.2:6 >=dev-qt/qtbase-6.11.2:6[dbus,gui,network,widgets,xml] >=dev-qt/qtdeclarative-6.11.2:6[widgets] >=dev-qt/qttools-6.11.2:6[assistant] >=dev-util/astyle-3.1:0/3.6.13= kde-apps/libkomparediff2:6 >=kde-frameworks/karchive-6.31.0:6 >=kde-frameworks/kbookmarks-6.31.0:6 >=kde-frameworks/kcmutils-6.31.0:6 >=kde-frameworks/kcodecs-6.31.0:6 >=kde-frameworks/kcompletion-6.31.0:6 >=kde-frameworks/kconfig-6.31.0:6 >=kde-frameworks/kconfigwidgets-6.31.0:6 >=kde-frameworks/kcoreaddons-6.31.0:6 >=kde-frameworks/kcrash-6.31.0:6 >=kde-frameworks/kguiaddons-6.31.0:6 >=kde-frameworks/ki18n-6.31.0:6 >=kde-frameworks/kiconthemes-6.31.0:6 >=kde-frameworks/kio-6.31.0:6 >=kde-frameworks/kitemmodels-6.31.0:6 >=kde-frameworks/kitemviews-6.31.0:6 >=kde-frameworks/kjobwidgets-6.31.0:6 >=kde-frameworks/knewstuff-6.31.0:6 >=kde-frameworks/knotifications-6.31.0:6 >=kde-frameworks/knotifyconfig-6.31.0:6 >=kde-frameworks/kparts-6.31.0:6 >=kde-frameworks/kservice-6.31.0:6 >=kde-frameworks/ktexteditor-6.31.0:6 >=kde-frameworks/ktexttemplate-6.31.0:6 >=kde-frameworks/ktextwidgets-6.31.0:6 >=kde-frameworks/kwidgetsaddons-6.31.0:6 >=kde-frameworks/kwindowsystem-6.31.0:6 >=kde-frameworks/kxmlgui-6.31.0:6 >=kde-frameworks/sonnet-6.31.0:6 >=kde-frameworks/threadweaver-6.31.0:6 llvm-core/clang:23 >=kde-frameworks/krunner-6.31.0:6 kde-plasma/libplasma:6/8= >=dev-util/kdevelop-pg-qt-2.4.0:0 >=kde-frameworks/purpose-6.31.0:6 >=dev-qt/qtwebengine-6.11.2:6[widgets] app-alternatives/ninja >=dev-debug/gdb-7.0[python] >=dev-qt/qttools-6.11.2:6[qdbus] kde-apps/kapptemplate:* kde-apps/kio-extras:6 || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libKF6Archive.so.6 libKF6Bookmarks.so.6 libKF6BookmarksWidgets.so.6 libKF6Codecs.so.6 libKF6ColorScheme.so.6 libKF6Completion.so.6 libKF6ConfigCore.so.6 libKF6ConfigGui.so.6 libKF6ConfigWidgets.so.6 libKF6CoreAddons.so.6 libKF6Crash.so.6 libKF6GuiAddons.so.6 libKF6I18n.so.6 libKF6IconThemes.so.6 libKF6IconWidgets.so.6 libKF6ItemModels.so.6 libKF6ItemViews.so.6 libKF6JobWidgets.so.6 libKF6KCMUtils.so.6 libKF6KIOCore.so.6 libKF6KIOFileWidgets.so.6 libKF6KIOGui.so.6 libKF6KIOWidgets.so.6 libKF6NewStuffCore.so.6 libKF6NewStuffWidgets.so.6 libKF6Notifications.so.6 libKF6NotifyConfig.so.6 libKF6Parts.so.6 libKF6Purpose.so.6 libKF6PurposeWidgets.so.6 libKF6Runner.so.6 libKF6Service.so.6 libKF6SonnetUi.so.6 libKF6SyntaxHighlighting.so.6 libKF6TextEditor.so.6 libKF6TextTemplate.so.6 libKF6TextWidgets.so.6 libKF6ThreadWeaver.so.6 libKF6WidgetsAddons.so.6 libKF6WindowSystem.so.6 libKF6XmlGui.so.6 libQt6Core.so.6 libQt6Core5Compat.so.6 libQt6DBus.so.6 libQt6Gui.so.6 libQt6Help.so.6 libQt6Network.so.6 libQt6Qml.so.6 libQt6WebEngineCore.so.6 libQt6WebEngineWidgets.so.6 libQt6Widgets.so.6 libQt6Xml.so.6 libastyle.so.3 libc.so.6 libclang.so.23.1 libgcc_s.so.1 libkomparediff2.so.6 libm.so.6 libstdc++.so.6
+RESTRICT: test test
+SHA1: d3ba3197a863d14269f7b512894a92d39c8a02fb
+SHA512: 35fb89cbed91b38332d491053152e6ed00c8bde2bc9aae8fe270d908aeae32f36e7e7bf48d9b873a4e0e61643639a9e0b1ad363cb1a6bdec4e9dbbdd1c9f2bf8
+SIZE: 14243840
+SLOT: 6/26.12
+USE: abi_x86_64 amd64 elibc_glibc handbook kernel_linux llvm_slot_23 plasma qmake share webengine
+MTIME: 1796982512
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: app-alternatives/lex app-alternatives/yacc app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.9.0:*
 BUILD_ID: 1
 BUILD_TIME: 1796097384
@@ -28629,6 +28656,25 @@ MTIME: 1793967661
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BLAKE2B: ff399dfddf147a2eade7b39d57b893c5d7f683a957b8fe17df0d2568bf82597b14e86203acfce3d2ed2157547a97f8e06c5cf87a9c19389af6d583eed45914b2
+BUILD_ID: 1
+BUILD_TIME: 1796979458
+CPV: kde-apps/kdeaccessibility-meta-26.12.0
+DEFINED_PHASES: -
+EAPI: 9
+KEYWORDS: ~amd64 ~arm64 ~riscv ~x86
+LICENSE: metapackage
+MD5: c945a00b5a047aeeeb8cf7926bebe024
+PATH: pkgs-kde-apps/kdeaccessibility-meta-26.12.0-1.gpkg.tar
+RDEPEND: >=app-accessibility/kontrast-26.12.0:* >=kde-apps/kmag-26.12.0:* >=kde-apps/kmousetool-26.12.0:* >=kde-apps/kmouth-26.12.0:*
+SHA1: afffb96016c7b94a11c5e1e9b66cdbbe7ae52bb2
+SHA512: 6ac7a00874f664d6356b116858d50f37fbc4057c95f8b9ea402c24b2c58a1ec9a1b13f779a143d50c135460b880e753306317d8b7d63f706c7987976e45e4437
+SIZE: 20480
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796979459
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BUILD_ID: 1
 BUILD_TIME: 1793967663
 CPV: kde-apps/kdeadmin-meta-26.08.3
@@ -28644,6 +28690,26 @@ SHA1: a47ff943075a54ae931ff7206bda45cb253fe116
 SIZE: 20480
 USE: abi_x86_64 amd64 cron elibc_glibc kernel_linux
 MTIME: 1793967664
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BLAKE2B: 82c763fb8d7ec64a2592860c475ed4edbf34a8b79bb26337da5d4176cd008dd6e2b548e967ee312437b1da9e862dbf522bd323ed83d674c7e4f5a57c39d17374
+BUILD_ID: 1
+BUILD_TIME: 1796979461
+CPV: kde-apps/kdeadmin-meta-26.12.0
+DEFINED_PHASES: -
+EAPI: 9
+IUSE: +cron
+KEYWORDS: ~amd64 ~arm64 ~loong ~ppc64 ~riscv ~x86
+LICENSE: metapackage
+MD5: dd4aaab6e73cf5af647c33f0d3bbcb37
+PATH: pkgs-kde-apps/kdeadmin-meta-26.12.0-1.gpkg.tar
+RDEPEND: >=app-admin/kio-admin-26.12.0:* >=kde-apps/ksystemlog-26.12.0:* >=kde-apps/kcron-26.12.0:*
+SHA1: c6e625a517469b93b651baac800de44d8cb60bc5
+SHA512: d2817e09dfae835e10560156fc29816b8b077053a9f20d17b4096ff4bd517fc1b7670df308b3987aa93e5dc522bd791560e30405978ec81583ee4775410942a5
+SIZE: 20480
+USE: abi_x86_64 amd64 cron elibc_glibc kernel_linux
+MTIME: 1796979462
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -30810,6 +30876,33 @@ SIZE: 10895360
 SLOT: 6
 USE: abi_x86_64 activities amd64 elibc_glibc handbook kernel_linux
 MTIME: 1796099510
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=kde-frameworks/kcmutils-6.31.0:6 >=kde-frameworks/kcoreaddons-6.31.0:6 app-alternatives/ninja >=dev-build/cmake-3.28.5 >=kde-frameworks/kdoctools-6.31.0:6 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.31.0:*
+BLAKE2B: 573e275e1b47ed8bb37c5f8147e0ea1b4236f62a854c02174fa48003e6dee5ab46da4a2059f45e5579e4af672c006871cdc627799678aaf8b9e9210a6f1e330c
+BUILD_ID: 1
+BUILD_TIME: 1796980413
+CPV: kde-apps/konqueror-26.12.0
+DEFINED_PHASES: compile configure info install nofetch postinst postrm preinst prepare test unpack
+DEPEND: >=dev-qt/qtbase-6.11.2:6/6.11.3=[dbus,gui,widgets,X,xml] >=dev-qt/qtwebengine-6.11.2:6[widgets] >=kde-frameworks/karchive-6.31.0:6 >=kde-frameworks/kbookmarks-6.31.0:6 >=kde-frameworks/kcmutils-6.31.0:6 >=kde-frameworks/kcodecs-6.31.0:6 >=kde-frameworks/kcompletion-6.31.0:6 >=kde-frameworks/kconfig-6.31.0:6 >=kde-frameworks/kconfigwidgets-6.31.0:6 >=kde-frameworks/kcoreaddons-6.31.0:6 >=kde-frameworks/kcrash-6.31.0:6 >=kde-frameworks/kdbusaddons-6.31.0:6 >=kde-frameworks/kdesu-6.31.0:6 >=kde-frameworks/kguiaddons-6.31.0:6 >=kde-frameworks/ki18n-6.31.0:6 >=kde-frameworks/kiconthemes-6.31.0:6 >=kde-frameworks/kio-6.31.0:6 >=kde-frameworks/kitemviews-6.31.0:6 >=kde-frameworks/kjobwidgets-6.31.0:6 >=kde-frameworks/kparts-6.31.0:6 >=kde-frameworks/kservice-6.31.0:6 >=kde-frameworks/ktextwidgets-6.31.0:6 >=kde-frameworks/kwallet-6.31.0:6 >=kde-frameworks/kwidgetsaddons-6.31.0:6 >=kde-frameworks/kwindowsystem-6.31.0:6[X] >=kde-frameworks/kxmlgui-6.31.0:6 >=kde-frameworks/sonnet-6.31.0:6 virtual/zlib:0/1= kde-plasma/plasma-activities:6/7= dev-qt/qtbase:6
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: activities speech debug +handbook test
+KEYWORDS: ~amd64 ~arm64
+LICENSE: GPL-2
+MD5: a95bd0e726c9247306a51aaee385a6e7
+PATH: pkgs-kde-apps/konqueror-26.12.0-1.gpkg.tar
+PROVIDES: x86_64: akregatorkonqfeedicon.so akregatorplugin.so autorefresh.so babelfishplugin.so bookmarks.so dirfilterplugin.so fsviewpart.so kcm_bookmarks.so kcm_history.so kcm_konq.so kcm_konq_filetypes.so kcm_performance.so kcm_permissions.so kcm_speeddial.so khtml_appearance.so khtml_behavior.so khtml_cache.so khtml_cookies.so khtml_filter.so khtml_general.so khtml_java_js.so khtml_tabs.so khtml_useragent.so khtmlsettingsplugin.so kimgallery.so konq_shellcmdplugin.so konq_sidebar.so konqsidebar_bookmarks.so konqsidebar_history.so konqsidebar_places.so konqsidebar_tree.so konqsidebar_verticaltabbar.so konqueror_kget_browser_integration.so libKF6Konq.so.7 libKF6KonqSettings.so.7 libkonqsidebarplugin.so.6 libkonquerorprivate.so.5 libkwebenginepart.so searchbarplugin.so temporarysavedir.so uachangerplugin.so webarchiverplugin.so webarchivethumbnail.so webenginepart.so
+RDEPEND: >=dev-qt/qtbase-6.11.2:6/6.11.3=[dbus,gui,widgets,X,xml] >=dev-qt/qtwebengine-6.11.2:6[widgets] >=kde-frameworks/karchive-6.31.0:6 >=kde-frameworks/kbookmarks-6.31.0:6 >=kde-frameworks/kcmutils-6.31.0:6 >=kde-frameworks/kcodecs-6.31.0:6 >=kde-frameworks/kcompletion-6.31.0:6 >=kde-frameworks/kconfig-6.31.0:6 >=kde-frameworks/kconfigwidgets-6.31.0:6 >=kde-frameworks/kcoreaddons-6.31.0:6 >=kde-frameworks/kcrash-6.31.0:6 >=kde-frameworks/kdbusaddons-6.31.0:6 >=kde-frameworks/kdesu-6.31.0:6 >=kde-frameworks/kguiaddons-6.31.0:6 >=kde-frameworks/ki18n-6.31.0:6 >=kde-frameworks/kiconthemes-6.31.0:6 >=kde-frameworks/kio-6.31.0:6 >=kde-frameworks/kitemviews-6.31.0:6 >=kde-frameworks/kjobwidgets-6.31.0:6 >=kde-frameworks/kparts-6.31.0:6 >=kde-frameworks/kservice-6.31.0:6 >=kde-frameworks/ktextwidgets-6.31.0:6 >=kde-frameworks/kwallet-6.31.0:6 >=kde-frameworks/kwidgetsaddons-6.31.0:6 >=kde-frameworks/kwindowsystem-6.31.0:6[X] >=kde-frameworks/kxmlgui-6.31.0:6 >=kde-frameworks/sonnet-6.31.0:6 virtual/zlib:0/1= kde-plasma/plasma-activities:6/7= kde-apps/kfind:6 || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libKF6Archive.so.6 libKF6Bookmarks.so.6 libKF6BookmarksWidgets.so.6 libKF6Codecs.so.6 libKF6ColorScheme.so.6 libKF6Completion.so.6 libKF6ConfigCore.so.6 libKF6ConfigGui.so.6 libKF6ConfigWidgets.so.6 libKF6CoreAddons.so.6 libKF6Crash.so.6 libKF6DBusAddons.so.6 libKF6GuiAddons.so.6 libKF6I18n.so.6 libKF6IconThemes.so.6 libKF6IconWidgets.so.6 libKF6ItemViews.so.6 libKF6JobWidgets.so.6 libKF6KCMUtils.so.6 libKF6KCMUtilsCore.so.6 libKF6KIOCore.so.6 libKF6KIOFileWidgets.so.6 libKF6KIOGui.so.6 libKF6KIOWidgets.so.6 libKF6Parts.so.6 libKF6Service.so.6 libKF6Solid.so.6 libKF6SonnetCore.so.6 libKF6SonnetUi.so.6 libKF6Su.so.6 libKF6TextWidgets.so.6 libKF6Wallet.so.6 libKF6WidgetsAddons.so.6 libKF6WindowSystem.so.6 libKF6XmlGui.so.6 libPlasmaActivities.so.7 libQt6Core.so.6 libQt6DBus.so.6 libQt6Gui.so.6 libQt6Network.so.6 libQt6PrintSupport.so.6 libQt6WebEngineCore.so.6 libQt6WebEngineWidgets.so.6 libQt6Widgets.so.6 libQt6Xml.so.6 libc.so.6 libm.so.6 libstdc++.so.6 libz.so.1
+RESTRICT: test test
+SHA1: 410ceeed8c528c6fb0cf03221291ac4185724488
+SHA512: cb4349d129bef5c8dbecb752c66121d6fc3f59b049d65c6d90e84a5b14dac3264ab6d7ef50f3c3c46ee1d4dbd02aaa48b8ab5dd5225d146a5fe0e871c6c032b2
+SIZE: 11223040
+SLOT: 6
+USE: abi_x86_64 activities amd64 elibc_glibc handbook kernel_linux
+MTIME: 1796980415
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -48225,6 +48318,32 @@ SHA1: 075b5feb785a2c8553b495cedb6567ffdaabb1c7
 SIZE: 3778560
 USE: abi_x86_64 amd64 elibc_glibc handbook kernel_linux
 MTIME: 1793983118
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: virtual/pkgconfig app-alternatives/ninja >=dev-build/cmake-3.28.5 >=kde-frameworks/kdoctools-6.31.0:6 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.31.0:*
+BLAKE2B: 6b7087842d727a0a4144202c4cc485b4f78b18e862f06fba78686c96906b51de4da3e87a016c541cf31bb12ef5411d3deb7db3eca7b0849b6f2fc259b5c62f51
+BUILD_ID: 1
+BUILD_TIME: 1796982081
+CPV: net-im/neochat-26.12.0
+DEFINED_PHASES: compile configure info install nofetch postinst postrm preinst prepare pretend setup test unpack
+DEPEND: app-text/cmark:0/0.31.2= >=dev-libs/icu-61.0:0/78= >=dev-libs/kirigami-addons-1.12.0:6 dev-libs/kirigami-app-components:6 dev-libs/qcoro[network] >=dev-libs/qtkeychain-0.16:0/1= >=dev-qt/qtbase-6.11.2:6[gui,network,widgets] >=dev-qt/qtdeclarative-6.11.2:6 >=dev-qt/qtmultimedia-6.11.2:6[qml] >=dev-qt/qtspeech-6.11.2:6[qml] >=dev-qt/qtsvg-6.11.2:6 >=dev-qt/qtwebview-6.11.2:6 >=kde-frameworks/kcolorscheme-6.31.0:6 >=kde-frameworks/kconfig-6.31.0:6[qml] >=kde-frameworks/kconfigwidgets-6.31.0:6 >=kde-frameworks/kcoreaddons-6.31.0:6 >=kde-frameworks/kcrash-6.31.0:6 >=kde-frameworks/kdbusaddons-6.31.0:6 >=kde-frameworks/ki18n-6.31.0:6 >=kde-frameworks/kiconthemes-6.31.0:6 >=kde-frameworks/kio-6.31.0:6 >=kde-frameworks/kirigami-6.31.0:6 >=kde-frameworks/kitemmodels-6.31.0:6 >=kde-frameworks/knotifications-6.31.0:6 >=kde-frameworks/kwindowsystem-6.31.0:6 >=kde-frameworks/purpose-6.31.0:6 >=kde-frameworks/qqc2-desktop-style-6.31.0:6 >=kde-frameworks/syntax-highlighting-6.31.0:6 media-libs/kquickimageeditor:6 >=net-libs/libquotient-0.9.5:0/0.9.6.1= dev-qt/qtbase:6
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: debug +handbook test
+KEYWORDS: ~amd64 ~arm64
+LICENSE: GPL-3+ CC-BY-SA-4.0
+MD5: a2f6eff669a900c6fcd658105052b75f
+PATH: pkgs-net-im/neochat-26.12.0-1.gpkg.tar
+PROVIDES: x86_64: neochatshareplugin.so
+RDEPEND: app-text/cmark:0/0.31.2= >=dev-libs/icu-61.0:0/78= >=dev-libs/kirigami-addons-1.12.0:6 dev-libs/kirigami-app-components:6 dev-libs/qcoro[network] >=dev-libs/qtkeychain-0.16:0/1= >=dev-qt/qtbase-6.11.2:6[gui,network,widgets] >=dev-qt/qtdeclarative-6.11.2:6 >=dev-qt/qtmultimedia-6.11.2:6[qml] >=dev-qt/qtspeech-6.11.2:6[qml] >=dev-qt/qtsvg-6.11.2:6 >=dev-qt/qtwebview-6.11.2:6 >=kde-frameworks/kcolorscheme-6.31.0:6 >=kde-frameworks/kconfig-6.31.0:6[qml] >=kde-frameworks/kconfigwidgets-6.31.0:6 >=kde-frameworks/kcoreaddons-6.31.0:6 >=kde-frameworks/kcrash-6.31.0:6 >=kde-frameworks/kdbusaddons-6.31.0:6 >=kde-frameworks/ki18n-6.31.0:6 >=kde-frameworks/kiconthemes-6.31.0:6 >=kde-frameworks/kio-6.31.0:6 >=kde-frameworks/kirigami-6.31.0:6 >=kde-frameworks/kitemmodels-6.31.0:6 >=kde-frameworks/knotifications-6.31.0:6 >=kde-frameworks/kwindowsystem-6.31.0:6 >=kde-frameworks/purpose-6.31.0:6 >=kde-frameworks/qqc2-desktop-style-6.31.0:6 >=kde-frameworks/syntax-highlighting-6.31.0:6 media-libs/kquickimageeditor:6 >=net-libs/libquotient-0.9.5:0/0.9.6.1= >=dev-qt/qt5compat-6.11.2:6[qml] >=dev-qt/qtlocation-6.11.2:6 >=dev-qt/qtmultimedia-6.11.2:6[qml] >=dev-qt/qtpositioning-6.11.2:6[qml] >=kde-frameworks/kquickcharts-6.31.0:6 >=kde-frameworks/prison-6.31.0:6[qml] >=kde-frameworks/sonnet-6.31.0:6[qml] || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libKF6ColorScheme.so.6 libKF6ConfigCore.so.6 libKF6ConfigGui.so.6 libKF6CoreAddons.so.6 libKF6Crash.so.6 libKF6DBusAddons.so.6 libKF6I18n.so.6 libKF6I18nQml.so.6 libKF6IconThemes.so.6 libKF6KIOCore.so.6 libKF6KIOGui.so.6 libKF6Notifications.so.6 libKF6Purpose.so.6 libKF6Service.so.6 libKF6SyntaxHighlighting.so.6 libKF6WindowSystem.so.6 libKirigamiAddonsComponents.so.6 libKirigamiApp.so.6 libKirigamiPlatform.so.6 libQt6Core.so.6 libQt6DBus.so.6 libQt6Gui.so.6 libQt6Multimedia.so.6 libQt6Network.so.6 libQt6Qml.so.6 libQt6Quick.so.6 libQt6QuickControls2.so.6 libQt6TextToSpeech.so.6 libQt6WebView.so.6 libQt6Widgets.so.6 libQuotientQt6.so.0.9 libc.so.6 libcmark.so.0.31.2 libicuuc.so.78 libm.so.6 libqt6keychain.so.1 libstdc++.so.6
+RESTRICT: test
+SHA1: 8255421fab05f0bc2ae53e489799974c46b29174
+SHA512: ff92bd908063088e833acd4c8fbd2ccc0bf17121e3fe671f4ab3bf4209cefc2685c9bc07fa21f6124cea3221936c84946e5ca073e9df6819e9e380ba6cfc9ad7
+SIZE: 3819520
+USE: abi_x86_64 amd64 elibc_glibc handbook kernel_linux
+MTIME: 1796982082
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
