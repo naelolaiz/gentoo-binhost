@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796965964
-PACKAGES: 2430
+TIMESTAMP: 1796966281
+PACKAGES: 2433
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -27504,6 +27504,26 @@ MTIME: 1793952771
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: dev-qt/qtbase:6 >=kde-frameworks/extra-cmake-modules-6.0:0 app-alternatives/ninja >=dev-build/cmake-3.28.5
+BLAKE2B: f47d3faad1f5d4852073e9a06122bb9bb92e6bfac753ebf12842c61f0643949940155bc4975f503073df31759454d7b45490b5b5717bd7ab47c1d2afc49a6f92
+BUILD_ID: 1
+BUILD_TIME: 1796966041
+CPV: kde-apps/kdeedu-data-26.12.0
+DEFINED_PHASES: compile configure info install nofetch postinst postrm preinst prepare test unpack
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+KEYWORDS: ~amd64 ~arm64 ~riscv ~x86
+LICENSE: GPL-2
+MD5: 8ff85d889511e131a93b413f2b1c1b1c
+PATH: pkgs-kde-apps/kdeedu-data-26.12.0-1.gpkg.tar
+SHA1: 21b4eae03045be4e719096fa372269f62b51ee12
+SHA512: bb397deef89c2091003f447af1111f365fb4d5ce51cd046553b823b11ce6675a65a536b0db25e2245acf45addb4594347874761ab4de0543667a04ba6005d11a
+SIZE: 430080
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796966041
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BUILD_ID: 1
 BUILD_TIME: 1793983704
 CPV: kde-apps/kdeedu-meta-26.08.3
@@ -29306,6 +29326,31 @@ SIZE: 92160
 SLOT: 6
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1793956313
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.31.0:*
+BLAKE2B: f3e8e3cd1f5dbaab6dc01529b1ccac00ff3037a33466411bdc9a43d4a27065e89a9832cfe12c474fd3ca89da429f49f0521358619f3b8e58fad75cc9050a6192
+BUILD_ID: 1
+BUILD_TIME: 1796966059
+CPV: kde-apps/libkdcraw-26.12.0
+DEFINED_PHASES: compile configure info install nofetch prepare test unpack
+DEPEND: >=dev-qt/qtbase-6.11.2:6[gui] >=media-libs/libraw-0.16:0/0.22.3= dev-qt/qtbase:6
+EAPI: 8
+IUSE: debug
+KEYWORDS: ~amd64 ~arm64 ~loong ~ppc64 ~riscv ~x86
+LICENSE: GPL-2+
+MD5: b230093aeb4311372d4a9249c279600d
+PATH: pkgs-kde-apps/libkdcraw-26.12.0-1.gpkg.tar
+PROVIDES: x86_64: libKDcrawQt6.so.5
+RDEPEND: >=dev-qt/qtbase-6.11.2:6[gui] >=media-libs/libraw-0.16:0/0.22.3= || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libQt6Core.so.6 libQt6Gui.so.6 libc.so.6 libgcc_s.so.1 libm.so.6 libraw.so.25 libstdc++.so.6
+SHA1: 3307d398c405fdad0af56d92537db96cfbebd1e3
+SHA512: e2b3bdab49c7351912a9d3113847a9f03ef7b87f9f99ae6ec61c8858e17847d2a3fdf44eab583c739d9f8864b0bf8a0719c81e581ee9607e6b24e41b8a482c0d
+SIZE: 92160
+SLOT: 6
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796966060
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -46085,6 +46130,29 @@ MTIME: 1791281879
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: virtual/pkgconfig virtual/pkgconfig virtual/pkgconfig
+BLAKE2B: 8bca87ae87635ae6c0d6add0814d337d5a555a58fe23cb85648901539c8887da7bf6c38de4e9c81b943ea4a94e3f6ef4845c3e1e381a5d3b2a1693af905299be
+BUILD_ID: 1
+BUILD_TIME: 1796966030
+CPV: net-misc/chrony-4.9-r1
+DEFINED_PHASES: compile configure install postinst preinst prepare unpack
+DEPEND: acct-group/ntp acct-user/ntp sys-libs/libcap dev-libs/nettle:0/8-6= net-libs/gnutls:0/30.30= dev-libs/libedit sys-libs/libseccomp
+EAPI: 8
+IUSE: +caps +cmdmon debug html libtomcrypt +nettle nss +nts +phc pps +readline +refclock +rtc samba +seccomp +sechash selinux verify-sig
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86
+LICENSE: GPL-2
+MD5: 9752e9d5d77d54b23a29bd887cc95f07
+PATH: pkgs-net-misc/chrony-4.9-r1-1.gpkg.tar
+RDEPEND: acct-group/ntp acct-user/ntp sys-libs/libcap dev-libs/nettle:0/8-6= net-libs/gnutls:0/30.30= dev-libs/libedit sys-libs/libseccomp virtual/tmpfiles >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libcap.so.2 libedit.so.0 libgnutls.so.30 libm.so.6 libnettle.so.8 libseccomp.so.2
+SHA1: c592f465140245aa051a7652e9ef6caa2410c974
+SHA512: 72b3719bcb6efe8b0d2217465b36630ec8deecb6bf5ba9d7572527b545cf1d9774e3df40192d7dc0ec803a116665f1b58ed4d69cae433b303b77d7d3cdce3080
+SIZE: 378880
+USE: abi_x86_64 amd64 caps cmdmon elibc_glibc kernel_linux nettle nts phc readline refclock rtc seccomp sechash
+MTIME: 1796966030
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: dev-lang/perl virtual/pkgconfig sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.19:1.19 >=dev-build/automake-1.18.1:1.18 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
 BUILD_ID: 1
 BUILD_TIME: 1791063228
@@ -49813,28 +49881,28 @@ MTIME: 1795605786
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: || ( dev-lang/python:3.15 dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) >=sys-devel/flex-2.5.35 sys-devel/bison sys-apps/help2man sys-apps/texinfo media-libs/freetype:2 virtual/pkgconfig media-libs/freetype:2 virtual/pkgconfig virtual/pkgconfig
-BLAKE2B: 43ec29ad38ff309eccc0a75788061ddeabfb44c04b44c1674085a0a8a3e428a26305819289357ed38f30fdeb2e4bb9c09fb529d750adc5da10c56b1dcb592404
-BUILD_ID: 1
-BUILD_TIME: 1796789398
+BDEPEND: || ( dev-lang/python:3.15 dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) >=sys-devel/flex-2.5.35 sys-devel/bison sys-apps/help2man sys-apps/texinfo media-fonts/unifont media-libs/freetype:2 virtual/pkgconfig media-fonts/dejavu media-libs/freetype:2 virtual/pkgconfig virtual/pkgconfig
+BLAKE2B: 173aff63b3b46477697ec86362746b36235fa424f202faf22f43158f35a0539e12d925b2f346ee3a6fa40cbeac83cd04298ea85f6923a839c59a9e3fc1c99a76
+BUILD_ID: 2
+BUILD_TIME: 1796966007
 CPV: sys-boot/grub-2.18_rc1
 DEFINED_PHASES: compile configure install postinst prepare setup test unpack
 DEPEND: app-arch/xz-utils >=sys-libs/ncurses-5.2-r5:0/6= >=sys-fs/lvm2-2.02.45 sys-fs/fuse:3/4= media-libs/freetype:2/2=
 EAPI: 8
 IUSE: +branding +device-mapper doc efiemu +fonts mount nls protect sdl test +themes truetype libzfs grub_platforms_coreboot grub_platforms_efi-32 grub_platforms_efi-64 grub_platforms_emu grub_platforms_ieee1275 grub_platforms_loongson grub_platforms_multiboot grub_platforms_qemu grub_platforms_qemu-mips grub_platforms_pc grub_platforms_uboot grub_platforms_xen grub_platforms_xen-32 grub_platforms_xen-pvh secureboot verify-sig
 KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~ppc ~ppc64 ~riscv ~sparc ~x86
-LICENSE: GPL-3+ BSD MIT GPL-2-with-font-exception CC-BY-SA-3.0 BitstreamVera
-MD5: 18e224133132fb560d3753c04fb51ec6
-PATH: pkgs-sys-boot/grub-2.18_rc1-1.gpkg.tar
+LICENSE: GPL-3+ BSD MIT
+MD5: 408376a437408ea34ed92a08a19d36d6
+PATH: pkgs-sys-boot/grub-2.18_rc1-2.gpkg.tar
 RDEPEND: app-arch/xz-utils >=sys-libs/ncurses-5.2-r5:0/6= >=sys-fs/lvm2-2.02.45 sys-fs/fuse:3/4= media-libs/freetype:2/2= >=sys-boot/grub-themes-gentoo-1.0-r1 sys-boot/efibootmgr !sys-boot/grub:0 sys-devel/gettext >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libc.so.6 libdevmapper.so.1.02 libfreetype.so.6 libfuse3.so.4 liblzma.so.5
 RESTRICT: test
-SHA1: fe2d9e6818b49c2c9585648662c3348bd9465cf0
-SHA512: 7f684f507ebb0414e275503c324e69c6d726bd625d54ae105c01c6d40d60bc6732f4f26c1d547a44594f0611b9e4a8bdccc4a7cbe5533d641a95300f21801c62
+SHA1: 501b2315f297c8128b31558de50033e59a17039a
+SHA512: 5293fb995f4657e70adf233d1f4f483fc8d9792e65975e139c7402f43b3b67be40e826a89e3b9710ad342209e9c8b77b158e5efc1032d1ae262c8dbbf47ed729
 SIZE: 22824960
 SLOT: 2/2.18_rc1
 USE: abi_x86_64 amd64 branding device-mapper elibc_glibc fonts grub_platforms_efi-64 grub_platforms_pc kernel_linux mount nls sdl themes truetype
-MTIME: 1796789400
+MTIME: 1796966010
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
