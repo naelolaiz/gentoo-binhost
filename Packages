@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796961057
-PACKAGES: 2408
+TIMESTAMP: 1796961369
+PACKAGES: 2412
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -6072,6 +6072,28 @@ SHA1: 03195d42445267ddb8eccc5d554950c21bc64d9f
 SIZE: 931840
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1793593490
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BLAKE2B: c2d3b6b29f88f8f7364122e272de341ed4a8cf8d736bf108d307a938465194414ec13997b73018e54f73918745a5d2079c8c0df6a71202df9ad14cd9368ab48b
+BUILD_ID: 1
+BUILD_TIME: 1796961115
+CPV: dev-build/b2-5.6.2
+DEFINED_PHASES: compile configure install test
+EAPI: 9
+IUSE: examples
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~arm64-macos ~x64-macos ~x64-solaris
+LICENSE: Boost-1.0
+MD5: e749994346c109cb4d80951e867f60d9
+PATH: pkgs-dev-build/b2-5.6.2-1.gpkg.tar
+RDEPEND: >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libgcc_s.so.1 libstdc++.so.6
+RESTRICT: test
+SHA1: 2957cfbfb9ece0fb5632476c01ea720a521a9bde
+SHA512: 039611f3b683dacddab6f147d7c70d2e62c0ff6af371c596541969bd10f245200e5abe2c48a2dd6a19161cf893a25de79d1ec276076f567eb3bfcbae90c67241
+SIZE: 921600
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796961116
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -27355,6 +27377,32 @@ MTIME: 1793942042
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.31.0:*
+BLAKE2B: 882137bdd29b2a28c273eb48d996023b2fca8e113826671513beb4b394cac04428c35a7ec33b81374a2b2fca030c30de91bf436fcad427a201101e6ce8636cac
+BUILD_ID: 1
+BUILD_TIME: 1796961147
+CPV: kde-apps/kdegraphics-mobipocket-26.12.0
+DEFINED_PHASES: compile configure info install nofetch prepare test unpack
+DEPEND: >=dev-qt/qtbase-6.11.2:6[gui] dev-qt/qtbase:6
+EAPI: 8
+IUSE: debug test
+KEYWORDS: ~amd64 ~arm64 ~loong ~ppc64 ~riscv ~x86
+LICENSE: GPL-2
+MD5: e7f32faedf854e866a0bbe4daf2a6989
+PATH: pkgs-kde-apps/kdegraphics-mobipocket-26.12.0-1.gpkg.tar
+PROVIDES: x86_64: libQMobipocket6.so.3
+RDEPEND: >=dev-qt/qtbase-6.11.2:6[gui] || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libQt6Core.so.6 libQt6Gui.so.6 libc.so.6 libstdc++.so.6
+RESTRICT: test
+SHA1: 33918a60f3048010be49829bc504aa569d6a3287
+SHA512: 605078e89e7e9722c0b487262c6548a3c4c6c089bdcbc20c7fcb8059e3a8c3055e9c5ed751a8466ff14d95675208c4958762be41c4c86d2ee17d30880ea363b8
+SIZE: 61440
+SLOT: 6
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1796961148
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BUILD_ID: 1
 BUILD_TIME: 1793983792
 CPV: kde-apps/kdemultimedia-meta-26.08.3
@@ -27848,6 +27896,34 @@ SIZE: 1996800
 SLOT: 6
 USE: X abi_x86_64 activities amd64 elibc_glibc handbook kernel_linux libproxy man openexr sftp
 MTIME: 1793942257
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-util/gperf app-alternatives/ninja >=dev-build/cmake-3.28.5 >=kde-frameworks/kdoctools-6.31.0:6 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.31.0:*
+BLAKE2B: 7a57f158fd80106e6cceaaf27098bbe48a66000ef44f28541002dccbbb223e79eac7de0e9b17502fefa24095b01e66a28c74e837bbfb15c71964808ecb14c353
+BUILD_ID: 1
+BUILD_TIME: 1796961257
+CPV: kde-apps/kio-extras-26.12.0
+DEFINED_PHASES: compile configure info install nofetch postinst postrm preinst prepare test unpack
+DEPEND: >=dev-qt/qtbase-6.11.2:6[dbus,gui,network,widgets,xml] >=dev-qt/qtsvg-6.11.2:6 kde-apps/libkexiv2:6 >=kde-frameworks/karchive-6.31.0:6 >=kde-frameworks/kcmutils-6.31.0:6 >=kde-frameworks/kcodecs-6.31.0:6 >=kde-frameworks/kconfig-6.31.0:6 >=kde-frameworks/kcoreaddons-6.31.0:6 >=kde-frameworks/kdbusaddons-6.31.0:6 >=kde-frameworks/ki18n-6.31.0:6 >=kde-frameworks/kio-6.31.0:6 >=kde-frameworks/kparts-6.31.0:6 >=kde-frameworks/kservice-6.31.0:6 >=kde-frameworks/kxmlgui-6.31.0:6 >=kde-frameworks/solid-6.31.0:6 >=kde-frameworks/syntax-highlighting-6.31.0:6 >=dev-qt/qtbase-6.11.2:6[sql] kde-plasma/plasma-activities:6/7= kde-plasma/plasma-activities-stats:6 >=kde-frameworks/knotifications-6.31.0:6 net-libs/libproxy media-libs/openexr:0/32= dev-libs/qcoro >=net-libs/libssh-0.9.8:0/4=[sftp] x11-libs/libX11 x11-libs/libXcursor dev-qt/qtbase:6
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: activities ios +man mtp nfs +libproxy openexr samba +sftp taglib X debug +handbook test
+KEYWORDS: ~amd64 ~arm64 ~loong ~ppc64 ~riscv ~x86
+LICENSE: GPL-2
+MD5: 780c94d4880bbedb472eb739fa02abe8
+PATH: pkgs-kde-apps/kio-extras-26.12.0-1.gpkg.tar
+PROVIDES: x86_64: activities.so archive.so comicbookthumbnail.so cursorthumbnail.so directorythumbnail.so djvuthumbnail.so ebookthumbnail.so exrthumbnail.so filenamesearchmodule.so filter.so fish.so forgetfileitemaction.so imagethumbnail.so info.so jpegthumbnail.so kactivitymanagerd_fileitem_linking_plugin.so kcm_proxy.so kcm_trash.so kcm_webshortcuts.so kio_filenamesearch.so kraorathumbnail.so libkioarchive6.so.6 man.so opendocumentthumbnail.so recentlyused.so sftp.so svgthumbnail.so textthumbnail.so thumbnail.so windowsexethumbnail.so windowsimagethumbnail.so wpad_detector.so
+RDEPEND: >=dev-qt/qtbase-6.11.2:6[dbus,gui,network,widgets,xml] >=dev-qt/qtsvg-6.11.2:6 kde-apps/libkexiv2:6 >=kde-frameworks/karchive-6.31.0:6 >=kde-frameworks/kcmutils-6.31.0:6 >=kde-frameworks/kcodecs-6.31.0:6 >=kde-frameworks/kconfig-6.31.0:6 >=kde-frameworks/kcoreaddons-6.31.0:6 >=kde-frameworks/kdbusaddons-6.31.0:6 >=kde-frameworks/ki18n-6.31.0:6 >=kde-frameworks/kio-6.31.0:6 >=kde-frameworks/kparts-6.31.0:6 >=kde-frameworks/kservice-6.31.0:6 >=kde-frameworks/kxmlgui-6.31.0:6 >=kde-frameworks/solid-6.31.0:6 >=kde-frameworks/syntax-highlighting-6.31.0:6 >=dev-qt/qtbase-6.11.2:6[sql] kde-plasma/plasma-activities:6/7= kde-plasma/plasma-activities-stats:6 >=kde-frameworks/knotifications-6.31.0:6 net-libs/libproxy media-libs/openexr:0/32= dev-libs/qcoro >=net-libs/libssh-0.9.8:0/4=[sftp] x11-libs/libX11 x11-libs/libXcursor !kde-apps/kio-extras:5[-kf6compat(-)] !<kde-frameworks/kio-5.116.0-r2:5 !kde-frameworks/kio-trash-desktop-file:5 >=kde-frameworks/kded-6.31.0:6 || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+REPO_REVISIONS: {"gentoo": "d83b63306c91393ed0c87e6c35b23f9771f2b171"}
+REQUIRES: x86_64: libKExiv2Qt6.so.0 libKF6Archive.so.6 libKF6ConfigCore.so.6 libKF6ConfigGui.so.6 libKF6CoreAddons.so.6 libKF6DBusAddons.so.6 libKF6I18n.so.6 libKF6KCMUtils.so.6 libKF6KCMUtilsCore.so.6 libKF6KCMUtilsQuick.so.6 libKF6KIOCore.so.6 libKF6KIOGui.so.6 libKF6KIOWidgets.so.6 libKF6Notifications.so.6 libKF6Service.so.6 libKF6SyntaxHighlighting.so.6 libKF6WidgetsAddons.so.6 libOpenEXR-3_3.so.32 libPlasmaActivities.so.7 libPlasmaActivitiesStats.so.1 libQt6Core.so.6 libQt6DBus.so.6 libQt6Gui.so.6 libQt6Network.so.6 libQt6Qml.so.6 libQt6Sql.so.6 libQt6Svg.so.6 libQt6Widgets.so.6 libXcursor.so.1 libc.so.6 libgcc_s.so.1 libproxy.so.1 libssh.so.4 libstdc++.so.6
+RESTRICT: test test
+SHA1: cef36d4f2c7be9682d6b5e99612a2555a89cb4bc
+SHA512: e7fd7a952fa939da80ac0a1a36dc89c8c793d69111cb62c9f4af20c7eb6ed4cf5234d566a4e34a4a6d3f1e3e14980bb4e2ddf649266d54b60c15b6460ee5a165
+SIZE: 1843200
+SLOT: 6
+USE: X abi_x86_64 activities amd64 elibc_glibc handbook kernel_linux libproxy man openexr sftp
+MTIME: 1796961258
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -29041,6 +29117,31 @@ SIZE: 245760
 SLOT: 6
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux xmp
 MTIME: 1793942025
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.31.0:*
+BLAKE2B: fc943845e038582be667bd81183ff944c1a89af0d93b1efaa67ec84d37b60d85f3973acb9023ddaa7cf40de14e51e8ba5f842c31b6be9d4b3d1d9c0521007601
+BUILD_ID: 1
+BUILD_TIME: 1796961138
+CPV: kde-apps/libkexiv2-26.12.0
+DEFINED_PHASES: compile configure info install nofetch prepare test unpack
+DEPEND: >=dev-qt/qtbase-6.11.2:6[gui] >=media-gfx/exiv2-0.27:0/0.28=[xmp] dev-qt/qtbase:6
+EAPI: 8
+IUSE: +xmp debug
+KEYWORDS: ~amd64 ~arm64 ~loong ~ppc64 ~riscv ~x86
+LICENSE: GPL-2+
+MD5: d9be26dd4d86bf2655cc3a2d1239fa0c
+PATH: pkgs-kde-apps/libkexiv2-26.12.0-1.gpkg.tar
+PROVIDES: x86_64: libKExiv2Qt6.so.0
+RDEPEND: >=dev-qt/qtbase-6.11.2:6[gui] >=media-gfx/exiv2-0.27:0/0.28=[xmp] || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libQt6Core.so.6 libQt6Gui.so.6 libc.so.6 libexiv2.so.28 libgcc_s.so.1 libm.so.6 libstdc++.so.6
+SHA1: 7efa7fafda70b8b0326b5fd26d02bc271478dfbf
+SHA512: 0efa383cc452a455fb6d4e1350882080384245abb11511629dbf61563331febd702b5949c97e0f170648993970a40ac017829d556bb484a23c958ff94d871ba6
+SIZE: 245760
+SLOT: 6
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux xmp
+MTIME: 1796961139
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
