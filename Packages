@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796982981
-PACKAGES: 2589
+TIMESTAMP: 1796983023
+PACKAGES: 2596
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -25266,6 +25266,31 @@ MTIME: 1793983777
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.31.0:*
+BLAKE2B: bf3223cd5aa3b753e9d7fa99113206dee0acc06e2abe92f8b674966c504385c7455de639ae8baeb58dd75af41a20293c38d1134a58a2ea2ede2f76e4d971f50d
+BUILD_ID: 1
+BUILD_TIME: 1796982902
+CPV: dev-util/massif-visualizer-26.12.0
+DEFINED_PHASES: compile configure info install nofetch postinst postrm preinst prepare test unpack
+DEPEND: dev-libs/kdiagram:6 >=dev-qt/qt5compat-6.11.2:6 >=dev-qt/qtbase-6.11.2:6[gui,widgets] >=dev-qt/qtsvg-6.11.2:6 >=kde-frameworks/karchive-6.31.0:6 >=kde-frameworks/kcompletion-6.31.0:6 >=kde-frameworks/kconfig-6.31.0:6 >=kde-frameworks/kconfigwidgets-6.31.0:6 >=kde-frameworks/kcoreaddons-6.31.0:6 >=kde-frameworks/ki18n-6.31.0:6 >=kde-frameworks/kio-6.31.0:6 >=kde-frameworks/kparts-6.31.0:6 >=kde-frameworks/kwidgetsaddons-6.31.0:6 >=kde-frameworks/kxmlgui-6.31.0:6 >=media-gfx/kgraphviewer-2.5.0:0 dev-qt/qtbase:6
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: +callgraph debug test
+KEYWORDS: ~amd64 ~arm64 ~x86
+LICENSE: || ( GPL-2 GPL-3 )
+MD5: 6ec8cfa26814d324322c91d200d5bf41
+PATH: pkgs-dev-util/massif-visualizer-26.12.0-1.gpkg.tar
+RDEPEND: dev-libs/kdiagram:6 >=dev-qt/qt5compat-6.11.2:6 >=dev-qt/qtbase-6.11.2:6[gui,widgets] >=dev-qt/qtsvg-6.11.2:6 >=kde-frameworks/karchive-6.31.0:6 >=kde-frameworks/kcompletion-6.31.0:6 >=kde-frameworks/kconfig-6.31.0:6 >=kde-frameworks/kconfigwidgets-6.31.0:6 >=kde-frameworks/kcoreaddons-6.31.0:6 >=kde-frameworks/ki18n-6.31.0:6 >=kde-frameworks/kio-6.31.0:6 >=kde-frameworks/kparts-6.31.0:6 >=kde-frameworks/kwidgetsaddons-6.31.0:6 >=kde-frameworks/kxmlgui-6.31.0:6 >=media-gfx/kgraphviewer-2.5.0:0 || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libKChart6.so.3 libKF6Archive.so.6 libKF6ColorScheme.so.6 libKF6Completion.so.6 libKF6ConfigCore.so.6 libKF6ConfigGui.so.6 libKF6ConfigWidgets.so.6 libKF6CoreAddons.so.6 libKF6I18n.so.6 libKF6KIOCore.so.6 libKF6Parts.so.6 libKF6WidgetsAddons.so.6 libKF6XmlGui.so.6 libQt6Core.so.6 libQt6Core5Compat.so.6 libQt6Gui.so.6 libQt6PrintSupport.so.6 libQt6Svg.so.6 libQt6Widgets.so.6 libc.so.6 libstdc++.so.6
+RESTRICT: test
+SHA1: 22a783c2366a394ced8ef604ee22010409dc4e5d
+SHA512: 5b317616917da0395a68650b28b5951f2351293685f156f9022f51126418893eadeb89002ec1c9234576abfca3572363438ce628d49a88859d99eb9513a4eba9
+SIZE: 286720
+USE: abi_x86_64 amd64 callgraph elibc_glibc kernel_linux
+MTIME: 1796982903
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: || ( dev-lang/python:3.15 dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) || ( ( dev-lang/python:3.15 >=dev-python/mako-0.8.0[python_targets_python3_15(-)] dev-python/packaging[python_targets_python3_15(-)] dev-python/pyyaml[python_targets_python3_15(-)] ) ( dev-lang/python:3.14 >=dev-python/mako-0.8.0[python_targets_python3_14(-)] dev-python/packaging[python_targets_python3_14(-)] dev-python/pyyaml[python_targets_python3_14(-)] ) ( dev-lang/python:3.13 >=dev-python/mako-0.8.0[python_targets_python3_13(-)] dev-python/packaging[python_targets_python3_13(-)] dev-python/pyyaml[python_targets_python3_13(-)] ) ( dev-lang/python:3.12 >=dev-python/mako-0.8.0[python_targets_python3_12(-)] dev-python/packaging[python_targets_python3_12(-)] dev-python/pyyaml[python_targets_python3_12(-)] ) ) virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja dev-build/meson-format-array
 BUILD_ID: 1
 BUILD_TIME: 1792728882
@@ -28595,6 +28620,27 @@ MTIME: 1794025986
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BLAKE2B: d14e22c880ebe8f4a942663d632a7328f6625bf2e289beea59e46b611de15808c36205353b16e630776839eb93eb4eb8fdb639477d020dc1a0224f9ceadb0a64
+BUILD_ID: 1
+BUILD_TIME: 1796982964
+CPV: kde-apps/kde-apps-meta-26.12.0
+DEFINED_PHASES: -
+EAPI: 9
+IUSE: accessibility +admin +education +games +graphics +multimedia +network pim sdk +utils
+KEYWORDS: ~amd64 ~arm64
+LICENSE: metapackage
+MD5: f891b62ecb5f297a6a8c29432b419e93
+PATH: pkgs-kde-apps/kde-apps-meta-26.12.0-1.gpkg.tar
+RDEPEND: >=kde-apps/kdecore-meta-26.12.0:* >=kde-apps/kdeaccessibility-meta-26.12.0:* >=kde-apps/kdeadmin-meta-26.12.0:* >=kde-apps/kdeedu-meta-26.12.0:* >=kde-apps/kdegames-meta-26.12.0:* >=kde-apps/kdegraphics-meta-26.12.0:* >=kde-apps/kdemultimedia-meta-26.12.0:* >=kde-apps/kdenetwork-meta-26.12.0:* >=kde-apps/kdesdk-meta-26.12.0:* >=kde-apps/kdeutils-meta-26.12.0:*
+REPO_REVISIONS: {"gentoo": "d83b63306c91393ed0c87e6c35b23f9771f2b171"}
+SHA1: 43a987134dcaee934d1977bf4bf95cf4c109f012
+SHA512: 8cac30ea08c2c1682dba189906850cb4166f1c4c860afda2cb275f4be6ee1669b3d543e5b82cd2e228d8d0b4bbdd1486ffe2c418e34ef0858c2c2bef64fc8d13
+SIZE: 20480
+USE: abi_x86_64 accessibility admin amd64 education elibc_glibc games graphics kernel_linux multimedia network sdk utils
+MTIME: 1796982965
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 >=kde-frameworks/kdoctools-6.27.0:6 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.27.0:*
 BUILD_ID: 1
 BUILD_TIME: 1793956414
@@ -28984,6 +29030,26 @@ MTIME: 1793983708
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BLAKE2B: 9b34f90392734e786f40a23476901a4141c046d3c679d69d3cddc1900d17287053739a2750e553082c258591bbfebfde48bc3885f30886b818ddfffa1603f049
+BUILD_ID: 1
+BUILD_TIME: 1796982956
+CPV: kde-apps/kdegraphics-meta-26.12.0
+DEFINED_PHASES: -
+EAPI: 9
+IUSE: color-management scanner +webengine
+KEYWORDS: ~amd64 ~arm64 ~ppc64 ~riscv ~x86
+LICENSE: metapackage
+MD5: c2d9f4b8d276da129b280ef366cafc19
+PATH: pkgs-kde-apps/kdegraphics-meta-26.12.0-1.gpkg.tar
+RDEPEND: >=kde-apps/gwenview-26.12.0:* >=kde-apps/kamera-26.12.0:* >=kde-apps/kcolorchooser-26.12.0:* >=kde-apps/kdegraphics-mobipocket-26.12.0:* >=kde-apps/kolourpaint-26.12.0:* >=kde-apps/kruler-26.12.0:* >=kde-apps/libkdcraw-26.12.0:* >=kde-apps/libkexiv2-26.12.0:* >=kde-apps/okular-26.12.0:* >=kde-apps/svgpart-26.12.0:* >=kde-apps/thumbnailers-26.12.0:* >=media-gfx/kgraphviewer-26.12.0:* >=media-gfx/qrca-26.12.0:*
+SHA1: 6424b319462bbadeef009216551d62e99833d41c
+SHA512: 2f9ccc44fa2b5332a9c4c57a195cd970f63977467bfe511114aeb21328072e9e461b3160b86e9f28311f6b81f4f9194245b63128095384b26c823460f9718ce1
+SIZE: 20480
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux webengine
+MTIME: 1796982956
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.27.0:*
 BUILD_ID: 1
 BUILD_TIME: 1793942041
@@ -29053,6 +29119,26 @@ MTIME: 1793983793
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BLAKE2B: f7a95aa6cec192910698783a67489b1e7893ff50510212c455f192e6d63f81e0e87e9ab994a979a3e14bce7c4fc2866a1f319a86587754e14c6220517fd3d937
+BUILD_ID: 1
+BUILD_TIME: 1796982963
+CPV: kde-apps/kdemultimedia-meta-26.12.0
+DEFINED_PHASES: -
+EAPI: 9
+IUSE: +cdrom +ffmpeg gstreamer
+KEYWORDS: ~amd64 ~arm64 ~ppc64 ~riscv ~x86
+LICENSE: metapackage
+MD5: 4152dace9a4f4b90d1538435b77efe15
+PATH: pkgs-kde-apps/kdemultimedia-meta-26.12.0-1.gpkg.tar
+RDEPEND: >=kde-apps/dragon-26.12.0:* >=kde-apps/juk-26.12.0:* >=kde-apps/kdenlive-26.12.0:* >=kde-apps/kmix-26.12.0:* >=kde-apps/kwave-26.12.0:* >=media-sound/elisa-26.08.3:* >=media-sound/kasts-26.12.0 >=media-sound/krecorder-26.12.0 >=media-sound/audex-26.12.0 >=kde-apps/audiocd-kio-26.12.0:* >=kde-apps/k3b-26.12.0:* >=kde-apps/libkcddb-26.12.0:* >=kde-apps/ffmpegthumbs-26.12.0:*
+SHA1: 0861cb0883443ad715599ea5e309b371e636548b
+SHA512: 39546c439b87d7dce2c919a8cfa34ad40c2b6619b185846bda75a84802d9e783e270de8eacf389331242437d9717e0291936655c524bc1a80b74df83e24129e1
+SIZE: 20480
+USE: abi_x86_64 amd64 cdrom elibc_glibc ffmpeg kernel_linux
+MTIME: 1796982963
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BUILD_ID: 1
 BUILD_TIME: 1794025984
 CPV: kde-apps/kdenetwork-meta-26.08.3-r1
@@ -29068,6 +29154,26 @@ SHA1: e7add26c9ccd6405d4f598b195ad96af4bef491b
 SIZE: 20480
 USE: abi_x86_64 amd64 bittorrent elibc_glibc kernel_linux webengine zeroconf
 MTIME: 1794025985
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BLAKE2B: bed34d85e0816982b6be249bb5a03349fc98acc31f0344b95e7d8da6e613ec7e1170fccd595e4b1aa980951792dd93546221a0b498dd9f61a546b801c9ab80a2
+BUILD_ID: 1
+BUILD_TIME: 1796982957
+CPV: kde-apps/kdenetwork-meta-26.12.0
+DEFINED_PHASES: -
+EAPI: 9
+IUSE: +bittorrent dropbox samba +webengine +zeroconf
+KEYWORDS: ~amd64 ~arm64 ~ppc64 ~x86
+LICENSE: metapackage
+MD5: 811812c707abe44c8cc3701cb52ae15f
+PATH: pkgs-kde-apps/kdenetwork-meta-26.12.0-1.gpkg.tar
+RDEPEND: >=kde-apps/kget-26.12.0:* >=net-im/tokodon-26.12.0 >=net-irc/konversation-26.12.0:* >=net-news/alligator-26.12.0 >=net-libs/libktorrent-26.12.0:* >=net-p2p/ktorrent-26.12.0:* >=kde-apps/kaccounts-integration-26.12.0:* >=kde-apps/kaccounts-providers-26.12.0:* >=kde-apps/signon-kwallet-extension-26.12.0:* >=net-im/neochat-26.12.0 >=kde-apps/krdc-26.12.0:* >=kde-apps/krfb-26.12.0:* >=kde-misc/kdeconnect-26.12.0:* >=net-misc/kio-zeroconf-26.12.0:*
+SHA1: 4356a34c25f2cf36d3d9f393f9f6267539239469
+SHA512: c353c415494be4e788001278f08715dbd9bf5339691f7f079f24e81bba899b940770d22ec28dd0c3033dac1f3508ec0e174f63d8a4c8836ceb1252dd98c51dd2
+SIZE: 20480
+USE: abi_x86_64 amd64 bittorrent elibc_glibc kernel_linux webengine zeroconf
+MTIME: 1796982958
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -29140,6 +29246,26 @@ SHA1: 8c8f93fbc7088e74fe6c5affb42edde163e9be16
 SIZE: 20480
 USE: abi_x86_64 amd64 elibc_glibc git kernel_linux python webengine
 MTIME: 1793983783
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BLAKE2B: 39d54429f30a71b1d2f5601c47d854adb49476ee006c118b946a222247996bb275abf31a86ac11ab7e52cf6f1903d1612e0676f0d144def149d0caf2f4cc3c9c
+BUILD_ID: 1
+BUILD_TIME: 1796982958
+CPV: kde-apps/kdesdk-meta-26.12.0
+DEFINED_PHASES: -
+EAPI: 9
+IUSE: +git mercurial perl php python subversion webengine
+KEYWORDS: ~amd64 ~arm64 ~x86
+LICENSE: metapackage
+MD5: ca1ba533db06f72cd3f42268864ea646
+PATH: pkgs-kde-apps/kdesdk-meta-26.12.0-1.gpkg.tar
+RDEPEND: >=dev-build/dolphin-plugins-makefileactions-26.12.0:* >=dev-util/massif-visualizer-26.12.0:* >=kde-apps/kapptemplate-26.12.0:* >=kde-apps/kcachegrind-26.12.0:* >=kde-apps/kde-dev-scripts-26.12.0:* >=kde-apps/kde-dev-utils-26.12.0:* >=kde-apps/kdesdk-thumbnailers-26.12.0:* >=kde-apps/kompare-26.12.0:* >=kde-apps/libkomparediff2-26.12.0:* >=kde-apps/lokalize-26.12.0:* >=kde-apps/poxml-26.12.0:* >=kde-apps/umbrello-26.12.0:* >=kde-apps/dolphin-plugins-git-26.12.0:* >=dev-util/kdevelop-26.12.0:* >=dev-util/kdevelop-python-26.12.0:*
+SHA1: a5f6cd0f750855e1f1f9ceb6c12f8f14451f3911
+SHA512: c684af6a141effacb591d492723c1a91821d41111bedcf961591fc2b95aa5df243c6639efa5420dbf038a410c3f19b4a3d0eb0098b0931492ae931bdef8a3cc5
+SIZE: 20480
+USE: abi_x86_64 amd64 elibc_glibc git kernel_linux python webengine
+MTIME: 1796982959
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -31255,6 +31381,32 @@ SIZE: 1935360
 SLOT: 6
 USE: abi_x86_64 amd64 elibc_glibc handbook kernel_linux rdp ssh vnc wayland
 MTIME: 1793981330
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: x11-misc/shared-mime-info app-alternatives/ninja >=dev-build/cmake-3.28.5 >=kde-frameworks/kdoctools-6.31.0:6 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.31.0:*
+BLAKE2B: 544a6feb2634d399f6b094c2d7aaed063f29126ce710b63e6f14ffa782b1ad529eaed8980b935463a61a66b5feb7da2166d108c34825327c8fd093785f42f315
+BUILD_ID: 1
+BUILD_TIME: 1796982949
+CPV: kde-apps/krdc-26.12.0
+DEFINED_PHASES: compile configure info install nofetch postinst postrm preinst prepare test unpack
+DEPEND: >=dev-libs/qtkeychain-0.16.0:0/1= >=dev-qt/qtbase-6.11.2:6[dbus,gui,network,wayland,widgets,xml] >=kde-frameworks/kbookmarks-6.31.0:6 >=kde-frameworks/kcmutils-6.31.0:6 >=kde-frameworks/kcompletion-6.31.0:6 >=kde-frameworks/kconfig-6.31.0:6 >=kde-frameworks/kconfigwidgets-6.31.0:6 >=kde-frameworks/kcoreaddons-6.31.0:6 >=kde-frameworks/kcrash-6.31.0:6 >=kde-frameworks/kdnssd-6.31.0:6 >=kde-frameworks/kguiaddons-6.31.0:6 >=kde-frameworks/ki18n-6.31.0:6 >=kde-frameworks/kiconthemes-6.31.0:6 >=kde-frameworks/knotifications-6.31.0:6 >=kde-frameworks/knotifyconfig-6.31.0:6 >=kde-frameworks/kservice-6.31.0:6 >=kde-frameworks/kstatusnotifieritem-6.31.0:6 >=kde-frameworks/kwidgetsaddons-6.31.0:6 >=kde-frameworks/kwindowsystem-6.31.0:6 >=kde-frameworks/kxmlgui-6.31.0:6 >=kde-frameworks/kio-6.31.0:6 >=kde-frameworks/solid-6.31.0:6 kde-plasma/kscreen:6 >=net-misc/freerdp-2.10:3 net-libs/libssh:0/4= >=net-libs/libvncserver-0.9.15 dev-qt/qtbase:6
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: +rdp spice +ssh +vnc wayland debug +handbook
+KEYWORDS: ~amd64 ~arm64 ~ppc64 ~riscv ~x86
+LICENSE: GPL-2
+MD5: 19d22dd801ba1ea951bff2716acafddf
+PATH: pkgs-kde-apps/krdc-26.12.0-1.gpkg.tar
+PROVIDES: x86_64: krdc_rdpplugin.so krdc_vncplugin.so libkcm_krdc_rdpplugin.so libkcm_krdc_vncplugin.so libkrdccore.so.6
+RDEPEND: >=dev-libs/qtkeychain-0.16.0:0/1= >=dev-qt/qtbase-6.11.2:6[dbus,gui,network,wayland,widgets,xml] >=kde-frameworks/kbookmarks-6.31.0:6 >=kde-frameworks/kcmutils-6.31.0:6 >=kde-frameworks/kcompletion-6.31.0:6 >=kde-frameworks/kconfig-6.31.0:6 >=kde-frameworks/kconfigwidgets-6.31.0:6 >=kde-frameworks/kcoreaddons-6.31.0:6 >=kde-frameworks/kcrash-6.31.0:6 >=kde-frameworks/kdnssd-6.31.0:6 >=kde-frameworks/kguiaddons-6.31.0:6 >=kde-frameworks/ki18n-6.31.0:6 >=kde-frameworks/kiconthemes-6.31.0:6 >=kde-frameworks/knotifications-6.31.0:6 >=kde-frameworks/knotifyconfig-6.31.0:6 >=kde-frameworks/kservice-6.31.0:6 >=kde-frameworks/kstatusnotifieritem-6.31.0:6 >=kde-frameworks/kwidgetsaddons-6.31.0:6 >=kde-frameworks/kwindowsystem-6.31.0:6 >=kde-frameworks/kxmlgui-6.31.0:6 >=kde-frameworks/kio-6.31.0:6 >=kde-frameworks/solid-6.31.0:6 kde-plasma/kscreen:6 >=net-misc/freerdp-2.10:3 net-libs/libssh:0/4= >=net-libs/libvncserver-0.9.15 || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libKF6Bookmarks.so.6 libKF6BookmarksWidgets.so.6 libKF6Completion.so.6 libKF6ConfigCore.so.6 libKF6ConfigGui.so.6 libKF6ConfigWidgets.so.6 libKF6CoreAddons.so.6 libKF6Crash.so.6 libKF6DNSSD.so.6 libKF6GuiAddons.so.6 libKF6I18n.so.6 libKF6KCMUtils.so.6 libKF6NotifyConfig.so.6 libKF6Screen.so.8 libKF6Solid.so.6 libKF6StatusNotifierItem.so.6 libKF6WidgetsAddons.so.6 libKF6XmlGui.so.6 libQt6Core.so.6 libQt6DBus.so.6 libQt6Gui.so.6 libQt6Network.so.6 libQt6WaylandClient.so.6 libQt6Widgets.so.6 libQt6Xml.so.6 libc.so.6 libfreerdp-client3.so.3 libfreerdp3.so.3 libqt6keychain.so.1 libssh.so.4 libstdc++.so.6 libvncclient.so.1 libwayland-client.so.0 libwinpr3.so.3
+SHA1: 750f27c68a763629ca5ef8c43aa3d36f3eeb915f
+SHA512: 58141cd1cc3cdf40bc1ec1879d58d4ba113e82be02058befe5b3deed710dc1ac8e4d3ecb70ae1fb62e13cc54a4e6518264da9be72dd205069cc97139a7d246e7
+SIZE: 3020800
+SLOT: 6
+USE: abi_x86_64 amd64 elibc_glibc handbook kernel_linux rdp ssh vnc wayland
+MTIME: 1796982950
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
