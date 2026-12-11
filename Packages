@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796962910
-PACKAGES: 2422
+TIMESTAMP: 1796963220
+PACKAGES: 2423
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -26425,6 +26425,34 @@ MTIME: 1796095153
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 >=kde-frameworks/kdoctools-6.31.0:6 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.31.0:*
+BLAKE2B: beb83755275ed1d058e6045f78e69c803877f46764bf4f42b4ac75b0539dfcf6bb04331d113f09057fcfe5423e8daf76dace71a123a7f5bbcae09eec08d746d6
+BUILD_ID: 1
+BUILD_TIME: 1796963035
+CPV: kde-apps/dolphin-26.12.0
+DEFINED_PHASES: compile configure info install nofetch postinst postrm preinst prepare test unpack
+DEPEND: >=dev-qt/qtbase-6.11.2:6/6.11.3=[concurrent,dbus,gui,widgets,X,xml] >=dev-qt/qtmultimedia-6.11.2:6 >=kde-frameworks/kbookmarks-6.31.0:6 >=kde-frameworks/kcmutils-6.31.0:6 >=kde-frameworks/kcodecs-6.31.0:6 >=kde-frameworks/kcolorscheme-6.31.0:6 >=kde-frameworks/kcompletion-6.31.0:6 >=kde-frameworks/kconfig-6.31.0:6 >=kde-frameworks/kconfigwidgets-6.31.0:6 >=kde-frameworks/kcoreaddons-6.31.0:6 >=kde-frameworks/kcrash-6.31.0:6 >=kde-frameworks/kdbusaddons-6.31.0:6 >=kde-frameworks/kfilemetadata-6.31.0:6 >=kde-frameworks/kguiaddons-6.31.0:6 >=kde-frameworks/ki18n-6.31.0:6 >=kde-frameworks/kiconthemes-6.31.0:6 >=kde-frameworks/kio-6.31.0:6/6.32= >=kde-frameworks/kitemviews-6.31.0:6 >=kde-frameworks/kjobwidgets-6.31.0:6 >=kde-frameworks/knewstuff-6.31.0:6 >=kde-frameworks/knotifications-6.31.0:6 >=kde-frameworks/kparts-6.31.0:6 >=kde-frameworks/kservice-6.31.0:6 >=kde-frameworks/ktextwidgets-6.31.0:6 >=kde-frameworks/kwidgetsaddons-6.31.0:6 >=kde-frameworks/kwindowsystem-6.31.0:6[X] >=kde-frameworks/kxmlgui-6.31.0:6 >=kde-frameworks/solid-6.31.0:6 >=kde-apps/baloo-widgets-26.12.0:6 >=kde-frameworks/baloo-6.31.0:6 dev-qt/qtbase:6
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: semantic-desktop telemetry debug +handbook test
+KEYWORDS: ~amd64 ~arm64 ~loong ~ppc64 ~riscv ~x86
+LICENSE: GPL-2
+MD5: 816393843e4af1ea00c848be41a0ef3e
+PATH: pkgs-kde-apps/dolphin-26.12.0-1.gpkg.tar
+PROVIDES: x86_64: dolphinpart.so hidefileitemaction.so kcm_dolphingeneral.so kcm_dolphinviewmodes.so libdolphinprivate.so.6 libdolphinvcs.so.6 movetonewfolderitemaction.so setfoldericonitemaction.so
+RDEPEND: >=dev-qt/qtbase-6.11.2:6/6.11.3=[concurrent,dbus,gui,widgets,X,xml] >=dev-qt/qtmultimedia-6.11.2:6 >=kde-frameworks/kbookmarks-6.31.0:6 >=kde-frameworks/kcmutils-6.31.0:6 >=kde-frameworks/kcodecs-6.31.0:6 >=kde-frameworks/kcolorscheme-6.31.0:6 >=kde-frameworks/kcompletion-6.31.0:6 >=kde-frameworks/kconfig-6.31.0:6 >=kde-frameworks/kconfigwidgets-6.31.0:6 >=kde-frameworks/kcoreaddons-6.31.0:6 >=kde-frameworks/kcrash-6.31.0:6 >=kde-frameworks/kdbusaddons-6.31.0:6 >=kde-frameworks/kfilemetadata-6.31.0:6 >=kde-frameworks/kguiaddons-6.31.0:6 >=kde-frameworks/ki18n-6.31.0:6 >=kde-frameworks/kiconthemes-6.31.0:6 >=kde-frameworks/kio-6.31.0:6/6.32= >=kde-frameworks/kitemviews-6.31.0:6 >=kde-frameworks/kjobwidgets-6.31.0:6 >=kde-frameworks/knewstuff-6.31.0:6 >=kde-frameworks/knotifications-6.31.0:6 >=kde-frameworks/kparts-6.31.0:6 >=kde-frameworks/kservice-6.31.0:6 >=kde-frameworks/ktextwidgets-6.31.0:6 >=kde-frameworks/kwidgetsaddons-6.31.0:6 >=kde-frameworks/kwindowsystem-6.31.0:6[X] >=kde-frameworks/kxmlgui-6.31.0:6 >=kde-frameworks/solid-6.31.0:6 >=kde-apps/baloo-widgets-26.12.0:6 >=kde-frameworks/baloo-6.31.0:6 >=kde-apps/kio-extras-26.12.0:6 >=kde-apps/thumbnailers-26.12.0:6 || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+REPO_REVISIONS: {"gentoo": "d83b63306c91393ed0c87e6c35b23f9771f2b171"}
+REQUIRES: x86_64: libKF6Baloo.so.6 libKF6BalooWidgets.so.6 libKF6Bookmarks.so.6 libKF6BookmarksWidgets.so.6 libKF6Codecs.so.6 libKF6ColorScheme.so.6 libKF6Completion.so.6 libKF6ConfigCore.so.6 libKF6ConfigGui.so.6 libKF6ConfigWidgets.so.6 libKF6CoreAddons.so.6 libKF6Crash.so.6 libKF6DBusAddons.so.6 libKF6FileMetaData.so.3 libKF6GuiAddons.so.6 libKF6I18n.so.6 libKF6IconThemes.so.6 libKF6JobWidgets.so.6 libKF6KCMUtils.so.6 libKF6KCMUtilsCore.so.6 libKF6KIOCore.so.6 libKF6KIOFileWidgets.so.6 libKF6KIOGui.so.6 libKF6KIOWidgets.so.6 libKF6NewStuffWidgets.so.6 libKF6Notifications.so.6 libKF6Parts.so.6 libKF6Service.so.6 libKF6Solid.so.6 libKF6TextWidgets.so.6 libKF6WidgetsAddons.so.6 libKF6WindowSystem.so.6 libKF6XmlGui.so.6 libQt6Core.so.6 libQt6DBus.so.6 libQt6Gui.so.6 libQt6Multimedia.so.6 libQt6MultimediaWidgets.so.6 libQt6Widgets.so.6 libQt6Xml.so.6 libc.so.6 libm.so.6 libstdc++.so.6
+RESTRICT: test
+SHA1: 9e98f8880c5a807d5d2ab62fa53190d51dd813e4
+SHA512: 171c9fd1e31c7162ad85ff484ad2f941e361dd6d97ecef568b9b7e7640b59a043b3ef114d38e44e453770daddfd6187274ea44405f5d4aa5df8ff4dddac43bfb
+SIZE: 8038400
+SLOT: 6
+USE: abi_x86_64 amd64 elibc_glibc handbook kernel_linux semantic-desktop
+MTIME: 1796963037
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 >=dev-build/cmake-3.31.9-r1 dev-qt/qtbase:6 >=kde-frameworks/extra-cmake-modules-6.22.0:* kde-frameworks/ki18n:6
 BUILD_ID: 1
 BUILD_TIME: 1793956271
@@ -31348,27 +31376,28 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.32:*
-BUILD_ID: 1
-BUILD_TIME: 1794634291
+BLAKE2B: ba99aab9e52c910df2f62d417cd6cdfac430427033bf6182620ddb86d66eccf12992ae5985b22d07daea22fde5e8b9074ee25c7cbdf80b06a86d52b9e19ae779
+BUILD_ID: 2
+BUILD_TIME: 1796962726
 CPV: kde-frameworks/kimageformats-6.32.0
 DEFINED_PHASES: compile configure info install nofetch prepare test unpack
-DEPEND: >=dev-qt/qtbase-6.10.1:6[gui] =kde-frameworks/karchive-6.32*:6 >=media-libs/libavif-1:0/16.4=[aom] >=media-libs/libheif-1.19.7:0/1.23=[de265,x265] media-libs/openjpeg:2/7= >=media-libs/libjxl-0.9.4:0/0.13= >=media-libs/openexr-3:0/32= media-libs/libraw:0/0.22.1= dev-qt/qtbase:6
+DEPEND: >=dev-qt/qtbase-6.10.1:6[gui] =kde-frameworks/karchive-6.32*:6 >=media-libs/libavif-1:0/16.4=[aom] >=media-libs/libheif-1.19.7:0/1.23=[de265,x265] media-libs/openjpeg:2/7= >=media-libs/libjxl-0.9.4:0/0.13= >=media-libs/openexr-3:0/32= media-libs/libraw:0/0.22.3= dev-qt/qtbase:6
 EAPI: 8
 IUSE: avif eps heif jpeg2k jpegxl openexr raw debug test
 KEYWORDS: ~amd64 ~arm64 ~loong ~ppc64 ~riscv ~x86
 LICENSE: LGPL-2+
-MD5: 49bd07ef605f6c3a9657e4a068c56f92
-PATH: pkgs-kde-frameworks/kimageformats-6.32.0-1.gpkg.tar
+MD5: 7c00f28610c1d1b5c2217dc611f9965a
+PATH: pkgs-kde-frameworks/kimageformats-6.32.0-2.gpkg.tar
 PROVIDES: x86_64: kimg_ani.so kimg_avif.so kimg_dds.so kimg_exr.so kimg_ff.so kimg_hdr.so kimg_heif.so kimg_iff.so kimg_jp2.so kimg_jxl.so kimg_kra.so kimg_pcx.so kimg_pfm.so kimg_pic.so kimg_psd.so kimg_pxr.so kimg_qoi.so kimg_ras.so kimg_raw.so kimg_rgb.so kimg_sct.so kimg_tga.so kimg_tim.so kimg_xcf.so
-RDEPEND: >=dev-qt/qtbase-6.10.1:6[gui] =kde-frameworks/karchive-6.32*:6 >=media-libs/libavif-1:0/16.4=[aom] >=media-libs/libheif-1.19.7:0/1.23=[de265,x265] media-libs/openjpeg:2/7= >=media-libs/libjxl-0.9.4:0/0.13= >=media-libs/openexr-3:0/32= media-libs/libraw:0/0.22.1= >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
-REPO_REVISIONS: {"gentoo": "ec7c35b7d797580f63fab2ece9635628b9b2c24d"}
+RDEPEND: >=dev-qt/qtbase-6.10.1:6[gui] =kde-frameworks/karchive-6.32*:6 >=media-libs/libavif-1:0/16.4=[aom] >=media-libs/libheif-1.19.7:0/1.23=[de265,x265] media-libs/openjpeg:2/7= >=media-libs/libjxl-0.9.4:0/0.13= >=media-libs/openexr-3:0/32= media-libs/libraw:0/0.22.3= >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libIex-3_3.so.32 libKF6Archive.so.6 libOpenEXR-3_3.so.32 libQt6Core.so.6 libQt6Gui.so.6 libavif.so.16 libc.so.6 libgcc_s.so.1 libheif.so.1 libjxl.so.0.13 libjxl_cms.so.0.13 libjxl_threads.so.0.13 libm.so.6 libopenjp2.so.7 libraw.so.25 libstdc++.so.6
 RESTRICT: test
-SHA1: 668944cfa10264aa21a259f14f81532a3861cde3
+SHA1: 28c293f2a4e39e0bf792f0c0a8c7dd149a5325c6
+SHA512: 3f75a183a86a792bacc2abded405e6859e51cdce8822a96a3c13626b1ed83b436c654b76f849fea82d6f09d61cad4b727dcc8fdd2219daadeab9fb8d3a865d13
 SIZE: 849920
 SLOT: 6/6.32
 USE: abi_x86_64 amd64 avif elibc_glibc heif jpeg2k jpegxl kernel_linux openexr raw
-MTIME: 1794634292
+MTIME: 1796962727
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
