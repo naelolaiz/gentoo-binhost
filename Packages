@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1796982660
-PACKAGES: 2582
+TIMESTAMP: 1796982981
+PACKAGES: 2589
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -25217,6 +25217,32 @@ MTIME: 1793982055
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.31.0:*
+BLAKE2B: 6fd0eef6ffb9472c0a24c873fdd75d3699dfb3f2d4a263aa455a066cfb25a4eadf76ac4d3d26b22297beed73493c4934c44a1ce6b9d514742855e37fd67fb8c3
+BUILD_ID: 1
+BUILD_TIME: 1796982804
+CPV: dev-util/kdevelop-python-26.12.0
+DEFINED_PHASES: compile configure info install nofetch prepare setup test unpack
+DEPEND: dev-lang/python:3.14 >=dev-qt/qt5compat-6.11.2:6 >=dev-qt/qtbase-6.11.2:6[gui,widgets] dev-util/kdevelop:6/26.12= >=kde-frameworks/kconfig-6.31.0:6 >=kde-frameworks/kcoreaddons-6.31.0:6 >=kde-frameworks/ki18n-6.31.0:6 >=kde-frameworks/kparts-6.31.0:6 >=kde-frameworks/kservice-6.31.0:6 >=kde-frameworks/ktexteditor-6.31.0:6 >=kde-frameworks/kwidgetsaddons-6.31.0:6 >=kde-frameworks/kxmlgui-6.31.0:6 >=kde-frameworks/threadweaver-6.31.0:6 dev-util/kdevelop:6/26.12= dev-qt/qtbase:6
+EAPI: 8
+IUSE: debug test python_single_target_python3_12 python_single_target_python3_13 python_single_target_python3_14 python_single_target_python3_15
+KEYWORDS: ~amd64 ~arm64
+LICENSE: GPL-2
+MD5: e875b1e6ebb44c2f5ba708b0b3b711cf
+PATH: pkgs-dev-util/kdevelop-python-26.12.0-1.gpkg.tar
+PROVIDES: x86_64: kdevpdb.so kdevpythonlanguagesupport.so libkdevpythoncompletion.so libkdevpythonduchain.so libkdevpythonparser.so
+RDEPEND: dev-lang/python:3.14 >=dev-qt/qt5compat-6.11.2:6 >=dev-qt/qtbase-6.11.2:6[gui,widgets] dev-util/kdevelop:6/26.12= >=kde-frameworks/kconfig-6.31.0:6 >=kde-frameworks/kcoreaddons-6.31.0:6 >=kde-frameworks/ki18n-6.31.0:6 >=kde-frameworks/kparts-6.31.0:6 >=kde-frameworks/kservice-6.31.0:6 >=kde-frameworks/ktexteditor-6.31.0:6 >=kde-frameworks/kwidgetsaddons-6.31.0:6 >=kde-frameworks/kxmlgui-6.31.0:6 >=kde-frameworks/threadweaver-6.31.0:6 dev-python/pycodestyle[python_targets_python3_14(-)] || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libKDevPlatformDebugger.so.67 libKDevPlatformInterfaces.so.67 libKDevPlatformLanguage.so.67 libKDevPlatformOutputView.so.67 libKDevPlatformSerialization.so.67 libKDevPlatformUtil.so.67 libKF6ConfigCore.so.6 libKF6CoreAddons.so.6 libKF6I18n.so.6 libKF6Parts.so.6 libKF6TextEditor.so.6 libKF6ThreadWeaver.so.6 libKF6WidgetsAddons.so.6 libKF6XmlGui.so.6 libQt6Core.so.6 libQt6Gui.so.6 libQt6Network.so.6 libQt6Widgets.so.6 libc.so.6 libpython3.14.so.1.0 libstdc++.so.6
+RESTRICT: test test
+SHA1: fbbec2b8b9da11170b933b5a1606d12697aea3a2
+SHA512: b4ed2627bd006b13d23ce48c212756a54d796ea83759064fb8cea642c9385cbb8509e2c2d2af1df0161452750a6d94d1fa29d92e60120bb60583c193513e7291
+SIZE: 2160640
+SLOT: 6
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_single_target_python3_14
+MTIME: 1796982804
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.27.0:*
 BUILD_ID: 1
 BUILD_TIME: 1793983775
@@ -26136,6 +26162,30 @@ SHA1: d36040d90e9cb99bc1a3b2e9431f6f9cc35c7ffa
 SIZE: 563200
 USE: abi_x86_64 amd64 elibc_glibc handbook kernel_linux
 MTIME: 1793977621
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: media-gfx/povray app-alternatives/ninja >=dev-build/cmake-3.28.5 >=kde-frameworks/kdoctools-6.31.0:6 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.31.0:*
+BLAKE2B: c98dbf3f62a1ab3d0129d877a46b60f72c05faff43d4d4a87af862485dc8756a3a1b5fee76e427fab88d3d34d59cedbfc89f917170fde3ee70548897322ca12e
+BUILD_ID: 1
+BUILD_TIME: 1796982812
+CPV: games-puzzle/skladnik-26.12.0
+DEFINED_PHASES: compile configure info install nofetch postinst postrm preinst prepare test unpack
+DEPEND: >=dev-qt/qtbase-6.11.2:6[gui,widgets] >=kde-apps/libkdegames-26.12.0:6 >=kde-frameworks/kconfig-6.31.0:6 >=kde-frameworks/kconfigwidgets-6.31.0:6 >=kde-frameworks/kcoreaddons-6.31.0:6 >=kde-frameworks/kcrash-6.31.0:6 >=kde-frameworks/kdbusaddons-6.31.0:6 >=kde-frameworks/ki18n-6.31.0:6 >=kde-frameworks/kio-6.31.0:6 >=kde-frameworks/kwidgetsaddons-6.31.0:6 >=kde-frameworks/kxmlgui-6.31.0:6 dev-qt/qtbase:6
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: debug +handbook
+KEYWORDS: ~amd64 ~arm64 ~riscv ~x86
+LICENSE: GPL-2
+MD5: 94f65585096e9d1f92c8e89adbe48dfc
+PATH: pkgs-games-puzzle/skladnik-26.12.0-1.gpkg.tar
+RDEPEND: >=dev-qt/qtbase-6.11.2:6[gui,widgets] >=kde-apps/libkdegames-26.12.0:6 >=kde-frameworks/kconfig-6.31.0:6 >=kde-frameworks/kconfigwidgets-6.31.0:6 >=kde-frameworks/kcoreaddons-6.31.0:6 >=kde-frameworks/kcrash-6.31.0:6 >=kde-frameworks/kdbusaddons-6.31.0:6 >=kde-frameworks/ki18n-6.31.0:6 >=kde-frameworks/kio-6.31.0:6 >=kde-frameworks/kwidgetsaddons-6.31.0:6 >=kde-frameworks/kxmlgui-6.31.0:6 || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libKDEGames6.so.6 libKF6ConfigCore.so.6 libKF6ConfigWidgets.so.6 libKF6CoreAddons.so.6 libKF6Crash.so.6 libKF6DBusAddons.so.6 libKF6I18n.so.6 libKF6KIOCore.so.6 libKF6WidgetsAddons.so.6 libKF6XmlGui.so.6 libQt6Core.so.6 libQt6Gui.so.6 libQt6Widgets.so.6 libc.so.6 libstdc++.so.6
+SHA1: 835e397f572f32eadc38b4432245e90876e78370
+SHA512: e0feaa733a172ef9e6777e6710c627cda3be0d541b98ff86b05aab7d02c3c1191cdcd04c64cb08ea473d65366a394c9ab6059e1b9c313eb5542ba3d8486df9b3
+SIZE: 573440
+USE: abi_x86_64 amd64 elibc_glibc handbook kernel_linux
+MTIME: 1796982813
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -28781,6 +28831,26 @@ MTIME: 1793981346
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BLAKE2B: e13ffbfdfcfc63f4d54716d2c335cf285230e58e7ac7ca5a224b2eaaedf64ea478ed1273660eb3191f48a8a2abde43396281d71e2d61e9c11c2c425da17069b2
+BUILD_ID: 1
+BUILD_TIME: 1796982584
+CPV: kde-apps/kdecore-meta-26.12.0
+DEFINED_PHASES: -
+EAPI: 9
+IUSE: +share +webengine
+KEYWORDS: ~amd64 ~arm64 ~loong ~ppc64 ~x86
+LICENSE: metapackage
+MD5: 66283f5039978d940e41715dc2e87232
+PATH: pkgs-kde-apps/kdecore-meta-26.12.0-1.gpkg.tar
+RDEPEND: >=kde-apps/dolphin-26.12.0:* >=kde-apps/kdialog-26.12.0:* >=kde-apps/keditbookmarks-26.12.0:* >=kde-apps/kfind-26.12.0:* >=kde-apps/konsole-26.12.0:* >=kde-apps/kwrite-26.12.0:* >=kde-apps/khelpcenter-26.12.0:* || ( >=www-client/falkon-26.12.0 >=kde-apps/konqueror-26.12.0:* ) kde-frameworks/purpose:6
+SHA1: a780edb132ef2dea2636e86c267105ff7ea6edd8
+SHA512: 4d4cbbcf35915a03d9d196d40bd4c81801d4bd05cdc51c2b1871013cd6e4f55a1c3b87d99206099b5993157f0c30f7507c6078dbc74ca66347ae0ef68e904318
+SIZE: 20480
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux share webengine
+MTIME: 1796982585
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: dev-qt/qtbase:6 >=kde-frameworks/extra-cmake-modules-6.0:0 app-alternatives/ninja >=dev-build/cmake-3.28.5
 BUILD_ID: 1
 BUILD_TIME: 1793952770
@@ -28838,6 +28908,26 @@ MTIME: 1793983705
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BLAKE2B: eb3be6ae701b322d576fbc9c97cfdbba2f81365f29e3e726cf1fffccb1bd77e5c08926d7225cd9e3d599a1abed94983628a73e4dcf0a683cf4e6e238282b05e1
+BUILD_ID: 1
+BUILD_TIME: 1796982823
+CPV: kde-apps/kdeedu-meta-26.12.0
+DEFINED_PHASES: -
+EAPI: 9
+IUSE: +webengine
+KEYWORDS: ~amd64 ~arm64
+LICENSE: metapackage
+MD5: c6924b4d51892f9f4c7c0c877c301c5b
+PATH: pkgs-kde-apps/kdeedu-meta-26.12.0-1.gpkg.tar
+RDEPEND: >=kde-apps/analitza-26.12.0:* >=kde-apps/artikulate-26.12.0:* >=kde-apps/blinken-26.12.0:* >=kde-apps/cantor-26.12.0:* >=kde-apps/kalzium-26.12.0:* >=kde-apps/kanagram-26.12.0:* >=kde-apps/kbruch-26.12.0:* >=kde-apps/kdeedu-data-26.12.0:* >=kde-apps/kgeography-26.12.0:* >=kde-apps/khangman-26.12.0:* >=kde-apps/kig-26.12.0:* >=kde-apps/kiten-26.12.0:* >=kde-apps/klettres-26.12.0:* >=kde-apps/kmplot-26.12.0:* >=kde-apps/kqtquickcharts-26.12.0:* >=kde-apps/ktouch-26.12.0:* >=kde-apps/kturtle-26.12.0:* >=kde-apps/kwordquiz-26.12.0:* >=kde-apps/libkeduvocdocument-26.12.0:* >=kde-apps/marble-26.12.0:* >=kde-apps/minuet-26.12.0:* >=kde-apps/rocs-26.12.0:* >=kde-apps/step-26.12.0:* >=kde-apps/kalgebra-26.12.0:* >=kde-apps/parley-26.12.0:*
+SHA1: 2cda92b7fbf07b274dd384b43e77505ec9508de7
+SHA512: 1dd35f3af710e7f1f72235cfad0e2d2899279a1135f6d71320ac2b11b610c8936df76804f51698e3f2f9cb4c92a08d80da828591eb4c8298a7caaee40aae0dbb
+SIZE: 20480
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux webengine
+MTIME: 1796982824
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BUILD_ID: 1
 BUILD_TIME: 1793981347
 CPV: kde-apps/kdegames-meta-26.08.3
@@ -28853,6 +28943,26 @@ SHA1: 99987b3b89b8b9e93007646cd5f7b38525a53b67
 SIZE: 20480
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux opengl
 MTIME: 1793981348
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BLAKE2B: 12b3b15a322704b31b11ea62bdefecdabb848cfdf9836191bebd7a42a2033ec652e818c8ec6d746d12dc4dac70518cd4bc6c7368487c82595d9c66a9cb1fbdcf
+BUILD_ID: 1
+BUILD_TIME: 1796982825
+CPV: kde-apps/kdegames-meta-26.12.0
+DEFINED_PHASES: -
+EAPI: 9
+IUSE: opengl python
+KEYWORDS: ~amd64 ~arm64 ~riscv ~x86
+LICENSE: metapackage
+MD5: d8e71d99e1980c7e3090b36504c83ea5
+PATH: pkgs-kde-apps/kdegames-meta-26.12.0-1.gpkg.tar
+RDEPEND: >=games-puzzle/skladnik-26.12.0 >=kde-apps/bomber-26.12.0:* >=kde-apps/bovo-26.12.0:* >=kde-apps/granatier-26.12.0:* >=kde-apps/kapman-26.12.0:* >=kde-apps/katomic-26.12.0:* >=kde-apps/kblackbox-26.12.0:* >=kde-apps/kblocks-26.12.0:* >=kde-apps/kbounce-26.12.0:* >=kde-apps/kbreakout-26.12.0:* >=kde-apps/kdiamond-26.12.0:* >=kde-apps/kfourinline-26.12.0:* >=kde-apps/kgoldrunner-26.12.0:* >=kde-apps/kigo-26.12.0:* >=kde-apps/killbots-26.12.0:* >=kde-apps/kiriki-26.12.0:* >=kde-apps/kjumpingcube-26.12.0:* >=kde-apps/klickety-26.12.0:* >=kde-apps/klines-26.12.0:* >=kde-apps/kmahjongg-26.12.0:* >=kde-apps/kmines-26.12.0:* >=kde-apps/knavalbattle-26.12.0:* >=kde-apps/knetwalk-26.12.0:* >=kde-apps/knights-26.12.0:* >=kde-apps/kolf-26.12.0:* >=kde-apps/kollision-26.12.0:* >=kde-apps/konquest-26.12.0:* >=kde-apps/kpat-26.12.0:* >=kde-apps/kreversi-26.12.0:* >=kde-apps/kshisen-26.12.0:* >=kde-apps/ksirk-26.12.0:* >=kde-apps/ksnakeduel-26.12.0:* >=kde-apps/kspaceduel-26.12.0:* >=kde-apps/ksquares-26.12.0:* >=kde-apps/ktuberling-26.12.0:* >=kde-apps/libkdegames-26.12.0:* >=kde-apps/libkmahjongg-26.12.0:* >=kde-apps/lskat-26.12.0:* >=kde-apps/palapeli-26.12.0:* >=kde-apps/picmi-26.12.0:* >=kde-apps/ksudoku-26.12.0:* >=kde-apps/kubrick-26.12.0:*
+SHA1: 855b602e997df357bb4e1b7d593a88765fbd351e
+SHA512: 7d85d0908046a227a0dbbee7e8c15841a4327aa8c6c8fab25846288b2498a94900a157c29c9a5b5122807feaa419169acc2ff1d3e53ba391fae66cc36c42644f
+SIZE: 20480
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux opengl
+MTIME: 1796982825
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -29096,6 +29206,26 @@ SHA1: 48c0608c28070c62954407b5409d80d1fe927cc5
 SIZE: 20480
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux kwallet plasma webengine
 MTIME: 1793983417
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BLAKE2B: 480b7444c4acfbee73b181aba061db7c80aa0452bca8d645e091cd159c91c82686d3fdba335ce310eaf8655100ce99578bda8b587fb36c3e64f369510a7d7664
+BUILD_ID: 1
+BUILD_TIME: 1796982822
+CPV: kde-apps/kdeutils-meta-26.12.0
+DEFINED_PHASES: -
+EAPI: 9
+IUSE: 7zip gpg kwallet lrz plasma rar +webengine
+KEYWORDS: ~amd64 ~arm64 ~ppc64 ~x86
+LICENSE: metapackage
+MD5: 408a80e23b4bc4b41773a81dd0cc6d40
+PATH: pkgs-kde-apps/kdeutils-meta-26.12.0-1.gpkg.tar
+RDEPEND: >=app-cdr/dolphin-plugins-mountiso-26.12.0:* >=app-cdr/isoimagewriter-26.12.0:* >=app-crypt/keepsecret-26.12.0:* >=app-crypt/keysmith-26.12.0 >=app-misc/francis-26.12.0 >=dev-libs/kweathercore-26.12.0:* >=kde-apps/ark-26.12.0:* >=kde-apps/filelight-26.12.0:* >=kde-apps/kate-26.12.0:* >=kde-apps/kbackup-26.12.0:* >=kde-apps/kcalc-26.12.0:* >=kde-apps/kcharselect-26.12.0:* >=kde-apps/kdebugsettings-26.12.0:* >=kde-apps/kdf-26.12.0:* >=kde-apps/kteatime-26.12.0:* >=kde-apps/ktimer-26.12.0:* >=kde-apps/sweeper-26.12.0:* >=kde-apps/yakuake-26.12.0:* >=kde-misc/kweather-26.12.0:* >=kde-misc/markdownpart-26.12.0:* >=sys-block/partitionmanager-26.12.0:* >=sys-libs/kpmcore-26.12.0:* >=kde-apps/kwalletmanager-26.12.0:* >=kde-misc/kclock-26.12.0 >=app-editors/ghostwriter-26.12.0 >=kde-apps/kimagemapeditor-26.12.0:*
+SHA1: 0f9d2096973af49a9901b43589a5708f4a0f5d20
+SHA512: 73d832595f89632734edcf9b2c8a4049ca3899aa2ba1bd70f63537f751adc5d583bc63982abf7ce31e49d4bbf3836c0e22613926a81b5b1bcb568e6eda76a4d0
+SIZE: 20480
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux kwallet plasma webengine
+MTIME: 1796982822
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -32638,6 +32768,32 @@ SIZE: 31979520
 SLOT: 6
 USE: abi_x86_64 amd64 elibc_glibc handbook kernel_linux
 MTIME: 1793983527
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: virtual/pkgconfig app-alternatives/ninja >=dev-build/cmake-3.28.5 >=kde-frameworks/kdoctools-6.31.0:6 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.31.0:*
+BLAKE2B: f28eea1f714cb8ed3883d944fa0ebce1bab05635ba12e6837cd2430738ca99128d83a4ebfa4343333b7348c81cab6fd3efc9e45813bbba2e9bb5888cb7826bd4
+BUILD_ID: 1
+BUILD_TIME: 1796982774
+CPV: kde-apps/minuet-26.12.0
+DEFINED_PHASES: compile configure info install nofetch postinst postrm preinst prepare test unpack
+DEPEND: dev-libs/kirigami-addons:6 >=dev-qt/qtbase-6.11.2:6[gui] >=dev-qt/qtdeclarative-6.11.2:6 >=dev-qt/qtmultimedia-6.11.2:6 >=dev-qt/qtsvg-6.11.2:6 >=kde-frameworks/kcoreaddons-6.31.0:6 >=kde-frameworks/kcrash-6.31.0:6 >=kde-frameworks/kirigami-6.31.0:6 >=kde-frameworks/ki18n-6.31.0:6 >=kde-frameworks/qqc2-desktop-style-6.31.0:6 media-libs/aubio:0/5= >=media-sound/fluidsynth-2.5.3:0/3= dev-qt/qtbase:6
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: debug +handbook
+KEYWORDS: ~amd64 ~arm64 ~riscv ~x86
+LICENSE: GPL-2
+MD5: aebbe6c95e2fe6bb1c6747729e00bb91
+PATH: pkgs-kde-apps/minuet-26.12.0-1.gpkg.tar
+PROVIDES: x86_64: libminuetinterfaces.so.0.3.0 minuetaubiomicrophoneinputcontroller.so minuetfluidsynthsoundcontroller.so
+RDEPEND: dev-libs/kirigami-addons:6 >=dev-qt/qtbase-6.11.2:6[gui] >=dev-qt/qtdeclarative-6.11.2:6 >=dev-qt/qtmultimedia-6.11.2:6 >=dev-qt/qtsvg-6.11.2:6 >=kde-frameworks/kcoreaddons-6.31.0:6 >=kde-frameworks/kcrash-6.31.0:6 >=kde-frameworks/kirigami-6.31.0:6 >=kde-frameworks/ki18n-6.31.0:6 >=kde-frameworks/qqc2-desktop-style-6.31.0:6 media-libs/aubio:0/5= >=media-sound/fluidsynth-2.5.3:0/3= || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 !kde-apps/minuet:5 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libKF6CoreAddons.so.6 libKF6Crash.so.6 libKF6I18n.so.6 libKF6I18nQml.so.6 libQt6Core.so.6 libQt6Gui.so.6 libQt6Multimedia.so.6 libQt6Qml.so.6 libQt6QuickControls2.so.6 libaubio.so.5 libc.so.6 libfluidsynth.so.3 libgcc_s.so.1 libm.so.6 libstdc++.so.6
+SHA1: 2b4576b83b7082e13dfcb1363802acd24470d35e
+SHA512: 38697e47985312b7a4d5001c248710f1265fa76283764ffbabc0e7c2b51957bada9b817fccdbdc7489ed15363daae1348941c55de05ec66e4b30dd1880aa4dc2
+SIZE: 32051200
+SLOT: 6
+USE: abi_x86_64 amd64 elibc_glibc handbook kernel_linux
+MTIME: 1796982776
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
