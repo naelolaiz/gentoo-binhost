@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1797053894
-PACKAGES: 2659
+TIMESTAMP: 1797054206
+PACKAGES: 2663
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -35344,6 +35344,32 @@ MTIME: 1794634095
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: >=dev-qt/qttools-6.10.1:6[linguist] app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.33:*
+BLAKE2B: 69c3c6463f57db283f1da078719fb872bcce90dc16ea5f3d1989d595853d47e22b151c732fe9c517e3171c795db7f0f8626a535cbbe67330d529a3e3c3f1bbd3
+BUILD_ID: 1
+BUILD_TIME: 1797054039
+CPV: kde-frameworks/kdnssd-6.33.0
+DEFINED_PHASES: compile configure info install nofetch prepare test unpack
+DEPEND: >=dev-qt/qtbase-6.10.1:6[network] >=dev-qt/qtbase-6.10.1:6[dbus] net-dns/avahi[mdnsresponder-compat] dev-qt/qtbase:6
+EAPI: 8
+IUSE: minimal debug test
+KEYWORDS: ~amd64 ~arm64 ~ppc64 ~riscv ~x86
+LICENSE: LGPL-2+
+MD5: c71fd01dafe7600154a989db3e0c5854
+PATH: pkgs-kde-frameworks/kdnssd-6.33.0-1.gpkg.tar
+PROVIDES: x86_64: libKF6DNSSD.so.6
+RDEPEND: >=dev-qt/qtbase-6.10.1:6[network] >=dev-qt/qtbase-6.10.1:6[dbus] net-dns/avahi[mdnsresponder-compat] sys-auth/nss-mdns >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libQt6Core.so.6 libQt6DBus.so.6 libQt6Network.so.6 libc.so.6 libstdc++.so.6
+RESTRICT: test
+SHA1: 29d60fba1b437115fb7e07bcbf7be8f280776504
+SHA512: b1c1add157a7f7d8c40d06dedb2b3fd1e3cea759767ee53c318582c0989b72931f3e06a73e7916452136d5b5cada78c51a0189e6fef7d976c579a2f93a3054ef
+SIZE: 143360
+SLOT: 6/6.33
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1797054040
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: dev-lang/perl dev-perl/URI >=kde-frameworks/ki18n-6.31:6 app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.31:*
 BUILD_ID: 1
 BUILD_TIME: 1791608399
@@ -36001,6 +36027,33 @@ SIZE: 849920
 SLOT: 6/6.32
 USE: abi_x86_64 amd64 avif elibc_glibc heif jpeg2k jpegxl kernel_linux openexr raw
 MTIME: 1796962727
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.33:*
+BLAKE2B: 2c22e4c0f9cb4910b39cb8edbca85e9cf2ec216e6ddc5cb6277c0db4add81ba9ed055de5dca48eac6f474358db3781fd8dc77481e0997e1074b341e93c4299f7
+BUILD_ID: 1
+BUILD_TIME: 1797054090
+CPV: kde-frameworks/kimageformats-6.33.0
+DEFINED_PHASES: compile configure info install nofetch prepare test unpack
+DEPEND: >=dev-qt/qtbase-6.10.1:6[gui] =kde-frameworks/karchive-6.33*:6 >=media-libs/libavif-1:0/16.4=[aom] >=media-libs/libheif-1.19.7:0/1.23=[de265,x265] media-libs/openjpeg:2/7= >=media-libs/libjxl-0.9.4:0/0.13= >=media-libs/openexr-3:0/32= media-libs/libraw:0/0.22.3= dev-qt/qtbase:6
+EAPI: 8
+IUSE: avif eps heif jpeg2k jpegxl openexr raw debug test
+KEYWORDS: ~amd64 ~arm64 ~loong ~ppc64 ~riscv ~x86
+LICENSE: LGPL-2+
+MD5: 0bdf4eaa4b1473a3e1065ed6628aac30
+PATH: pkgs-kde-frameworks/kimageformats-6.33.0-1.gpkg.tar
+PROVIDES: x86_64: kimg_ani.so kimg_avif.so kimg_dds.so kimg_exr.so kimg_ff.so kimg_hdr.so kimg_heif.so kimg_iff.so kimg_jp2.so kimg_jxl.so kimg_kra.so kimg_pcx.so kimg_pfm.so kimg_pic.so kimg_psd.so kimg_pxr.so kimg_qoi.so kimg_ras.so kimg_raw.so kimg_rgb.so kimg_sct.so kimg_tga.so kimg_tim.so kimg_xcf.so
+RDEPEND: >=dev-qt/qtbase-6.10.1:6[gui] =kde-frameworks/karchive-6.33*:6 >=media-libs/libavif-1:0/16.4=[aom] >=media-libs/libheif-1.19.7:0/1.23=[de265,x265] media-libs/openjpeg:2/7= >=media-libs/libjxl-0.9.4:0/0.13= >=media-libs/openexr-3:0/32= media-libs/libraw:0/0.22.3= >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+REPO_REVISIONS: {"gentoo": "482c97e70d47f3b37eb7daf437f323734e235f77"}
+REQUIRES: x86_64: libIex-3_3.so.32 libKF6Archive.so.6 libOpenEXR-3_3.so.32 libQt6Core.so.6 libQt6Gui.so.6 libavif.so.16 libc.so.6 libgcc_s.so.1 libheif.so.1 libjxl.so.0.13 libjxl_cms.so.0.13 libjxl_threads.so.0.13 libm.so.6 libopenjp2.so.7 libraw.so.25 libstdc++.so.6
+RESTRICT: test
+SHA1: 2eda203bbb781c7c1889bd168bf8924cf2fdea2b
+SHA512: 540f05cf22f22eeb8e46e0b5168d5c18dd416fb0416ac1c42cabaec7f387fe50c1889c39eb929fe817fe88e52553dd1b6d01ab11ec431bce9791b7370256f79e
+SIZE: 849920
+SLOT: 6/6.33
+USE: abi_x86_64 amd64 avif elibc_glibc heif jpeg2k jpegxl kernel_linux openexr raw
+MTIME: 1797054090
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -36829,6 +36882,32 @@ SIZE: 266240
 SLOT: 6/6.32
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1794634127
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.33:*
+BLAKE2B: 0e5f0d8aac16da231389869ff5a0e15e6c0a81cfc1dee5b1b22e3293677c9872a850ed51bdd8105a2c831292391c3d01d3e990a72499ac83c22462b5149a35ef
+BUILD_ID: 1
+BUILD_TIME: 1797053925
+CPV: kde-frameworks/kpeople-6.33.0
+DEFINED_PHASES: compile configure info install nofetch prepare test unpack
+DEPEND: >=dev-qt/qtbase-6.10.1:6[dbus,gui,sql,widgets] >=dev-qt/qtdeclarative-6.10.1:6 =kde-frameworks/kconfig-6.33*:6 =kde-frameworks/kcontacts-6.33*:6 =kde-frameworks/kcoreaddons-6.33*:6 =kde-frameworks/ki18n-6.33*:6 =kde-frameworks/kitemviews-6.33*:6 =kde-frameworks/kwidgetsaddons-6.33*:6 dev-qt/qtbase:6
+EAPI: 8
+IUSE: test debug test
+KEYWORDS: ~amd64 ~arm64 ~ppc64 ~riscv ~x86
+LICENSE: LGPL-2.1
+MD5: 1f6394b8a2ef11491bfdf67437a89dd4
+PATH: pkgs-kde-frameworks/kpeople-6.33.0-1.gpkg.tar
+PROVIDES: x86_64: KPeopleVCard.so libKF6People.so.6 libKF6PeopleBackend.so.6 libKF6PeopleDeclarative.so libKF6PeopleWidgets.so.6
+RDEPEND: >=dev-qt/qtbase-6.10.1:6[dbus,gui,sql,widgets] >=dev-qt/qtdeclarative-6.10.1:6 =kde-frameworks/kconfig-6.33*:6 =kde-frameworks/kcontacts-6.33*:6 =kde-frameworks/kcoreaddons-6.33*:6 =kde-frameworks/ki18n-6.33*:6 =kde-frameworks/kitemviews-6.33*:6 =kde-frameworks/kwidgetsaddons-6.33*:6 >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libKF6Contacts.so.6 libKF6CoreAddons.so.6 libKF6I18n.so.6 libKF6ItemViews.so.6 libKF6WidgetsAddons.so.6 libQt6Core.so.6 libQt6DBus.so.6 libQt6Gui.so.6 libQt6Qml.so.6 libQt6Quick.so.6 libQt6Sql.so.6 libQt6Widgets.so.6 libc.so.6 libstdc++.so.6
+RESTRICT: test test
+SHA1: d9ea16e501fffc934e8f93cbadbce9be67fd6f32
+SHA512: 4edd15cfd2ff567377217c3573dd9107d427f6ded708340ffe7d07f001e418040157d6a62195bc7aabf413dad9235d70a000843f6407a284412c907cd168d158
+SIZE: 266240
+SLOT: 6/6.33
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1797053925
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -38390,6 +38469,33 @@ SIZE: 491520
 SLOT: 6/6.32
 USE: abi_x86_64 amd64 bluetooth elibc_glibc kernel_linux
 MTIME: 1794634283
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.33:*
+BLAKE2B: d85f588a8f3ca97f572e107981d96cf0beeea8316457fe6148f2291e88c5d666851e551c9d644791ea04771278ad1ab079ae5169351bf0acfb7769d28e234efe
+BUILD_ID: 1
+BUILD_TIME: 1797053973
+CPV: kde-frameworks/purpose-6.33.0
+DEFINED_PHASES: compile configure info install nofetch postinst postrm preinst prepare test unpack
+DEPEND: >=dev-qt/qtbase-6.10.1:6[gui,network,widgets] >=dev-qt/qtdeclarative-6.10.1:6 =kde-frameworks/kconfig-6.33*:6 =kde-frameworks/kcoreaddons-6.33*:6 =kde-frameworks/ki18n-6.33*:6 =kde-frameworks/kio-6.33*:6 =kde-frameworks/kirigami-6.33*:6 =kde-frameworks/knotifications-6.33*:6 =kde-frameworks/kservice-6.33*:6 =kde-frameworks/prison-6.33*:6 dev-qt/qtbase:6
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: bluetooth webengine debug test
+KEYWORDS: ~amd64 ~arm64 ~loong ~ppc64 ~riscv ~x86
+LICENSE: LGPL-2.1+
+MD5: e8c12f31bb4073cc88f89a52ab79c35e
+PATH: pkgs-kde-frameworks/purpose-6.33.0-1.gpkg.tar
+PROVIDES: x86_64: barcodeplugin.so bluetoothplugin.so clipboardplugin.so emailplugin.so imgurplugin.so kdeconnectsmsplugin.so libKF6Purpose.so.6 libKF6PurposeWidgets.so.6 libKF6PurposeWidgetsplugin.so libphabricatorquickplugin.so libpurposequickplugin.so librbpurposequickplugin.so phabricatorplugin.so reviewboardplugin.so saveasplugin.so sharefileitemaction.so telegramplugin.so
+RDEPEND: >=dev-qt/qtbase-6.10.1:6[gui,network,widgets] >=dev-qt/qtdeclarative-6.10.1:6 =kde-frameworks/kconfig-6.33*:6 =kde-frameworks/kcoreaddons-6.33*:6 =kde-frameworks/ki18n-6.33*:6 =kde-frameworks/kio-6.33*:6 =kde-frameworks/kirigami-6.33*:6 =kde-frameworks/knotifications-6.33*:6 =kde-frameworks/kservice-6.33*:6 =kde-frameworks/prison-6.33*:6 =kde-frameworks/kcmutils-6.33*:6 =kde-frameworks/kitemmodels-6.33*:6 =kde-frameworks/prison-6.33*:6[qml] =kde-frameworks/bluez-qt-6.33*:6 >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libKF6ConfigCore.so.6 libKF6CoreAddons.so.6 libKF6I18n.so.6 libKF6I18nQml.so.6 libKF6KIOCore.so.6 libKF6KIOGui.so.6 libKF6KIOWidgets.so.6 libKF6Notifications.so.6 libKF6Service.so.6 libQt6Core.so.6 libQt6Gui.so.6 libQt6Network.so.6 libQt6Qml.so.6 libQt6Widgets.so.6 libc.so.6 libstdc++.so.6
+RESTRICT: test test
+SHA1: 476d48b508355f06ff5b5ef1868441a76133f931
+SHA512: 62451f75ff48e5c5c2c7524041860ffc66cf327d8ff0fe8d1ff1b0d6db2f45ce5061479e3d16d06ddf6f7a97e7172af0f406088d0947e839ef86b0eb548ad043
+SIZE: 491520
+SLOT: 6/6.33
+USE: abi_x86_64 amd64 bluetooth elibc_glibc kernel_linux
+MTIME: 1797053974
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
