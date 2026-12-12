@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1797048634
-PACKAGES: 2613
+TIMESTAMP: 1797048946
+PACKAGES: 2617
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -34061,6 +34061,31 @@ MTIME: 1794629179
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: >=dev-qt/qttools-6.10.1:6[linguist] app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.33:*
+BUILD_ID: 1
+BUILD_TIME: 1797048872
+CPV: kde-frameworks/kbookmarks-6.33.0
+DEFINED_PHASES: compile configure info install nofetch prepare test unpack
+DEPEND: >=dev-qt/qtbase-6.10.1:6[gui,widgets,xml] =kde-frameworks/kconfig-6.33*:6 =kde-frameworks/kcoreaddons-6.33*:6 =kde-frameworks/kiconthemes-6.33*:6 =kde-frameworks/kwidgetsaddons-6.33*:6 dev-qt/qtbase:6
+EAPI: 8
+IUSE: debug test
+KEYWORDS: ~amd64 ~arm64 ~loong ~ppc64 ~riscv ~x86
+LICENSE: LGPL-2+
+MD5: 5f28fc005eeacf2ec051b46afc18bfe5
+PATH: pkgs-kde-frameworks/kbookmarks-6.33.0-1.gpkg.tar
+PROVIDES: x86_64: libKF6Bookmarks.so.6 libKF6BookmarksWidgets.so.6
+RDEPEND: >=dev-qt/qtbase-6.10.1:6[gui,widgets,xml] =kde-frameworks/kconfig-6.33*:6 =kde-frameworks/kcoreaddons-6.33*:6 =kde-frameworks/kiconthemes-6.33*:6 =kde-frameworks/kwidgetsaddons-6.33*:6 >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+REPO_REVISIONS: {"gentoo": "482c97e70d47f3b37eb7daf437f323734e235f77"}
+REQUIRES: x86_64: libKF6ConfigCore.so.6 libKF6ConfigGui.so.6 libKF6CoreAddons.so.6 libKF6WidgetsAddons.so.6 libQt6Core.so.6 libQt6Gui.so.6 libQt6Widgets.so.6 libQt6Xml.so.6 libc.so.6 libstdc++.so.6
+RESTRICT: test
+SHA1: 49cc60d921c8389291cd259bc51dc4bec77f8ef5
+SIZE: 194560
+SLOT: 6/6.33
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1797048872
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: app-alternatives/yacc >=dev-qt/qttools-6.10.1:6[linguist] app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.31:*
 BUILD_ID: 1
 BUILD_TIME: 1791620022
@@ -35141,6 +35166,30 @@ MTIME: 1796079064
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: >=dev-qt/qttools-6.10.1:6[linguist] app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.33:*
+BUILD_ID: 1
+BUILD_TIME: 1797048755
+CPV: kde-frameworks/kglobalaccel-6.33.0
+DEFINED_PHASES: compile configure info install nofetch prepare test unpack
+DEPEND: >=dev-qt/qtbase-6.10.1:6[dbus,gui,widgets] >=dev-qt/qtbase-6.10.1:6/6.11.3=[X] dev-qt/qtbase:6
+EAPI: 8
+IUSE: X debug test
+KEYWORDS: ~amd64 ~arm64 ~loong ~ppc64 ~riscv ~x86
+LICENSE: LGPL-2+
+MD5: 5ccdac6ad426b8ec076fdd831dbb3bc9
+PATH: pkgs-kde-frameworks/kglobalaccel-6.33.0-1.gpkg.tar
+PROVIDES: x86_64: libKF6GlobalAccel.so.6
+RDEPEND: >=dev-qt/qtbase-6.10.1:6[dbus,gui,widgets] >=dev-qt/qtbase-6.10.1:6/6.11.3=[X] >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libQt6Core.so.6 libQt6DBus.so.6 libQt6Gui.so.6 libQt6Widgets.so.6 libc.so.6 libstdc++.so.6
+RESTRICT: test
+SHA1: 4d30fb7d89541527083346fdb74750b2cdb9ba41
+SIZE: 153600
+SLOT: 6/6.33
+USE: X abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1797048756
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: >=dev-qt/qtbase-6.10.1:6[wayland] dev-util/wayland-scanner app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.31:*
 BUILD_ID: 2
 BUILD_TIME: 1793078574
@@ -35678,6 +35727,30 @@ SIZE: 1792000
 SLOT: 6/6.32
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux openmp
 MTIME: 1796103508
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-qt/qttools-6.10.1:6[linguist] app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.33:*
+BUILD_ID: 1
+BUILD_TIME: 1797048717
+CPV: kde-frameworks/kirigami-6.33.0
+DEFINED_PHASES: compile configure info install nofetch prepare pretend setup test unpack
+DEPEND: >=dev-qt/qtbase-6.10.1:6/6.11.3=[concurrent,dbus,gui,network] >=dev-qt/qtdeclarative-6.10.1:6 >=dev-qt/qtshadertools-6.10.1:6 >=dev-qt/qtsvg-6.10.1:6 dev-qt/qtbase:6
+EAPI: 8
+IUSE: openmp debug examples test
+KEYWORDS: ~amd64 ~arm64 ~loong ~ppc64 ~riscv ~x86
+LICENSE: LGPL-2+
+MD5: c551455172813d4659a472ac4cb80178
+PATH: pkgs-kde-frameworks/kirigami-6.33.0-1.gpkg.tar
+PROVIDES: x86_64: libKirigami.so.6 libKirigamiControls.so.6 libKirigamiControlsplugin.so libKirigamiDelegates.so.6 libKirigamiDelegatesplugin.so libKirigamiDialogs.so.6 libKirigamiDialogsplugin.so libKirigamiForms.so.6 libKirigamiFormsPrivateCards.so.6 libKirigamiFormsPrivateCardsplugin.so libKirigamiFormsPrivateFlat.so.6 libKirigamiFormsPrivateFlatplugin.so libKirigamiFormsPrivateTemplates.so.6 libKirigamiFormsPrivateTemplatesplugin.so libKirigamiFormsplugin.so libKirigamiLayouts.so.6 libKirigamiLayoutsPrivate.so.6 libKirigamiLayoutsPrivateplugin.so libKirigamiLayoutsplugin.so libKirigamiPlatform.so.6 libKirigamiPlatformplugin.so libKirigamiPrimitives.so.6 libKirigamiPrimitivesplugin.so libKirigamiPrivate.so.6 libKirigamiPrivateplugin.so libKirigamiTemplates.so.6 libKirigamiTemplatesplugin.so libKirigamiplugin.so
+RDEPEND: >=dev-qt/qtbase-6.10.1:6/6.11.3=[concurrent,dbus,gui,network] >=dev-qt/qtdeclarative-6.10.1:6 >=dev-qt/qtshadertools-6.10.1:6 >=dev-qt/qtsvg-6.10.1:6 >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libQt6Core.so.6 libQt6DBus.so.6 libQt6Gui.so.6 libQt6Network.so.6 libQt6Qml.so.6 libQt6Quick.so.6 libQt6QuickControls2.so.6 libc.so.6 libgomp.so.1 libm.so.6 libstdc++.so.6
+RESTRICT: test test
+SHA1: 3cceaa91350b0fa0cac75086d211af650c80042e
+SIZE: 1812480
+SLOT: 6/6.33
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux openmp
+MTIME: 1797048717
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -37119,6 +37192,30 @@ SIZE: 942080
 SLOT: 6/6.32
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1796079085
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.33:*
+BUILD_ID: 1
+BUILD_TIME: 1797048825
+CPV: kde-frameworks/kxmlgui-6.33.0
+DEFINED_PHASES: compile configure info install nofetch prepare test unpack
+DEPEND: >=dev-qt/qtbase-6.10.1:6/6.11.3=[dbus,gui,network,ssl,widgets,xml] =kde-frameworks/kconfig-6.33*:6 =kde-frameworks/kconfigwidgets-6.33*:6 =kde-frameworks/kcoreaddons-6.33*:6 =kde-frameworks/kglobalaccel-6.33*:6 =kde-frameworks/kguiaddons-6.33*:6 =kde-frameworks/ki18n-6.33*:6 =kde-frameworks/kiconthemes-6.33*:6 =kde-frameworks/kitemviews-6.33*:6 =kde-frameworks/kwidgetsaddons-6.33*:6 dev-qt/qtbase:6
+EAPI: 8
+IUSE: debug designer test
+KEYWORDS: ~amd64 ~arm64 ~loong ~ppc64 ~riscv ~x86
+LICENSE: LGPL-2+
+MD5: 9e6faefc50141fdcc943bb5c2e50f0cb
+PATH: pkgs-kde-frameworks/kxmlgui-6.33.0-1.gpkg.tar
+PROVIDES: x86_64: libKF6XmlGui.so.6
+RDEPEND: >=dev-qt/qtbase-6.10.1:6/6.11.3=[dbus,gui,network,ssl,widgets,xml] =kde-frameworks/kconfig-6.33*:6 =kde-frameworks/kconfigwidgets-6.33*:6 =kde-frameworks/kcoreaddons-6.33*:6 =kde-frameworks/kglobalaccel-6.33*:6 =kde-frameworks/kguiaddons-6.33*:6 =kde-frameworks/ki18n-6.33*:6 =kde-frameworks/kiconthemes-6.33*:6 =kde-frameworks/kitemviews-6.33*:6 =kde-frameworks/kwidgetsaddons-6.33*:6 >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libKF6ConfigCore.so.6 libKF6ConfigGui.so.6 libKF6ConfigWidgets.so.6 libKF6CoreAddons.so.6 libKF6GlobalAccel.so.6 libKF6GuiAddons.so.6 libKF6I18n.so.6 libKF6IconThemes.so.6 libKF6IconWidgets.so.6 libKF6ItemViews.so.6 libKF6WidgetsAddons.so.6 libQt6Core.so.6 libQt6DBus.so.6 libQt6Gui.so.6 libQt6PrintSupport.so.6 libQt6Widgets.so.6 libQt6Xml.so.6 libc.so.6 libstdc++.so.6
+RESTRICT: test
+SHA1: 19241b6c16fe8917e9666c6efc2076efc4cf3622
+SIZE: 942080
+SLOT: 6/6.33
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1797048825
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
