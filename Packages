@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1797047379
-PACKAGES: 2593
+TIMESTAMP: 1797047689
+PACKAGES: 2596
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -34951,6 +34951,31 @@ MTIME: 1796078896
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: >=dev-qt/qtbase-6.10.1:6[wayland] dev-util/wayland-scanner app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.33:*
+BUILD_ID: 1
+BUILD_TIME: 1797047448
+CPV: kde-frameworks/kguiaddons-6.33.0
+DEFINED_PHASES: compile configure info install nofetch postinst postrm preinst prepare test unpack
+DEPEND: >=dev-qt/qtbase-6.10.1:6[gui] >=dev-qt/qtdeclarative-6.10.1:6 >=dev-qt/qtbase-6.10.1:6/6.11.3=[dbus] dev-libs/wayland >=dev-qt/qtbase-6.10.1:6/6.11.3=[wayland] >=dev-qt/qtbase-6.10.1:6[X] x11-libs/libX11 >=dev-libs/plasma-wayland-protocols-1.15.0 >=dev-libs/wayland-protocols-1.39 x11-base/xorg-proto x11-libs/libxcb dev-qt/qtbase:6
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: dbus wayland X debug test
+KEYWORDS: ~amd64 ~arm64 ~loong ~ppc64 ~riscv ~x86
+LICENSE: LGPL-2+
+MD5: 7a185c6890d8ed543025a741ba4a6d18
+PATH: pkgs-kde-frameworks/kguiaddons-6.33.0-1.gpkg.tar
+PROVIDES: x86_64: libKF6GuiAddons.so.6 libkguiaddonsqml.so
+RDEPEND: >=dev-qt/qtbase-6.10.1:6[gui] >=dev-qt/qtdeclarative-6.10.1:6 >=dev-qt/qtbase-6.10.1:6/6.11.3=[dbus] dev-libs/wayland >=dev-qt/qtbase-6.10.1:6/6.11.3=[wayland] >=dev-qt/qtbase-6.10.1:6[X] x11-libs/libX11 !<kde-frameworks/kguiaddons-5.116.0-r2:5[-kf6compat(-)] >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libQt6Core.so.6 libQt6DBus.so.6 libQt6Gui.so.6 libQt6Qml.so.6 libQt6WaylandClient.so.6 libX11.so.6 libc.so.6 libm.so.6 libstdc++.so.6 libwayland-client.so.0
+RESTRICT: test
+SHA1: a4206f93262d372daad774aaf6cb3e922c160ebe
+SIZE: 245760
+SLOT: 6/6.33
+USE: X abi_x86_64 amd64 dbus elibc_glibc kernel_linux wayland
+MTIME: 1797047449
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: >=dev-qt/qttools-6.10.1:6[linguist] >=sys-devel/bison-3.3.2 sys-devel/flex app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.31:*
 BUILD_ID: 1
 BUILD_TIME: 1791613649
@@ -35070,6 +35095,30 @@ SIZE: 4556800
 SLOT: 6/6.32
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_single_target_python3_14
 MTIME: 1796528756
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.33:*
+BUILD_ID: 1
+BUILD_TIME: 1797047363
+CPV: kde-frameworks/ki18n-6.33.0
+DEFINED_PHASES: compile configure info install nofetch prepare setup test unpack
+DEPEND: dev-lang/python:3.14 >=dev-qt/qtbase-6.10.1:6[widgets] >=dev-qt/qtdeclarative-6.10.1:6 sys-devel/gettext virtual/libintl dev-qt/qtbase:6
+EAPI: 8
+IUSE: debug test python_single_target_python3_12 python_single_target_python3_13 python_single_target_python3_14 python_single_target_python3_15
+KEYWORDS: ~amd64 ~arm64 ~loong ~ppc64 ~riscv ~x86
+LICENSE: LGPL-2+
+MD5: b3affa2a1760a4619877649382874202
+PATH: pkgs-kde-frameworks/ki18n-6.33.0-1.gpkg.tar
+PROVIDES: x86_64: ktranscript.so libKF6I18n.so.6 libKF6I18nLocaleData.so.6 libKF6I18nQml.so.6 libKF6I18nQmlplugin.so libki18nlocaledataqmlplugin.so
+RDEPEND: dev-lang/python:3.14 >=dev-qt/qtbase-6.10.1:6[widgets] >=dev-qt/qtdeclarative-6.10.1:6 sys-devel/gettext virtual/libintl app-text/iso-codes >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libQt6Core.so.6 libQt6Qml.so.6 libc.so.6 libstdc++.so.6
+RESTRICT: test
+SHA1: 0eb6f8e8fe1351722e1d0091befb25ddff43b7a5
+SIZE: 4556800
+SLOT: 6/6.33
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_single_target_python3_14
+MTIME: 1797047364
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -36030,6 +36079,26 @@ SIZE: 40960
 SLOT: 6
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1794627987
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 >=dev-build/cmake-3.31.9-r1 dev-qt/qtbase:6 >=kde-frameworks/extra-cmake-modules-6.22.0:*
+BUILD_ID: 1
+BUILD_TIME: 1797047455
+CPV: kde-frameworks/ksecretd-services-6.33.0
+DEFINED_PHASES: compile configure info install nofetch prepare setup test unpack
+EAPI: 8
+IUSE: systemd
+KEYWORDS: ~amd64 ~arm64 ~loong ~ppc64 ~riscv ~x86
+LICENSE: LGPL-2+
+MD5: 43444e05617de69a2957885e3a899045
+PATH: pkgs-kde-frameworks/ksecretd-services-6.33.0-1.gpkg.tar
+RDEPEND: !<kde-frameworks/kwallet-runtime-6.18.0-r1:6
+SHA1: 797162752c621bd982c4d9870e3942236309bc86
+SIZE: 40960
+SLOT: 6
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1797047456
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
