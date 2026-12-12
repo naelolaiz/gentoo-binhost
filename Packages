@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1797051439
-PACKAGES: 2646
+TIMESTAMP: 1797051748
+PACKAGES: 2648
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -33656,6 +33656,32 @@ MTIME: 1794631815
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.33:*
+BLAKE2B: bf8c3a165e85c76d3caff388fb6399a1b484cfc81d4a9a437b91b9e2e776c96ffe1caf792d492d3b5e96fabb35e9bc5e09560fbb3f502c81199555f645104961
+BUILD_ID: 1
+BUILD_TIME: 1797051391
+CPV: kde-frameworks/baloo-6.33.0
+DEFINED_PHASES: compile configure info install nofetch prepare test unpack
+DEPEND: >=dev-db/lmdb-0.9.17 >=dev-qt/qtbase-6.10.1:6[dbus,gui,widgets] >=dev-qt/qtdeclarative-6.10.1:6 =kde-frameworks/kconfig-6.33*:6 =kde-frameworks/kcoreaddons-6.33*:6 =kde-frameworks/kcrash-6.33*:6 =kde-frameworks/kdbusaddons-6.33*:6 =kde-frameworks/kfilemetadata-6.33*:6 =kde-frameworks/ki18n-6.33*:6 =kde-frameworks/kidletime-6.33*:6 =kde-frameworks/kio-6.33*:6 =kde-frameworks/solid-6.33*:6 dev-qt/qtbase:6
+EAPI: 8
+IUSE: debug test
+KEYWORDS: ~amd64 ~arm64 ~loong ~ppc64 ~riscv ~x86
+LICENSE: LGPL-2+
+MD5: 7cd11fa59f807310909d191cfeec65f1
+PATH: pkgs-kde-frameworks/baloo-6.33.0-1.gpkg.tar
+PROVIDES: x86_64: baloosearch.so baloosearchmodule.so libKF6Baloo.so.6 libKF6BalooEngine.so.6 libbaloomonitorplugin.so libbalooplugin.so tags.so timeline.so
+RDEPEND: >=dev-db/lmdb-0.9.17 >=dev-qt/qtbase-6.10.1:6[dbus,gui,widgets] >=dev-qt/qtdeclarative-6.10.1:6 =kde-frameworks/kconfig-6.33*:6 =kde-frameworks/kcoreaddons-6.33*:6 =kde-frameworks/kcrash-6.33*:6 =kde-frameworks/kdbusaddons-6.33*:6 =kde-frameworks/kfilemetadata-6.33*:6 =kde-frameworks/ki18n-6.33*:6 =kde-frameworks/kidletime-6.33*:6 =kde-frameworks/kio-6.33*:6 =kde-frameworks/solid-6.33*:6 !kde-frameworks/baloo:5[-kf6compat(-)] >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libKF6ConfigCore.so.6 libKF6CoreAddons.so.6 libKF6Crash.so.6 libKF6DBusAddons.so.6 libKF6FileMetaData.so.3 libKF6I18n.so.6 libKF6IdleTime.so.6 libKF6KIOCore.so.6 libKF6Solid.so.6 libQt6Core.so.6 libQt6DBus.so.6 libQt6Gui.so.6 libQt6Qml.so.6 libc.so.6 liblmdb.so.0 libstdc++.so.6
+RESTRICT: test test
+SHA1: 33e77f45affeb014d4e0e1cc43bfff1f7707f028
+SHA512: 2371fb9fecf2f3dacf1b208c25fb070210176fdb8ad4e4a2224870099f7e71378054925e800e64db9f3786672b0739402741d3cd9de70868d6641facabc9ace9
+SIZE: 778240
+SLOT: 6/6.33
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1797051392
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.31:*
 BUILD_ID: 1
 BUILD_TIME: 1791616981
@@ -37264,6 +37290,33 @@ SIZE: 4014080
 SLOT: 6/6.32
 USE: abi_x86_64 amd64 editorconfig elibc_glibc kernel_linux
 MTIME: 1796103958
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.33:*
+BLAKE2B: 8972392c96652395f6c4035b93ea5c8eed26a01fbf9e2cf41befcb54ef8ec2a12c57bf86115cbf76cd434c78901540ba006d53a150fbbae59cf7b9abb1fe39e6
+BUILD_ID: 1
+BUILD_TIME: 1797051647
+CPV: kde-frameworks/ktexteditor-6.33.0
+DEFINED_PHASES: compile configure info install nofetch prepare test unpack
+DEPEND: >=dev-qt/qtbase-6.10.1:6[gui,widgets] >=dev-qt/qtdeclarative-6.10.1:6 >=dev-qt/qtspeech-6.10.1:6 =kde-frameworks/karchive-6.33*:6 =kde-frameworks/kauth-6.33*:6 =kde-frameworks/kcodecs-6.33*:6 =kde-frameworks/kcolorscheme-6.33*:6 =kde-frameworks/kcompletion-6.33*:6 =kde-frameworks/kconfig-6.33*:6 =kde-frameworks/kconfigwidgets-6.33*:6 =kde-frameworks/kcoreaddons-6.33*:6 =kde-frameworks/kguiaddons-6.33*:6 =kde-frameworks/ki18n-6.33*:6 =kde-frameworks/kio-6.33*:6 =kde-frameworks/kitemviews-6.33*:6 =kde-frameworks/kjobwidgets-6.33*:6 =kde-frameworks/kparts-6.33*:6 =kde-frameworks/kwidgetsaddons-6.33*:6 =kde-frameworks/kxmlgui-6.33*:6 =kde-frameworks/sonnet-6.33*:6 =kde-frameworks/syntax-highlighting-6.33*:6 app-text/editorconfig-core-c dev-qt/qtbase:6
+EAPI: 8
+IUSE: +editorconfig debug test
+KEYWORDS: ~amd64 ~arm64 ~loong ~ppc64 ~riscv ~x86
+LICENSE: LGPL-2+
+MD5: 5175609eca9aefb4be8772c40708ba4b
+PATH: pkgs-kde-frameworks/ktexteditor-6.33.0-1.gpkg.tar
+PROVIDES: x86_64: katepart.so libKF6TextEditor.so.6
+RDEPEND: >=dev-qt/qtbase-6.10.1:6[gui,widgets] >=dev-qt/qtdeclarative-6.10.1:6 >=dev-qt/qtspeech-6.10.1:6 =kde-frameworks/karchive-6.33*:6 =kde-frameworks/kauth-6.33*:6 =kde-frameworks/kcodecs-6.33*:6 =kde-frameworks/kcolorscheme-6.33*:6 =kde-frameworks/kcompletion-6.33*:6 =kde-frameworks/kconfig-6.33*:6 =kde-frameworks/kconfigwidgets-6.33*:6 =kde-frameworks/kcoreaddons-6.33*:6 =kde-frameworks/kguiaddons-6.33*:6 =kde-frameworks/ki18n-6.33*:6 =kde-frameworks/kio-6.33*:6 =kde-frameworks/kitemviews-6.33*:6 =kde-frameworks/kjobwidgets-6.33*:6 =kde-frameworks/kparts-6.33*:6 =kde-frameworks/kwidgetsaddons-6.33*:6 =kde-frameworks/kxmlgui-6.33*:6 =kde-frameworks/sonnet-6.33*:6 =kde-frameworks/syntax-highlighting-6.33*:6 app-text/editorconfig-core-c >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+REPO_REVISIONS: {"gentoo": "482c97e70d47f3b37eb7daf437f323734e235f77"}
+REQUIRES: x86_64: libKF6Archive.so.6 libKF6AuthCore.so.6 libKF6Codecs.so.6 libKF6ColorScheme.so.6 libKF6Completion.so.6 libKF6ConfigCore.so.6 libKF6ConfigGui.so.6 libKF6ConfigWidgets.so.6 libKF6CoreAddons.so.6 libKF6GuiAddons.so.6 libKF6I18n.so.6 libKF6ItemViews.so.6 libKF6KIOCore.so.6 libKF6KIOGui.so.6 libKF6KIOWidgets.so.6 libKF6Parts.so.6 libKF6SonnetCore.so.6 libKF6SonnetUi.so.6 libKF6SyntaxHighlighting.so.6 libKF6WidgetsAddons.so.6 libKF6XmlGui.so.6 libQt6Core.so.6 libQt6Gui.so.6 libQt6PrintSupport.so.6 libQt6Qml.so.6 libQt6TextToSpeech.so.6 libQt6Widgets.so.6 libc.so.6 libeditorconfig.so.0 libm.so.6 libstdc++.so.6
+RESTRICT: test test
+SHA1: 8768e6eaba65b07cff267e903c37206962ab8cb2
+SHA512: 72b118cbfa878975a249fbf3716c33159b473bcf8788d592052f9e0cfe00ae25f4eac18e2238a1284d2a17e682c5ccae3e5efaef6df124452fe3bfef1d1c6add
+SIZE: 4014080
+SLOT: 6/6.33
+USE: abi_x86_64 amd64 editorconfig elibc_glibc kernel_linux
+MTIME: 1797051647
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
