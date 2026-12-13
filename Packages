@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1797137629
-PACKAGES: 2698
+TIMESTAMP: 1797137947
+PACKAGES: 2702
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -3182,6 +3182,30 @@ MTIME: 1795929673
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: >=dev-build/autoconf-2.71 sys-devel/gettext
+BLAKE2B: 6c48e97b29adc32a81bea02d7ac7988180676653f69a5d806a9499efccbb2fed68cd45c531461624e862ff5dfe765fdefa1d4c635c38fc70146a71d8e30cee64
+BUILD_ID: 1
+BUILD_TIME: 1797137799
+CPV: app-editors/vim-9.2.1514
+DEFINED_PHASES: compile configure install postinst postrm prepare setup test
+DEPEND: >=app-eselect/eselect-vi-1.1 >=sys-libs/ncurses-5.2-r2:0/6= virtual/libintl sys-apps/acl x11-libs/cairo >=x11-libs/pango-1.44 dev-libs/libsodium:0/26= >=sys-libs/gpm-1.19.3 ~app-editors/vim-core-9.2.1514 media-libs/libcanberra dev-libs/wayland x11-libs/libXt x11-base/xorg-proto
+EAPI: 8
+IUSE: X acl crypt cscope debug gpm images lua minimal nls pango perl python racket ruby selinux sound tcl terminal vim-pager wayland perl_features_debug perl_features_ithreads perl_features_quadmath lua_single_target_luajit lua_single_target_lua5-1 lua_single_target_lua5-3 lua_single_target_lua5-4 python_single_target_python3_12 python_single_target_python3_13 python_single_target_python3_14
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~arm64-macos ~x64-macos ~x64-solaris
+LICENSE: vim
+MD5: cf721b4fd64112749d8dceb4ea5de6d1
+PATH: pkgs-app-editors/vim-9.2.1514-1.gpkg.tar
+PDEPEND: app-vim/gentoo-syntax
+RDEPEND: >=app-eselect/eselect-vi-1.1 >=sys-libs/ncurses-5.2-r2:0/6= virtual/libintl sys-apps/acl x11-libs/cairo >=x11-libs/pango-1.44 dev-libs/libsodium:0/26= >=sys-libs/gpm-1.19.3 ~app-editors/vim-core-9.2.1514 media-libs/libcanberra dev-libs/wayland x11-libs/libXt >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libICE.so.6 libSM.so.6 libX11.so.6 libXt.so.6 libacl.so.1 libc.so.6 libcairo.so.2 libcanberra.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libgpm.so.1 libm.so.6 libpango-1.0.so.0 libpangocairo-1.0.so.0 libsodium.so.26 libtinfo.so.6 libwayland-client.so.0
+SHA1: e01644f3d45bef150785fa7cb054b5efb489a35f
+SHA512: ef9cc90accfc98e65f2e1907708c958181d1a03a6916ebb9eb4a584026f7672692bdf9784d6853eff42c2471db9996025b761fce1d2a0c06907c1aa45e2607a4
+SIZE: 2304000
+USE: X abi_x86_64 acl amd64 crypt elibc_glibc gpm kernel_linux lua_single_target_lua5-1 nls pango python_single_target_python3_14 sound wayland
+MTIME: 1797137802
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: >=dev-build/autoconf-2.71
 BUILD_ID: 1
 BUILD_TIME: 1792305695
@@ -3339,6 +3363,28 @@ SHA1: dc8c8c5235c275c2aa882c403b4043d999838fbf
 SIZE: 10956800
 USE: abi_x86_64 acl amd64 elibc_glibc kernel_linux nls
 MTIME: 1795928639
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-build/autoconf-2.71
+BLAKE2B: e982d251fd3f61b00daa2112d80b8cfad2651e937eee5481a1b8be838f3c454a036a051472ca4a1b8bb90bb4c41065227f12cf3adbefbffa48f6b70c071c4479
+BUILD_ID: 1
+BUILD_TIME: 1797137469
+CPV: app-editors/vim-core-9.2.1514
+DEFINED_PHASES: compile configure install postinst postrm prepare setup test
+DEPEND: >=sys-libs/ncurses-5.2-r2:0
+EAPI: 8
+IUSE: nls acl minimal
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~arm64-macos ~x64-macos ~x64-solaris
+LICENSE: vim
+MD5: 9667d86e48547d0417a79735af200a3f
+PATH: pkgs-app-editors/vim-core-9.2.1514-1.gpkg.tar
+RDEPEND: dev-util/xxd
+SHA1: fde5b14f4e3180147fc0cd59f9fb7c07cc52b47b
+SHA512: fb240a65a432a09bdd5ea7ea5f9e893a1d0a0ce77bb0f122d504e44051483ebec9f4570f154b85185b185ecab844c814d11095dee5b2f986edebb2ff50ee2956
+SIZE: 10977280
+USE: abi_x86_64 acl amd64 elibc_glibc kernel_linux nls
+MTIME: 1797137475
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -7542,6 +7588,29 @@ SHA1: bd0a2c2ac2760f60ff70639688461eb0f6b281e5
 SIZE: 32962560
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1794115735
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
+BLAKE2B: a2825ce409da9ee0fe3b3b497b9780959f243c6d45c8e969c2072a0ca1b3b8e2a6bbb6edb710d3f1ec46da79c1eec478955b187fc635e99c46990613620f7337
+BUILD_ID: 1
+BUILD_TIME: 1797137667
+CPV: dev-debug/valgrind-3.28.1
+DEFINED_PHASES: configure install postinst prepare test unpack
+EAPI: 8
+IUSE: mpi verify-sig
+KEYWORDS: -* ~amd64 ~arm ~arm64 ~ppc ~ppc64 ~riscv ~x86 ~x64-macos ~x64-solaris
+LICENSE: GPL-3+
+MD5: 4edbb8b91eb18d67a8dc181f5d1d74a3
+PATH: pkgs-dev-debug/valgrind-3.28.1-1.gpkg.tar
+PROVIDES: x86_32: vgpreload_core-x86-linux.so vgpreload_dhat-x86-linux.so vgpreload_drd-x86-linux.so vgpreload_helgrind-x86-linux.so vgpreload_massif-x86-linux.so vgpreload_memcheck-x86-linux.so x86_64: vgpreload_core-amd64-linux.so vgpreload_dhat-amd64-linux.so vgpreload_drd-amd64-linux.so vgpreload_helgrind-amd64-linux.so vgpreload_massif-amd64-linux.so vgpreload_memcheck-amd64-linux.so
+RDEPEND: >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_32: libc.so.6 x86_64: libc.so.6
+SHA1: 8069ed8671114053c109ce78af97e0ba6bfa2f00
+SHA512: ce1873780552ca8d364e0bce00a7788a7924d4022360bfbb8de47e0cee76ccc90baa463ec074a88989b69c14fa568c6d977b569a6190e188edf851e232970419
+SIZE: 33413120
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1797137673
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -15779,6 +15848,29 @@ SHA512: cda578fcc00e97146278c6ca9ffa31bd080f8df1c122cf74e865518f4f8268e5cc806324
 SIZE: 614400
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1797053841
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-python/hatch-fancy-pypi-readme-25.1[python_targets_python3_14(-)] dev-python/hatch-vcs[python_targets_python3_14(-)] dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/hatchling[python_targets_python3_14(-)]
+BLAKE2B: 28cb9ffef0bcfa6e08ad9b76d677fe241af07a7d9bcc7f0aac87f7b193a9a3995a5d6be1798de118533d7c534970b2b1ecfecd119569c4a6089b43f346fdc84e
+BUILD_ID: 1
+BUILD_TIME: 1797137688
+CPV: dev-python/filelock-4.5.1
+DEFINED_PHASES: compile configure install prepare test unpack
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_pypy3_12 python_targets_python3_12 python_targets_python3_13 python_targets_python3_14t python_targets_python3_14 python_targets_python3_15t python_targets_python3_15 verify-provenance
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~x64-macos
+LICENSE: MIT
+MD5: 3d08aaaf661b614e58dd37a1500c31ca
+PATH: pkgs-dev-python/filelock-4.5.1-1.gpkg.tar
+RDEPEND: dev-lang/python:3.14
+RESTRICT: test
+SHA1: e666a7648bbc01a64b07e343785097385d446c35
+SHA512: 51f9f3b1cda2fb158410163eef427f9bde13ff1462eafecbb5eb6bc8a98d70fd37c2f8a16271084a5e26f25892feba0ceb0163d9c4f1ac4f71f970ac42a9e030
+SIZE: 614400
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1797137689
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -50403,25 +50495,27 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: app-alternatives/awk virtual/pkgconfig || ( dev-lang/nasm dev-lang/yasm )
-BUILD_ID: 1
-BUILD_TIME: 1796706533
+BLAKE2B: ac4412209ec94f33818a8541876c1e29b0e7f6adb93deaa6b090d14e60bcfc0acc057c201cd57f8ffdb9b67d7562e820840932cf68ab25b87a9a8b8844f2a9a2
+BUILD_ID: 2
+BUILD_TIME: 1797137611
 CPV: media-video/ffmpeg-compat-6.1.7
 DEFINED_PHASES: compile configure install prepare pretend setup test unpack
 DEPEND: virtual/libiconv[abi_x86_64(-)] x11-libs/libX11[abi_x86_64(-)] x11-libs/libXext[abi_x86_64(-)] x11-libs/libXv[abi_x86_64(-)] x11-libs/libxcb:0/1.12=[abi_x86_64(-)] media-libs/alsa-lib[abi_x86_64(-)] app-arch/bzip2[abi_x86_64(-)] media-libs/dav1d:0/7=[abi_x86_64(-)] x11-libs/libdrm[abi_x86_64(-)] media-libs/fontconfig[abi_x86_64(-)] net-libs/gnutls:0/30.30=[abi_x86_64(-)] virtual/jack[abi_x86_64(-)] media-libs/openjpeg:2/7=[abi_x86_64(-)] media-libs/libjxl:0/0.13=[abi_x86_64(-)] media-libs/lcms:2[abi_x86_64(-)] media-libs/libass:0/9=[abi_x86_64(-)] media-libs/lilv[abi_x86_64(-)] media-libs/lv2[abi_x86_64(-)] media-libs/openal[abi_x86_64(-)] virtual/opencl[abi_x86_64(-)] media-libs/libglvnd[X,abi_x86_64(-)] media-libs/libpulse[abi_x86_64(-)] media-libs/rubberband:0/3=[abi_x86_64(-)] media-libs/libsdl2[sound(+),video(+),abi_x86_64(-)] dev-libs/glib:2[abi_x86_64(-)] >=gnome-base/librsvg-2.52:2[abi_x86_64(-)] x11-libs/cairo[abi_x86_64(-)] media-libs/libtheora:0/2=[encode,abi_x86_64(-)] media-libs/freetype:2[abi_x86_64(-)] media-libs/harfbuzz:0/6.0.0=[abi_x86_64(-)] media-libs/libv4l[abi_x86_64(-)] media-libs/libvorbis[abi_x86_64(-)] media-libs/vulkan-loader[abi_x86_64(-)] media-libs/libwebp:0/7=[abi_x86_64(-)] media-libs/x264:0/164=[abi_x86_64(-)] media-libs/x265:0/217=[abi_x86_64(-)] dev-libs/libxml2:2/16=[abi_x86_64(-)] virtual/zlib:0/1=[abi_x86_64(-)] x11-base/xorg-proto >=sys-kernel/linux-headers-6 media-libs/ladspa-sdk dev-util/opencl-headers dev-util/vulkan-headers
 EAPI: 8
-IUSE: X alsa amf amrenc amr appkit bluray bs2b bzip2 cdio chromaprint codec2 cuda-clang +dav1d +drm fdk flite +fontconfig frei0r fribidi gcrypt gme gmp +gnutls +gpl gsm iec61883 ieee1394 jack jpeg2k jpegxl kvazaar ladspa lame lcms libaom libaribb24 +libass libcaca libilbc libplacebo librtmp libsoxr lv2 lzma modplug nvenc ocr openal opencl opengl openh264 openmpt openssl opus +postproc pulseaudio qsv rabbitmq rav1e rubberband samba sdl shaderc snappy sndio sofa speex srt ssh svg svt-av1 theora +truetype twolame v4l vaapi vdpau vidstab vorbis vpx vulkan webp x264 x265 +xml xvid zeromq zimg +zlib zvbi abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64 verify-sig
+IUSE: X alsa amf amrenc amr appkit bluray bs2b bzip2 cdio chromaprint codec2 cuda-clang +dav1d +drm fdk flite +fontconfig frei0r fribidi gcrypt gme gmp +gnutls +gpl gsm iec61883 ieee1394 jack jpeg2k jpegxl kvazaar ladspa lame lcms libaom libaribb24 +libass libcaca libilbc libplacebo librtmp libsoxr lv2 lzma modplug nvenc ocr openal opencl opengl openh264 openmpt openssl opus +postproc pulseaudio qsv rabbitmq rav1e rubberband samba sdl shaderc snappy sndio sofa speex srt ssh svg svt-av1 theora +truetype twolame v4l vaapi vdpau vidstab vorbis vpx vulkan webp x264 x265 +xml xvid zeromq zimg +zlib zvbi soc abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64 verify-sig
 KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~mips ~ppc ~ppc64 ~riscv ~sparc ~x86 ~arm64-macos ~x64-macos
 LICENSE: GPL-2+
-MD5: 8b94855bb223e28e7940ebe4107d22b8
-PATH: pkgs-media-video/ffmpeg-compat-6.1.7-1.gpkg.tar
+MD5: a80d3d02e59b1d1edf3702da1b8402cb
+PATH: pkgs-media-video/ffmpeg-compat-6.1.7-2.gpkg.tar
 PROVIDES: x86_64: libavcodec.so.60 libavdevice.so.60 libavfilter.so.9 libavformat.so.60 libavutil.so.58 libpostproc.so.57 libswresample.so.4 libswscale.so.7
 RDEPEND: virtual/libiconv[abi_x86_64(-)] x11-libs/libX11[abi_x86_64(-)] x11-libs/libXext[abi_x86_64(-)] x11-libs/libXv[abi_x86_64(-)] x11-libs/libxcb:0/1.12=[abi_x86_64(-)] media-libs/alsa-lib[abi_x86_64(-)] app-arch/bzip2[abi_x86_64(-)] media-libs/dav1d:0/7=[abi_x86_64(-)] x11-libs/libdrm[abi_x86_64(-)] media-libs/fontconfig[abi_x86_64(-)] net-libs/gnutls:0/30.30=[abi_x86_64(-)] virtual/jack[abi_x86_64(-)] media-libs/openjpeg:2/7=[abi_x86_64(-)] media-libs/libjxl:0/0.13=[abi_x86_64(-)] media-libs/lcms:2[abi_x86_64(-)] media-libs/libass:0/9=[abi_x86_64(-)] media-libs/lilv[abi_x86_64(-)] media-libs/lv2[abi_x86_64(-)] media-libs/openal[abi_x86_64(-)] virtual/opencl[abi_x86_64(-)] media-libs/libglvnd[X,abi_x86_64(-)] media-libs/libpulse[abi_x86_64(-)] media-libs/rubberband:0/3=[abi_x86_64(-)] media-libs/libsdl2[sound(+),video(+),abi_x86_64(-)] dev-libs/glib:2[abi_x86_64(-)] >=gnome-base/librsvg-2.52:2[abi_x86_64(-)] x11-libs/cairo[abi_x86_64(-)] media-libs/libtheora:0/2=[encode,abi_x86_64(-)] media-libs/freetype:2[abi_x86_64(-)] media-libs/harfbuzz:0/6.0.0=[abi_x86_64(-)] media-libs/libv4l[abi_x86_64(-)] media-libs/libvorbis[abi_x86_64(-)] media-libs/vulkan-loader[abi_x86_64(-)] media-libs/libwebp:0/7=[abi_x86_64(-)] media-libs/x264:0/164=[abi_x86_64(-)] media-libs/x265:0/217=[abi_x86_64(-)] dev-libs/libxml2:2/16=[abi_x86_64(-)] virtual/zlib:0/1=[abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
 REQUIRES: x86_64: libGL.so.1 libOpenCL.so.1 libSDL2-2.0.so.0 libX11.so.6 libXext.so.6 libXv.so.1 libasound.so.2 libass.so.9 libbz2.so.1 libc.so.6 libcairo.so.2 libdav1d.so.7 libdrm.so.2 libfontconfig.so.1 libfreetype.so.6 libglib-2.0.so.0 libgnutls.so.30 libgobject-2.0.so.0 libharfbuzz.so.0 libjack.so.0 libjxl.so.0.13 libjxl_threads.so.0.13 liblcms2.so.2 liblilv-0.so.0 libm.so.6 libopenal.so.1 libopenjp2.so.7 libpulse.so.0 librsvg-2.so.2 librubberband.so.3 libtheoradec.so.2 libtheoraenc.so.2 libv4l2.so.0 libvorbis.so.0 libvorbisenc.so.2 libwebp.so.7 libwebpmux.so.3 libx264.so.164 libx265.so.217 libxcb-shape.so.0 libxcb-shm.so.0 libxcb-xfixes.so.0 libxcb.so.1 libxml2.so.16 libz.so.1
-SHA1: fa0fa4f8871d1e40a6c18ea61de34350c52bed1d
+SHA1: de3956f42099d23444f14383fec9c417db38f73e
+SHA512: 17707c212f524583b569d5e150c9a93b7b0c9f5124e761c6c7d44c8368cee906e5e0f56697be7254d9b53616e4d0ba2e50565eb9dc169a2d66ec5623b2a1701d
 SIZE: 10342400
 SLOT: 6/58.60.60
 USE: X abi_x86_64 alsa amd64 bzip2 dav1d drm elibc_glibc fontconfig gnutls gpl jack jpeg2k jpegxl kernel_linux ladspa lcms libass lv2 openal opencl opengl postproc pulseaudio rubberband sdl svg theora truetype v4l vorbis vulkan webp x264 x265 xml zlib
-MTIME: 1796706534
+MTIME: 1797137616
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
