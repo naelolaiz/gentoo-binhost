@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1797137947
-PACKAGES: 2702
+TIMESTAMP: 1797138259
+PACKAGES: 2705
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -2911,6 +2911,31 @@ SHA1: 7a70f24a91edfca540094fa92f1c5ed3e3d9f5ab
 SIZE: 2508800
 USE: abi_x86_64 acl amd64 crypt cscope elibc_glibc kernel_linux lua_single_target_lua5-1 nls pango python_single_target_python3_14 sound wayland
 MTIME: 1795931498
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-build/autoconf-2.71 virtual/pkgconfig sys-devel/gettext
+BLAKE2B: 3262b42cb325a905d3ee3d298ff149d7f567f4cc3cb373483b463a9405d3ce764a2697890c7737765d2a5e5f10a3864b799f4e881c41a1c260f73dbcc268dafc
+BUILD_ID: 1
+BUILD_TIME: 1797138188
+CPV: app-editors/gvim-9.2.1514
+DEFINED_PHASES: compile configure install postinst postrm prepare setup test
+DEPEND: ~app-editors/vim-core-9.2.1514 >=app-eselect/eselect-vi-1.1 >=sys-libs/ncurses-5.2-r2:0/6= sys-apps/acl x11-libs/libICE x11-libs/libSM x11-libs/libXext x11-libs/libXt x11-libs/gtk+:3[X] x11-libs/libXft x11-libs/cairo >=x11-libs/pango-1.44 dev-libs/libsodium:0/26= dev-util/cscope virtual/libintl media-libs/libcanberra dev-libs/wayland x11-base/xorg-proto
+EAPI: 8
+IUSE: acl crypt cscope debug gtk4 images lua minimal motif netbeans nls +pango perl python racket ruby selinux session sound tcl wayland perl_features_debug perl_features_ithreads perl_features_quadmath lua_single_target_luajit lua_single_target_lua5-1 lua_single_target_lua5-3 lua_single_target_lua5-4 python_single_target_python3_12 python_single_target_python3_13 python_single_target_python3_14
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~arm64-macos ~x64-macos ~x64-solaris
+LICENSE: vim
+MD5: 09a0dd0d5ad2a66c7d675f425e30a1c4
+PATH: pkgs-app-editors/gvim-9.2.1514-1.gpkg.tar
+PDEPEND: app-vim/gentoo-syntax
+RDEPEND: ~app-editors/vim-core-9.2.1514 >=app-eselect/eselect-vi-1.1 >=sys-libs/ncurses-5.2-r2:0/6= sys-apps/acl x11-libs/libICE x11-libs/libSM x11-libs/libXext x11-libs/libXt x11-libs/gtk+:3[X] x11-libs/libXft x11-libs/cairo >=x11-libs/pango-1.44 dev-libs/libsodium:0/26= dev-util/cscope virtual/libintl media-libs/libcanberra dev-libs/wayland >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libX11.so.6 libXt.so.6 libacl.so.1 libc.so.6 libcairo.so.2 libcanberra.so.0 libgdk-3.so.0 libgdk_pixbuf-2.0.so.0 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libgtk-3.so.0 libm.so.6 libpango-1.0.so.0 libpangocairo-1.0.so.0 libsodium.so.26 libtinfo.so.6 libwayland-client.so.0
+RESTRICT: test
+SHA1: 1e214d21d8951f8f8a17a2b7f2385eaca5aefd75
+SHA512: b75caefcab696e7886d4317d079854a0ca28a9755c67ab1ea02e12232bc22d586dbb506348efeecc61927d3e548515dfc9ea19fbb65935142979a55d6a606dd0
+SIZE: 2508800
+USE: abi_x86_64 acl amd64 crypt cscope elibc_glibc kernel_linux lua_single_target_lua5-1 nls pango python_single_target_python3_14 sound wayland
+MTIME: 1797138191
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -7696,6 +7721,27 @@ SHA1: b2cf93b0a43f2104d721a82d3ca013f08d9cb732
 SIZE: 40099840
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1792679172
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-arch/unzip
+BLAKE2B: 270b8ad296bc64b723ed36808ef486dc79b93ce826a7c43ec4dce893eac7b0a5b023d841c47b9964c316181ee48e3074581ebf77377631082d0d36c808f7e566
+BUILD_ID: 1
+BUILD_TIME: 1797137962
+CPV: dev-lang/deno-bin-2.9.9
+DEFINED_PHASES: compile install
+EAPI: 9
+KEYWORDS: -* ~amd64 ~arm64
+LICENSE: MIT Apache-2.0 Apache-2.0-with-LLVM-exceptions BSD-2 BSD CC0-1.0 ISC MIT MPL-2.0 openssl Unicode-3.0 Unicode-DFS-2016 ZLIB
+MD5: fbf2ee744aa1d0cb986d51f726cb2f33
+PATH: pkgs-dev-lang/deno-bin-2.9.9-1.gpkg.tar
+RDEPEND: || ( llvm-runtimes/libgcc sys-devel/gcc:* ) sys-libs/glibc >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: ld-linux-x86-64.so.2 libc.so.6 libdl.so.2 libgcc_s.so.1 libm.so.6 libpthread.so.0 librt.so.1
+SHA1: b0f7fc71d1c55f4b5ca14430a0c6ade98cf31dc1
+SHA512: 1f126e080db0dee5d538b5764ba170d6b2024aa6098d29e4a55ce71738df05fb7bad49d299ce640b80516876b18bef63e9d9deb52649680a5ba54a6e05d5447a
+SIZE: 41185280
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1797137963
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -48441,6 +48487,32 @@ SIZE: 81920
 SLOT: 1.0
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1796710709
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig || ( dev-lang/python:3.15 dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig dev-util/glib-utils
+BLAKE2B: a1d97d77285b362e81662eaf92da8e1e2d1d3f9cea176c50edaaf585abc8ce6a92e7bacda8338d2fad1ec17d3332d576498b041a69ee29afb0d644c43e750614
+BUILD_ID: 1
+BUILD_TIME: 1797138000
+CPV: media-plugins/gst-plugins-lv2-1.28.10
+DEFINED_PHASES: compile configure install setup test
+DEPEND: >=media-libs/lv2-1.14.0-r1[abi_x86_64(-)] >=media-libs/lilv-0.24.2-r2[abi_x86_64(-)] >=dev-libs/glib-2.64.0:2[abi_x86_64(-)] >=media-libs/gstreamer-1.28:1.0[abi_x86_64(-)] >=media-libs/gst-plugins-bad-1.28.10:1.0[abi_x86_64(-)]
+EAPI: 8
+IUSE: abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~amd64 ~arm ~arm64 ~ppc ~ppc64 ~x86
+LICENSE: GPL-2
+MD5: aefe14f2c41c66d70d8703d41e1d0c25
+PATH: pkgs-media-plugins/gst-plugins-lv2-1.28.10-1.gpkg.tar
+PROVIDES: x86_64: libgstlv2.so
+RDEPEND: >=media-libs/lv2-1.14.0-r1[abi_x86_64(-)] >=media-libs/lilv-0.24.2-r2[abi_x86_64(-)] >=dev-libs/glib-2.64.0:2[abi_x86_64(-)] >=media-libs/gstreamer-1.28:1.0[abi_x86_64(-)] >=media-libs/gst-plugins-bad-1.28.10:1.0[abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
+REQUIRES: x86_64: libc.so.6 libglib-2.0.so.0 libgobject-2.0.so.0 libgstaudio-1.0.so.0 libgstbase-1.0.so.0 libgstreamer-1.0.so.0 liblilv-0.so.0
+RESTRICT: test
+SHA1: f0456210bdd31888f5fabc550110b7500ed9f768
+SHA512: 489642c761a2e0c7ce45d83cd3fc7e0111856627b6f7e1b58f98c8ec650a4f948087225335d981aabb61aece0be09b3b111dba783abe28084ea9adeaab9bebd5
+SIZE: 81920
+SLOT: 1.0
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1797138002
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
