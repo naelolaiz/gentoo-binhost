@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1797134225
-PACKAGES: 2667
+TIMESTAMP: 1797134531
+PACKAGES: 2668
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -25903,6 +25903,30 @@ SIZE: 1751040
 SLOT: 23
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1793591800
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: virtual/pkgconfig app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1797134277
+CPV: dev-util/spirv-llvm-translator-23.1.4
+DEFINED_PHASES: compile configure install prepare test
+EAPI: 8
+IUSE: test abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~riscv ~x86
+LICENSE: UoI-NCSA
+MD5: 4554587737cf7947f063b046ff406ac3
+PATH: pkgs-dev-util/spirv-llvm-translator-23.1.4-1.gpkg.tar
+PROVIDES: x86_64: libLLVMSPIRVLib.so.23.1
+RDEPEND: dev-util/spirv-tools[abi_x86_64(-)] llvm-core/llvm:23/23.1=[abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
+REPO_REVISIONS: {"gentoo": "1314afc3f04eb8c65caa35014b6d6f668725122a"}
+REQUIRES: x86_64: libLLVM.so.23.1 libc.so.6 libgcc_s.so.1 libstdc++.so.6
+RESTRICT: test
+SHA1: c54a24bc782e1e2a1c5a56de6b8dd2fb09eab2c5
+SIZE: 1751040
+SLOT: 23
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1797134278
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
