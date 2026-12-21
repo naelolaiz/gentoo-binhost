@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1797825032
-PACKAGES: 2586
+TIMESTAMP: 1797825655
+PACKAGES: 2591
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -6472,6 +6472,28 @@ SHA1: 24cf039da9c8a1c54ef59ddcbe0fb568eab19424
 SIZE: 24913920
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux ncurses
 MTIME: 1794714598
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-build/make
+BUILD_ID: 1
+BUILD_TIME: 1797825315
+CPV: dev-build/cmake-4.5.2
+DEFINED_PHASES: compile configure install postinst postrm prepare pretend test unpack
+DEPEND: >=app-arch/libarchive-3.8.0:0/13= app-crypt/rhash:0/1= >=dev-libs/expat-2.0.1 >=dev-libs/jsoncpp-1.9.2-r2:0/27= >=dev-libs/libuv-1.51.0-r1:0/1= >=net-misc/curl-7.21.5[ssl] virtual/zlib:0/1= virtual/pkgconfig sys-libs/ncurses:0/6=
+EAPI: 8
+IUSE: doc dap gui ncurses test verify-sig
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~arm64-macos ~x64-macos ~x64-solaris
+LICENSE: BSD
+MD5: e79dddb28afdb9d0d3e260082333159a
+PATH: pkgs-dev-build/cmake-4.5.2-1.gpkg.tar
+RDEPEND: >=app-arch/libarchive-3.8.0:0/13= app-crypt/rhash:0/1= >=dev-libs/expat-2.0.1 >=dev-libs/jsoncpp-1.9.2-r2:0/27= >=dev-libs/libuv-1.51.0-r1:0/1= >=net-misc/curl-7.21.5[ssl] virtual/zlib:0/1= virtual/pkgconfig sys-libs/ncurses:0/6= >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libarchive.so.13 libc.so.6 libcurl.so.4 libexpat.so.1 libform.so.6 libgcc_s.so.1 libjsoncpp.so.27 libm.so.6 libncurses.so.6 librhash.so.1 libstdc++.so.6 libtinfo.so.6 libuv.so.1 libz.so.1
+RESTRICT: test
+SHA1: 1de07abef452fdfd19ef41d7296cb4e673b5535b
+SIZE: 26992640
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux ncurses
+MTIME: 1797825324
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -25149,6 +25171,23 @@ MTIME: 1791692106
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1797825375
+CPV: dev-util/spirv-headers-1.4.370.0
+DEFINED_PHASES: compile configure install prepare test
+EAPI: 8
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: MIT
+MD5: 37e4343c334fe3b98e4acfb5fd69efd8
+PATH: pkgs-dev-util/spirv-headers-1.4.370.0-1.gpkg.tar
+SHA1: 44d52b8e983fefb50455c2404db740ae69228de9
+SIZE: 368640
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1797825376
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: virtual/pkgconfig app-alternatives/ninja >=dev-build/cmake-3.28.5
 BUILD_ID: 1
 BUILD_TIME: 1793591593
@@ -25345,6 +25384,25 @@ SHA1: ca2e1e5e0bd57fb67662258911a9cafa68992330
 SIZE: 3082240
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1791692098
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1797825371
+CPV: dev-util/vulkan-headers-1.4.370.0
+DEFINED_PHASES: compile configure install prepare test
+EAPI: 8
+IUSE: test
+KEYWORDS: ~amd64 ~arm ~arm64 ~hppa ~loong ~ppc ~ppc64 ~riscv ~sparc ~x86
+LICENSE: Apache-2.0
+MD5: e00fef9fb6e0fbc9ace27a8790b405c1
+PATH: pkgs-dev-util/vulkan-headers-1.4.370.0-1.gpkg.tar
+RESTRICT: test
+SHA1: b09d31322e6e38495a96df70c23e98cac4386377
+SIZE: 3123200
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1797825372
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -45327,6 +45385,28 @@ MTIME: 1791692135
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1797825408
+CPV: media-libs/vulkan-loader-1.4.370.0
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: ~dev-util/vulkan-headers-1.4.370.0 dev-libs/wayland:0/0=[abi_x86_32(-),abi_x86_64(-)] x11-base/xorg-proto x11-libs/libX11:0/0=[abi_x86_32(-),abi_x86_64(-)] x11-libs/libXrandr:0/0=[abi_x86_32(-),abi_x86_64(-)]
+EAPI: 8
+IUSE: wayland X abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~ppc ~ppc64 ~riscv ~x86
+LICENSE: Apache-2.0
+MD5: bcb146579ec85f8ffe687088fe9ed20c
+PATH: pkgs-media-libs/vulkan-loader-1.4.370.0-1.gpkg.tar
+PROVIDES: x86_32: libvulkan.so.1 x86_64: libvulkan.so.1
+RDEPEND: >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_32: libc.so.6 x86_64: libc.so.6
+SHA1: 1285495e3f66fa3db89eb637496c38ebb5b3b7d1
+SIZE: 440320
+USE: X abi_x86_32 abi_x86_64 amd64 elibc_glibc kernel_linux wayland
+MTIME: 1797825409
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: virtual/pkgconfig app-alternatives/ninja >=dev-build/cmake-3.28.5
 BUILD_ID: 1
 BUILD_TIME: 1796081642
@@ -55502,6 +55582,31 @@ SHA1: e757fa2d26feabaffb32b9f8c619fe9a2bb1ca5f
 SIZE: 133120
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1794117202
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: virtual/pkgconfig virtual/pkgconfig sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
+BUILD_ID: 1
+BUILD_TIME: 1797825521
+CPV: sys-process/procps-4.0.8
+DEFINED_PHASES: compile configure install prepare test unpack
+DEPEND: sys-auth/elogind >=sys-libs/ncurses-5.7-r7:0/6=[unicode(+)]
+EAPI: 8
+IUSE: elogind +kill modern-top +ncurses nls selinux static-libs skill systemd test unicode abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64 verify-sig
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: GPL-2+ LGPL-2+ LGPL-2.1+
+MD5: 1956bc44670b850eddfa8e832dc64c82
+PATH: pkgs-sys-process/procps-4.0.8-1.gpkg.tar
+PROVIDES: x86_64: libproc2.so.1
+RDEPEND: sys-auth/elogind >=sys-libs/ncurses-5.7-r7:0/6=[unicode(+)] !<app-i18n/man-pages-l10n-4.2.0-r1 !<app-i18n/man-pages-zh_CN-1.6.4.2 !sys-apps/coreutils[kill] !sys-apps/util-linux[kill] >=sys-libs/glibc-2.43-r8
+REPO_REVISIONS: {"gentoo": "4f9966acc4c239f8f7d20dd2003435363477fb5b"}
+REQUIRES: x86_64: libc.so.6 libelogind.so.0 libncursesw.so.6 libtinfow.so.6
+RESTRICT: test
+SHA1: f5ce8726d71994ea3753e0e31a3def2c28e6fe03
+SIZE: 1177600
+SLOT: 0/1-ng
+USE: abi_x86_64 amd64 elibc_glibc elogind kernel_linux kill ncurses nls unicode
+MTIME: 1797825523
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
