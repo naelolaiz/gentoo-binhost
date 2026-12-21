@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1797896397
-PACKAGES: 2648
+TIMESTAMP: 1797896733
+PACKAGES: 2659
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -6949,6 +6949,27 @@ MTIME: 1795413320
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: virtual/pkgconfig sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
+BLAKE2B: 7465522effcfb1a32a4acef8e1d27a5c65b870e1a47574ee43c521c6e7243ffdb41efffd081b72fa7b9f8c5e22644ead08626819b4fca79bc5edcf688c21fbb5
+BUILD_ID: 1
+BUILD_TIME: 1797896249
+CPV: dev-cpp/asio-1.40.0
+DEFINED_PHASES: install prepare
+EAPI: 8
+IUSE: doc examples test
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~ppc ~ppc64 ~riscv ~sparc ~x86
+LICENSE: Boost-1.0
+MD5: 3dd00208f6ef6a489bd27508fd9646f6
+PATH: pkgs-dev-cpp/asio-1.40.0-1.gpkg.tar
+RESTRICT: test
+SHA1: 49d3a26c92f5d79dc5a1fc80d138ba93c2a71c34
+SHA512: a36cdd2685e7bdbc891dba1c1f7f19c07131918833739aa51a75ec23a52c9546118ec9757cec6c439dbd61a86c27e15a19f91ec972990d5913af368bef1127e8
+SIZE: 747520
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1797896252
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: virtual/pkgconfig || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) app-arch/xz-utils >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
 BUILD_ID: 8
 BUILD_TIME: 1796708881
@@ -12767,6 +12788,30 @@ MTIME: 1791865705
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
+BLAKE2B: fb40a4e4279d178fcaba10515fb678dfa931dced8f480add928c24d065a758b47140dc065ace17cb55d8b2e88de9891c0fac600489bd20261c983d1a82a96aab
+BUILD_ID: 1
+BUILD_TIME: 1797896221
+CPV: dev-libs/tree-sitter-0.27.3
+DEFINED_PHASES: compile configure install postinst prepare test
+EAPI: 8
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~x64-macos
+LICENSE: MIT
+MD5: 659c29c197e22d233f9f38089ac35f4c
+PATH: pkgs-dev-libs/tree-sitter-0.27.3-1.gpkg.tar
+PROVIDES: x86_64: libtree-sitter.so.0.27
+RDEPEND: >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6
+RESTRICT: test
+SHA1: 090e9a94848962afec227bd86ab93e0a792d6d6c
+SHA512: ec0a82ebc3375ae8abfef90267e79a763a1ba9f5c27799ea62d6ba2a269cf55d59d428e289a29c2693cbb9670d2c3d567e4232a58d65bf6487a27ad853493ced
+SIZE: 174080
+SLOT: 0/0.27.3
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1797896222
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)] dev-python/wheel[python_targets_python3_14(-)]
 BUILD_ID: 1
 BUILD_TIME: 1796097031
@@ -14979,6 +15024,30 @@ MTIME: 1792469743
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: app-arch/unzip dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BLAKE2B: 8207ee5259b61b29911aa3b60be2134ef8bd6179ebb9ee97afafc0b07f5206ad38191e6921d5753b0d713425dc8b6c551e3192e35a591cc44afe355652c8aca9
+BUILD_ID: 1
+BUILD_TIME: 1797896479
+CPV: dev-python/apsw-3.55.0.0
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: >=dev-db/sqlite-3.55.0:3 dev-lang/python:3.14
+EAPI: 8
+IUSE: doc python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15 debug
+KEYWORDS: ~amd64 ~arm ~arm64 ~ppc64 ~x86
+LICENSE: ZLIB
+MD5: afa531072adfc7ff82336955ce2f2546
+PATH: pkgs-dev-python/apsw-3.55.0.0-1.gpkg.tar
+PROVIDES: x86_64: __init__.cpython-314-x86_64-linux-gnu.so _unicode.cpython-314-x86_64-linux-gnu.so
+RDEPEND: >=dev-db/sqlite-3.55.0:3 dev-lang/python:3.14 >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6 libsqlite3.so.0
+SHA1: 83b17fd96d99eb02f0995e51e75950c83fe38339
+SHA512: 965f1b4dbe53a6babffa64f28c74970c7628ef65a8c38b21e2b887de8a085231b3da340168c9a4638c740cffce5167072e9c926618b04087b6cfe618115a1eed
+SIZE: 1945600
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1797896480
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
 BUILD_ID: 1
 BUILD_TIME: 1792316731
@@ -16968,6 +17037,29 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BLAKE2B: 81392f2fb0bb346eca3bb662326546a2967b94247ff460ad0d3566e65fcea7378442a7c932c7ed744396d01aa42ba233d4d44e75d85b3425ddc1f5b0ff9494c3
+BUILD_ID: 1
+BUILD_TIME: 1797896482
+CPV: dev-python/lxml-html-clean-0.4.8
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15
+KEYWORDS: ~amd64 ~arm64
+LICENSE: BSD
+MD5: 7d3f524d4dd80fe38c573858b8cf44d6
+PATH: pkgs-dev-python/lxml-html-clean-0.4.8-1.gpkg.tar
+RDEPEND: >=dev-python/lxml-6.1.1[python_targets_python3_14(-)] dev-lang/python:3.14
+RESTRICT: test
+SHA1: 7bf17ccd55fce02d6ac48e9df205bf012f64b84a
+SHA512: fd8d43747847bf758131e082442845700063b0d601a396fc13f9a80dccb8d7e1be5a6d719a4cc754a056ceb56d06db7a26f104f3940bd519b8fd7ecfb4ed277f
+SIZE: 92160
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1797896482
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
 BUILD_ID: 1
 BUILD_TIME: 1791065095
 CPV: dev-python/mako-1.4.3
@@ -18755,6 +18847,29 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/flit-core[python_targets_python3_14(-)]
+BLAKE2B: 384f68fffcc28c10fb840027d7abda362805c57a4a4bd2689af12e135d3b80b5fadf5738deba43f0a9be8bd350aa9f97a90ae0665fea5395a1e65149be1c9447
+BUILD_ID: 1
+BUILD_TIME: 1797896277
+CPV: dev-python/pypdf-7.4.2
+DEFINED_PHASES: compile configure install prepare test unpack
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15 verify-provenance
+KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~ppc ~ppc64 ~riscv ~x86
+LICENSE: BSD
+MD5: 697cc0deef5fcbe93d1b40ccdfb54dde
+PATH: pkgs-dev-python/pypdf-7.4.2-1.gpkg.tar
+RDEPEND: dev-lang/python:3.14
+RESTRICT: test
+SHA1: 59171b69b34e48a23b04cebda5c191b4a03e2e92
+SHA512: aece5a6728da566a5ceee0bb4d8cf753575b45331cc7f93e76d658f5ddf427add4af41a17614d9598994f37f4e9cfd45cc5a8c1491d2d681b7e04cef0500d9be
+SIZE: 1372160
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1797896278
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/flit-core[python_targets_python3_14(-)]
 BUILD_ID: 1
 BUILD_TIME: 1791277833
 CPV: dev-python/pyphen-0.18.1
@@ -18900,6 +19015,30 @@ SHA1: a0975bdcf85b95f58e1eced81a7500d02a00a341
 SIZE: 112640
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1794464368
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BLAKE2B: 58f3a59a581fbf927b866d91c9959b1952da4d1cdb821537ab9f8bd0cb7742d2be70852b919e22586e0688e01886cae2a9894a3a42bc6079fb611f296f7fdf88
+BUILD_ID: 1
+BUILD_TIME: 1797896498
+CPV: dev-python/pyqt6-sip-13.13.2
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15 debug
+KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~ppc ~ppc64 ~riscv ~x86
+LICENSE: BSD-2
+MD5: aef5db489b691ec291c3c09d8a0d9b78
+PATH: pkgs-dev-python/pyqt6-sip-13.13.2-1.gpkg.tar
+PROVIDES: x86_64: sip.cpython-314-x86_64-linux-gnu.so
+RDEPEND: dev-lang/python:3.14 >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6
+SHA1: 73c9c738cad5cd5246477a72b93d9d84faa860db
+SHA512: 7c85cb68b311ec0f700389946caaa7201eca5f071d30e2bf242c1e9f950cb91767fed8f288ce46fa915bc9f2b968640b713760387acb20d1b7de4573ce2dea90
+SIZE: 112640
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1797896499
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -19682,6 +19821,30 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BLAKE2B: 9bbc470a2502b33174e28641102a5ca0f318171a7e6fda4521c27985d0ae7a658c21d628c67c222e31f678b9c2b2dd148571b6efb1bee1b1e512c5018554da53
+BUILD_ID: 1
+BUILD_TIME: 1797896492
+CPV: dev-python/regex-2026.12.19
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: doc python_targets_python3_12 python_targets_python3_13 python_targets_python3_14t python_targets_python3_14 python_targets_python3_15t python_targets_python3_15 debug
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~arm64-macos ~x64-macos
+LICENSE: Apache-2.0
+MD5: bb659dc6c9b9c0daf694ad757b5e6fd2
+PATH: pkgs-dev-python/regex-2026.12.19-1.gpkg.tar
+PROVIDES: x86_64: _regex.cpython-314-x86_64-linux-gnu.so
+RDEPEND: dev-lang/python:3.14 >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6
+SHA1: 94027561db4481eedbc0892a9a26497ca65ecacb
+SHA512: 59abfbba4d3b27c3f02d643e3abe3553ffe56a0ddc89d0416cf176d4fa42c9b4774067568a8c721c45ee3058bfc74836e21b3ff47ffe317e954b29eb2808c207
+SIZE: 583680
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1797896493
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
 BUILD_ID: 1
 BUILD_TIME: 1796356719
 CPV: dev-python/regex-2026.12.2
@@ -20393,6 +20556,29 @@ MTIME: 1796281914
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/hatchling[python_targets_python3_14(-)]
+BLAKE2B: 521206944a4faa0210487aee3e1ee38335bfb58f44dcf6c8dc09f7132536a9d0a23f1af111610dae7951b2d78f1175f4624ba2e259efe56c122437311f6692b7
+BUILD_ID: 1
+BUILD_TIME: 1797896430
+CPV: dev-python/soupsieve-4.1.6
+DEFINED_PHASES: compile configure install prepare test unpack
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14t python_targets_python3_14 python_targets_python3_15t python_targets_python3_15 verify-provenance
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: MIT
+MD5: dd3494ec31625e8b2df1a38293da07f4
+PATH: pkgs-dev-python/soupsieve-4.1.6-1.gpkg.tar
+RDEPEND: dev-lang/python:3.14
+RESTRICT: test
+SHA1: b803c0d9d2c936b95e38d6fd434fdcb9b8e4b927
+SHA512: b0aecad3b41b9602062dad0fdbfd1b8f10b9ab069511ba98aebf3332b0710e82df2a637d4f7aeaa5354657b68d9158825d6f585f97a00f3501d2c2d25a298e4b
+SIZE: 235520
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1797896431
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: dev-lang/python:3.14[threads(+)] >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/flit-core[python_targets_python3_14(-)]
 BUILD_ID: 1
 BUILD_TIME: 1792732411
@@ -20765,25 +20951,27 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
-BUILD_ID: 5
-BUILD_TIME: 1796282205
+BLAKE2B: 57c63d1f5e4cd868df07fd0ad5e8ce1d02708bd6fcac41a07192f2ef85f04e7e1da4adda8b8794ad99e20f6a8c7f58d40f3f815cf87f866a431ed026ba2653c4
+BUILD_ID: 6
+BUILD_TIME: 1797896585
 CPV: dev-python/tree-sitter-0.26.1-r1
 DEFINED_PHASES: compile configure install prepare test unpack
-DEPEND: >=dev-libs/tree-sitter-0.26:0/0.26.13= <dev-libs/tree-sitter-0.28 dev-lang/python:3.14
+DEPEND: >=dev-libs/tree-sitter-0.26:0/0.27.3= <dev-libs/tree-sitter-0.28 dev-lang/python:3.14
 EAPI: 8
 IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15 debug
 KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~s390 ~sparc x86
 LICENSE: MIT
-MD5: 7295c19b14008998ca58d0511d5900a6
-PATH: pkgs-dev-python/tree-sitter-0.26.1-r1-5.gpkg.tar
+MD5: ef95613db5fe3e3c1faee25a21ef1fb5
+PATH: pkgs-dev-python/tree-sitter-0.26.1-r1-6.gpkg.tar
 PROVIDES: x86_64: _binding.cpython-314-x86_64-linux-gnu.so
-RDEPEND: >=dev-libs/tree-sitter-0.26:0/0.26.13= <dev-libs/tree-sitter-0.28 dev-lang/python:3.14 >=sys-libs/glibc-2.43-r4
-REQUIRES: x86_64: libc.so.6 libtree-sitter.so.0.26
+RDEPEND: >=dev-libs/tree-sitter-0.26:0/0.27.3= <dev-libs/tree-sitter-0.28 dev-lang/python:3.14 >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6 libtree-sitter.so.0.27
 RESTRICT: test
-SHA1: ef911a456aa3245dacff8e97691a2d494da913e7
+SHA1: 7d8cb59c2deb79bc2aeb1a16f7dfb97e4bfc89a3
+SHA512: 759f6dc63e3b0a0049c571c9fd5a98b03ffb6ca4e358a4aea33174e16efb3beefb4b25ab53af716099aab3dfdbcb9c8df2c7665ead625d725a708846599d82e8
 SIZE: 102400
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
-MTIME: 1796282205
+MTIME: 1797896586
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -41164,6 +41352,33 @@ MTIME: 1796282113
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: llvm-core/llvm:23 app-alternatives/ninja >=dev-build/cmake-3.28.5
+BLAKE2B: 43f1462f41e2f550125fb588e804224af2be1f57c39a3e41654b3d441195d7218482d88253b0d62f89ce118b558f448e632a1561397bc22cb8da774382d3857d
+BUILD_ID: 1
+BUILD_TIME: 1797896561
+CPV: llvm-core/lld-23.1.8
+DEFINED_PHASES: compile configure install prepare setup test unpack
+DEPEND: ~llvm-core/llvm-23.1.8[-debug,zstd] virtual/zlib:0/1= app-arch/zstd:0/1= ~llvm-core/llvm-23.1.8[llvm_targets_AArch64] ~llvm-core/llvm-23.1.8[llvm_targets_AMDGPU] ~llvm-core/llvm-23.1.8[llvm_targets_ARM] ~llvm-core/llvm-23.1.8[llvm_targets_AVR] ~llvm-core/llvm-23.1.8[llvm_targets_BPF] ~llvm-core/llvm-23.1.8[llvm_targets_Hexagon] ~llvm-core/llvm-23.1.8[llvm_targets_Lanai] ~llvm-core/llvm-23.1.8[llvm_targets_LoongArch] ~llvm-core/llvm-23.1.8[llvm_targets_Mips] ~llvm-core/llvm-23.1.8[llvm_targets_MSP430] ~llvm-core/llvm-23.1.8[llvm_targets_NVPTX] ~llvm-core/llvm-23.1.8[llvm_targets_PowerPC] ~llvm-core/llvm-23.1.8[llvm_targets_RISCV] ~llvm-core/llvm-23.1.8[llvm_targets_Sparc] ~llvm-core/llvm-23.1.8[llvm_targets_SPIRV] ~llvm-core/llvm-23.1.8[llvm_targets_SystemZ] ~llvm-core/llvm-23.1.8[llvm_targets_VE] ~llvm-core/llvm-23.1.8[llvm_targets_WebAssembly] ~llvm-core/llvm-23.1.8[llvm_targets_X86] ~llvm-core/llvm-23.1.8[llvm_targets_XCore]
+EAPI: 8
+IUSE: debug test zstd test llvm_targets_AArch64 llvm_targets_AMDGPU llvm_targets_ARM llvm_targets_AVR llvm_targets_BPF llvm_targets_Hexagon llvm_targets_Lanai llvm_targets_LoongArch llvm_targets_Mips llvm_targets_MSP430 llvm_targets_NVPTX llvm_targets_PowerPC llvm_targets_RISCV llvm_targets_Sparc llvm_targets_SPIRV llvm_targets_SystemZ llvm_targets_VE llvm_targets_WebAssembly llvm_targets_X86 llvm_targets_XCore llvm_targets_ARC llvm_targets_CSKY llvm_targets_DirectX llvm_targets_M68k llvm_targets_Xtensa verify-sig
+KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~mips ~ppc ~ppc64 ~riscv ~sparc ~x86 ~arm64-macos ~x64-macos
+LICENSE: Apache-2.0-with-LLVM-exceptions UoI-NCSA
+MD5: 40ba9cf287565a688e59f6368943639f
+PATH: pkgs-llvm-core/lld-23.1.8-1.gpkg.tar
+PDEPEND: >=llvm-core/lld-toolchain-symlinks-16-r2:23
+PROVIDES: x86_64: liblldCOFF.so.23.1 liblldCommon.so.23.1 liblldELF.so.23.1 liblldMachO.so.23.1 liblldMinGW.so.23.1 liblldWasm.so.23.1
+RDEPEND: ~llvm-core/llvm-23.1.8[-debug,zstd] virtual/zlib:0/1= app-arch/zstd:0/1= !llvm-core/lld:0 ~llvm-core/llvm-23.1.8[llvm_targets_AArch64] ~llvm-core/llvm-23.1.8[llvm_targets_AMDGPU] ~llvm-core/llvm-23.1.8[llvm_targets_ARM] ~llvm-core/llvm-23.1.8[llvm_targets_AVR] ~llvm-core/llvm-23.1.8[llvm_targets_BPF] ~llvm-core/llvm-23.1.8[llvm_targets_Hexagon] ~llvm-core/llvm-23.1.8[llvm_targets_Lanai] ~llvm-core/llvm-23.1.8[llvm_targets_LoongArch] ~llvm-core/llvm-23.1.8[llvm_targets_Mips] ~llvm-core/llvm-23.1.8[llvm_targets_MSP430] ~llvm-core/llvm-23.1.8[llvm_targets_NVPTX] ~llvm-core/llvm-23.1.8[llvm_targets_PowerPC] ~llvm-core/llvm-23.1.8[llvm_targets_RISCV] ~llvm-core/llvm-23.1.8[llvm_targets_Sparc] ~llvm-core/llvm-23.1.8[llvm_targets_SPIRV] ~llvm-core/llvm-23.1.8[llvm_targets_SystemZ] ~llvm-core/llvm-23.1.8[llvm_targets_VE] ~llvm-core/llvm-23.1.8[llvm_targets_WebAssembly] ~llvm-core/llvm-23.1.8[llvm_targets_X86] ~llvm-core/llvm-23.1.8[llvm_targets_XCore] >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libLLVM.so.23.1 libc.so.6 libgcc_s.so.1 libstdc++.so.6 libz.so.1 libzstd.so.1
+RESTRICT: test test
+SHA1: 58782c2a7791887361a9d9dd1f439f0327794167
+SHA512: cbf21fe7a113fe5f57f8c45904b22861b31175938cc78f0fb58f5564bbc9b91bbc97801338f497485d90331e83f900f89532a92e37935712e6aff5e7843a6567
+SIZE: 2918400
+SLOT: 23/23.1
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux llvm_targets_AArch64 llvm_targets_AMDGPU llvm_targets_ARM llvm_targets_AVR llvm_targets_BPF llvm_targets_Hexagon llvm_targets_Lanai llvm_targets_LoongArch llvm_targets_MSP430 llvm_targets_Mips llvm_targets_NVPTX llvm_targets_PowerPC llvm_targets_RISCV llvm_targets_SPIRV llvm_targets_Sparc llvm_targets_SystemZ llvm_targets_VE llvm_targets_WebAssembly llvm_targets_X86 llvm_targets_XCore zstd
+MTIME: 1797896561
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BUILD_ID: 1
 BUILD_TIME: 1792388245
 CPV: llvm-core/lld-toolchain-symlinks-23
@@ -42922,6 +43137,29 @@ SHA1: 3e70c8750356cd51d6372376adb9a6a2d67c5cda
 SIZE: 5427200
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1791277462
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath]
+BLAKE2B: 66d3e6d5646c1ea4a4255e731654aa570d938c4afd82e95e5fe6597390771fb72e506f7429f9122c6da9d28907d41a23cc652aa8d2cbd8a609b2ed12540e8900
+BUILD_ID: 1
+BUILD_TIME: 1797896228
+CPV: media-libs/exiftool-13.68
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath]
+EAPI: 8
+IUSE: doc perl_features_debug perl_features_ithreads perl_features_quadmath test
+KEYWORDS: amd64 arm64 ppc ppc64 x86 ~x64-macos
+LICENSE: || ( Artistic GPL-1+ )
+MD5: 33537d2e5b664f301e5cdba3dd658e5f
+PATH: pkgs-media-libs/exiftool-13.68-1.gpkg.tar
+RDEPEND: >=dev-lang/perl-5.38.2-r3[-perl_features_debug,-perl_features_ithreads,-perl_features_quadmath] dev-lang/perl:0/5.44=
+RESTRICT: test
+SHA1: 8fdb47c79d47a9587ed5297ce945373e656d4eb5
+SHA512: b77d8ce9c4611b00db08122c8816fc36c58b74af542576785f4104c656f13fa31ee05715ccdf3ca584f6759f7cbe38b9ba60d5d83a74d788e123de409e1ce92d
+SIZE: 5918720
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1797896230
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -53338,6 +53576,32 @@ SIZE: 10557440
 SLOT: 0/1.2.0
 USE: abi_x86_64 amd64 amdgpu_targets_gfx1030 amdgpu_targets_gfx1100 amdgpu_targets_gfx1101 amdgpu_targets_gfx1200 amdgpu_targets_gfx1201 amdgpu_targets_gfx908 amdgpu_targets_gfx90a amdgpu_targets_gfx942 amdgpu_targets_gfx950 cpu_flags_x86_avx cpu_flags_x86_avx2 cpu_flags_x86_bmi2 cpu_flags_x86_f16c cpu_flags_x86_fma3 cpu_flags_x86_sse4_2 elibc_glibc kernel_linux opencl openmp vulkan
 MTIME: 1796710750
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: || ( dev-lang/python:3.15 dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig app-alternatives/ninja >=dev-build/cmake-3.28.5
+BLAKE2B: 995137aa2773bb48fe062696cd063c839173495d321acd34de49e5dc4ce27bda1d934fc179221de05d979b224ce56601e3bb1904aca7845597b5d329ec1f44a6
+BUILD_ID: 1
+BUILD_TIME: 1797896422
+CPV: sci-ml/ggml-1.3.0-r1
+DEFINED_PHASES: compile configure install prepare pretend setup test
+DEPEND: dev-libs/opencl-icd-loader dev-util/spirv-tools media-libs/shaderc media-libs/vulkan-loader dev-util/opencl-headers dev-util/vulkan-headers
+EAPI: 8
+IUSE: blas flexiblas cpu_flags_x86_amx_bf16 cpu_flags_x86_amx_int8 cpu_flags_x86_amx_tile cpu_flags_x86_avx cpu_flags_x86_avx_vnni cpu_flags_x86_avx2 cpu_flags_x86_avx512_bf16 cpu_flags_x86_avx512bw cpu_flags_x86_avx512f cpu_flags_x86_avx512vbmi cpu_flags_x86_avx512_vnni cpu_flags_x86_bmi2 cpu_flags_x86_fma3 cpu_flags_x86_f16c cpu_flags_x86_sse4_2 cuda opencl openmp rocm test vulkan +amdgpu_targets_gfx908 +amdgpu_targets_gfx90a +amdgpu_targets_gfx942 +amdgpu_targets_gfx950 +amdgpu_targets_gfx1030 +amdgpu_targets_gfx1100 +amdgpu_targets_gfx1101 +amdgpu_targets_gfx1200 +amdgpu_targets_gfx1201 amdgpu_targets_gfx803 amdgpu_targets_gfx900 amdgpu_targets_gfx906 amdgpu_targets_gfx940 amdgpu_targets_gfx941 amdgpu_targets_gfx1010 amdgpu_targets_gfx1011 amdgpu_targets_gfx1012 amdgpu_targets_gfx1031 amdgpu_targets_gfx1102 amdgpu_targets_gfx1103 amdgpu_targets_gfx1150 amdgpu_targets_gfx1151
+KEYWORDS: ~amd64 ~arm64
+LICENSE: MIT
+MD5: 03922ea8180d47beaaea3d307895145f
+PATH: pkgs-sci-ml/ggml-1.3.0-r1-1.gpkg.tar
+PROVIDES: x86_64: libggml-base.so.1 libggml-cpu.so.1 libggml-vulkan.so.1 libggml.so.1
+RDEPEND: dev-libs/opencl-icd-loader dev-util/spirv-tools media-libs/shaderc media-libs/vulkan-loader >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libSPIRV-Tools.so libc.so.6 libgcc_s.so.1 libgomp.so.1 libm.so.6 libshaderc_shared.so.1 libstdc++.so.6 libvulkan.so.1
+RESTRICT: test
+SHA1: ee463d8bc5ee46db01f2791b49c80ec900dd6a66
+SHA512: 0cc263813910e976abb3a178f43ac33330ac1ba1e93220aba01b65722243f16de1a0c0ce79ab47e6528071c33e8311a85a4cbdd8e14fe67ad600676b87b8c80d
+SIZE: 1781760
+SLOT: 0/1.3.0
+USE: abi_x86_64 amd64 amdgpu_targets_gfx1030 amdgpu_targets_gfx1100 amdgpu_targets_gfx1101 amdgpu_targets_gfx1200 amdgpu_targets_gfx1201 amdgpu_targets_gfx908 amdgpu_targets_gfx90a amdgpu_targets_gfx942 amdgpu_targets_gfx950 cpu_flags_x86_avx cpu_flags_x86_avx2 cpu_flags_x86_bmi2 cpu_flags_x86_f16c cpu_flags_x86_fma3 cpu_flags_x86_sse4_2 elibc_glibc kernel_linux opencl openmp vulkan
+MTIME: 1797896422
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
