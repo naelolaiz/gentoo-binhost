@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1797847445
-PACKAGES: 2615
+TIMESTAMP: 1797847757
+PACKAGES: 2618
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -41080,6 +41080,28 @@ MTIME: 1796281256
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: llvm-core/clang:23 llvm-core/clang-linker-config:23 || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1797847447
+CPV: llvm-runtimes/compiler-rt-23.1.8
+DEFINED_PHASES: compile configure install prepare pretend setup test unpack
+DEPEND: llvm-core/llvm:23
+EAPI: 8
+IUSE: +abi_x86_32 abi_x86_64 +atomic-builtins +clang debug test test verify-sig
+KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~mips ~ppc64 ~riscv ~x86 ~arm64-macos ~x64-macos
+LICENSE: Apache-2.0-with-LLVM-exceptions || ( UoI-NCSA MIT )
+MD5: d46756dbc695efd1a77b93204549d7be
+PATH: pkgs-llvm-runtimes/compiler-rt-23.1.8-1.gpkg.tar
+RDEPEND: >=sys-libs/glibc-2.43-r8
+RESTRICT: test test
+SHA1: 17395d0c83fa0306684480e47146d658a4549ba8
+SIZE: 133120
+SLOT: 23
+USE: abi_x86_32 abi_x86_64 amd64 atomic-builtins clang elibc_glibc kernel_linux
+MTIME: 1797847449
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: llvm-core/clang:23 llvm-core/clang-linker-config:23 llvm-runtimes/clang-rtlib-config:23 llvm-runtimes/clang-stdlib-config:23 llvm-runtimes/compiler-rt:23 net-libs/libtirpc || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) app-alternatives/ninja >=dev-build/cmake-3.28.5
 BUILD_ID: 1
 BUILD_TIME: 1795091604
@@ -41129,6 +41151,31 @@ MTIME: 1796281416
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: llvm-core/clang:23 llvm-core/clang-linker-config:23 llvm-runtimes/clang-rtlib-config:23 llvm-runtimes/clang-stdlib-config:23 llvm-runtimes/compiler-rt:23 net-libs/libtirpc || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1797847693
+CPV: llvm-runtimes/compiler-rt-sanitizers-23.1.8
+DEFINED_PHASES: compile configure install prepare pretend setup test unpack
+DEPEND: llvm-core/llvm:23 virtual/libcrypt[abi_x86_32(-),abi_x86_64(-)]
+EAPI: 8
+IUSE: +abi_x86_32 abi_x86_64 +clang debug test +ctx-profile +libfuzzer +memprof +orc +profile +xray +asan +dfsan +lsan +msan +hwasan +tsan +ubsan +safestack +cfi +scudo +shadowcallstack +gwp-asan +nsan +rtsan test verify-sig
+KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~mips ~ppc64 ~riscv ~x86 ~x64-macos
+LICENSE: Apache-2.0-with-LLVM-exceptions || ( UoI-NCSA MIT )
+MD5: 42238b02e91b32668d3d71948c0f0a4d
+PATH: pkgs-llvm-runtimes/compiler-rt-sanitizers-23.1.8-1.gpkg.tar
+PROVIDES: x86_32: libclang_rt.asan-i386.so libclang_rt.scudo_standalone-i386.so libclang_rt.ubsan_minimal-i386.so libclang_rt.ubsan_standalone-i386.so x86_64: libclang_rt.asan-x86_64.so libclang_rt.dyndd-x86_64.so libclang_rt.hwasan-x86_64.so libclang_rt.hwasan_aliases-x86_64.so libclang_rt.memprof-x86_64.so libclang_rt.nsan-x86_64.so libclang_rt.scudo_standalone-x86_64.so libclang_rt.tsan-x86_64.so libclang_rt.ubsan_minimal-x86_64.so libclang_rt.ubsan_standalone-x86_64.so
+RDEPEND: >=sys-libs/glibc-2.43-r8
+REPO_REVISIONS: {"gentoo": "4f9966acc4c239f8f7d20dd2003435363477fb5b"}
+REQUIRES: x86_32: ld-linux.so.2 libc.so.6 libgcc_s.so.1 libm.so.6 libstdc++.so.6 x86_64: ld-linux-x86-64.so.2 libc.so.6 libgcc_s.so.1 libm.so.6 libstdc++.so.6
+RESTRICT: test test
+SHA1: c2b2fdd9a3be127d80d5801de84c5024b34a5b1b
+SIZE: 8652800
+SLOT: 23
+USE: abi_x86_32 abi_x86_64 amd64 asan cfi clang ctx-profile dfsan elibc_glibc gwp-asan hwasan kernel_linux libfuzzer lsan memprof msan nsan orc profile rtsan safestack scudo tsan ubsan xray
+MTIME: 1797847698
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: dev-lang/perl llvm-core/clang app-alternatives/ninja >=dev-build/cmake-3.28.5
 BUILD_ID: 1
 BUILD_TIME: 1795091401
@@ -41173,6 +41220,29 @@ SIZE: 952320
 SLOT: 0/23.1
 USE: abi_x86_32 abi_x86_64 amd64 clang elibc_glibc kernel_linux python_single_target_python3_14
 MTIME: 1796281293
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/perl llvm-core/clang app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1797847494
+CPV: llvm-runtimes/openmp-23.1.8
+DEFINED_PHASES: compile configure install prepare pretend setup test unpack
+EAPI: 8
+IUSE: +clang debug fortran gdb-plugin hwloc offload ompt test cuda level-zero rocm abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64 verify-sig python_single_target_python3_12 python_single_target_python3_13 python_single_target_python3_14
+KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~mips ~ppc64 ~riscv ~x86 ~x64-macos
+LICENSE: Apache-2.0-with-LLVM-exceptions || ( UoI-NCSA MIT )
+MD5: 008f0ca19c2679e89e030e7d17778c39
+PATH: pkgs-llvm-runtimes/openmp-23.1.8-1.gpkg.tar
+PROVIDES: x86_32: libomp.so x86_64: libomp.so
+RDEPEND: >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_32: ld-linux.so.2 libc.so.6 x86_64: ld-linux-x86-64.so.2 libc.so.6
+RESTRICT: test
+SHA1: 3d11d8481b01c00e78b8b990d2db050e173cf7c2
+SIZE: 952320
+SLOT: 0/23.1
+USE: abi_x86_32 abi_x86_64 amd64 clang elibc_glibc kernel_linux python_single_target_python3_14
+MTIME: 1797847498
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
