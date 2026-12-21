@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1797896084
-PACKAGES: 2645
+TIMESTAMP: 1797896397
+PACKAGES: 2648
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -4695,6 +4695,30 @@ SHA1: 2e2935e2374d9829a41caf289fe54551e90c05e2
 SIZE: 12953600
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1792316756
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-build/corrosion virtual/pkgconfig || ( >=dev-lang/rust-bin-1.94.1:* >=dev-lang/rust-1.94.1:* ) app-alternatives/ninja >=dev-build/cmake-3.28.5
+BLAKE2B: 59ee6fcf51e2a8988579d8062fd68bbfbb2d979ba420522088915a8b4e18f95d3a9d7cfbb31a8e686e5d05ed42c85918b082a827c7778730ecd3a8d4edce74c8
+BUILD_ID: 1
+BUILD_TIME: 1797896112
+CPV: app-misc/task-3.6.0
+DEFINED_PHASES: compile configure install postinst prepare setup test unpack
+DEPEND: dev-db/sqlite:3 sys-apps/util-linux
+EAPI: 8
+IUSE: test debug
+KEYWORDS: ~amd64 ~arm ~arm64 ~x86
+LICENSE: MIT Apache-2.0 BSD CDLA-Permissive-2.0 ISC MIT MPL-2.0 Unicode-3.0 ZLIB
+MD5: 526aee4f606721e9c0e9bc1369e5d4e4
+PATH: pkgs-app-misc/task-3.6.0-1.gpkg.tar
+RDEPEND: dev-db/sqlite:3 sys-apps/util-linux >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: ld-linux-x86-64.so.2 libc.so.6 libgcc_s.so.1 libm.so.6 libsqlite3.so.0 libstdc++.so.6 libuuid.so.1
+RESTRICT: test
+SHA1: 0400710cf0cbfc3f636d741cf417e4f67e485025
+SHA512: 51882ae31211e153727e426fb3e421e5e37d0a977ed7090a0074d0a52ac881a3a8dea6676ce04c58b77389e74a5361df26140875ed878e5cc65be66f03c1ebe3
+SIZE: 10414080
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1797896113
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -16785,6 +16809,29 @@ MTIME: 1796097062
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BLAKE2B: da8afd5359f432f2e2b20174f34ffb90396ef4590399ede7539b8e599eec7d0aa7dd64f27f95c7544e1e3b07a1008c3cb475a59f35fb8a424b2c2707cfe1bd8c
+BUILD_ID: 1
+BUILD_TIME: 1797896169
+CPV: dev-python/linkify-it-py-2.2.3
+DEFINED_PHASES: compile configure install prepare test unpack
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14t python_targets_python3_14 python_targets_python3_15t python_targets_python3_15 verify-provenance
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: MIT
+MD5: 0195f239d6a70b3f64b8864de2996572
+PATH: pkgs-dev-python/linkify-it-py-2.2.3-1.gpkg.tar
+RDEPEND: dev-python/uc-micro-py[python_targets_python3_14(-)] dev-lang/python:3.14
+RESTRICT: test
+SHA1: 108b0fd2ddf7aecb73879af404e6607bb675124d
+SHA512: acf60487ed59523c68755e9f242350f48b264d5a3bdb168fd90a9cd0ba2dfcf32ae0f50cb00d207d48ef32ea91d1ab1269f2e77d0490961beed5fc4e77898033
+SIZE: 112640
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1797896170
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: >=dev-python/pbr-1.9[python_targets_python3_14(-)] dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
 BUILD_ID: 1
 BUILD_TIME: 1796093011
@@ -17022,6 +17069,29 @@ SHA1: f49a74f76422803fc18f9401a137f0b6d2fd4b29
 SIZE: 245760
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1794455148
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/flit-core[python_targets_python3_14(-)]
+BLAKE2B: b6ab12f49069293d3e415dd1d2478bcfb2de20ec97d16071d3a78f65b95480050680def6fa81605a96e8af2117498de7b705f67893b8c6b42a58a3f109af1540
+BUILD_ID: 1
+BUILD_TIME: 1797896172
+CPV: dev-python/markdown-it-py-4.4.0
+DEFINED_PHASES: compile configure install prepare test unpack
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14t python_targets_python3_14 python_targets_python3_15t python_targets_python3_15 verify-provenance
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: MIT
+MD5: 80f8b4df5a16f060b15d0ed0bf713bb4
+PATH: pkgs-dev-python/markdown-it-py-4.4.0-1.gpkg.tar
+RDEPEND: <dev-python/linkify-it-py-3[python_targets_python3_14(-)] >=dev-python/linkify-it-py-2.2.1[python_targets_python3_14(-)] dev-python/mdurl[python_targets_python3_14(-)] dev-lang/python:3.14
+RESTRICT: test
+SHA1: 50a2f98bad6d7f0f2ac74460bd787c929a705a8f
+SHA512: faee2e82660a656509857e201882c183f53bf1dfd87c4968824ff542a5e5263d6db56de3edc77edbdb17aba9daa1279ac3b44850e650b4f2d532a7e51701efb6
+SIZE: 245760
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1797896173
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
