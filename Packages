@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1797827212
-PACKAGES: 2601
+TIMESTAMP: 1797827526
+PACKAGES: 2603
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -42981,6 +42981,30 @@ MTIME: 1796079472
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1797827157
+CPV: media-libs/lcms-2.20
+DEFINED_PHASES: compile configure install test
+DEPEND: media-libs/libjpeg-turbo:0/0.2=[abi_x86_64(-)] >=media-libs/tiff-4.0.3-r6:0/6=[abi_x86_64(-)]
+EAPI: 8
+IUSE: doc jpeg static-libs test tiff abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~arm64-macos ~x64-macos ~x64-solaris
+LICENSE: GPL-3 MIT
+MD5: c112eb7215ecdae8c5a052b8b32664c1
+PATH: pkgs-media-libs/lcms-2.20-1.gpkg.tar
+PROVIDES: x86_64: liblcms2.so.2 liblcms2_fast_float.so.2 liblcms2_threaded.so.2
+RDEPEND: media-libs/libjpeg-turbo:0/0.2=[abi_x86_64(-)] >=media-libs/tiff-4.0.3-r6:0/6=[abi_x86_64(-)] >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6 libjpeg.so.62 libm.so.6 libtiff.so.6
+RESTRICT: test
+SHA1: 7ee590b6e4ecbd39dcbad9a5dbdce08a078dda9a
+SIZE: 368640
+SLOT: 2
+USE: abi_x86_64 amd64 elibc_glibc jpeg kernel_linux tiff
+MTIME: 1797827160
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: >=app-portage/elt-patches-20250306
 BUILD_ID: 2
 BUILD_TIME: 1791090161
@@ -48685,25 +48709,25 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: >=dev-lang/nasm-2.15 >=dev-util/cargo-c-0.6.3 || ( >=dev-lang/rust-bin-1.90.0:* >=dev-lang/rust-1.90.0:* )
-BUILD_ID: 2
-BUILD_TIME: 1792209186
+BUILD_ID: 3
+BUILD_TIME: 1797827335
 CPV: media-video/rav1e-0.8.1
 DEFINED_PHASES: compile configure install setup test unpack
-DEPEND: dev-libs/libgit2
+DEPEND: <dev-libs/libgit2-1.10.0 >=dev-libs/libgit2-1.9.0
 EAPI: 8
 IUSE: +capi debug
 KEYWORDS: amd64 arm arm64 ~loong ~ppc ppc64 ~riscv x86
 LICENSE: BSD-2 Apache-2.0 Apache-2.0-with-LLVM-exceptions BSD-2 BSD ISC MIT UoI-NCSA Unicode-3.0
-MD5: 4aa76763f0f80607c115b524d3ec6b8c
-PATH: pkgs-media-video/rav1e-0.8.1-2.gpkg.tar
+MD5: a6c643da0323d02e60a3b57eb1c7dbc1
+PATH: pkgs-media-video/rav1e-0.8.1-3.gpkg.tar
 PROVIDES: x86_64: librav1e.so.0.8
-RDEPEND: >=sys-libs/glibc-2.43-r4
+RDEPEND: >=sys-libs/glibc-2.43-r8
 REQUIRES: x86_64: ld-linux-x86-64.so.2 libc.so.6 libgcc_s.so.1 libm.so.6
-SHA1: 3c4daf97d6afea9d9fb7446ead995219853ca6e3
+SHA1: ec4db9166721fb2ab9652830a26ca74070229b67
 SIZE: 2887680
 SLOT: 0/0.8
 USE: abi_x86_64 amd64 capi elibc_glibc kernel_linux
-MTIME: 1792209191
+MTIME: 1797827340
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -57754,6 +57778,28 @@ SHA1: e76713381acfaa6668cc4311e285dc132a3a7a02
 SIZE: 92160
 USE: abi_x86_32 abi_x86_64 amd64 elibc_glibc kernel_linux zlib
 MTIME: 1796701750
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1797827330
+CPV: x11-libs/libpciaccess-0.19.1
+DEFINED_PHASES: compile configure install test unpack
+DEPEND: >=virtual/zlib-1.2.8-r1:0/1=[abi_x86_32(-),abi_x86_64(-)]
+EAPI: 8
+IUSE: zlib static-libs abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~x64-solaris
+LICENSE: MIT
+MD5: 1cd781f6123d241e3f0b96d641d15f4b
+PATH: pkgs-x11-libs/libpciaccess-0.19.1-1.gpkg.tar
+PROVIDES: x86_32: libpciaccess.so.0 x86_64: libpciaccess.so.0
+RDEPEND: >=virtual/zlib-1.2.8-r1:0/1=[abi_x86_32(-),abi_x86_64(-)] sys-apps/hwdata >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_32: libc.so.6 libz.so.1 x86_64: libc.so.6 libz.so.1
+SHA1: b8e0f5e287a6f7999d6cde562e439a669365ddbe
+SIZE: 92160
+USE: abi_x86_32 abi_x86_64 amd64 elibc_glibc kernel_linux zlib
+MTIME: 1797827332
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
