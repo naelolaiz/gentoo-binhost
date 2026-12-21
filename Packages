@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1797896733
-PACKAGES: 2659
+TIMESTAMP: 1797897374
+PACKAGES: 2672
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -1599,6 +1599,29 @@ SHA1: 60e6377e8f397a823ab123a7bce0ef62bd6be936
 SIZE: 481280
 USE: abi_x86_64 amd64 elibc_glibc encode kernel_linux mad vorbis
 MTIME: 1796098184
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: virtual/pkgconfig sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
+BLAKE2B: 9f9139a7ea31b894763f00da3dd962d9d1099181d071c378a55684ed4c66649234c332e78f100ba6b9b8af998878afb4c1c3fe8d7e28e1efd63d0caa848cbc24
+BUILD_ID: 1
+BUILD_TIME: 1797896656
+CPV: app-cdr/cdrdao-1.3.0
+DEFINED_PHASES: configure prepare
+DEPEND: app-cdr/cdrtools >=media-sound/lame-3.99 media-libs/libao media-libs/libmad media-libs/libao media-libs/libvorbis
+EAPI: 8
+IUSE: encode mad vorbis
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~loong ~ppc ~ppc64 ~riscv ~sparc ~x86
+LICENSE: GPL-2+
+MD5: e86afae1b3b7c8536e27f16f3ee07d8f
+PATH: pkgs-app-cdr/cdrdao-1.3.0-1.gpkg.tar
+RDEPEND: app-cdr/cdrtools >=media-sound/lame-3.99 media-libs/libao media-libs/libmad media-libs/libao media-libs/libvorbis !app-cdr/cue2toc virtual/libiconv >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libFLAC++.so.11 libao.so.4 libc.so.6 libgcc_s.so.1 libmad.so.0 libmp3lame.so.0 libsamplerate.so.0 libstdc++.so.6 libvorbisfile.so.3
+SHA1: f857b8127ef77afc56fc3aa1e79c48dd2778743b
+SHA512: 0200e302bd1f94c70ce5deae99dbb6fe86c86c6fca2caeb4fdd758d30c6bdf5f2eeee97e5f96dd87349254b7b039ed34934fc2f3a5a6b6b3c5ed8afae2135ee3
+SIZE: 675840
+USE: abi_x86_64 amd64 elibc_glibc encode kernel_linux mad vorbis
+MTIME: 1797896657
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -3724,6 +3747,31 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: dev-util/pahole sys-apps/kmod[tools]
+BLAKE2B: 1a4a14d1b115e32c7f5975495360c9cecccd477cce57b7e67dbb671cd130176c67575704c742f512cdca2a4374dab55bbb04d466c1f91d2898fc87ced0b4f980
+BUILD_ID: 1
+BUILD_TIME: 1797897260
+CPV: app-emulation/virtualbox-guest-modules-7.2.24
+DEFINED_PHASES: compile install postinst setup
+DEPEND: virtual/linux-sources
+EAPI: 8
+IDEPEND: sys-apps/kmod[tools]
+IUSE: dist-kernel modules-compress modules-sign +strip
+KEYWORDS: ~amd64 ~arm64 ~x86
+LICENSE: GPL-3
+MD5: ad8a9a57851b51edb5801fa3e6199e98
+PATH: pkgs-app-emulation/virtualbox-guest-modules-7.2.24-1.gpkg.tar
+RDEPEND: sys-apps/kmod[tools] >=sys-libs/glibc-2.43-r8
+REPO_REVISIONS: {"gentoo": "4f9966acc4c239f8f7d20dd2003435363477fb5b"}
+SHA1: befdadf77ce3b685dde66be885ae60e06ca52398
+SHA512: c48bef70919bdd344af80b0adfeb7d770c875826fd00f74d5843b63a1b30bdda442a536c7bb9671ecf0b6d3d5e9a1590bf956307263992f19d0c920b46de1230
+SIZE: 430080
+SLOT: 0/7.2
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux strip
+MTIME: 1797897261
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-util/pahole sys-apps/kmod[tools]
 BUILD_ID: 3
 BUILD_TIME: 1792320489
 CPV: app-emulation/virtualbox-modules-7.2.18
@@ -3766,6 +3814,30 @@ SIZE: 542720
 SLOT: 0/7.2
 USE: abi_x86_64 amd64 dist-kernel elibc_glibc kernel_linux strip
 MTIME: 1796616973
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-util/pahole sys-apps/kmod[tools]
+BLAKE2B: 0803b211efd3bd80adf84913c8f36bb6f86f2b587d76379e193c956ec53314ed815bae04bea5e7ee06f3cebd8518f233abc6bac55146cececc1b71d9ceaf9c50
+BUILD_ID: 1
+BUILD_TIME: 1797897247
+CPV: app-emulation/virtualbox-modules-7.2.24
+DEFINED_PHASES: compile install postinst setup
+DEPEND: virtual/linux-sources
+EAPI: 8
+IDEPEND: sys-apps/kmod[tools]
+IUSE: dist-kernel modules-compress modules-sign +strip
+KEYWORDS: ~amd64
+LICENSE: GPL-3
+MD5: 1ca47941f6fa54a6aca537c4ba2610f6
+PATH: pkgs-app-emulation/virtualbox-modules-7.2.24-1.gpkg.tar
+RDEPEND: sys-apps/kmod[tools] virtual/dist-kernel:0/7.3.10= >=sys-libs/glibc-2.43-r8
+SHA1: e202eb48536a4bff60251e32b8d9712c1334ce6a
+SHA512: dfaf1e0306b47cf22b207698f4ed4876822770ad7ff139fa932e0db676ed0eeb6f545f7c783bea599602c8d6b9ab3c5b63b07549285d0b92f08f52b15f25561d
+SIZE: 542720
+SLOT: 0/7.2
+USE: abi_x86_64 amd64 dist-kernel elibc_glibc kernel_linux strip
+MTIME: 1797897248
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -16541,6 +16613,31 @@ MTIME: 1791278467
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: virtual/pkgconfig dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BLAKE2B: 94b7101c4bd2506b1ee74e356841ebbd7fe13449514f88edf7642d67050ec73483951161ffbd754e895c7544982178d394860d3b3943689aeb887311a21f7a3f
+BUILD_ID: 1
+BUILD_TIME: 1797896595
+CPV: dev-python/html5-parser-0.5.1
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-libs/libxml2:2/16= dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15 debug
+KEYWORDS: ~amd64 ~arm ~arm64 ~x86
+LICENSE: Apache-2.0
+MD5: f3df7c9aaec69e66958518b399db1235
+PATH: pkgs-dev-python/html5-parser-0.5.1-1.gpkg.tar
+PROVIDES: x86_64: html_parser.cpython-314-x86_64-linux-gnu.so
+RDEPEND: dev-libs/libxml2:2/16= dev-python/chardet[python_targets_python3_14(-)] >=dev-python/lxml-3.8.0[python_targets_python3_14(-)] dev-lang/python:3.14 >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6 libxml2.so.16
+RESTRICT: test
+SHA1: c2a5d4aae312358e02b57e00c33d62612ac78536
+SHA512: a330ae2855a64cfff70809c92bac9179142fb008f3e271c435e4e4c414f1566e1158b35172627be912c6f81c962c4884e7f7c42c45748a540ffbf8a7d9ee4806
+SIZE: 245760
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1797896596
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: dev-python/pkg-resources[python_targets_python3_14(-)] dev-lang/python:3.14[xml(+)] >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
 BUILD_ID: 1
 BUILD_TIME: 1796067163
@@ -18436,6 +18533,31 @@ MTIME: 1796197853
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: dev-python/cffi[python_targets_python3_14(-)] app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-lang/python:3.14[threads(+)] >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BLAKE2B: b1b1e74d4639243ddd3af5b51f042d75de73e954f25d1ec39da5e1f9b213596b249628beb8cbd2ba20b078230bcdf893a56038a8c41ba0e529fee0b256cb6c9c
+BUILD_ID: 1
+BUILD_TIME: 1797897101
+CPV: dev-python/pycryptodome-4.8.0
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-libs/gmp:0/10.4= dev-lang/python:3.14[threads(+)]
+EAPI: 8
+IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15 debug
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~arm64-macos ~x64-macos ~x64-solaris
+LICENSE: BSD-2 MIT Unlicense
+MD5: f86ae28986abc02b461601ed7bdb0ba2
+PATH: pkgs-dev-python/pycryptodome-4.8.0-1.gpkg.tar
+PROVIDES: x86_64: _ARC4.abi3.so _BLAKE2b.abi3.so _BLAKE2s.abi3.so _MD2.abi3.so _MD4.abi3.so _MD5.abi3.so _RIPEMD160.abi3.so _SHA1.abi3.so _SHA224.abi3.so _SHA224_shani.abi3.so _SHA256.abi3.so _SHA256_shani.abi3.so _SHA384.abi3.so _SHA512.abi3.so _Salsa20.abi3.so _Salsa20_avx2_bmi2.abi3.so _argon2_core.abi3.so _argon2_core_avx2_bmi2.abi3.so _ascon.abi3.so _base64.abi3.so _chacha20.abi3.so _chacha20_avx2_bmi2.abi3.so _cpuid_c.abi3.so _curve25519.abi3.so _ec_nat.abi3.so _ec_nat_bmi2_adx.abi3.so _ed25519.abi3.so _ghash_clmul.abi3.so _ghash_portable.abi3.so _k12.abi3.so _k12_avx2_bmi2.abi3.so _keccak.abi3.so _keccak_avx2_bmi2.abi3.so _mldsa.abi3.so _mldsa_avx2_bmi2.abi3.so _mlkem.abi3.so _mlkem_avx2_bmi2.abi3.so _nat.abi3.so _nat_bmi2_adx.abi3.so _pkcs1_decode.abi3.so _poly1305.abi3.so _raw_aegis.abi3.so _raw_aegis_aesni.abi3.so _raw_aes.abi3.so _raw_aesni.abi3.so _raw_arc2.abi3.so _raw_ascon.abi3.so _raw_blowfish.abi3.so _raw_cast.abi3.so _raw_cbc.abi3.so _raw_cfb.abi3.so _raw_ctr.abi3.so _raw_des.abi3.so _raw_des3.abi3.so _raw_ecb.abi3.so _raw_eksblowfish.abi3.so _raw_ocb.abi3.so _raw_ofb.abi3.so _raw_xts.abi3.so _scrypt.abi3.so _slhdsa.abi3.so _slhdsa_avx2_bmi2.abi3.so _slhdsa_shani.abi3.so _strxor.abi3.so
+RDEPEND: dev-libs/gmp:0/10.4= dev-python/cffi[python_targets_python3_14(-)] dev-lang/python:3.14[threads(+)] >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6
+RESTRICT: test
+SHA1: 0a6051cd4e211d10227d86d5d25c42c3a28b1caa
+SHA512: 601f7cb1db2ffba34a1cacb516b8e43d7c14f86fdab36ecb06f25335be6a24ce9f85d160dadd2132a88aa5b026052684922faabe68db66dd26788dbeba84b586
+SIZE: 2836480
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1797897102
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
 BUILD_ID: 1
 BUILD_TIME: 1792305952
@@ -18952,6 +19074,28 @@ MTIME: 1793805906
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: dev-python/setuptools-scm[python_targets_python3_14(-)] dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BLAKE2B: 3d3dbfb0dbb6dd90ea0ee44284e8f68f79f9ef21a8be794a06489908a13ba243c497e1abd45da8a428d0920830aea626587187766f0408c33a4154575cd3f1e5
+BUILD_ID: 1
+BUILD_TIME: 1797896605
+CPV: dev-python/pyqt-builder-1.22.0
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15
+KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~ppc ~ppc64 ~riscv ~x86
+LICENSE: BSD-2
+MD5: 76b3521ef2c77ad9410fb83fb658c029
+PATH: pkgs-dev-python/pyqt-builder-1.22.0-1.gpkg.tar
+RDEPEND: dev-python/packaging[python_targets_python3_14(-)] >=dev-python/sip-6.7[python_targets_python3_14(-)] dev-lang/python:3.14
+SHA1: d793f80ac0cf1f459f1814f53c7b136b6c56f375
+SHA512: a66d703989f25ed130f970ab03999c54b0aff2afdcf6ebb9cf1708694a97ac020c7097be17551b023e2e4a27b037b84e88853715e5497881d60741ab00ceeeda
+SIZE: 153600
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1797896606
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: >=dev-python/pyqt-builder-1.19[python_targets_python3_14(-)] >=dev-python/sip-6.15[python_targets_python3_14(-)] >=dev-qt/qtbase-6.11:6 virtual/pkgconfig dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/sip[python_targets_python3_14(-)]
 BUILD_ID: 8
 BUILD_TIME: 1793174453
@@ -19295,6 +19439,29 @@ SHA512: dbe91260743aa838ae8b85399240dc44d31eae8bfd95220314659a52cbd82e411c6b1988
 SIZE: 184320
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1796877228
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-python/hatch-fancy-pypi-readme-25.1[python_targets_python3_14(-)] dev-python/hatch-vcs[python_targets_python3_14(-)] dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/hatchling[python_targets_python3_14(-)]
+BLAKE2B: f21e46160763958fc84f924e33f570acb435c50fb9312c6dfe1d9622d02c64aac15747949bf020de622cefb719c2ae8cc542c6527990ef94b398b3c8dce6fdbf
+BUILD_ID: 1
+BUILD_TIME: 1797896601
+CPV: dev-python/python-discovery-1.9.15
+DEFINED_PHASES: compile configure install prepare test unpack
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_pypy3_12 python_targets_python3_12 python_targets_python3_13 python_targets_python3_14t python_targets_python3_14 python_targets_python3_15t python_targets_python3_15 verify-provenance
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: MIT
+MD5: 014a69340b8944e7e41eac4ad2902443
+PATH: pkgs-dev-python/python-discovery-1.9.15-1.gpkg.tar
+RDEPEND: >=dev-python/filelock-3.16.1[python_targets_python3_14(-)] dev-lang/python:3.14
+RESTRICT: test
+SHA1: 66cd1bba6503c7bf73827420850b6e8bc660b34b
+SHA512: 899180d9932cdc4e108eb481a7e9843bc17515cbab10a91b8d86473495952fa790ccc6f7327bfefabf1763b255b390051d9003fefee59a4dadb25330e9414de5
+SIZE: 194560
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1797896602
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -21676,6 +21843,29 @@ SHA512: b45439ee782886e36123c54758294c586a91b268120cb5ef871bd7d5f100b774b695cc25
 SIZE: 501760
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1797138216
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-python/hatch-fancy-pypi-readme-25.1[python_targets_python3_14(-)] dev-python/hatch-vcs[python_targets_python3_14(-)] dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/hatchling[python_targets_python3_14(-)]
+BLAKE2B: 786b9e7e292d9010c275ee4a467030e40fe44b6d2cb4f0a149050a342e44d904fae975a8d1a929766ceaeb37de8ac5efbc9e2aacd6293ac5fea9449bc89e92db
+BUILD_ID: 1
+BUILD_TIME: 1797897081
+CPV: dev-python/virtualenv-21.19.0
+DEFINED_PHASES: compile configure install prepare test unpack
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_pypy3_12 python_targets_python3_12 python_targets_python3_13 python_targets_python3_14t python_targets_python3_14 python_targets_python3_15t python_targets_python3_15 verify-provenance
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: MIT
+MD5: 257d3b92ac69026bde42b94245cc0eb2
+PATH: pkgs-dev-python/virtualenv-21.19.0-1.gpkg.tar
+RDEPEND: >=dev-python/distlib-0.3.7[python_targets_python3_14(-)] >=dev-python/filelock-3.24.2[python_targets_python3_14(-)] >=dev-python/packaging-23.1[python_targets_python3_14(-)] >=dev-python/platformdirs-3.9.1[python_targets_python3_14(-)] >=dev-python/python-discovery-1.9.2[python_targets_python3_14(-)] dev-python/ensurepip-pip >=dev-python/ensurepip-setuptools-70.1 dev-python/ensurepip-wheel dev-lang/python:3.14
+RESTRICT: test
+SHA1: ae723e28e1eb8dbf83ac6b731e857a0b95e6366d
+SHA512: 6b7223901e7d6fcaf111569fc21cea9b8853a3641e24b948d68391fc6dfcd510996d6271feb9fbc9b77f3449a95bc336d4315902a611c953f8eb27f53b54d06b
+SIZE: 501760
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1797897081
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -52286,6 +52476,29 @@ MTIME: 1796616721
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/hatchling[python_targets_python3_14(-)]
+BLAKE2B: 6c1e6875ac89f8631672a265903e17de8917abf20c71653d5d87715e37253034a5110c08a723193274815ca78ae5139e4ca866edc58ae7747d454067468795c4
+BUILD_ID: 1
+BUILD_TIME: 1797897111
+CPV: net-misc/yt-dlp-2026.12.12
+DEFINED_PHASES: compile configure install postinst prepare test
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: +deno test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15
+KEYWORDS: amd64 arm arm64 ~hppa ppc ppc64 ~riscv x86 ~arm64-macos ~x64-macos
+LICENSE: Unlicense
+MD5: 62456834b7468b8b079a10b0d960bff2
+PATH: pkgs-net-misc/yt-dlp-2026.12.12-1.gpkg.tar
+RDEPEND: dev-python/pycryptodome[python_targets_python3_14(-)] =dev-python/yt-dlp-ejs-0.9*[python_targets_python3_14(-)] >=dev-lang/deno-bin-2.9.8 dev-lang/python:3.14
+RESTRICT: test
+SHA1: 83fc38c0aaa966b76be764955b4adee57b78f912
+SHA512: 1a822e94dbcd1fcb9e6ef6757504ff47e0095ad6cac0056ee8b96875d939ae1a8c46e3f876140d37eaa9d4fff4f481e089fe24d77ce7021df2b2a7f58a463dcb
+SIZE: 7710720
+USE: abi_x86_64 amd64 deno elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1797897112
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.27.0:*
 BUILD_ID: 1
 BUILD_TIME: 1793961276
@@ -53674,6 +53887,30 @@ SHA512: 6c2e119f5e74b1e71546e10da16fda09b059a487fa3d120ed67b2cb4ef0044b7fb4d6797
 SIZE: 22927360
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1797056244
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-lang/go-1.26.12 app-alternatives/ninja >=dev-build/cmake-3.28.5 >=dev-lang/go-1.24.11:0/1.27.5= app-arch/unzip virtual/pkgconfig
+BLAKE2B: cbcea54db56d9c0b721cbde07a195fc882ddf3a26da7a390beb6ac020979195b91278c902729a8d1dce032f7a2e205fd57d0401f54075d5c458e667239c20879
+BUILD_ID: 1
+BUILD_TIME: 1797897068
+CPV: sci-ml/ollama-0.40.25
+DEFINED_PHASES: compile configure install postinst preinst prepare test unpack
+DEPEND: acct-group/ollama acct-user/ollama >=sci-ml/ggml-1.2.0:0/1.3.0=
+EAPI: 8
+KEYWORDS: ~amd64
+LICENSE: MIT
+MD5: 7aeb47078be1ad263b4172a16a423d8a
+PATH: pkgs-sci-ml/ollama-0.40.25-1.gpkg.tar
+PROVIDES: x86_64: libllama-common.so.1 libllama-quantize-impl.so libllama-server-impl.so libllama.so.1 libmtmd.so.1
+RDEPEND: acct-group/ollama acct-user/ollama >=sci-ml/ggml-1.2.0:0/1.3.0= net-misc/curl:0/0= >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6 libgcc_s.so.1 libggml-base.so.1 libggml.so.1 libm.so.6 libstdc++.so.6
+RESTRICT: mirror test
+SHA1: ede2ef5241d2ba59f410da73a89d1f6ea313cfe8
+SHA512: 0e05b5f45fa11a07de05dc9e2047e934d2efd50ddecbbf8dea18772653aaa32b39839a60107205c4971566f4f72e935258faa1c3cc1a5360c48eb4952470a421
+SIZE: 23756800
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1797897070
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -56273,6 +56510,30 @@ MTIME: 1795846030
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: app-text/asciidoc app-text/docbook-xml-dtd:4.5 >=app-text/docbook-xsl-stylesheets-1.75.2 >=dev-libs/libxslt-1.1.26 virtual/pkgconfig virtual/pkgconfig
+BLAKE2B: ded0217c9f2c3e1ac42aec8717e1abad5202b069c23bba4e21a01bb69aabccdc52ae74b7c891f382e568e3b0cc71183a9aacf92c2f520187f025b2879603c8dd
+BUILD_ID: 1
+BUILD_TIME: 1797897169
+CPV: sys-kernel/dracut-113-r1
+DEFINED_PHASES: compile configure install postinst preinst setup test
+DEPEND: >=sys-apps/kmod-23
+EAPI: 8
+IUSE: asciidoctor dracut-cpio selinux systemd test debug
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: GPL-2
+MD5: a07cd67fd3ed086b2079bc36bbafac10
+PATH: pkgs-sys-kernel/dracut-113-r1-1.gpkg.tar
+RDEPEND: >=sys-apps/kmod-23 app-alternatives/cpio >=app-shells/bash-4.0:0 sys-apps/coreutils[xattr(-)] >=sys-apps/kmod-23[tools] || ( >=sys-apps/sysvinit-2.87-r3 sys-apps/openrc[sysv-utils(-)] sys-apps/systemd[sysv-utils(+)] sys-apps/s6-linux-init[sysv-utils(-)] sys-apps/dinit[sysv-utils(-)] ) >=sys-apps/util-linux-2.21 virtual/pkgconfig[native-symlinks(+)] virtual/udev >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6 libkmod.so.2
+RESTRICT: test
+SHA1: 0c634e8d8b2fe4df9b877703a053b02f141224ec
+SHA512: 285339bfb8c582d0c3a8fa32616b39212b797a57d55b36b920fce9babf03ab637935820d514b57678343a41f0306d968c357789fadb0607b6ef94b57cf107ef2
+SIZE: 512000
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1797897169
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BUILD_ID: 1
 BUILD_TIME: 1791286003
 CPV: sys-kernel/genkernel-4.3.18
@@ -56329,6 +56590,32 @@ SHA512: accb71d83b70e6829cb8702725c608b09a5aaf8b4ecfa64dd82d3cd1cfaf5ecbabfbe284
 SIZE: 248821760
 USE: abi_x86_64 amd64 elibc_glibc firmware kernel_linux python_single_target_python3_14
 MTIME: 1797895702
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-alternatives/bc app-alternatives/lex app-alternatives/yacc dev-util/pahole sys-libs/binutils-libs virtual/libelf app-crypt/sbsigntools
+BLAKE2B: 1c4aa76daaec53fbe366ef3ac7d843d7f43b63a7fc1db1fabaf1e9be566dbbe517bf415ccc0baf0896b0e880c4279e596f14da895afb51a439b4abf7e1cb2b25
+BUILD_ID: 1
+BUILD_TIME: 1797897211
+CPV: sys-kernel/gentoo-kernel-bin-7.3.10
+DEFINED_PHASES: config configure install postinst postrm preinst prepare pretend test unpack
+EAPI: 8
+IDEPEND: || ( >=sys-kernel/installkernel-14[dracut(-)] >=sys-kernel/installkernel-14[ugrd(-)] )
+IUSE: debug +initramfs test generic-uki modules-compress verify-sig
+KEYWORDS: ~amd64 ~arm64 ~ppc64 ~x86
+LICENSE: GPL-2
+MD5: ddf524582dd4983f5dcb8155f91acbbe
+PATH: pkgs-sys-kernel/gentoo-kernel-bin-7.3.10-1.gpkg.tar
+PDEPEND: >=virtual/dist-kernel-7.3.10
+RDEPEND: sys-apps/kmod[lzma] virtual/libelf >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6 libcrypto.so.3 libcrypto.so.4 libelf.so.1 libopcodes-2.47.0.gentoo-sys-libs-binutils-libs-st-def.so libxxhash.so.0 libz.so.1
+RESTRICT: test
+SHA1: 7aad9c371de8bbcd514a39ce22815bdb88523b77
+SHA512: 9bf9f52a6c232ca74dca4c58efd9aa6ae93eaf32da3b3ceeb7f8b4ba29cac994575f563617c3385a4b67caa8f1b35651bbf4e33222aa23726fd8e12145fa6bdf
+SIZE: 200529920
+SLOT: 7.3.10
+USE: abi_x86_64 amd64 elibc_glibc initramfs kernel_linux
+MTIME: 1797897222
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -57281,6 +57568,25 @@ SHA1: 1d9c03bec7489e2d5d097f6e20f65e7a87983b15
 SIZE: 20480
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1796096924
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BLAKE2B: 71b37f98e231a6cbe1a6ae0386ca785ffb6afa2402091dd0f1398ea45e41e8bc629d9e726990aae8430aa8caf3a81feb66343083f9d944cc767f162fc8c43f1b
+BUILD_ID: 1
+BUILD_TIME: 1797897235
+CPV: virtual/dist-kernel-7.3.10
+DEFINED_PHASES: -
+EAPI: 8
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+MD5: 657b2fecee084405bb86d7c51c237167
+PATH: pkgs-virtual/dist-kernel-7.3.10-1.gpkg.tar
+RDEPEND: || ( ~sys-kernel/gentoo-kernel-bin-7.3.10 ~sys-kernel/gentoo-kernel-7.3.10 ~sys-kernel/vanilla-kernel-7.3.10 ~sys-kernel/gentoo-kernel-modprep-7.3.10 )
+SHA1: c873ec3bd4ec2123bcb89c8af08398b08e132413
+SHA512: dea480bc1fd250e2bcfb3de317780ae1664b7e2fe220c1f2ec0858babe187f653b0800d9e66c03970bd205d52d35d50fc9b1a51cacf54268ea2fab660f8192dc
+SIZE: 20480
+SLOT: 0/7.3.10
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1797897236
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
