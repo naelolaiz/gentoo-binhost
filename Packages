@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1797895454
-PACKAGES: 2639
+TIMESTAMP: 1797895765
+PACKAGES: 2642
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -13237,6 +13237,31 @@ SHA1: ca44b9ec5a8f9fe627449c3d320112f005595128
 SIZE: 112640
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux lua_single_target_luajit
 MTIME: 1791276651
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: virtual/pkgconfig app-alternatives/ninja >=dev-build/cmake-3.28.5
+BLAKE2B: f94c6677753b5ee6908cd81a7e57a8e4e77fca356b0eafcd88cd35335107d5c84cbbaecef18e8e748d5ca6fe4121bac9b25472c61aa094e40bdcca4c47440636
+BUILD_ID: 1
+BUILD_TIME: 1797895617
+CPV: dev-lua/luv-1.53.0.1
+DEFINED_PHASES: compile configure install prepare setup test unpack
+DEPEND: dev-lang/luajit:2/2.1.1787165859= >=dev-libs/libuv-1.53:0/1=
+EAPI: 8
+IUSE: test lua_single_target_luajit lua_single_target_lua5-1 lua_single_target_lua5-3 lua_single_target_lua5-4
+KEYWORDS: ~amd64 ~arm ~arm64 ~ppc ~ppc64 ~riscv ~x86 ~x64-macos
+LICENSE: Apache-2.0 MIT
+MD5: fc69c216e7921a0aaa51e5a4f7acf930
+PATH: pkgs-dev-lua/luv-1.53.0.1-1.gpkg.tar
+PROVIDES: x86_64: libluv.so.1 luv.so
+RDEPEND: dev-lang/luajit:2/2.1.1787165859= >=dev-libs/libuv-1.53:0/1= >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6 libuv.so.1
+RESTRICT: test
+SHA1: 5b19de417bddef19304a23e88ffcf8e7b2ff6225
+SHA512: 7a1c2c2c633e1a59a61be88ef24ac1c9e036eb55d4bad7193f0a04aef8c67b507dad6fa4186f6e30a09d310446c1dfdee005aab898ec69c78bee815989484694
+SIZE: 122880
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux lua_single_target_luajit
+MTIME: 1797895618
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -53419,6 +53444,29 @@ MTIME: 1796096546
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: virtual/pkgconfig || ( >=dev-lang/rust-bin-1.90.0:* >=dev-lang/rust-1.90.0:* )
+BLAKE2B: 0a6ead726a61663e1b5134400554c48df2d78dc8bc8bfd797cfca0b7a40da1e5ae1233258737968f351a50b51616f9a84ba0f904db9642893f002afe13c71b68
+BUILD_ID: 1
+BUILD_TIME: 1797895543
+CPV: sys-apps/bat-0.27.0
+DEFINED_PHASES: compile configure install setup test unpack
+DEPEND: dev-libs/oniguruma:0/5= virtual/zlib:0/1=
+EAPI: 8
+IUSE: debug
+KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~mips ~ppc64 ~riscv ~x86
+LICENSE: || ( MIT Apache-2.0 ) Apache-2.0 BSD-2 BSD LGPL-3+ MIT Unicode-3.0 ZLIB
+MD5: bdd12e3e368dfdd345a7433596e53b3d
+PATH: pkgs-sys-apps/bat-0.27.0-1.gpkg.tar
+RDEPEND: dev-libs/oniguruma:0/5= virtual/zlib:0/1= !>app-backup/bacula-9.2-r0[qt6] >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6 libgcc_s.so.1 libm.so.6 libonig.so.5
+SHA1: 6c99fcbc45653a92a6044e8c785bb81890886200
+SHA512: bcc197d60926e04e5100f84428d306b8f583382eb4677243a665929f96f98c3229a9a56ca0936c845750307815435040d5bb4a388c6b4b67aa7278d839c398d5
+SIZE: 3696640
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1797895545
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: app-text/docbook-xml-dtd:4.3 app-text/docbook-xsl-stylesheets dev-libs/libxslt virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
 BUILD_ID: 3
 BUILD_TIME: 1796705032
@@ -56647,6 +56695,29 @@ SHA1: a5e4d06c8a67b867fa900c60cda077f6d8d84037
 SIZE: 153600
 USE: abi_x86_64 amd64 anacron elibc_glibc inotify kernel_linux pam
 MTIME: 1796096916
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: acct-group/crontab virtual/pkgconfig
+BLAKE2B: c6901ff230a83cd6ff0f45048b8feedf75b29dc58bd93432f56488ded028d12aedd4cfa12c49f7fb7ae873a1041f88c8caae7fb512f95facde937a2d61734af5
+BUILD_ID: 1
+BUILD_TIME: 1797895554
+CPV: sys-process/cronie-1.8.0
+DEFINED_PHASES: configure install postinst
+DEPEND: sys-libs/pam !sys-process/anacron !sys-process/systemd-cron
+EAPI: 8
+IUSE: +anacron audit +inotify pam selinux
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: ISC BSD BSD-2 GPL-2+
+MD5: fb51e552042e767c0a20c1e58ff7ff23
+PATH: pkgs-sys-process/cronie-1.8.0-1.gpkg.tar
+RDEPEND: acct-group/crontab sys-libs/pam !sys-process/anacron !sys-process/systemd-cron sys-apps/debianutils >=sys-process/cronbase-0.3.2 !sys-process/bcron !sys-process/dcron !sys-process/fcron >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6 libpam.so.0
+SHA1: a7e5cbf71fb19a89fe63ec1ed094ec3d3fb457c1
+SHA512: 7e048ac5a727adfdb2c1179609b3fdbdf76e38f9b6f796b8f7dfd5463f341fb2c210601939d3d87c9d1906dbf65acb847b257bf13c0b0112f2fed5bf0a041b56
+SIZE: 163840
+USE: abi_x86_64 amd64 anacron elibc_glibc inotify kernel_linux pam
+MTIME: 1797895554
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
