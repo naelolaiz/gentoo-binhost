@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1797835393
-PACKAGES: 2610
+TIMESTAMP: 1797835703
+PACKAGES: 2612
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -25060,6 +25060,28 @@ MTIME: 1796701986
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: || ( dev-lang/python:3.15 dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) || ( ( dev-lang/python:3.15 >=dev-python/mako-0.8.0[python_targets_python3_15(-)] dev-python/packaging[python_targets_python3_15(-)] dev-python/pyyaml[python_targets_python3_15(-)] ) ( dev-lang/python:3.14 >=dev-python/mako-0.8.0[python_targets_python3_14(-)] dev-python/packaging[python_targets_python3_14(-)] dev-python/pyyaml[python_targets_python3_14(-)] ) ( dev-lang/python:3.13 >=dev-python/mako-0.8.0[python_targets_python3_13(-)] dev-python/packaging[python_targets_python3_13(-)] dev-python/pyyaml[python_targets_python3_13(-)] ) ( dev-lang/python:3.12 >=dev-python/mako-0.8.0[python_targets_python3_12(-)] dev-python/packaging[python_targets_python3_12(-)] dev-python/pyyaml[python_targets_python3_12(-)] ) ) virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1797835644
+CPV: dev-util/mesa_clc-26.3.2
+DEFINED_PHASES: compile configure install setup test
+DEPEND: dev-util/spirv-tools dev-util/spirv-llvm-translator:22 llvm-core/clang:22/22.1= llvm-core/llvm:22/22.1= =llvm-runtimes/libclc-22* dev-libs/expat >=virtual/zlib-1.2.8:0/1= x11-libs/libdrm
+EAPI: 8
+IUSE: video_cards_asahi video_cards_panfrost debug +llvm_slot_22 llvm_slot_20 llvm_slot_21
+KEYWORDS: ~amd64 ~arm ~arm64 ~riscv ~x86
+LICENSE: MIT
+MD5: 53b362f9240599193b16b65cc723f45a
+PATH: pkgs-dev-util/mesa_clc-26.3.2-1.gpkg.tar
+RDEPEND: dev-util/spirv-tools dev-util/spirv-llvm-translator:22 llvm-core/clang:22/22.1= llvm-core/llvm:22/22.1= =llvm-runtimes/libclc-22* >=sys-libs/glibc-2.43-r8
+REPO_REVISIONS: {"gentoo": "4f9966acc4c239f8f7d20dd2003435363477fb5b"}
+REQUIRES: x86_64: libLLVM.so.22.1 libLLVMSPIRVLib.so.22.1 libSPIRV-Tools-link.so libSPIRV-Tools-opt.so libSPIRV-Tools.so libc.so.6 libclang-cpp.so.22.1 libgcc_s.so.1 libm.so.6 libstdc++.so.6
+SHA1: b006543b36e84ef24343142cba232869c67f734c
+SIZE: 1443840
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux llvm_slot_22
+MTIME: 1797835647
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BUILD_ID: 1
 BUILD_TIME: 1796081571
 CPV: dev-util/mingw64-toolchain-14.0.0_p1
@@ -25572,6 +25594,29 @@ SIZE: 1751040
 SLOT: 23
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1797134278
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: virtual/pkgconfig app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1797835467
+CPV: dev-util/spirv-llvm-translator-23.1.4-r1
+DEFINED_PHASES: compile configure install prepare test
+EAPI: 8
+IUSE: test abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~riscv ~x86
+LICENSE: UoI-NCSA
+MD5: 3625db5be4ddb902eb63a3bfffccc819
+PATH: pkgs-dev-util/spirv-llvm-translator-23.1.4-r1-1.gpkg.tar
+PROVIDES: x86_64: libLLVMSPIRVLib.so.23.1
+RDEPEND: dev-util/spirv-tools[abi_x86_64(-)] llvm-core/llvm:23/23.1=[abi_x86_64(-)] >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libLLVM.so.23.1 libc.so.6 libgcc_s.so.1 libstdc++.so.6
+RESTRICT: test
+SHA1: 210a6355b20de828ec6c870862770705735d7f9c
+SIZE: 1751040
+SLOT: 23
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1797835468
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
