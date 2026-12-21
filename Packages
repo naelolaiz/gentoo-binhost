@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1797890524
-PACKAGES: 2628
+TIMESTAMP: 1797891456
+PACKAGES: 2635
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -5584,6 +5584,31 @@ MTIME: 1796093484
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: virtual/pkgconfig
+BLAKE2B: 9d18904705b23addbbeb8f4d57e9361f0d954ef09c0b8da39dc2a26c1d953c4dbe047b89f1b71cff5969e4336e4002ef7f30e6d310850900829cc1ed571f2267
+BUILD_ID: 1
+BUILD_TIME: 1797891160
+CPV: app-text/libwpg-0.3.5
+DEFINED_PHASES: configure install
+DEPEND: app-text/libwpd:0.10[tools] dev-libs/librevenge dev-libs/boost
+EAPI: 9
+IUSE: doc
+KEYWORDS: ~alpha amd64 ~arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~x86
+LICENSE: || ( LGPL-2.1 MPL-2.0 )
+MD5: 8ff53d7134a11c9359bec772d1795c2f
+PATH: pkgs-app-text/libwpg-0.3.5-1.gpkg.tar
+PROVIDES: x86_64: libwpg-0.3.so.3
+RDEPEND: app-text/libwpd:0.10[tools] dev-libs/librevenge >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6 libgcc_s.so.1 libm.so.6 librevenge-0.0.so.0 librevenge-generators-0.0.so.0 librevenge-stream-0.0.so.0 libstdc++.so.6 libwpd-0.10.so.10
+SHA1: 659ed0e44c2424fc5c4127319484c42f21081ca9
+SHA512: fda1e0dd32fe5f9ae7d8c8d905ce15331d44c8caa7e5bb5b7a3c5006ebd7374dce0e14342f3dad24103d149903a116fed21f85aa4af90dc0ce08e53b6eef0c6f
+SIZE: 112640
+SLOT: 0.3
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1797891161
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BUILD_ID: 1
 BUILD_TIME: 1796091052
 CPV: app-text/mandoc-1.14.6-r1
@@ -7687,6 +7712,31 @@ MTIME: 1795929347
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: app-arch/xz-utils sys-apps/texinfo app-alternatives/yacc sys-devel/gettext virtual/pkgconfig
+BLAKE2B: a769172ef12d372e00bf9695fe7c4e7f1447584a7e6a947a3ee9c039e2b1e82bacbedae28eec5f9d0beb24c607d644aae12d7e4eafd8ef047cfcd31c50bb400b
+BUILD_ID: 1
+BUILD_TIME: 1797891117
+CPV: dev-debug/gdb-18.1-r5
+DEFINED_PHASES: configure install postinst prepare setup test
+DEPEND: dev-libs/mpfr:0/6= dev-libs/gmp:0/10.4= >=sys-libs/ncurses-5.2-r2:0/6= >=sys-libs/readline-7:0/8= virtual/zlib:0/1= dev-libs/elfutils[debuginfod(-)] dev-lang/python:3.14 dev-libs/expat
+EAPI: 8
+IUSE: cet +debuginfod guile lzma multitarget nls +python rocm +server sim source-highlight test vanilla +xml xxhash zstd guile_single_target_2-2 guile_single_target_3-0 python_single_target_python3_12 python_single_target_python3_13 python_single_target_python3_14
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~x64-macos ~x64-solaris
+LICENSE: GPL-3+ LGPL-2.1+
+MD5: 0fe77f5718a6af2941f647ba5b870169
+PATH: pkgs-dev-debug/gdb-18.1-r5-1.gpkg.tar
+PROVIDES: x86_64: libinproctrace.so
+RDEPEND: dev-libs/mpfr:0/6= dev-libs/gmp:0/10.4= >=sys-libs/ncurses-5.2-r2:0/6= >=sys-libs/readline-7:0/8= virtual/zlib:0/1= dev-libs/elfutils[debuginfod(-)] dev-lang/python:3.14 dev-libs/expat >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6 libdebuginfod.so.1 libexpat.so.1 libgcc_s.so.1 libgmp.so.10 libm.so.6 libmpfr.so.6 libncursesw.so.6 libpython3.14.so.1.0 libreadline.so.8 libstdc++.so.6 libtinfow.so.6 libz.so.1
+RESTRICT: test
+SHA1: 1b8e2d43cef95f9e4dd14e6ca94b67f59c381f88
+SHA512: b8a413e13fdbc3accdc03b7b16ef14886277eb3047b27425438262da41085ac3b5b804003602a08577eee0a5279f6e47ce9f5a902251a73fd93f5ebbd5fb9deb
+SIZE: 6768640
+USE: abi_x86_64 amd64 cet debuginfod elibc_glibc guile_single_target_3-0 kernel_linux nls python python_single_target_python3_14 server xml
+MTIME: 1797891122
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: virtual/pkgconfig sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.19:1.19 >=dev-build/automake-1.18.1:1.18 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
 BUILD_ID: 1
 BUILD_TIME: 1791277580
@@ -7772,6 +7822,29 @@ SHA512: ce1873780552ca8d364e0bce00a7788a7924d4022360bfbb8de47e0cee76ccc90baa463e
 SIZE: 33413120
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1797137673
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
+BLAKE2B: beeb5c0fb1bac5d1cbcfc31b78c6309b31938af07993a214c1c63be63dee391c02790a1ec040837b98ba55c9f94453902d0f4222eee44f077a3a8d8f44709aa3
+BUILD_ID: 1
+BUILD_TIME: 1797890408
+CPV: dev-debug/valgrind-3.28.1-r1
+DEFINED_PHASES: configure install postinst prepare test unpack
+EAPI: 8
+IUSE: mpi verify-sig
+KEYWORDS: -* ~amd64 ~arm ~arm64 ~ppc ~ppc64 ~riscv ~x86 ~x64-macos ~x64-solaris
+LICENSE: GPL-3+
+MD5: 7c6898b5ed01cb56c00633df704d0879
+PATH: pkgs-dev-debug/valgrind-3.28.1-r1-1.gpkg.tar
+PROVIDES: x86_32: vgpreload_core-x86-linux.so vgpreload_dhat-x86-linux.so vgpreload_drd-x86-linux.so vgpreload_helgrind-x86-linux.so vgpreload_massif-x86-linux.so vgpreload_memcheck-x86-linux.so x86_64: vgpreload_core-amd64-linux.so vgpreload_dhat-amd64-linux.so vgpreload_drd-amd64-linux.so vgpreload_helgrind-amd64-linux.so vgpreload_massif-amd64-linux.so vgpreload_memcheck-amd64-linux.so
+RDEPEND: >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_32: libc.so.6 x86_64: libc.so.6
+SHA1: 0e6c116818728706c6e29f3fc68c652e3adacb18
+SHA512: f1dc20aa32ba48eba036720f5ed6a34816cbca1081da493a85e8609e2e928df82fdc544f47066763d5154c8748bae02efff8eac1911bb9d804f9693a08e1c836
+SIZE: 33423360
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1797890417
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -16061,6 +16134,29 @@ MTIME: 1797137689
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: >=dev-python/hatch-fancy-pypi-readme-25.1[python_targets_python3_14(-)] dev-python/hatch-vcs[python_targets_python3_14(-)] dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/hatchling[python_targets_python3_14(-)]
+BLAKE2B: ba0854d180eeed71daa5c330c64259cb750d095f3085a9aa29d15a2bf4e481c8c6a8292dd3233d91df4b86f3462816cb2e3864bbb63fd0f2c64f495640336c18
+BUILD_ID: 1
+BUILD_TIME: 1797891169
+CPV: dev-python/filelock-4.7.0
+DEFINED_PHASES: compile configure install prepare test unpack
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_pypy3_12 python_targets_python3_12 python_targets_python3_13 python_targets_python3_14t python_targets_python3_14 python_targets_python3_15t python_targets_python3_15 verify-provenance
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~x64-macos
+LICENSE: MIT
+MD5: d2cee42559fea69fbcd30da75bff0e1a
+PATH: pkgs-dev-python/filelock-4.7.0-1.gpkg.tar
+RDEPEND: dev-lang/python:3.14
+RESTRICT: test
+SHA1: 807b2cde9fbfe35c56236ac05ea27150f8a96fa8
+SHA512: 48d742712e53b1565bb593ff55be6f6cdbe890d65ebe469a3b47c95d46a1c5f4041ade0e4b2d2679d612152cce8b4e86585140f527d9768f50a903a3de09a5a6
+SIZE: 614400
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1797891170
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)]
 BUILD_ID: 1
 BUILD_TIME: 1793246006
@@ -20832,6 +20928,30 @@ MTIME: 1795097189
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: virtual/pkgconfig || ( >=dev-lang/rust-bin-1.98.1:* >=dev-lang/rust-1.98.1:* )
+BLAKE2B: c7fe65e4ee3129646c3951ac6109e1c382e360cf5127c7055b5fa2c9713d6678743cb35b0b946f79bdc046f1012d1e814f5ae9ba51f40921cb56f4a518196b1f
+BUILD_ID: 1
+BUILD_TIME: 1797891048
+CPV: dev-python/uv-0.14.0
+DEFINED_PHASES: compile configure install prepare pretend setup test unpack
+DEPEND: app-arch/zstd:0/1=
+EAPI: 8
+IUSE: test debug
+KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: || ( Apache-2.0 MIT ) Apache-2.0 Apache-2.0-with-LLVM-exceptions BSD-2 BSD CC0-1.0 CDLA-Permissive-2.0 ISC MIT MPL-2.0 Unicode-3.0 Unicode-DFS-2016 ZLIB openssl
+MD5: a4f442ba31eb198759eaac9e3a603ee6
+PATH: pkgs-dev-python/uv-0.14.0-1.gpkg.tar
+RDEPEND: app-arch/zstd:0/1= >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: ld-linux-x86-64.so.2 libc.so.6 libgcc_s.so.1 libm.so.6 libzstd.so.1
+RESTRICT: test
+SHA1: 336392721efe65fd9dfd8190ed8cdc16b2a8a109
+SHA512: 446da389ddb70a1419d32fb350909340dfcc09197a007c1aa3d3b61b0d03932e5ba432b0a4eec44d51902fb88b9c6523b1ac3c243c8b4de0ad254046b9aeb8a9
+SIZE: 18298880
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1797891064
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)]
 BUILD_ID: 1
 BUILD_TIME: 1795664126
@@ -20959,6 +21079,29 @@ SHA1: 828a6835907f82054f91813854edee5803dcb4a1
 SIZE: 51200
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1795097377
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)]
+BLAKE2B: 2cb36c352552dafee553f814509ece85c9beee1637dbcedb5ae8fa894dedd7632d627cad15052b84b442d1e842e5fa4edc3d41e170000b0d9f6f59d00483c277
+BUILD_ID: 1
+BUILD_TIME: 1797891165
+CPV: dev-python/uv-build-0.14.0
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15
+KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: || ( Apache-2.0 MIT )
+MD5: ec0d2b48d5c7154ee560a450c3ce3d14
+PATH: pkgs-dev-python/uv-build-0.14.0-1.gpkg.tar
+RDEPEND: >=dev-python/uv-0.14.0 dev-lang/python:3.14
+RESTRICT: test
+SHA1: 9416e846956c32f4960087df0b8b02f67f726eee
+SHA512: cdcc38df84735259228938d5464f8bf9650858e60d1414e47922a529ec6e8c5e4be11198b32406f75f5ff997686d202824ad30e7df427dadbb06a8c5e607a766
+SIZE: 51200
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1797891166
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -43623,6 +43766,31 @@ SHA1: 2d9386f9de391d1872902f1f76d016e43f7d62e6
 SIZE: 112640
 USE: abi_x86_64 alsa amd64 elibc_glibc kernel_linux pulseaudio udev
 MTIME: 1796078946
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-build/libtool virtual/pkgconfig >=app-portage/elt-patches-20250306
+BLAKE2B: cf68f7613ae6d25ba504a07499c7d2bc1adb5f34c844366fe6079aa20b30506bb04e46d5307bd0fe8ef0936b4504d7b96c80010ad1fef5b51339219f12206627
+BUILD_ID: 1
+BUILD_TIME: 1797891177
+CPV: media-libs/libcdr-0.1.11
+DEFINED_PHASES: configure install prepare
+DEPEND: >=dev-libs/icu-75:0/78= dev-libs/librevenge media-libs/lcms:2 virtual/zlib:0/1= dev-libs/boost
+EAPI: 9
+IUSE: doc test
+KEYWORDS: amd64 ~arm arm64 ~hppa ~loong ppc ppc64 ~riscv ~sparc ~x86
+LICENSE: MPL-2.0
+MD5: d0f8af3f4e1536b84e38e3b7d3a90596
+PATH: pkgs-media-libs/libcdr-0.1.11-1.gpkg.tar
+PROVIDES: x86_64: libcdr-0.1.so.1
+RDEPEND: >=dev-libs/icu-75:0/78= dev-libs/librevenge media-libs/lcms:2 virtual/zlib:0/1= >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6 libgcc_s.so.1 libicui18n.so.78 libicuuc.so.78 liblcms2.so.2 libm.so.6 librevenge-0.0.so.0 librevenge-generators-0.0.so.0 librevenge-stream-0.0.so.0 libstdc++.so.6 libz.so.1
+RESTRICT: test
+SHA1: 35633aa8e7da9b52a9e07b9003e0caa115909f81
+SHA512: df9dd1428822459b582ef3648a9041415d8a0c70816136c5a68fafed093b894e3c92dce31a3ae890ea084cf8fe0c5583928733e58fc23676ab8a262e5be30a12
+SIZE: 542720
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1797891177
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
