@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1797826565
-PACKAGES: 2592
+TIMESTAMP: 1797826892
+PACKAGES: 2599
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -6645,6 +6645,27 @@ MTIME: 1791062551
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1797826803
+CPV: dev-build/meson-1.13.0
+DEFINED_PHASES: compile configure install prepare test unpack
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test test-full python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15 verify-sig
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~arm64-macos ~x64-macos ~x64-solaris
+LICENSE: Apache-2.0
+MD5: 12d3ee4e4cff2c8d42f1e584a7e4f095
+PATH: pkgs-dev-build/meson-1.13.0-1.gpkg.tar
+RDEPEND: !<dev-build/muon-0.2.0-r2[man(-)] dev-lang/python:3.14
+RESTRICT: test
+SHA1: 08b38a228000b951a6eff592c4af4c7cf768f851
+SIZE: 3573760
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1797826805
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BUILD_ID: 1
 BUILD_TIME: 1796090977
 CPV: dev-build/netsurf-buildsystem-1.10
@@ -10206,6 +10227,30 @@ SIZE: 1710080
 SLOT: 0/1.9
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux ssh
 MTIME: 1796442189
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: || ( dev-lang/python:3.15 dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1797826807
+CPV: dev-libs/libgit2-1.9.8
+DEFINED_PHASES: compile configure install prepare setup test
+DEPEND: dev-libs/libpcre2:0/3= net-libs/llhttp:0/9.5= virtual/zlib:0/1= dev-libs/openssl:0/4= net-libs/libssh2
+EAPI: 8
+IUSE: examples gssapi +ssh test trace
+KEYWORDS: amd64 arm arm64 ~hppa ~loong ~mips ppc ppc64 ~riscv ~s390 ~sparc x86
+LICENSE: GPL-2-with-linking-exception
+MD5: fd369f7e7a6e614b9081ac205edecb20
+PATH: pkgs-dev-libs/libgit2-1.9.8-1.gpkg.tar
+PROVIDES: x86_64: libgit2.so.1.9
+RDEPEND: dev-libs/libpcre2:0/3= net-libs/llhttp:0/9.5= virtual/zlib:0/1= dev-libs/openssl:0/4= net-libs/libssh2 >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6 libcrypto.so.4 libllhttp.so.9.5 libpcre2-8.so.0 libssh2.so.1 libssl.so.4 libz.so.1
+RESTRICT: test
+SHA1: 46566f6cb1bff59d2746e2f712a1955de4edc3ab
+SIZE: 1730560
+SLOT: 0/1.9
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux ssh
+MTIME: 1797826810
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -17428,6 +17473,27 @@ MTIME: 1795926874
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/flit-core[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1797826725
+CPV: dev-python/platformdirs-4.16.0
+DEFINED_PHASES: compile configure install prepare test unpack
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_pypy3_12 python_targets_python3_12 python_targets_python3_13 python_targets_python3_14t python_targets_python3_14 python_targets_python3_15t python_targets_python3_15 verify-provenance
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~arm64-macos ~x64-macos ~x64-solaris
+LICENSE: MIT
+MD5: 511942dfaecceb9671ed9ed3dacfe4c5
+PATH: pkgs-dev-python/platformdirs-4.16.0-1.gpkg.tar
+RDEPEND: dev-lang/python:3.14
+RESTRICT: test
+SHA1: 3e026c219232e5c3e676b90dd457797a94fbf2bf
+SIZE: 163840
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1797826725
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: dev-python/setuptools-scm[python_targets_python3_14(-)] dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
 BUILD_ID: 1
 BUILD_TIME: 1792209458
@@ -18086,6 +18152,27 @@ SHA1: fd1b3247efa0f6bf799724193b2252c6e111fefe
 SIZE: 450560
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1791063521
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/flit-core[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1797826752
+CPV: dev-python/pyparsing-3.3.4
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: examples test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~arm64-macos ~x64-macos ~x64-solaris
+LICENSE: MIT
+MD5: e173568824211131f9d8fae42550180f
+PATH: pkgs-dev-python/pyparsing-3.3.4-1.gpkg.tar
+RDEPEND: dev-lang/python:3.14
+RESTRICT: test
+SHA1: f51652329239ef9b464f211c3545bfbf7c2c0add
+SIZE: 450560
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1797826753
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -24490,6 +24577,29 @@ MTIME: 1791694201
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) ~dev-util/spirv-tools-1.4.370.0[abi_x86_64(-)] app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1797826612
+CPV: dev-util/glslang-1.4.370.0
+DEFINED_PHASES: compile configure install prepare setup test
+DEPEND: ~dev-util/spirv-tools-1.4.370.0[abi_x86_64(-)]
+EAPI: 8
+IUSE: abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~ppc ~ppc64 ~riscv ~x86
+LICENSE: BSD
+MD5: d40ead607fdc8a6d58f6026f61b851b4
+PATH: pkgs-dev-util/glslang-1.4.370.0-1.gpkg.tar
+PROVIDES: x86_64: libSPIRV.so.16 libglslang-default-resource-limits.so.16 libglslang.so.16
+RDEPEND: ~dev-util/spirv-tools-1.4.370.0[abi_x86_64(-)] >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libSPIRV-Tools-opt.so libSPIRV-Tools.so libc.so.6 libm.so.6 libstdc++.so.6
+SHA1: 46420bda01ddb7731a3cda6996a713aef6ee886e
+SIZE: 1710080
+SLOT: 0/16.6
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1797826613
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: virtual/pkgconfig sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
 BUILD_ID: 3
 BUILD_TIME: 1794116470
@@ -25233,6 +25343,29 @@ SIZE: 1730560
 SLOT: 22
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1797134080
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: virtual/pkgconfig app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1797826714
+CPV: dev-util/spirv-llvm-translator-22.1.9-r1
+DEFINED_PHASES: compile configure install prepare test
+EAPI: 8
+IUSE: test abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~riscv ~x86
+LICENSE: UoI-NCSA
+MD5: b20203a50a3c184c3d75ee9e931e62fe
+PATH: pkgs-dev-util/spirv-llvm-translator-22.1.9-r1-1.gpkg.tar
+PROVIDES: x86_64: libLLVMSPIRVLib.so.22.1
+RDEPEND: dev-util/spirv-tools[abi_x86_64(-)] llvm-core/llvm:22/22.1=[abi_x86_64(-)] >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libLLVM.so.22.1 libc.so.6 libgcc_s.so.1 libstdc++.so.6
+RESTRICT: test
+SHA1: 03bce54e08e9fc7daf6f9e4a4388ec24d63fa7ce
+SIZE: 1740800
+SLOT: 22
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1797826715
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -45182,6 +45315,29 @@ SHA1: fe349d92259866a0339dcd92a361315eb007dc69
 SIZE: 215040
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1791694221
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1797826737
+CPV: media-libs/shaderc-2026.5
+DEFINED_PHASES: compile configure install prepare setup test
+DEPEND: >=dev-util/glslang-1.4.363.0:0/16.6=[abi_x86_64(-)] >=dev-util/spirv-tools-1.4.363.0[abi_x86_64(-)] || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) >=dev-util/spirv-headers-1.4.363.0
+EAPI: 8
+IUSE: doc abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~ppc ~ppc64 ~riscv ~x86
+LICENSE: Apache-2.0
+MD5: 8b403f2c77ad680d640d6f2ae5132d1a
+PATH: pkgs-media-libs/shaderc-2026.5-1.gpkg.tar
+PROVIDES: x86_64: libshaderc_shared.so.1
+RDEPEND: >=dev-util/glslang-1.4.363.0:0/16.6=[abi_x86_64(-)] >=dev-util/spirv-tools-1.4.363.0[abi_x86_64(-)] >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libSPIRV-Tools-opt.so libSPIRV-Tools.so libc.so.6 libgcc_s.so.1 libglslang.so.16 libstdc++.so.6
+RESTRICT: test
+SHA1: 5839554c217fd8fd3ea0724ea22e4b730ffff623
+SIZE: 215040
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1797826738
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
