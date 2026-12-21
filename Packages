@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1797827526
-PACKAGES: 2603
+TIMESTAMP: 1797835393
+PACKAGES: 2610
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -9350,6 +9350,30 @@ MTIME: 1794371030
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: >=dev-build/meson-1.4.0 sys-devel/bison app-alternatives/lex app-arch/xz-utils >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1797827385
+CPV: dev-libs/gobject-introspection-1.86.0-r2
+DEFINED_PHASES: compile configure install postinst postrm preinst setup test
+DEPEND: >=dev-libs/gobject-introspection-common-1.86.0 >=dev-libs/glib-2.82.0:2[introspection] dev-libs/libffi:0/8= dev-python/setuptools[python_targets_python3_14(-)] virtual/pkgconfig dev-lang/python:3.14[xml(+)]
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: doctool gtk-doc test python_single_target_python3_12 python_single_target_python3_13 python_single_target_python3_14
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~x64-macos ~x64-solaris
+LICENSE: FSFUL GPL-2+ LGPL-2+
+MD5: f20f87ff082246f22803d88e9ff471a9
+PATH: pkgs-dev-libs/gobject-introspection-1.86.0-r2-1.gpkg.tar
+PROVIDES: x86_64: _giscanner.cpython-314-x86_64-linux-gnu.so libgirepository-1.0.so.1
+RDEPEND: >=dev-libs/gobject-introspection-common-1.86.0 >=dev-libs/glib-2.82.0:2[introspection] dev-libs/libffi:0/8= dev-python/setuptools[python_targets_python3_14(-)] virtual/pkgconfig dev-lang/python:3.14[xml(+)] >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6 libffi.so.8 libgio-2.0.so.0 libglib-2.0.so.0 libgmodule-2.0.so.0 libgobject-2.0.so.0 libm.so.6
+RESTRICT: test
+SHA1: 136a9286bfaa1275add876935256208018755d56
+SIZE: 819200
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_single_target_python3_14
+MTIME: 1797827387
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
 BUILD_ID: 3
 BUILD_TIME: 1796706109
@@ -10323,6 +10347,31 @@ SIZE: 491520
 SLOT: 0/10
 USE: abi_x86_64 amd64 elibc_glibc input_devices_wacom kernel_linux lua_single_target_lua5-4
 MTIME: 1796703877
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1797835225
+CPV: dev-libs/libinput-1.33.1
+DEFINED_PHASES: compile configure install postinst postrm prepare setup test
+DEPEND: >=dev-libs/libwacom-2.15:0/9= >=dev-libs/libevdev-1.9.902 >=sys-libs/mtdev-1.1 virtual/libudev:0/1= virtual/udev
+EAPI: 8
+IUSE: doc input_devices_wacom lua test +lua_single_target_lua5-4
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: MIT
+MD5: f3513cf7f43658c5752d9c31554c712a
+PATH: pkgs-dev-libs/libinput-1.33.1-1.gpkg.tar
+PROVIDES: x86_64: libinput.so.10
+RDEPEND: >=dev-libs/libwacom-2.15:0/9= >=dev-libs/libevdev-1.9.902 >=sys-libs/mtdev-1.1 virtual/libudev:0/1= virtual/udev >=sys-libs/glibc-2.43-r8
+REPO_REVISIONS: {"gentoo": "4f9966acc4c239f8f7d20dd2003435363477fb5b"}
+REQUIRES: x86_64: libc.so.6 libevdev.so.2 libm.so.6 libmtdev.so.1 libudev.so.1 libwacom.so.9
+RESTRICT: test
+SHA1: 8989270683b2ced76db8625a01d759e30c764040
+SIZE: 512000
+SLOT: 0/10
+USE: abi_x86_64 amd64 elibc_glibc input_devices_wacom kernel_linux lua_single_target_lua5-4
+MTIME: 1797835226
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -15422,6 +15471,26 @@ MTIME: 1796269809
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: dev-python/pillow[python_targets_python3_14(-)] dev-python/pygments[python_targets_python3_14(-)] dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/flit-core[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1797835202
+CPV: dev-python/docutils-0.23.2
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~arm64-macos ~x64-macos ~x64-solaris
+LICENSE: BSD BSD-2 GPL-3+ PSF-2.4 public-domain
+MD5: b4d1f868d030e9bd418249fadfee67a4
+PATH: pkgs-dev-python/docutils-0.23.2-1.gpkg.tar
+RDEPEND: dev-python/pillow[python_targets_python3_14(-)] dev-python/pygments[python_targets_python3_14(-)] dev-lang/python:3.14
+SHA1: 1fc237e4963c27f6ff6226b1ddd6f6ed3b95d5ba
+SIZE: 2897920
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1797835203
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/flit-core[python_targets_python3_14(-)]
 BUILD_ID: 3
 BUILD_TIME: 1791065111
@@ -18092,6 +18161,31 @@ MTIME: 1794371144
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig dev-lang/python:3.14
+BUILD_ID: 1
+BUILD_TIME: 1797835143
+CPV: dev-python/pygobject-3.58.2
+DEFINED_PHASES: compile configure install postinst postrm preinst prepare test
+DEPEND: >=dev-libs/glib-2.80:2 >=dev-libs/gobject-introspection-1.84:0/0= dev-libs/libffi:0/8= >=dev-python/pycairo-1.16.0[python_targets_python3_14(-)] x11-libs/cairo[glib] dev-lang/python:3.14
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: +cairo test test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15 debug
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~x64-macos ~x64-solaris
+LICENSE: LGPL-2.1+
+MD5: f71071d2e1e45c348f48e796de93389d
+PATH: pkgs-dev-python/pygobject-3.58.2-1.gpkg.tar
+PROVIDES: x86_64: _gi.cpython-314-x86_64-linux-gnu.so _gi_cairo.cpython-314-x86_64-linux-gnu.so
+RDEPEND: >=dev-libs/glib-2.80:2 >=dev-libs/gobject-introspection-1.84:0/0= dev-libs/libffi:0/8= >=dev-python/pycairo-1.16.0[python_targets_python3_14(-)] x11-libs/cairo[glib] dev-lang/python:3.14 >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6 libcairo-gobject.so.2 libcairo.so.2 libffi.so.8 libgirepository-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0
+RESTRICT: test test
+SHA1: d4fdf4dd54bf3b73331acea5da334d0ebe1ece1a
+SIZE: 491520
+SLOT: 3
+USE: abi_x86_64 amd64 cairo elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1797835144
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: dev-lang/python:3.14[threads(+)] >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
 BUILD_ID: 1
 BUILD_TIME: 1791226153
@@ -19508,6 +19602,27 @@ SHA1: 3a3eab4c58174e07d9825116c4e821da20a091c7
 SIZE: 686080
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1797047263
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-python/hatch-vcs[python_targets_python3_14(-)] dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/hatchling[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1797827376
+CPV: dev-python/scikit-build-core-1.2.1
+DEFINED_PHASES: compile configure install prepare test unpack
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15 verify-provenance
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~arm64-macos ~x64-macos ~x64-solaris
+LICENSE: Apache-2.0
+MD5: a1317713fec74d1ada006c30f73c6cad
+PATH: pkgs-dev-python/scikit-build-core-1.2.1-1.gpkg.tar
+RDEPEND: app-alternatives/ninja dev-build/cmake >=dev-python/packaging-23.2[python_targets_python3_14(-)] >=dev-python/pathspec-0.12.0[python_targets_python3_14(-)] >=dev-python/pyproject-metadata-0.5[python_targets_python3_14(-)] dev-lang/python:3.14
+RESTRICT: test
+SHA1: 7698e6d2ba9d514c7df45a87b4ed221c1b5526b4
+SIZE: 686080
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1797827378
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -40659,6 +40774,31 @@ MTIME: 1796275736
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) dev-lang/perl sys-devel/gnuconfig virtual/pkgconfig app-alternatives/ninja >=dev-build/cmake-3.28.5
+BUILD_ID: 1
+BUILD_TIME: 1797835087
+CPV: llvm-core/llvm-23.1.8
+DEFINED_PHASES: compile configure install postinst prepare setup test unpack
+DEPEND: virtual/zlib:0/1=[abi_x86_64(-)] >=dev-libs/libffi-3.0.13-r1:0/8=[abi_x86_64(-)] dev-libs/libxml2:2/16=[abi_x86_64(-)] app-arch/zstd:0/1=[abi_x86_64(-)] sys-libs/binutils-libs
+EAPI: 8
+IUSE: +binutils-plugin debug debuginfod doc exegesis libedit +libffi test xml z3 zstd doc llvm_targets_AArch64 llvm_targets_AMDGPU llvm_targets_ARM llvm_targets_AVR llvm_targets_BPF llvm_targets_Hexagon llvm_targets_Lanai llvm_targets_LoongArch llvm_targets_Mips llvm_targets_MSP430 llvm_targets_NVPTX llvm_targets_PowerPC llvm_targets_RISCV llvm_targets_Sparc llvm_targets_SPIRV llvm_targets_SystemZ llvm_targets_VE llvm_targets_WebAssembly llvm_targets_X86 llvm_targets_XCore llvm_targets_ARC llvm_targets_CSKY llvm_targets_DirectX llvm_targets_M68k llvm_targets_Xtensa verify-sig abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~mips ~ppc ~ppc64 ~riscv ~sparc ~x86 ~arm64-macos ~x64-macos
+LICENSE: Apache-2.0-with-LLVM-exceptions UoI-NCSA BSD public-domain rc
+MD5: 09f5a9abf38e2579db31f955a13770f8
+PATH: pkgs-llvm-core/llvm-23.1.8-1.gpkg.tar
+PDEPEND: llvm-core/llvm-common llvm-core/llvm-toolchain-symlinks:23 >=llvm-core/llvmgold-23
+PROVIDES: x86_64: LLVMgold.so libLLVM.so.23.1 libLTO.so.23.1 libRemarks.so.23.1
+RDEPEND: virtual/zlib:0/1=[abi_x86_64(-)] >=dev-libs/libffi-3.0.13-r1:0/8=[abi_x86_64(-)] dev-libs/libxml2:2/16=[abi_x86_64(-)] app-arch/zstd:0/1=[abi_x86_64(-)] !llvm-core/llvm:0 >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: ld-linux-x86-64.so.2 libc.so.6 libffi.so.8 libgcc_s.so.1 libm.so.6 libstdc++.so.6 libxml2.so.16 libz.so.1 libzstd.so.1
+RESTRICT: test
+SHA1: 3415f92b3a1d8361bc0171b92420d7f5275aef9d
+SIZE: 105553920
+SLOT: 23/23.1
+USE: abi_x86_64 amd64 binutils-plugin elibc_glibc kernel_linux libffi llvm_targets_AArch64 llvm_targets_AMDGPU llvm_targets_ARM llvm_targets_AVR llvm_targets_BPF llvm_targets_Hexagon llvm_targets_Lanai llvm_targets_LoongArch llvm_targets_MSP430 llvm_targets_Mips llvm_targets_NVPTX llvm_targets_PowerPC llvm_targets_RISCV llvm_targets_SPIRV llvm_targets_Sparc llvm_targets_SystemZ llvm_targets_VE llvm_targets_WebAssembly llvm_targets_X86 llvm_targets_XCore xml zstd
+MTIME: 1797835110
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BUILD_ID: 1
 BUILD_TIME: 1795076392
 CPV: llvm-core/llvm-common-23.1.6
@@ -54911,6 +55051,29 @@ SIZE: 1638400
 SLOT: 2
 USE: abi_x86_64 acl amd64 daemon elibc_glibc elogind introspection kernel_linux nls
 MTIME: 1797134940
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-text/docbook-xsl-stylesheets >=dev-util/gdbus-codegen-2.80.5-r1 >=dev-build/gtk-doc-am-1.3 virtual/pkgconfig >=sys-devel/gettext-0.19.8 dev-libs/gobject-introspection-common dev-build/autoconf-archive sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3 virtual/pkgconfig virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1797835188
+CPV: sys-fs/udisks-2.12.1
+DEFINED_PHASES: configure install postinst postrm preinst prepare setup
+DEPEND: >=sys-auth/polkit-0.114[daemon(+)] >=sys-libs/libblockdev-3.4.0:0/3=[cryptsetup,nvme] virtual/udev virtual/acl >=dev-libs/glib-2.68:2 >=dev-libs/libgudev-165:0/0= >=sys-auth/elogind-219 >=dev-libs/gobject-introspection-1.82.0-r2:0/0= >=sys-kernel/linux-headers-3.1
+EAPI: 8
+IUSE: acl +daemon debug elogind +introspection lvm nls selinux smart systemd
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~loong ~mips ~ppc ~ppc64 ~riscv ~sparc ~x86
+LICENSE: LGPL-2+ GPL-2+
+MD5: 27d6bccb2e5403a94910ce26337fed3e
+PATH: pkgs-sys-fs/udisks-2.12.1-1.gpkg.tar
+PROVIDES: x86_64: libudisks2.so.0 libudisks2_btrfs.so
+RDEPEND: >=sys-auth/polkit-0.114[daemon(+)] >=sys-libs/libblockdev-3.4.0:0/3=[cryptsetup,nvme] virtual/udev virtual/acl >=dev-libs/glib-2.68:2 >=dev-libs/libgudev-165:0/0= >=sys-auth/elogind-219 >=dev-libs/gobject-introspection-1.82.0-r2:0/0= >=sys-block/parted-3 >=sys-apps/util-linux-2.30 virtual/tmpfiles >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libacl.so.1 libbd_utils.so.3 libblkid.so.1 libblockdev.so.3 libc.so.6 libgio-2.0.so.0 libglib-2.0.so.0 libgmodule-2.0.so.0 libgobject-2.0.so.0 libgudev-1.0.so.0 libmount.so.1 libpolkit-agent-1.so.0 libpolkit-gobject-1.so.0 libuuid.so.1
+SHA1: 1a4d1f8c8abcbec501f9a27074f3a2a10d05150d
+SIZE: 1628160
+SLOT: 2
+USE: abi_x86_64 acl amd64 daemon elibc_glibc elogind introspection kernel_linux nls
+MTIME: 1797835189
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
