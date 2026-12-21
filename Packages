@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1797891456
-PACKAGES: 2635
+TIMESTAMP: 1797893756
+PACKAGES: 2638
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -3525,6 +3525,31 @@ SHA1: 8fbc26c0d63308a6798736ecad1bd7e1ae66ef79
 SIZE: 27136000
 USE: X abi_x86_64 aio alsa amd64 bzip2 curl elibc_glibc fdt filecaps gnutls gtk jack jpeg kernel_linux ncurses nls opengl oss pam pin-upstream-blobs pipewire png pulseaudio python_targets_python3_14 qemu_softmmu_targets_x86_64 sdl seccomp slirp udev usb vhost-net vnc wayland xattr
 MTIME: 1795150587
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/python:3.14[ensurepip(-),ncurses,readline] dev-python/distlib[python_targets_python3_14(-)] dev-lang/perl >=dev-build/meson-0.63.0 >=dev-util/gdbus-codegen-2.80.5-r1 app-alternatives/ninja virtual/pkgconfig sys-devel/gettext virtual/pkgconfig
+BLAKE2B: 95a6407894cb4c245254c59b33df36db1b582fad7a913ae831faef6d9961c33f2cfe0bd73e1fc9ff0ebd6f22f4edf355520f53b4f750519a1e51d700f6490808
+BUILD_ID: 1
+BUILD_TIME: 1797892830
+CPV: app-emulation/qemu-11.1.4
+DEFINED_PHASES: compile configure info install postinst postrm prepare pretend setup test unpack
+DEPEND: dev-libs/glib:2 virtual/zlib:0/1= sys-apps/attr >=x11-libs/pixman-0.28.0 dev-libs/libaio >=media-libs/alsa-lib-1.0.13 app-arch/bzip2 >=net-misc/curl-7.15.4 >=sys-apps/dtc-1.5.1 dev-libs/gmp >=net-libs/gnutls-3.7.5:0/30.30= >=dev-libs/nettle-3.7.3:0/8-6=[gmp] >=dev-libs/nettle-3.7.3:0/8-6= x11-libs/gtk+:3[wayland,X] x11-libs/libX11 virtual/jack media-libs/libjpeg-turbo:0/0.2= sys-libs/libcap-ng sys-libs/ncurses:0/6=[unicode(+)] sys-libs/ncurses:0/6= virtual/opengl media-libs/libepoxy media-libs/mesa media-libs/mesa[egl(+),gbm(+)] sys-libs/pam >=media-video/pipewire-0.3.60 >=media-libs/libpng-1.6.34:0/16= media-libs/libpulse media-libs/libsdl2[video] media-libs/libsdl2 x11-libs/libX11 >=sys-libs/libseccomp-2.1.0 net-libs/libslirp virtual/libudev:0/1= >=virtual/libusb-1-r2:1 =sys-firmware/edk2-bin-202408*[qemu_softmmu_targets_x86_64(+)] ~sys-firmware/ipxe-1.21.1_p20230601[binary,qemu] ~sys-firmware/seabios-bin-1.16.3 ~sys-firmware/sgabios-0.1_pre10[binary] >=sys-kernel/linux-headers-2.6.35
+EAPI: 8
+IDEPEND: sys-libs/libcap
+IUSE: accessibility +aio alsa bpf bzip2 capstone +curl debug doc elfutils +fdt fuse +gnutls gtk infiniband iscsi io-uring jack +jpeg keyutils lzo multipath ncurses nfs nls numa opengl +oss pam passt +pin-upstream-blobs pipewire plugins +png pulseaudio python rbd sasl +seccomp sdl sdl-image selinux +slirp smartcard snappy spice ssh static-user systemtap test udev usb usbredir valgrind vde +vhost-net virgl virtfs +vnc vte wayland X xattr xdp xen zstd qemu_softmmu_targets_aarch64 qemu_softmmu_targets_alpha qemu_softmmu_targets_arm qemu_softmmu_targets_hexagon qemu_softmmu_targets_hppa qemu_softmmu_targets_i386 qemu_softmmu_targets_loongarch64 qemu_softmmu_targets_m68k qemu_softmmu_targets_microblaze qemu_softmmu_targets_mips qemu_softmmu_targets_mips64 qemu_softmmu_targets_mips64el qemu_softmmu_targets_mipsel qemu_softmmu_targets_or1k qemu_softmmu_targets_ppc qemu_softmmu_targets_ppc64 qemu_softmmu_targets_riscv32 qemu_softmmu_targets_riscv64 qemu_softmmu_targets_s390x qemu_softmmu_targets_sh4 qemu_softmmu_targets_sh4eb qemu_softmmu_targets_sparc qemu_softmmu_targets_sparc64 qemu_softmmu_targets_x86_64 qemu_softmmu_targets_xtensa qemu_softmmu_targets_xtensaeb qemu_softmmu_targets_avr qemu_softmmu_targets_rx qemu_softmmu_targets_tricore qemu_user_targets_aarch64 qemu_user_targets_alpha qemu_user_targets_arm qemu_user_targets_hexagon qemu_user_targets_hppa qemu_user_targets_i386 qemu_user_targets_loongarch64 qemu_user_targets_m68k qemu_user_targets_microblaze qemu_user_targets_mips qemu_user_targets_mips64 qemu_user_targets_mips64el qemu_user_targets_mipsel qemu_user_targets_or1k qemu_user_targets_ppc qemu_user_targets_ppc64 qemu_user_targets_riscv32 qemu_user_targets_riscv64 qemu_user_targets_s390x qemu_user_targets_sh4 qemu_user_targets_sh4eb qemu_user_targets_sparc qemu_user_targets_sparc64 qemu_user_targets_x86_64 qemu_user_targets_xtensa qemu_user_targets_xtensaeb qemu_user_targets_aarch64_be qemu_user_targets_armeb qemu_user_targets_microblazeel qemu_user_targets_mipsn32 qemu_user_targets_mipsn32el qemu_user_targets_ppc64le qemu_user_targets_sparc32plus python_targets_python3_13 python_targets_python3_14 python_targets_python3_15 +filecaps verify-sig
+KEYWORDS: -alpha ~amd64 -arm ~arm64 -hppa -m68k -mips -ppc ~ppc64 -x86
+LICENSE: GPL-2 LGPL-2 BSD-2
+MD5: aaaa9c36ed320fdd3ae26cd7d72de462
+PATH: pkgs-app-emulation/qemu-11.1.4-1.gpkg.tar
+RDEPEND: dev-libs/glib:2 virtual/zlib:0/1= sys-apps/attr >=x11-libs/pixman-0.28.0 dev-libs/libaio >=media-libs/alsa-lib-1.0.13 app-arch/bzip2 >=net-misc/curl-7.15.4 >=sys-apps/dtc-1.5.1 dev-libs/gmp >=net-libs/gnutls-3.7.5:0/30.30= >=dev-libs/nettle-3.7.3:0/8-6=[gmp] >=dev-libs/nettle-3.7.3:0/8-6= x11-libs/gtk+:3[wayland,X] x11-libs/libX11 virtual/jack media-libs/libjpeg-turbo:0/0.2= sys-libs/libcap-ng sys-libs/ncurses:0/6=[unicode(+)] sys-libs/ncurses:0/6= virtual/opengl media-libs/libepoxy media-libs/mesa media-libs/mesa[egl(+),gbm(+)] sys-libs/pam >=media-video/pipewire-0.3.60 >=media-libs/libpng-1.6.34:0/16= media-libs/libpulse media-libs/libsdl2[video] media-libs/libsdl2 x11-libs/libX11 >=sys-libs/libseccomp-2.1.0 net-libs/libslirp virtual/libudev:0/1= >=virtual/libusb-1-r2:1 =sys-firmware/edk2-bin-202408*[qemu_softmmu_targets_x86_64(+)] ~sys-firmware/ipxe-1.21.1_p20230601[binary,qemu] ~sys-firmware/seabios-bin-1.16.3 ~sys-firmware/sgabios-0.1_pre10[binary] acct-group/kvm >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libSDL2-2.0.so.0 libX11.so.6 libaio.so.1 libasound.so.2 libbz2.so.1 libc.so.6 libcairo.so.2 libcap-ng.so.0 libcurl.so.4 libepoxy.so.0 libfdt.so.1 libgbm.so.1 libgdk-3.so.0 libgdk_pixbuf-2.0.so.0 libgio-2.0.so.0 libglib-2.0.so.0 libgmp.so.10 libgnutls.so.30 libgobject-2.0.so.0 libgtk-3.so.0 libhogweed.so.6 libjack.so.0 libjpeg.so.62 libm.so.6 libncursesw.so.6 libnettle.so.8 libpam.so.0 libpipewire-0.3.so.0 libpixman-1.so.0 libpng16.so.16 libpulse.so.0 libseccomp.so.2 libslirp.so.0 libtinfow.so.6 libudev.so.1 libusb-1.0.so.0 libz.so.1
+RESTRICT: test
+SHA1: be206993e135d36956f53baf56bfddc83710278c
+SHA512: efc84daa2a704230d6649bbf7e14c644332a137e5df924e4a4de74ac8c48bf717479c63a78d4af1e66dbe622004bf78348dd687d6037b74823f207b2a789d078
+SIZE: 27156480
+USE: X abi_x86_64 aio alsa amd64 bzip2 curl elibc_glibc fdt filecaps gnutls gtk jack jpeg kernel_linux ncurses nls opengl oss pam pin-upstream-blobs pipewire png pulseaudio python_targets_python3_14 qemu_softmmu_targets_x86_64 sdl seccomp slirp udev usb vhost-net vnc wayland xattr
+MTIME: 1797892837
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -48110,6 +48135,31 @@ MTIME: 1796706288
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: virtual/pkgconfig app-alternatives/ninja >=dev-build/cmake-3.28.5 virtual/pkgconfig
+BLAKE2B: 66e58b08a1f83a086393a626c8807caef7134b3d129bbfc8fa2b2177031582d5b7ed635f9f8977e9047fbdabb768e377b44e4382072f02be996899db3a1755f3
+BUILD_ID: 1
+BUILD_TIME: 1797891235
+CPV: media-sound/fluidsynth-2.6.4
+DEFINED_PHASES: compile configure install postinst prepare pretend setup test unpack
+DEPEND: media-libs/alsa-lib[abi_x86_64(-)] sys-apps/dbus[abi_x86_64(-)] virtual/jack[abi_x86_64(-)] media-libs/ladspa-sdk[abi_x86_64(-)] media-plugins/cmt-plugins[abi_x86_64(-)] media-video/pipewire:0/0.4=[abi_x86_64(-)] media-libs/libpulse[abi_x86_64(-)] sys-libs/readline:0/8=[abi_x86_64(-)] media-libs/libsdl3[abi_x86_64(-)] media-libs/libsndfile[abi_x86_64(-)]
+EAPI: 8
+IUSE: alsa dbus debug doc ipv6 jack ladspa openmp oss pipewire portaudio pulseaudio +readline sdl +sndfile systemd threads abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: amd64 arm arm64 ppc ppc64 ~sparc x86
+LICENSE: Apache-2.0 LGPL-2.1+
+MD5: c26aa8695395063898005bfeefd7af58
+PATH: pkgs-media-sound/fluidsynth-2.6.4-1.gpkg.tar
+PROVIDES: x86_64: libfluidsynth.so.3
+RDEPEND: media-libs/alsa-lib[abi_x86_64(-)] sys-apps/dbus[abi_x86_64(-)] virtual/jack[abi_x86_64(-)] media-libs/ladspa-sdk[abi_x86_64(-)] media-plugins/cmt-plugins[abi_x86_64(-)] media-video/pipewire:0/0.4=[abi_x86_64(-)] media-libs/libpulse[abi_x86_64(-)] sys-libs/readline:0/8=[abi_x86_64(-)] media-libs/libsdl3[abi_x86_64(-)] media-libs/libsndfile[abi_x86_64(-)] media-sound/fluid-soundfont >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libSDL3.so.0 libasound.so.2 libc.so.6 libdbus-1.so.3 libgcc_s.so.1 libgomp.so.1 libjack.so.0 libm.so.6 libpipewire-0.3.so.0 libpulse-simple.so.0 libpulse.so.0 libreadline.so.8 libsndfile.so.1 libstdc++.so.6
+SHA1: 71de17c2eaf8b021ef39fcacd1617dec5979cfb7
+SHA512: bda75cfb859e99f32d355a544fb636a6cbce04111da4c1215338f61491cc3ff0c142aeaf522ba65a90d5f59321df7ae3b0de58be2f6474f27ef90f00a00f1aa6
+SIZE: 757760
+SLOT: 0/3
+USE: abi_x86_64 alsa amd64 dbus elibc_glibc ipv6 jack kernel_linux ladspa openmp pipewire pulseaudio readline sdl sndfile
+MTIME: 1797891237
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: sys-devel/gettext dev-util/intltool virtual/pkgconfig sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
 BUILD_ID: 2
 BUILD_TIME: 1794117967
@@ -49518,6 +49568,34 @@ SIZE: 38778880
 SLOT: 0/4.6.10
 USE: abi_x86_64 amd64 capinfos captype dftest dumpcap editcap elibc_glibc filecaps gui kernel_linux mergecap minizip netlink pcap plugins randpkt randpktdump reordercap sharkd ssl text2pcap tshark udpdump zlib zstd
 MTIME: 1795151223
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: || ( dev-lang/python:3.15 dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) dev-lang/perl app-alternatives/lex sys-devel/gettext virtual/pkgconfig dev-qt/qttools:6[linguist] app-alternatives/ninja >=dev-build/cmake-3.28.5
+BLAKE2B: 8003eabb4391e73e730d5c72009dbd6b9d6d7bec6aa252bcf0d267cb793617dcad8108486de56c06c358b75906617930ed25a799510bf66c48098175074869f8
+BUILD_ID: 1
+BUILD_TIME: 1797893565
+CPV: net-analyzer/wireshark-5.0.1
+DEFINED_PHASES: compile configure install postinst postrm preinst prepare setup test unpack
+DEPEND: acct-group/pcap >=dev-libs/glib-2.50.0:2 dev-libs/libpcre2:0/3= dev-libs/libxml2:2/16= >=net-dns/c-ares-1.13.0:0/2= >=dev-libs/libgcrypt-1.8.0:0/20= media-libs/speexdsp dev-libs/cpuinfo sys-libs/libcap virtual/minizip:0/1= dev-libs/libnl:3 net-libs/libpcap dev-qt/qtbase:6[concurrent,gui,widgets] dev-qt/qtmultimedia:6 dev-qt/qtsvg:6 x11-misc/xdg-utils >=net-libs/gnutls-3.5.8:0/30.30= virtual/zlib:0/1= app-arch/zstd:0/1=
+EAPI: 8
+IDEPEND: sys-libs/libcap dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: amr androiddump bcg729 brotli +capinfos +captype ciscodump +cpuinfo +dftest doc dpauxmon +dumpcap +editcap +gui http2 http3 ilbc kerberos lua lz4 maxminddb +mergecap +minizip +netlink opus pkcs11 +plugins +pcap +randpkt +randpktdump +reordercap sbc selinux +sharkd smi snappy spandsp sshdump ssl sdjournal test +text2pcap +tshark +udpdump wifi xxhash zlib +zstd +filecaps lua_single_target_lua5-3 lua_single_target_lua5-4 verify-sig
+KEYWORDS: ~amd64 ~arm ~arm64 ~hppa ~loong ~ppc64 ~riscv ~x86
+LICENSE: GPL-2
+MD5: c0297c79d37b0acd17ebed8ab5aebc0d
+PATH: pkgs-net-analyzer/wireshark-5.0.1-1.gpkg.tar
+PROVIDES: x86_64: ethercat.so g711.so gryphon.so ipaddr.so irda.so l16mono.so l24.so libuiqt_plugin.so.0 libwireshark.so.20 libwiretap.so.17 libwsutil.so.18 mate.so opcua.so profinet.so stats_tree.so transum.so unistim.so usbdump.so wimax.so wimaxasncp.so wimaxmacphy.so
+RDEPEND: acct-group/pcap >=dev-libs/glib-2.50.0:2 dev-libs/libpcre2:0/3= dev-libs/libxml2:2/16= >=net-dns/c-ares-1.13.0:0/2= >=dev-libs/libgcrypt-1.8.0:0/20= media-libs/speexdsp dev-libs/cpuinfo sys-libs/libcap virtual/minizip:0/1= dev-libs/libnl:3 net-libs/libpcap dev-qt/qtbase:6[concurrent,gui,widgets] dev-qt/qtmultimedia:6 dev-qt/qtsvg:6 x11-misc/xdg-utils >=net-libs/gnutls-3.5.8:0/30.30= virtual/zlib:0/1= app-arch/zstd:0/1= virtual/freedesktop-icon-theme >=sys-libs/glibc-2.43-r8
+REPO_REVISIONS: {"gentoo": "4f9966acc4c239f8f7d20dd2003435363477fb5b"}
+REQUIRES: x86_64: libQt6Core.so.6 libQt6DBus.so.6 libQt6Gui.so.6 libQt6Multimedia.so.6 libQt6Network.so.6 libQt6PrintSupport.so.6 libQt6Svg.so.6 libQt6Widgets.so.6 libc.so.6 libcap.so.2 libcares.so.2 libcpuinfo.so libgcc_s.so.1 libgcrypt.so.20 libglib-2.0.so.0 libgmodule-2.0.so.0 libgnutls.so.30 libm.so.6 libminizip.so.1 libnl-3.so.200 libnl-genl-3.so.200 libnl-route-3.so.200 libpcap.so.1 libpcre2-8.so.0 libspeexdsp.so.1 libstdc++.so.6 libxml2.so.16 libz.so.1 libzstd.so.1
+RESTRICT: test
+SHA1: 193d9e94ec4f66e60f609bd1ccf1700c570b4de4
+SHA512: 9b83e68d4bcc21eda74232c1adcd8d1f3f44ced77ceadbff67e2ab1af8dae73975973928fbb3a7c53b41df2cc9f87a8dfdd939ee4bec4c85ab6c97c103756a01
+SIZE: 39997440
+SLOT: 0/5.0.1
+USE: abi_x86_64 amd64 capinfos captype cpuinfo dftest dumpcap editcap elibc_glibc filecaps gui kernel_linux mergecap minizip netlink pcap plugins randpkt randpktdump reordercap sharkd ssl text2pcap tshark udpdump zlib zstd
+MTIME: 1797893570
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
