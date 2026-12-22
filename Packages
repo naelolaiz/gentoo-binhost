@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1797912508
-PACKAGES: 2687
+TIMESTAMP: 1797912823
+PACKAGES: 2688
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -3095,6 +3095,31 @@ SHA1: c70c7da81997815c81f4c70fe3650a6d75dcc96d
 SIZE: 8407040
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux lua_single_target_luajit nvimpager
 MTIME: 1796282246
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/luajit:2/2.1.1787165859= >=sys-devel/gettext-0.20.1 virtual/libiconv virtual/libintl virtual/pkgconfig app-alternatives/ninja >=dev-build/cmake-3.28.5
+BLAKE2B: 548f79c8e98b05cf7991ac5744e719c2821ed7dd812bd790703734e4f37d1028606767693d4583c769d30a5acbc843b27945738ced8ef4db8845fb290965a05b
+BUILD_ID: 1
+BUILD_TIME: 1797912545
+CPV: app-editors/neovim-0.13.0
+DEFINED_PHASES: compile configure install postinst postrm preinst prepare setup test
+DEPEND: dev-lang/luajit:2/2.1.1787165859= >=dev-lua/luv-1.53.0[lua_single_target_luajit(-)] dev-lua/lpeg[lua_targets_luajit(-)] dev-lua/mpack[lua_targets_luajit(-)] >=dev-libs/libutf8proc-2.12.0:0/2.12.0=[-cjk] >=dev-libs/libuv-1.53.0:0/1= >=dev-libs/msgpack-3.0.0:0/2-c= >=dev-libs/tree-sitter-0.26:0/0.27.3= <dev-libs/tree-sitter-0.28 =dev-libs/tree-sitter-c-0.24* =dev-libs/tree-sitter-diff-0.2* =dev-libs/tree-sitter-lua-0.5* =dev-libs/tree-sitter-markdown-0.5* =dev-libs/tree-sitter-query-0.8.0* =dev-libs/tree-sitter-vim-0.8* =dev-libs/tree-sitter-vimdoc-4* >=dev-libs/unibilium-2.1.4:0/4=
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: +nvimpager test lua_single_target_luajit lua_single_target_lua5-1
+KEYWORDS: ~amd64 ~arm ~arm64 ~ppc ~ppc64 ~x86
+LICENSE: Apache-2.0 vim
+MD5: 2b0e16db6aa64b1927e00b73bf524303
+PATH: pkgs-app-editors/neovim-0.13.0-1.gpkg.tar
+RDEPEND: dev-lang/luajit:2/2.1.1787165859= >=dev-lua/luv-1.53.0[lua_single_target_luajit(-)] dev-lua/lpeg[lua_targets_luajit(-)] dev-lua/mpack[lua_targets_luajit(-)] >=dev-libs/libutf8proc-2.12.0:0/2.12.0=[-cjk] >=dev-libs/libuv-1.53.0:0/1= >=dev-libs/msgpack-3.0.0:0/2-c= >=dev-libs/tree-sitter-0.26:0/0.27.3= <dev-libs/tree-sitter-0.28 =dev-libs/tree-sitter-c-0.24* =dev-libs/tree-sitter-diff-0.2* =dev-libs/tree-sitter-lua-0.5* =dev-libs/tree-sitter-markdown-0.5* =dev-libs/tree-sitter-query-0.8.0* =dev-libs/tree-sitter-vim-0.8* =dev-libs/tree-sitter-vimdoc-4* >=dev-libs/unibilium-2.1.4:0/4= app-eselect/eselect-vi >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6 libluajit-5.1.so.2 libluv.so.1 libm.so.6 libtree-sitter.so.0.27 libunibilium.so.4 libutf8proc.so.3 libuv.so.1
+RESTRICT: test test
+SHA1: b6f825159481f63e681150e6c9c889ef5255b20b
+SHA512: 4338972736a588aba81732f5116211fc60491c240c94c3c098eed2e7f2059b69bb93678aa21c33bc655543f855e046d0c3bdbc1c9be95af08e1b8a9d32abd38b
+SIZE: 8857600
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux lua_single_target_luajit nvimpager
+MTIME: 1797912547
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -29654,28 +29679,30 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.31.0:*
-BLAKE2B: 95f701a229cb35bf22e3287c06280e0f91b6c34c59e741b8909648eb8f0cdc8e5ddd0fcf7602ef3e2363ebd47fcb35dd379a07e46beda8626fdbc886d8ab6637
-BUILD_ID: 1
-BUILD_TIME: 1796967620
+BLAKE2B: dd029930dd495755c44ffde37eea6c7dc795d9eaa5ea6fe40153f51858814d1935c68d569e425775a1bafa05aedee784984594ce325df0c9e03778a22144f832
+BUILD_ID: 2
+BUILD_TIME: 1797912695
 CPV: kde-apps/kdebugsettings-26.12.0
-DEFINED_PHASES: compile configure info install nofetch prepare test unpack
+DEFINED_PHASES: compile configure info install nofetch postinst postrm preinst prepare test unpack
 DEPEND: >=dev-qt/qtbase-6.11.2:6[gui,widgets] >=dev-qt/qtdeclarative-6.11.2:6 >=kde-frameworks/kcmutils-6.31.0:6 >=kde-frameworks/kcompletion-6.31.0:6 >=kde-frameworks/kconfig-6.31.0:6 >=kde-frameworks/kcoreaddons-6.31.0:6 >=kde-frameworks/kcrash-6.31.0:6 >=kde-frameworks/kdbusaddons-6.31.0:6 >=kde-frameworks/ki18n-6.31.0:6 >=kde-frameworks/kiconthemes-6.31.0:6 >=kde-frameworks/kitemviews-6.31.0:6 >=kde-frameworks/kwidgetsaddons-6.31.0:6 >=kde-frameworks/kwindowsystem-6.31.0:6 >=kde-frameworks/kxmlgui-6.31.0:6 dev-qt/qtbase:6
 EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
 IUSE: debug test
 KEYWORDS: ~amd64 ~arm64 ~loong ~ppc64 ~riscv ~x86
 LICENSE: GPL-2
-MD5: 2bf1d4635fb89a7e0606612491ccd974
-PATH: pkgs-kde-apps/kdebugsettings-26.12.0-1.gpkg.tar
+MD5: d3d23e696778d798cfaf2c13cdaaa4cd
+PATH: pkgs-kde-apps/kdebugsettings-26.12.0-2.gpkg.tar
 PROVIDES: x86_64: kcm_debugsettings.so libkdebugsettings.so.6 libkdebugsettingscore.so.6
-RDEPEND: >=dev-qt/qtbase-6.11.2:6[gui,widgets] >=dev-qt/qtdeclarative-6.11.2:6 >=kde-frameworks/kcmutils-6.31.0:6 >=kde-frameworks/kcompletion-6.31.0:6 >=kde-frameworks/kconfig-6.31.0:6 >=kde-frameworks/kcoreaddons-6.31.0:6 >=kde-frameworks/kcrash-6.31.0:6 >=kde-frameworks/kdbusaddons-6.31.0:6 >=kde-frameworks/ki18n-6.31.0:6 >=kde-frameworks/kiconthemes-6.31.0:6 >=kde-frameworks/kitemviews-6.31.0:6 >=kde-frameworks/kwidgetsaddons-6.31.0:6 >=kde-frameworks/kwindowsystem-6.31.0:6 >=kde-frameworks/kxmlgui-6.31.0:6 || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
+RDEPEND: >=dev-qt/qtbase-6.11.2:6[gui,widgets] >=dev-qt/qtdeclarative-6.11.2:6 >=kde-frameworks/kcmutils-6.31.0:6 >=kde-frameworks/kcompletion-6.31.0:6 >=kde-frameworks/kconfig-6.31.0:6 >=kde-frameworks/kcoreaddons-6.31.0:6 >=kde-frameworks/kcrash-6.31.0:6 >=kde-frameworks/kdbusaddons-6.31.0:6 >=kde-frameworks/ki18n-6.31.0:6 >=kde-frameworks/kiconthemes-6.31.0:6 >=kde-frameworks/kitemviews-6.31.0:6 >=kde-frameworks/kwidgetsaddons-6.31.0:6 >=kde-frameworks/kwindowsystem-6.31.0:6 >=kde-frameworks/kxmlgui-6.31.0:6 || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r8
+REPO_REVISIONS: {"gentoo": "28878075a09c29d9406ac52aaa9a8c9adf911db5"}
 REQUIRES: x86_64: libKF6Completion.so.6 libKF6ConfigCore.so.6 libKF6ConfigGui.so.6 libKF6ConfigWidgets.so.6 libKF6CoreAddons.so.6 libKF6Crash.so.6 libKF6DBusAddons.so.6 libKF6I18n.so.6 libKF6IconThemes.so.6 libKF6KCMUtilsCore.so.6 libKF6KCMUtilsQuick.so.6 libKF6WidgetsAddons.so.6 libKF6WindowSystem.so.6 libKF6XmlGui.so.6 libQt6Core.so.6 libQt6Gui.so.6 libQt6Qml.so.6 libQt6Widgets.so.6 libc.so.6 libstdc++.so.6
 RESTRICT: test test
-SHA1: 20ae0c00a3a92e61a70b54e1d1f8909cc8dd779a
-SHA512: 9941e8f2d6d939f54705100a9633263ca8ea6b7219b87fdc5adafa2cbf71502368f38e66759e4fa77e48d66899b4748121d864e5aafce3f5a64727a1f696ac84
+SHA1: 86d458d4d11cf111046e01fd3baf875a4b50a39e
+SHA512: c8c116ce4382a29b5fcbb10401b72f55a31dc4212ca3a139bde0e3c110246a4be87be139d19cb0d81315de9ad33650c7e22037411fa147f9e7e28de1bfc45604
 SIZE: 389120
 SLOT: 6
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1796967620
+MTIME: 1797912695
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -45494,9 +45521,10 @@ MTIME: 1794115475
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: || ( ( dev-lang/python:3.15 dev-python/jinja2[python_targets_python3_15(-)] ) ( dev-lang/python:3.14 dev-python/jinja2[python_targets_python3_14(-)] ) ( dev-lang/python:3.13 dev-python/jinja2[python_targets_python3_13(-)] ) ( dev-lang/python:3.12 dev-python/jinja2[python_targets_python3_12(-)] ) ) virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
-BUILD_ID: 4
-BUILD_TIME: 1796710608
+BDEPEND: || ( ( dev-lang/python:3.15 dev-python/jinja2[python_targets_python3_15(-)] ) ( dev-lang/python:3.14 dev-python/jinja2[python_targets_python3_14(-)] ) ( dev-lang/python:3.13 dev-python/jinja2[python_targets_python3_13(-)] ) ( dev-lang/python:3.12 dev-python/jinja2[python_targets_python3_12(-)] ) ) virtual/pkgconfig >=dev-build/meson-1.3.0 app-alternatives/ninja virtual/pkgconfig
+BLAKE2B: 7651e92a894a424cc384e8bdfa5c1c18f3815100eccabbaa190dd6449ec1cb79792514b14b6add069c67d999d616c2a00f9cce51dda9db6608e7098f498fc9bc
+BUILD_ID: 5
+BUILD_TIME: 1797912653
 CPV: media-libs/libplacebo-7.387.0
 DEFINED_PHASES: compile configure install prepare setup test unpack
 DEPEND: media-libs/lcms:2[abi_x86_64(-)] media-libs/libglvnd[abi_x86_64(-)] media-libs/shaderc[abi_x86_64(-)] media-libs/vulkan-loader[abi_x86_64(-)] >=dev-util/vulkan-headers-1.4 dev-libs/xxhash[abi_x86_64(-)]
@@ -45504,17 +45532,18 @@ EAPI: 8
 IUSE: +lcms libdovi llvm-libunwind +opengl +shaderc test unwind +vulkan +xxhash abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
 KEYWORDS: amd64 ~arm arm64 ~loong ppc ppc64 ~riscv x86
 LICENSE: LGPL-2.1+ || ( Apache-2.0 Boost-1.0 MIT ) public-domain MIT
-MD5: 6b3e03ee927ab738f256d9b57a8a65cf
-PATH: pkgs-media-libs/libplacebo-7.387.0-4.gpkg.tar
+MD5: 25cc8104be5bf30b947fa42c7576daf2
+PATH: pkgs-media-libs/libplacebo-7.387.0-5.gpkg.tar
 PROVIDES: x86_64: libplacebo.so.387
-RDEPEND: media-libs/lcms:2[abi_x86_64(-)] media-libs/libglvnd[abi_x86_64(-)] media-libs/shaderc[abi_x86_64(-)] media-libs/vulkan-loader[abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
+RDEPEND: media-libs/lcms:2[abi_x86_64(-)] media-libs/libglvnd[abi_x86_64(-)] media-libs/shaderc[abi_x86_64(-)] media-libs/vulkan-loader[abi_x86_64(-)] >=sys-libs/glibc-2.43-r8
 REQUIRES: x86_64: libc.so.6 liblcms2.so.2 libm.so.6 libshaderc_shared.so.1 libstdc++.so.6 libvulkan.so.1
 RESTRICT: test
-SHA1: 47f627fa6aeedfe63772746dee88b394a2957682
+SHA1: 5084bae86426ddd5f49878c1fe914638ab3d2c75
+SHA512: f6e15b21fb99e2d39d5508f1b9ebf9f2e89be55fca62b5662d2ccc35119b2eef0723259c350fc8e517cfb56c1b46a7050707ef64c5539d27e25c592df946f414
 SIZE: 716800
 SLOT: 0/387
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux lcms opengl shaderc vulkan xxhash
-MTIME: 1796710610
+MTIME: 1797912654
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
