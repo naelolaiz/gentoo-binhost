@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1797910621
-PACKAGES: 2674
+TIMESTAMP: 1797910930
+PACKAGES: 2676
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -51421,6 +51421,30 @@ MTIME: 1793682385
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1797910666
+CPV: net-libs/nghttp2-1.72.0
+DEFINED_PHASES: compile configure install prepare test unpack
+DEPEND: >=dev-libs/libxml2-2.7.7:2/16=[abi_x86_64(-)]
+EAPI: 8
+IUSE: debug hpack-tools systemd test utils xml abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64 verify-sig
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86 ~arm64-macos ~x64-macos ~x64-solaris
+LICENSE: MIT
+MD5: c72bfca4c5ba2764af42fb15ecf2f3f3
+PATH: pkgs-net-libs/nghttp2-1.72.0-1.gpkg.tar
+PROVIDES: x86_64: libnghttp2.so.14
+RDEPEND: >=dev-libs/libxml2-2.7.7:2/16=[abi_x86_64(-)] >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6
+RESTRICT: test
+SHA1: 1cc6db22d1605cfc500bbc115b866f75a1d40fa6
+SIZE: 235520
+SLOT: 0/1.14
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux xml
+MTIME: 1797910667
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: >=app-portage/elt-patches-20250306
 BUILD_ID: 1
 BUILD_TIME: 1791058046
@@ -51532,6 +51556,29 @@ SIZE: 307200
 SLOT: 0/0
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux openssl ssl
 MTIME: 1793764122
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: virtual/pkgconfig >=app-portage/elt-patches-20250306
+BUILD_ID: 1
+BUILD_TIME: 1797910620
+CPV: net-libs/ngtcp2-1.27.0
+DEFINED_PHASES: compile configure install prepare test unpack
+DEPEND: >=dev-libs/openssl-3.5:0/4=[abi_x86_64(-)]
+EAPI: 8
+IUSE: gnutls +openssl +ssl abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64 verify-sig
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~sparc ~x86 ~arm64-macos ~x64-macos
+LICENSE: MIT
+MD5: 67fc4097e6891dc81b18e2330bacd318
+PATH: pkgs-net-libs/ngtcp2-1.27.0-1.gpkg.tar
+PROVIDES: x86_64: libngtcp2.so.16 libngtcp2_crypto_ossl.so.0
+RDEPEND: >=dev-libs/openssl-3.5:0/4=[abi_x86_64(-)] >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6 libcrypto.so.4 libssl.so.4
+SHA1: e056340b74ce9499b06b04dc0f6673f397394ba2
+SIZE: 307200
+SLOT: 0/0
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux openssl ssl
+MTIME: 1797910621
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
