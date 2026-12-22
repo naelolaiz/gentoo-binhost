@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1797912194
-PACKAGES: 2685
+TIMESTAMP: 1797912508
+PACKAGES: 2687
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -13076,6 +13076,28 @@ SHA1: ed82b17d32c0a0a949c555a04be9d2c111fb144d
 SIZE: 122880
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1796096024
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BLAKE2B: ebf63e4cf16bc4249da77041e77f3cf01d3b75b9a2b7f419e97e8bebe23dfc2399d1a2dc514d5fab61338a1424f56bfec17e3f891ca386ce25e387e6bd5f1565
+BUILD_ID: 1
+BUILD_TIME: 1797912359
+CPV: dev-libs/tree-sitter-diff-0.2.0
+DEFINED_PHASES: compile configure install prepare test
+EAPI: 8
+IUSE: test
+KEYWORDS: ~amd64 ~arm ~arm64 ~ppc ~ppc64 ~x86
+LICENSE: MIT
+MD5: b995bc3b065b3636fbc22675aac89f74
+PATH: pkgs-dev-libs/tree-sitter-diff-0.2.0-1.gpkg.tar
+PROVIDES: x86_64: libtree-sitter-diff.so.15.0
+RDEPEND: >=sys-libs/glibc-2.43-r8
+RESTRICT: test
+SHA1: 350a821592f5c5b1675d6928545cabbeacd7acab
+SHA512: 6e8040d327b0072c90dacf3d73f2890fe74f9fd127b4bab9102a4ae59049035a625b04fa134c04b6467b614e8657d3b54f056935e46d912e58c743e296facf22
+SIZE: 40960
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1797912359
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -58623,6 +58645,31 @@ SHA512: 4e81c603799291764ce2249daac8735704ffe19390e8aa6e11da4bc0f0b76422af85a3a9
 SIZE: 46090240
 USE: abi_x86_64 acct amd64 elibc_glibc filecaps gogit kernel_linux pam
 MTIME: 1796876556
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-lang/go-1.27.5:0/1.27.5= >=dev-lang/go-1.24.11:0/1.27.5= app-arch/unzip virtual/pkgconfig
+BLAKE2B: d57d4ed055a0c2c14990cd0dbbf015b7aaf882d18926365505a6e698037784721dcf9f1d860b0e873bcd905903da9430ecef22edbef1810d4604563ee38e1c03
+BUILD_ID: 1
+BUILD_TIME: 1797912310
+CPV: www-apps/gitea-28.5.0
+DEFINED_PHASES: compile configure install postinst prepare unpack
+DEPEND: acct-group/git acct-user/git[gitea] sys-libs/pam
+EAPI: 8
+IDEPEND: sys-libs/libcap
+IUSE: +acct gogit pam pie +filecaps
+KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~riscv ~x86
+LICENSE: Apache-2.0 BSD BSD-2 CC0-1.0 ISC MIT MPL-2.0
+MD5: f361838b76064a9a67fbe86df64a27fe
+PATH: pkgs-www-apps/gitea-28.5.0-1.gpkg.tar
+RDEPEND: acct-group/git acct-user/git[gitea] sys-libs/pam virtual/tmpfiles >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6 libpam.so.0
+RESTRICT: test
+SHA1: 5da6158ac77cf3f465d5b34aca98b5050d21ef4b
+SHA512: 68d2cd7b0dc0aa3e05a83b97f7cc2a37da8b42a4651c9d17264d9624fe9745fbd0e181f1abdf8349f1390cb0e5215052e48bb3b5b0bd01476d5302975f8827a6
+SIZE: 46120960
+USE: abi_x86_64 acct amd64 elibc_glibc filecaps gogit kernel_linux pam
+MTIME: 1797912315
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
