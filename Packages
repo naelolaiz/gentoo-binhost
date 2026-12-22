@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1797911880
-PACKAGES: 2682
+TIMESTAMP: 1797912194
+PACKAGES: 2685
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -6021,6 +6021,33 @@ MTIME: 1796616360
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: dev-lang/perl app-alternatives/ninja >=dev-build/cmake-3.28.5
+BLAKE2B: 16cb26efc35c10db5abb5409e57402badfd0b79579d818bad30fb8440b3c102b54a0ae2f99a2aab1fd3fd7f9bfdbcf0a1ccc31e96dd605715e421a186987afff
+BUILD_ID: 1
+BUILD_TIME: 1797912041
+CPV: app-text/qpdf-12.4.4
+DEFINED_PHASES: compile configure install prepare test unpack
+DEPEND: media-libs/libjpeg-turbo:0/0.2= virtual/zlib:0/1= dev-libs/openssl:0/4=
+EAPI: 8
+IUSE: doc examples gnutls test zopfli verify-sig
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: || ( Apache-2.0 Artistic-2 )
+MD5: 642ee809b5c49ea5b427decabc8512d5
+PATH: pkgs-app-text/qpdf-12.4.4-1.gpkg.tar
+PROVIDES: x86_64: libqpdf.so.30
+RDEPEND: media-libs/libjpeg-turbo:0/0.2= virtual/zlib:0/1= dev-libs/openssl:0/4= >=sys-libs/glibc-2.43-r8
+REPO_REVISIONS: {"gentoo": "28878075a09c29d9406ac52aaa9a8c9adf911db5"}
+REQUIRES: x86_64: libc.so.6 libcrypto.so.4 libgcc_s.so.1 libjpeg.so.62 libstdc++.so.6 libz.so.1
+RESTRICT: test
+SHA1: 9e16b5e346f29c2948294b4f2d852c8d47098055
+SHA512: 874d87c87315954c887ac1b42f379c997160efdba82b8a400d39e31d5cc6211d849857a3317bfafa1e552c613409d6da2f6c1021eb767de389f7181cda37008f
+SIZE: 3819520
+SLOT: 0/12.2
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1797912043
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BUILD_ID: 1
 BUILD_TIME: 1796091007
 CPV: app-text/t1utils-1.42-r1
@@ -11274,6 +11301,30 @@ SIZE: 317440
 SLOT: 0/26
 USE: abi_x86_64 amd64 asm cpu_flags_x86_aes cpu_flags_x86_sse4_1 elibc_glibc kernel_linux urandom
 MTIME: 1794114486
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
+BLAKE2B: 2b2005a720098e3b7ea1610f404c40aae8fa123ce8c1bab4b00a3463223ed9b0485c6036d33ccf070f6ae6366bca65edc6cd75b62a50cc6cc3150e7c8cc747ba
+BUILD_ID: 1
+BUILD_TIME: 1797911859
+CPV: dev-libs/libsodium-1.0.23
+DEFINED_PHASES: compile configure install prepare test unpack
+EAPI: 8
+IUSE: +asm static-libs +urandom cpu_flags_x86_aes cpu_flags_x86_sse4_1 abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64 verify-sig
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~arm64-macos ~x64-macos
+LICENSE: ISC
+MD5: 225c316c4953ae8ca66fe1904495825d
+PATH: pkgs-dev-libs/libsodium-1.0.23-1.gpkg.tar
+PROVIDES: x86_64: libsodium.so.26
+RDEPEND: >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6
+SHA1: 22ccd3ffe33e02b3fc3fc25421fff8d1d2c02dd0
+SHA512: 77796a142e1b12bd257adda402a5abb7b182fea85ec0ba592f34e40b27ec90525f0513683c3c1702bf47effdcd357cf409afd09a84411b5f55e0707784db262e
+SIZE: 348160
+SLOT: 0/26
+USE: abi_x86_64 amd64 asm cpu_flags_x86_aes cpu_flags_x86_sse4_1 elibc_glibc kernel_linux urandom
+MTIME: 1797911860
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -53657,6 +53708,30 @@ SIZE: 2027520
 SLOT: 0/28
 USE: abi_x86_64 amd64 deprecated elibc_glibc kernel_linux
 MTIME: 1795097340
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: virtual/pkgconfig sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
+BLAKE2B: a57e67abe91f7867211508333821a7da3270a62bafd155291c4ceca52dda51800ff53f8a3fdebb132a547c7eeb0abf933f6ea3cacc739e31f7595ddd617150de
+BUILD_ID: 1
+BUILD_TIME: 1797911814
+CPV: sci-libs/gsl-2.9
+DEFINED_PHASES: configure install prepare test
+EAPI: 9
+IUSE: cblas-external +deprecated static-libs
+KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~mips ~ppc ~ppc64 ~riscv ~s390 ~x86
+LICENSE: GPL-3+
+MD5: ac0a86fc76c1175cbfa93249ebf7ddc2
+PATH: pkgs-sci-libs/gsl-2.9-1.gpkg.tar
+PROVIDES: x86_64: libgsl.so.28 libgslcblas.so.0
+RDEPEND: >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6 libm.so.6
+SHA1: f098bcf2f55d7c46073aaef5f48c563fdcecb993
+SHA512: 794fb0650ff5b4496f58c3da7dd5ef21f8268a15b5a49dc15433053d7673e6bdbfda86862c4ca78c9a3517c7b6deb310863ad49168c9a2fdb46a62b9ff5f3466
+SIZE: 2160640
+SLOT: 0/28
+USE: abi_x86_64 amd64 deprecated elibc_glibc kernel_linux
+MTIME: 1797911816
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
