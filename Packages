@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1797912823
-PACKAGES: 2688
+TIMESTAMP: 1797913252
+PACKAGES: 2689
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -52922,6 +52922,34 @@ SIZE: 3624960
 SLOT: 6
 USE: abi_x86_64 amd64 bwscheduler downloadorder elibc_glibc handbook infowidget ipfilter kernel_linux logviewer magnetgenerator mediaplayer scanfolder shutdown stats upnp webengine zeroconf
 MTIME: 1796972811
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: sys-devel/gettext app-alternatives/ninja >=dev-build/cmake-3.28.5 >=kde-frameworks/kdoctools-6.31.0:6 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.31.0:*
+BLAKE2B: f8b3be1b1b56798d5d1006eef4e6edbe892c5cd37309127236557fc98e4796877eeee20164c6840f6aaea98ad93c19c2f0ddf1a34b9f57fc8a1acc5a5adcc329
+BUILD_ID: 1
+BUILD_TIME: 1797913208
+CPV: net-p2p/ktorrent-26.12.0-r1
+DEFINED_PHASES: compile configure info install nofetch postinst postrm preinst prepare test unpack
+DEPEND: >=dev-qt/qtbase-6.11.2:6[dbus,gui,network,widgets,xml] >=kde-frameworks/kcmutils-6.31.0:6 >=kde-frameworks/kconfig-6.31.0:6 >=kde-frameworks/kconfigwidgets-6.31.0:6 >=kde-frameworks/kcoreaddons-6.31.0:6 >=kde-frameworks/kcrash-6.31.0:6 >=kde-frameworks/kdbusaddons-6.31.0:6 >=kde-frameworks/kglobalaccel-6.31.0:6 >=kde-frameworks/ki18n-6.31.0:6 >=kde-frameworks/kiconthemes-6.31.0:6 >=kde-frameworks/kio-6.31.0:6 >=kde-frameworks/knotifications-6.31.0:6 >=kde-frameworks/knotifyconfig-6.31.0:6 >=kde-frameworks/kparts-6.31.0:6 >=kde-frameworks/kstatusnotifieritem-6.31.0:6 >=kde-frameworks/kwidgetsaddons-6.31.0:6 >=kde-frameworks/kwindowsystem-6.31.0:6 >=kde-frameworks/kxmlgui-6.31.0:6 >=net-libs/libktorrent-26.12.0:6 dev-libs/libmaxminddb:0/0.0.7= >=kde-frameworks/karchive-6.31.0:6 >=dev-qt/qtmultimedia-6.11.2:6 >=media-libs/taglib-1.5:0/2= >=kde-frameworks/kplotting-6.31.0:6 >=kde-frameworks/kcompletion-6.31.0:6 >=dev-qt/qtwebengine-6.11.2:6 >=kde-frameworks/syndication-6.31.0:6 >=kde-frameworks/kdnssd-6.31.0:6 dev-qt/qtbase:6
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: +bwscheduler +downloadorder +infowidget +ipfilter +logviewer +magnetgenerator +mediaplayer +scanfolder +shutdown +stats +upnp +webengine +zeroconf debug +handbook test
+KEYWORDS: ~amd64 ~arm64 ~ppc64 ~x86
+LICENSE: GPL-2
+MD5: cebc2eea6756d5e84f2f1a26387bc5ba
+PATH: pkgs-net-p2p/ktorrent-26.12.0-r1-1.gpkg.tar
+PROVIDES: x86_64: BandwidthSchedulerPlugin.so DownloadOrderPlugin.so IPFilterPlugin.so InfoWidgetPlugin.so LogViewerPlugin.so MagnetGeneratorPlugin.so MediaPlayerPlugin.so ScanFolderPlugin.so ScanForLostFilesPlugin.so SearchPlugin.so ShutdownPlugin.so StatsPlugin.so SyndicationPlugin.so UPnPPlugin.so ZeroconfPlugin.so libktcore.so.16
+RDEPEND: >=dev-qt/qtbase-6.11.2:6[dbus,gui,network,widgets,xml] >=kde-frameworks/kcmutils-6.31.0:6 >=kde-frameworks/kconfig-6.31.0:6 >=kde-frameworks/kconfigwidgets-6.31.0:6 >=kde-frameworks/kcoreaddons-6.31.0:6 >=kde-frameworks/kcrash-6.31.0:6 >=kde-frameworks/kdbusaddons-6.31.0:6 >=kde-frameworks/kglobalaccel-6.31.0:6 >=kde-frameworks/ki18n-6.31.0:6 >=kde-frameworks/kiconthemes-6.31.0:6 >=kde-frameworks/kio-6.31.0:6 >=kde-frameworks/knotifications-6.31.0:6 >=kde-frameworks/knotifyconfig-6.31.0:6 >=kde-frameworks/kparts-6.31.0:6 >=kde-frameworks/kstatusnotifieritem-6.31.0:6 >=kde-frameworks/kwidgetsaddons-6.31.0:6 >=kde-frameworks/kwindowsystem-6.31.0:6 >=kde-frameworks/kxmlgui-6.31.0:6 >=net-libs/libktorrent-26.12.0:6 dev-libs/libmaxminddb:0/0.0.7= >=kde-frameworks/karchive-6.31.0:6 >=dev-qt/qtmultimedia-6.11.2:6 >=media-libs/taglib-1.5:0/2= >=kde-frameworks/kplotting-6.31.0:6 >=kde-frameworks/kcompletion-6.31.0:6 >=dev-qt/qtwebengine-6.11.2:6 >=kde-frameworks/syndication-6.31.0:6 >=kde-frameworks/kdnssd-6.31.0:6 app-arch/bzip2 app-arch/unzip kde-apps/kio-extras:6 >=kde-frameworks/ktextwidgets-6.31.0:6 || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r8
+REPO_REVISIONS: {"gentoo": "28878075a09c29d9406ac52aaa9a8c9adf911db5"}
+REQUIRES: x86_64: libKF6Archive.so.6 libKF6Completion.so.6 libKF6ConfigCore.so.6 libKF6ConfigGui.so.6 libKF6ConfigWidgets.so.6 libKF6CoreAddons.so.6 libKF6Crash.so.6 libKF6DBusAddons.so.6 libKF6DNSSD.so.6 libKF6GlobalAccel.so.6 libKF6GuiAddons.so.6 libKF6I18n.so.6 libKF6IconThemes.so.6 libKF6KCMUtils.so.6 libKF6KIOCore.so.6 libKF6KIOFileWidgets.so.6 libKF6KIOGui.so.6 libKF6KIOWidgets.so.6 libKF6Notifications.so.6 libKF6NotifyConfig.so.6 libKF6Parts.so.6 libKF6Plotting.so.6 libKF6StatusNotifierItem.so.6 libKF6Syndication.so.6 libKF6WidgetsAddons.so.6 libKF6WindowSystem.so.6 libKF6XmlGui.so.6 libKTorrent6.so.6 libQt6Core.so.6 libQt6Core5Compat.so.6 libQt6DBus.so.6 libQt6Gui.so.6 libQt6Multimedia.so.6 libQt6MultimediaWidgets.so.6 libQt6Network.so.6 libQt6WebEngineCore.so.6 libQt6WebEngineWidgets.so.6 libQt6Widgets.so.6 libQt6Xml.so.6 libc.so.6 libgcc_s.so.1 libm.so.6 libmaxminddb.so.0 libstdc++.so.6 libtag.so.2
+RESTRICT: test
+SHA1: e9b515b8dc5859e93f857db63a00529587e4a347
+SHA512: 60e8cbbc29da0caaa7cd30e122b0d8feabd2cf348b175d5951f608c1556f590ae3ba7c4904c5d4d7dee51950f2026a7b6eb2393e417724999a854c63a89b6f56
+SIZE: 3778560
+SLOT: 6
+USE: abi_x86_64 amd64 bwscheduler downloadorder elibc_glibc handbook infowidget ipfilter kernel_linux logviewer magnetgenerator mediaplayer scanfolder shutdown stats upnp webengine zeroconf
+MTIME: 1797913209
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
