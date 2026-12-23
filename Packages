@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1797999011
-PACKAGES: 2698
+TIMESTAMP: 1797999134
+PACKAGES: 2701
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -7688,6 +7688,32 @@ MTIME: 1796710891
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: virtual/pkgconfig || ( dev-lang/python:3.15 dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) app-arch/xz-utils >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BLAKE2B: dccc66ba052f04d623ad0ee4ae783e2bd0aa3c7b67b99e7e336bb6665a9950487c8289e51095e5bb21e3751611c4d1b4b6a36c958d49fda263bacee957d76c41
+BUILD_ID: 1
+BUILD_TIME: 1797999052
+CPV: dev-cpp/pangomm-2.58.0
+DEFINED_PHASES: compile configure install setup test
+DEPEND: >=dev-cpp/cairomm-1.16.0:1.16[abi_x86_64(-)] >=dev-cpp/glibmm-2.68.0:2.68[abi_x86_64(-)] >=dev-libs/libsigc++-3:3[abi_x86_64(-)] >=x11-libs/pango-1.58.0[abi_x86_64(-)]
+EAPI: 8
+IUSE: dot gtk-doc abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~ppc ~ppc64 ~riscv ~sparc ~x86
+LICENSE: LGPL-2.1+
+MD5: 52566605aaef66eb4a96457056667b65
+PATH: pkgs-dev-cpp/pangomm-2.58.0-1.gpkg.tar
+PROVIDES: x86_64: libpangomm-2.48.so.1
+RDEPEND: >=dev-cpp/cairomm-1.16.0:1.16[abi_x86_64(-)] >=dev-cpp/glibmm-2.68.0:2.68[abi_x86_64(-)] >=dev-libs/libsigc++-3:3[abi_x86_64(-)] >=x11-libs/pango-1.58.0[abi_x86_64(-)] >=sys-libs/glibc-2.43-r8
+REPO_REVISIONS: {"gentoo": "d11296d8cec5fd4753842b8fbd9982d8b4060d15"}
+REQUIRES: x86_64: libc.so.6 libcairomm-1.16.so.1 libgcc_s.so.1 libgiomm-2.68.so.1 libglib-2.0.so.0 libglibmm-2.68.so.1 libgobject-2.0.so.0 libpango-1.0.so.0 libpangocairo-1.0.so.0 libsigc-3.0.so.0 libstdc++.so.6
+SHA1: cf4c0ccd17a37bd5cbceeca5bf92582156977223
+SHA512: 35e1f5e2680b6ab6254fd71588317e716c7628adfff877bbe98bd30a490426758bff1b924c0a74b44f43ecd6ec25243c7c4fb0a321ae268322e2c3c9611db820
+SIZE: 194560
+SLOT: 2.48
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1797999053
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: || ( dev-lang/python:3.15 dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig app-alternatives/ninja >=dev-build/cmake-3.28.5
 BUILD_ID: 1
 BUILD_TIME: 1792901876
@@ -8301,6 +8327,27 @@ SHA512: 632a21e5dd99dce79ae39860c5a452d1f6c90e76ea3bc07b8a8032e57b4a2226cd23ea3d
 SIZE: 1105920
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1796876787
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-arch/unzip
+BLAKE2B: 02bab61d2c5ab3d13776e558c8eb91f280a22cf4883f109b701f9c8bd3be79980f9cc1f2dead81177b50b917e910cc1cb5c47e48f8333ddde25feecef48ac85c
+BUILD_ID: 1
+BUILD_TIME: 1797999026
+CPV: dev-lang/deno-bin-2.9.10
+DEFINED_PHASES: compile install
+EAPI: 9
+KEYWORDS: -* ~amd64 ~arm64
+LICENSE: MIT Apache-2.0 Apache-2.0-with-LLVM-exceptions BSD-2 BSD CC0-1.0 ISC MIT MPL-2.0 openssl Unicode-3.0 Unicode-DFS-2016 ZLIB
+MD5: af45f322e60e7c742513fed40358d64d
+PATH: pkgs-dev-lang/deno-bin-2.9.10-1.gpkg.tar
+RDEPEND: || ( llvm-runtimes/libgcc sys-devel/gcc:* ) sys-libs/glibc >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: ld-linux-x86-64.so.2 libc.so.6 libdl.so.2 libgcc_s.so.1 libm.so.6 libpthread.so.0 librt.so.1
+SHA1: 3ffc94bd1960026660e28ab1f947a4eff41a9fb4
+SHA512: 4b8bdaefe9b077ecded3bf0a706b5859b1088415b0627d59e09351b419bafdd3885542024e65083e3be8c49aa4c9fb89fdbdd7dd8f06474af091d2bce0d34f5e
+SIZE: 41062400
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1797999028
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -16457,6 +16504,29 @@ SHA1: 9bbab95b6bc4030f24839df3a4cd926a6f93312e
 SIZE: 61440
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1796096947
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/poetry-core[python_targets_python3_14(-)]
+BLAKE2B: 1fd6bb64065f1c81cef8b18d65469fb5effe661a0eb1be11d1a4c55c025293de15bf4cd6691bc6858307ff29876ba99b95a264810784d2d2858aebcf5e73f9ff
+BUILD_ID: 1
+BUILD_TIME: 1797999028
+CPV: dev-python/feedparser-sgmllib-2.2.0
+DEFINED_PHASES: compile configure install prepare test unpack
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15 verify-provenance
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: PSF-2
+MD5: 2092f9e65353bf1bf9e3ed13643fa04c
+PATH: pkgs-dev-python/feedparser-sgmllib-2.2.0-1.gpkg.tar
+RDEPEND: dev-lang/python:3.14
+RESTRICT: test
+SHA1: 177a1cff6e9550b182702a17da2280ad04e122ab
+SHA512: 21b918280bd3dcf4d129fd9288dd14eb22e4e918153eadb68d083f9721ae941a10ef9e8d0c967d1b9d88b1036beed39e2f4dfa68b5e8c3bcf16458e286171a85
+SIZE: 71680
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1797999029
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
