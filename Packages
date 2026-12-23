@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1797997459
-PACKAGES: 2690
+TIMESTAMP: 1797997779
+PACKAGES: 2695
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -695,6 +695,31 @@ SIZE: 839680
 SLOT: 2
 USE: X abi_x86_64 amd64 elibc_glibc introspection kernel_linux python_targets_python3_14
 MTIME: 1796703746
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-util/glib-utils dev-lang/python:3.14 >=sys-devel/gettext-0.19.8 virtual/pkgconfig app-arch/xz-utils >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1797997556
+CPV: app-accessibility/at-spi2-core-2.62.2
+DEFINED_PHASES: compile configure install postinst postrm preinst setup test
+DEPEND: >=sys-apps/dbus-1.5[abi_x86_64(-)] >=dev-libs/glib-2.67.4:2[abi_x86_64(-)] >=dev-libs/libxml2-2.9.1:2/16=[abi_x86_64(-)] >=dev-libs/gobject-introspection-1.82.0-r2:0/0= x11-libs/libX11[abi_x86_64(-)] x11-libs/libXtst[abi_x86_64(-)] x11-libs/libXi[abi_x86_64(-)] x11-libs/libXres !<dev-libs/atk-2.46.0
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: X dbus-broker dbus-glib gtk-doc +introspection systemd abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64 python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15 test
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~x64-macos
+LICENSE: LGPL-2.1+
+MD5: 9e6c01784f04769a5af15b55e11260ca
+PATH: pkgs-app-accessibility/at-spi2-core-2.62.2-1.gpkg.tar
+PROVIDES: x86_64: libatk-1.0.so.0 libatk-bridge-2.0.so.0 libatk-bridge.so libatspi.so.0
+RDEPEND: >=sys-apps/dbus-1.5[abi_x86_64(-)] >=dev-libs/glib-2.67.4:2[abi_x86_64(-)] >=dev-libs/libxml2-2.9.1:2/16=[abi_x86_64(-)] >=dev-libs/gobject-introspection-1.82.0-r2:0/0= x11-libs/libX11[abi_x86_64(-)] x11-libs/libXtst[abi_x86_64(-)] x11-libs/libXi[abi_x86_64(-)] x11-libs/libXres !<dev-libs/atk-2.46.0 dev-lang/python:3.14 >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libX11.so.6 libXRes.so.1 libXi.so.6 libXtst.so.6 libc.so.6 libdbus-1.so.3 libgio-2.0.so.0 libglib-2.0.so.0 libgmodule-2.0.so.0 libgobject-2.0.so.0
+RESTRICT: test
+SHA1: c8f593fab23cd288fadaa4989c0d7bf9acb934b5
+SIZE: 839680
+SLOT: 2
+USE: X abi_x86_64 amd64 elibc_glibc introspection kernel_linux python_targets_python3_14
+MTIME: 1797997558
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -2482,6 +2507,32 @@ SHA1: 158b708fd80a10a1715704c029153f071046167b
 SIZE: 286720
 USE: abi_x86_64 amd64 crypt elibc_glibc gcrypt introspection kernel_linux pam test-rust vala
 MTIME: 1791083331
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-text/docbook-xml-dtd:4.2 dev-libs/libxslt >=dev-util/gdbus-codegen-2.80.5-r1 dev-util/glib-utils >=sys-devel/gettext-0.19.8 virtual/pkgconfig dev-lang/vala:0.56 >=app-portage/elt-patches-20250306 app-arch/xz-utils >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1797997580
+CPV: app-crypt/libsecret-0.21.8.2-r2
+DEFINED_PHASES: compile configure install postinst postrm preinst prepare setup test
+DEPEND: !<app-shells/bash-completion-2.16.0-r1 >=dev-libs/glib-2.44:2[abi_x86_64(-)] >=dev-libs/libgcrypt-1.2.2:0/20=[abi_x86_64(-)] sys-libs/pam sys-libs/pam_wrapper >=dev-libs/gobject-introspection-1.82.0-r2:0/0=
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: +crypt +gcrypt gnutls gtk-doc +introspection pam test test-rust tpm +vala abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64 test
+KEYWORDS: ~alpha amd64 arm arm64 ~loong ~mips ppc ppc64 ~riscv ~sparc x86
+LICENSE: LGPL-2.1+
+MD5: 6eace2b10a494660890ec8d63ded8088
+PATH: pkgs-app-crypt/libsecret-0.21.8.2-r2-1.gpkg.tar
+PDEPEND: virtual/secret-service
+PROVIDES: x86_64: libsecret-1.so.0
+RDEPEND: !<app-shells/bash-completion-2.16.0-r1 >=dev-libs/glib-2.44:2[abi_x86_64(-)] >=dev-libs/libgcrypt-1.2.2:0/20=[abi_x86_64(-)] sys-libs/pam sys-libs/pam_wrapper >=dev-libs/gobject-introspection-1.82.0-r2:0/0= >=sys-libs/glibc-2.43-r8
+REPO_REVISIONS: {"gentoo": "d11296d8cec5fd4753842b8fbd9982d8b4060d15"}
+REQUIRES: x86_64: libc.so.6 libgcrypt.so.20 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0
+RESTRICT: test test
+SHA1: f09fe8480bddab6131355b393eed82fc10f240c5
+SIZE: 286720
+USE: abi_x86_64 amd64 crypt elibc_glibc gcrypt introspection kernel_linux pam test-rust vala
+MTIME: 1797997581
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -6987,6 +7038,27 @@ MTIME: 1797826805
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1797997498
+CPV: dev-build/meson-1.13.1
+DEFINED_PHASES: compile configure install prepare test unpack
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test test-full python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15 verify-sig
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~arm64-macos ~x64-macos ~x64-solaris
+LICENSE: Apache-2.0
+MD5: 7e4a778cb3e84ef502612e4321e0f3fb
+PATH: pkgs-dev-build/meson-1.13.1-1.gpkg.tar
+RDEPEND: !<dev-build/muon-0.2.0-r2[man(-)] dev-lang/python:3.14
+RESTRICT: test
+SHA1: 09860d9209cc10d968d803cf49ec3e5a1e9283f1
+SIZE: 3614720
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1797997500
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BUILD_ID: 1
 BUILD_TIME: 1796090977
 CPV: dev-build/netsurf-buildsystem-1.10
@@ -9690,6 +9762,28 @@ SIZE: 1966080
 SLOT: 0/26.12.11
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1797135352
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1797997511
+CPV: dev-libs/fribidi-1.0.18
+DEFINED_PHASES: compile configure install test
+EAPI: 8
+IUSE: doc test abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~arm64-macos ~x64-macos ~x64-solaris
+LICENSE: LGPL-2.1+
+MD5: 1c3744ba27d1aaec9bb1f2d943302eda
+PATH: pkgs-dev-libs/fribidi-1.0.18-1.gpkg.tar
+PROVIDES: x86_64: libfribidi.so.0
+RDEPEND: >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6
+RESTRICT: test
+SHA1: b47dea0b5d9157a75324badf6caf8efeaeb506df
+SIZE: 153600
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1797997513
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -27077,6 +27171,29 @@ SHA512: e0feaa733a172ef9e6777e6710c627cda3be0d541b98ff86b05aab7d02c3c1191cdcd04c
 SIZE: 573440
 USE: abi_x86_64 amd64 elibc_glibc handbook kernel_linux
 MTIME: 1796982813
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-text/docbook-xml-dtd:4.2 app-text/docbook-xsl-stylesheets dev-libs/libxslt >=dev-util/gdbus-codegen-2.80.5-r1 >=sys-devel/gettext-0.19.8 virtual/pkgconfig app-arch/xz-utils >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1797997519
+CPV: gnome-base/dconf-51.0
+DEFINED_PHASES: compile configure install postinst postrm preinst test
+DEPEND: >=dev-libs/glib-2.76:2 sys-apps/dbus
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: gtk-doc
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: LGPL-2.1+
+MD5: 448fe330611b958d55ea33e4bd390682
+PATH: pkgs-gnome-base/dconf-51.0-1.gpkg.tar
+PROVIDES: x86_64: libdconf.so.1 libdconfsettings.so
+RDEPEND: >=dev-libs/glib-2.76:2 sys-apps/dbus >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0
+SHA1: 246ef545d0f5484915bc43a7db5f57494ee1916e
+SIZE: 163840
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1797997520
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
