@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1798084137
-PACKAGES: 2699
+TIMESTAMP: 1798084455
+PACKAGES: 2703
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -9958,6 +9958,31 @@ SIZE: 7761920
 SLOT: 2
 USE: abi_x86_32 abi_x86_64 amd64 dbus elf elibc_glibc introspection kernel_linux mime xattr
 MTIME: 1796703363
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-text/docbook-xsl-stylesheets dev-libs/libxslt >=sys-devel/gettext-0.19.8 dev-python/docutils || ( dev-lang/python:3.15[xml(+)] dev-lang/python:3.14[xml(+)] dev-lang/python:3.13[xml(+)] dev-lang/python:3.12[xml(+)] ) virtual/pkgconfig || ( ( dev-lang/python:3.15[xml(+)] dev-python/setuptools[python_targets_python3_15(-)] ) ( dev-lang/python:3.14[xml(+)] dev-python/setuptools[python_targets_python3_14(-)] ) ( dev-lang/python:3.13[xml(+)] dev-python/setuptools[python_targets_python3_13(-)] ) ( dev-lang/python:3.12[xml(+)] dev-python/setuptools[python_targets_python3_12(-)] ) ) virtual/pkgconfig sys-devel/bison app-alternatives/lex || ( dev-lang/python:3.15[xml(+)] dev-lang/python:3.14[xml(+)] dev-lang/python:3.13[xml(+)] dev-lang/python:3.12[xml(+)] ) app-arch/xz-utils >=dev-build/meson-1.4.0 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1798084186
+CPV: dev-libs/glib-2.90.3
+DEFINED_PHASES: compile configure install postinst postrm preinst prepare setup test
+DEPEND: !<dev-libs/gobject-introspection-1.86.0 !<dev-util/gdbus-codegen-2.90.3 >=virtual/libiconv-0-r1[abi_x86_32(-),abi_x86_64(-)] >=dev-libs/libpcre2-10.32:0/3=[abi_x86_32(-),abi_x86_64(-),unicode(+)] >=dev-libs/libffi-3.0.13-r1:0/8=[abi_x86_32(-),abi_x86_64(-)] >=virtual/zlib-1.2.8-r1:0/1=[abi_x86_32(-),abi_x86_64(-)] >=virtual/libintl-0-r2[abi_x86_32(-),abi_x86_64(-)] >=sys-apps/util-linux-2.23[abi_x86_32(-),abi_x86_64(-)] virtual/libelf:0/1=
+EAPI: 8
+IUSE: dbus debug +elf gtk-doc +introspection +mime selinux static-libs sysprof systemtap test utils xattr abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~arm64-macos ~x64-macos ~x64-solaris
+LICENSE: LGPL-2.1+
+MD5: 32effb9af59802d7621117866e004ecd
+PATH: pkgs-dev-libs/glib-2.90.3-1.gpkg.tar
+PDEPEND: gnome-base/dconf x11-misc/shared-mime-info
+PROVIDES: x86_32: libgio-2.0.so.0 libgirepository-2.0.so.0 libglib-2.0.so.0 libgmodule-2.0.so.0 libgobject-2.0.so.0 libgthread-2.0.so.0 x86_64: libgio-2.0.so.0 libgirepository-2.0.so.0 libglib-2.0.so.0 libgmodule-2.0.so.0 libgobject-2.0.so.0 libgthread-2.0.so.0
+RDEPEND: !<dev-libs/gobject-introspection-1.86.0 !<dev-util/gdbus-codegen-2.90.3 >=virtual/libiconv-0-r1[abi_x86_32(-),abi_x86_64(-)] >=dev-libs/libpcre2-10.32:0/3=[abi_x86_32(-),abi_x86_64(-),unicode(+)] >=dev-libs/libffi-3.0.13-r1:0/8=[abi_x86_32(-),abi_x86_64(-)] >=virtual/zlib-1.2.8-r1:0/1=[abi_x86_32(-),abi_x86_64(-)] >=virtual/libintl-0-r2[abi_x86_32(-),abi_x86_64(-)] >=sys-apps/util-linux-2.23[abi_x86_32(-),abi_x86_64(-)] virtual/libelf:0/1= >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_32: libc.so.6 libffi.so.8 libm.so.6 libmount.so.1 libpcre2-8.so.0 libz.so.1 x86_64: libc.so.6 libelf.so.1 libffi.so.8 libm.so.6 libmount.so.1 libpcre2-8.so.0 libz.so.1
+RESTRICT: test
+SHA1: da6a48f96609b6c95b6c85e3719d4a2556ea6f5c
+SIZE: 7874560
+SLOT: 2
+USE: abi_x86_32 abi_x86_64 amd64 dbus elf elibc_glibc introspection kernel_linux mime xattr
+MTIME: 1798084189
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -25771,6 +25796,26 @@ MTIME: 1793250242
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: dev-libs/libxslt app-text/docbook-xsl-stylesheets >=dev-python/docutils-0.21.1 app-arch/xz-utils dev-lang/python:3.14[xml(+)] >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1798084205
+CPV: dev-util/gdbus-codegen-2.90.3
+DEFINED_PHASES: compile configure install prepare setup test
+DEPEND: dev-lang/python:3.14[xml(+)] >=dev-libs/glib-2.90.3:2 dev-lang/python:3.14[xml(+)]
+EAPI: 8
+IUSE: python_single_target_python3_12 python_single_target_python3_13 python_single_target_python3_14 python_single_target_python3_15
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~x64-macos
+LICENSE: LGPL-2+
+MD5: 9ad55277772497e925dd4e3525f81740
+PATH: pkgs-dev-util/gdbus-codegen-2.90.3-1.gpkg.tar
+RDEPEND: dev-lang/python:3.14[xml(+)] >=dev-libs/glib-2.90.3:2 dev-lang/python:3.14[xml(+)]
+SHA1: 5248d9d96130336deb88901971da4b23eda76344
+SIZE: 184320
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_single_target_python3_14
+MTIME: 1798084206
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: >=dev-lang/go-1.27.0 >=dev-lang/go-1.24.11:0/1.27.3= app-arch/unzip
 BUILD_ID: 3
 BUILD_TIME: 1792588032
@@ -27321,6 +27366,31 @@ SHA1: 8c1b4d1dbe962f622ad48bab0f63d51777773a19
 SIZE: 1044480
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux pam ssh-agent
 MTIME: 1794371111
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=sys-devel/gettext-0.19.8 >=app-eselect/eselect-pinentry-0.5 app-text/docbook-xml-dtd:4.3 dev-libs/libxslt dev-util/gdbus-codegen virtual/pkgconfig dev-util/glib-utils app-arch/xz-utils >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1798084287
+CPV: gnome-base/gnome-keyring-51.1
+DEFINED_PHASES: compile configure install postinst postrm preinst setup test
+DEPEND: >=dev-libs/glib-2.80:2 >=app-crypt/gcr-3.27.90:0/1=[gtk] >=dev-libs/libgcrypt-1.2.2:0/20= app-crypt/p11-kit >=app-eselect/eselect-pinentry-0.5 app-misc/ca-certificates virtual/openssh sys-libs/pam
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: caps pam selinux +ssh-agent systemd test test
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~loong ~mips ~ppc ~ppc64 ~riscv ~sparc ~x86
+LICENSE: GPL-2+ LGPL-2+
+MD5: 2447fcab6699ff36e1aec2599cc68728
+PATH: pkgs-gnome-base/gnome-keyring-51.1-1.gpkg.tar
+PROVIDES: x86_64: gkm-gnome2-store-standalone.so gkm-secret-store-standalone.so gkm-ssh-store-standalone.so gkm-xdg-store-standalone.so gnome-keyring-pkcs11.so pam_gnome_keyring.so
+RDEPEND: >=dev-libs/glib-2.80:2 >=app-crypt/gcr-3.27.90:0/1=[gtk] >=dev-libs/libgcrypt-1.2.2:0/20= app-crypt/p11-kit >=app-eselect/eselect-pinentry-0.5 app-misc/ca-certificates virtual/openssh sys-libs/pam >=sys-libs/glibc-2.43-r8
+REPO_REVISIONS: {"gentoo": "b0c20cc0b6573a15bc90579e0e1fcea0b0bed6c6"}
+REQUIRES: x86_64: libc.so.6 libgck-1.so.0 libgcr-base-3.so.1 libgcrypt.so.20 libgio-2.0.so.0 libglib-2.0.so.0 libgmodule-2.0.so.0 libgobject-2.0.so.0 libpam.so.0
+RESTRICT: test test
+SHA1: 0b425a374ab8c85c07948b1adfdf5bc9b56bf811
+SIZE: 1054720
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux pam ssh-agent
+MTIME: 1798084288
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -60267,6 +60337,30 @@ SHA1: e8ff653bfc1e7cd1d8e790946595493a0fa488d4
 SIZE: 614400
 USE: X abi_x86_64 amd64 elibc_glibc introspection kernel_linux
 MTIME: 1797134823
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-util/glib-utils virtual/pkgconfig dev-python/docutils >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1798084231
+CPV: x11-libs/pango-1.59.0
+DEFINED_PHASES: compile configure install postinst postrm preinst prepare test
+DEPEND: >=dev-libs/glib-2.88:2[abi_x86_64(-)] >=dev-libs/fribidi-1.0.6[abi_x86_64(-)] >=media-libs/harfbuzz-11.0.0:0/6.0.0=[glib(+),introspection,truetype(+),abi_x86_64(-)] >=media-libs/fontconfig-2.17.0:1.0[abi_x86_64(-)] >=x11-libs/cairo-1.18.0[X,abi_x86_64(-)] >=media-libs/freetype-2.5.0.1:2[harfbuzz,png,abi_x86_64(-)] >=dev-libs/gobject-introspection-1.83.2:0/0= >=x11-libs/libX11-1.6.2[abi_x86_64(-)] >=x11-libs/libXft-2.3.1-r1[abi_x86_64(-)] >=x11-libs/libXrender-0.9.8[abi_x86_64(-)] x11-base/xorg-proto
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: debug examples libthai gtk-doc +introspection sysprof test X abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: LGPL-2+
+MD5: 7153608bc4c57b3c987e69be0b8add80
+PATH: pkgs-x11-libs/pango-1.59.0-1.gpkg.tar
+PROVIDES: x86_64: libpango-1.0.so.0 libpangocairo-1.0.so.0 libpangoft2-1.0.so.0 libpangoxft-1.0.so.0
+RDEPEND: >=dev-libs/glib-2.88:2[abi_x86_64(-)] >=dev-libs/fribidi-1.0.6[abi_x86_64(-)] >=media-libs/harfbuzz-11.0.0:0/6.0.0=[glib(+),introspection,truetype(+),abi_x86_64(-)] >=media-libs/fontconfig-2.17.0:1.0[abi_x86_64(-)] >=x11-libs/cairo-1.18.0[X,abi_x86_64(-)] >=media-libs/freetype-2.5.0.1:2[harfbuzz,png,abi_x86_64(-)] >=dev-libs/gobject-introspection-1.83.2:0/0= >=x11-libs/libX11-1.6.2[abi_x86_64(-)] >=x11-libs/libXft-2.3.1-r1[abi_x86_64(-)] >=x11-libs/libXrender-0.9.8[abi_x86_64(-)] >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libX11.so.6 libXft.so.2 libXrender.so.1 libc.so.6 libcairo.so.2 libfontconfig.so.1 libfreetype.so.6 libfribidi.so.0 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libharfbuzz.so.0 libm.so.6
+RESTRICT: test
+SHA1: 853a7ec87adb994c452562ea1f09dc1c35f6e426
+SIZE: 624640
+USE: X abi_x86_64 amd64 elibc_glibc introspection kernel_linux
+MTIME: 1798084232
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
