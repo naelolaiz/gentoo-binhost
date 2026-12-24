@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1797999211
-PACKAGES: 2697
+TIMESTAMP: 1798084137
+PACKAGES: 2699
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -19082,6 +19082,27 @@ MTIME: 1791065146
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/hatchling[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1798083865
+CPV: dev-python/pygments-2.21.1
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_pypy3_12 python_targets_python3_12 python_targets_python3_13 python_targets_python3_14t python_targets_python3_14 python_targets_python3_15t python_targets_python3_15
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~arm64-macos ~x64-macos
+LICENSE: BSD-2
+MD5: d7a78e27bb034501ed7c85c6ab020699
+PATH: pkgs-dev-python/pygments-2.21.1-1.gpkg.tar
+RDEPEND: dev-lang/python:3.14
+RESTRICT: test
+SHA1: 3f1f85a75f01b70ea93fcffb7649349db1b9967c
+SIZE: 3123200
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1798083866
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja dev-lang/python:3.14
 BUILD_ID: 2
 BUILD_TIME: 1794371143
@@ -25851,6 +25872,27 @@ SHA1: 639b5fe27ed994d73653a99bef1282c3b8a92c33
 SIZE: 61440
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_single_target_python3_14
 MTIME: 1793249873
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-python/docutils-0.21.1 app-arch/xz-utils
+BUILD_ID: 1
+BUILD_TIME: 1798083926
+CPV: dev-util/glib-utils-2.90.3
+DEFINED_PHASES: compile configure install setup
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: python_single_target_python3_12 python_single_target_python3_13 python_single_target_python3_14 python_single_target_python3_15
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~arm64-macos ~x64-macos ~x64-solaris
+LICENSE: LGPL-2.1+
+MD5: 7a3900c5eecc1cb3e38408bc13f06e11
+PATH: pkgs-dev-util/glib-utils-2.90.3-1.gpkg.tar
+RDEPEND: dev-lang/python:3.14
+REPO_REVISIONS: {"gentoo": "b0c20cc0b6573a15bc90579e0e1fcea0b0bed6c6"}
+SHA1: 9c8dc0c3ab340bd5a0400e40e8987c0886d3b78c
+SIZE: 61440
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_single_target_python3_14
+MTIME: 1798083927
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
