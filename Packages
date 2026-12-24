@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1798084764
-PACKAGES: 2704
+TIMESTAMP: 1798085395
+PACKAGES: 2709
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -27594,6 +27594,32 @@ MTIME: 1797998161
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: >=dev-build/meson-1.5.0 || ( dev-lang/python:3.15 dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) || ( ( dev-lang/python:3.15 dev-python/pygobject:3[python_targets_python3_15(-)] ) ( dev-lang/python:3.14 dev-python/pygobject:3[python_targets_python3_14(-)] ) ( dev-lang/python:3.13 dev-python/pygobject:3[python_targets_python3_13(-)] ) ( dev-lang/python:3.12 dev-python/pygobject:3[python_targets_python3_12(-)] ) ) dev-python/docutils >=dev-libs/glib-2.82 >=dev-util/gdbus-codegen-2.80.5-r1 dev-util/glib-utils >=sys-devel/gettext-0.19.7 virtual/pkgconfig media-libs/shaderc >=dev-util/wayland-scanner-1.24.0 app-arch/xz-utils >=dev-build/meson-1.8.0 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1798085133
+CPV: gui-libs/gtk-4.24.2
+DEFINED_PHASES: compile configure install postinst postrm preinst prepare setup test
+DEPEND: >=dev-libs/glib-2.90:2 >=x11-libs/cairo-1.18.2[glib,svg(+),X] >=x11-libs/pango-1.58.0[introspection] >=dev-libs/fribidi-1.0.6 >=media-libs/harfbuzz-8.4.0:0/6.0.0= >=x11-libs/gdk-pixbuf-2.30:2[introspection] media-libs/libpng:0/16= media-libs/mesa[vulkan,wayland,X] media-libs/tiff:0/6= media-libs/libjpeg-turbo:0/0.2= >=media-libs/libepoxy-1.4[egl(+),X(+)] >=media-libs/graphene-1.10.0[introspection] app-text/iso-codes x11-misc/shared-mime-info >=net-print/cups-2.0 >=dev-libs/gobject-introspection-1.84:0/0= >=media-libs/vulkan-loader-1.3:0/0=[wayland,X] >=dev-libs/wayland-1.24.0 >=dev-libs/wayland-protocols-1.48 >=x11-libs/libxkbcommon-0.2 media-libs/fontconfig x11-libs/libX11 >=x11-libs/libXi-1.8 x11-libs/libXext >=x11-libs/libXrandr-1.5 x11-libs/libXcursor x11-libs/libXfixes x11-libs/libXdamage x11-libs/libXinerama x11-libs/libdrm sys-kernel/linux-headers >=dev-util/vulkan-headers-1.3 x11-base/xorg-proto
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: aqua broadway cloudproviders colord cups examples gstreamer gtk-doc +introspection sysprof test vulkan wayland +X cpu_flags_x86_f16c test
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~ppc ~ppc64 ~riscv ~sparc ~x86
+LICENSE: LGPL-2+
+MD5: 9cf62163a67c5d835de1cccebc205ea2
+PATH: pkgs-gui-libs/gtk-4.24.2-1.gpkg.tar
+PDEPEND: >=x11-themes/adwaita-icon-theme-3.14
+PROVIDES: x86_64: libgtk-4.so.1
+RDEPEND: >=dev-libs/glib-2.90:2 >=x11-libs/cairo-1.18.2[glib,svg(+),X] >=x11-libs/pango-1.58.0[introspection] >=dev-libs/fribidi-1.0.6 >=media-libs/harfbuzz-8.4.0:0/6.0.0= >=x11-libs/gdk-pixbuf-2.30:2[introspection] media-libs/libpng:0/16= media-libs/mesa[vulkan,wayland,X] media-libs/tiff:0/6= media-libs/libjpeg-turbo:0/0.2= >=media-libs/libepoxy-1.4[egl(+),X(+)] >=media-libs/graphene-1.10.0[introspection] app-text/iso-codes x11-misc/shared-mime-info >=net-print/cups-2.0 >=dev-libs/gobject-introspection-1.84:0/0= >=media-libs/vulkan-loader-1.3:0/0=[wayland,X] >=dev-libs/wayland-1.24.0 >=dev-libs/wayland-protocols-1.48 >=x11-libs/libxkbcommon-0.2 media-libs/fontconfig x11-libs/libX11 >=x11-libs/libXi-1.8 x11-libs/libXext >=x11-libs/libXrandr-1.5 x11-libs/libXcursor x11-libs/libXfixes x11-libs/libXdamage x11-libs/libXinerama >=dev-util/gtk-update-icon-cache-3 >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libX11.so.6 libXcursor.so.1 libXdamage.so.1 libXext.so.6 libXfixes.so.3 libXi.so.6 libXinerama.so.1 libXrandr.so.2 libc.so.6 libcairo-gobject.so.2 libcairo-script-interpreter.so.2 libcairo.so.2 libcups.so.2 libepoxy.so.0 libfontconfig.so.1 libfribidi.so.0 libgdk_pixbuf-2.0.so.0 libgio-2.0.so.0 libglib-2.0.so.0 libgmodule-2.0.so.0 libgobject-2.0.so.0 libgraphene-1.0.so.0 libharfbuzz-subset.so.0 libharfbuzz.so.0 libjpeg.so.62 libm.so.6 libpango-1.0.so.0 libpangocairo-1.0.so.0 libpangoft2-1.0.so.0 libpng16.so.16 libtiff.so.6 libvulkan.so.1 libwayland-client.so.0 libwayland-egl.so.1 libxkbcommon.so.0
+RESTRICT: test
+SHA1: 75b833b34b66c1179b251a69cf42c87c418f1efb
+SIZE: 15616000
+SLOT: 4
+USE: X abi_x86_64 amd64 cpu_flags_x86_f16c cups elibc_glibc introspection kernel_linux vulkan wayland
+MTIME: 1798085136
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: >=dev-libs/wayland-protocols-1.16 >=dev-util/wayland-scanner-1.10.0 >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
 BUILD_ID: 3
 BUILD_TIME: 1796710723
@@ -47489,6 +47515,29 @@ MTIME: 1796081642
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: virtual/pkgconfig app-alternatives/ninja >=dev-build/cmake-3.28.5
+BLAKE2B: 9ac969ee2afbf252e676e520daea7d2b504ded04a4a99658d5e0756b4009bfe119a9af50e92745442727858cd7e29f8e61066082304022b430c4237429f327df
+BUILD_ID: 1
+BUILD_TIME: 1798085207
+CPV: media-libs/woff2-1.0.3
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: app-arch/brotli:0/1=
+EAPI: 8
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~x64-macos ~x64-solaris
+LICENSE: MIT
+MD5: bd7a574a7464f4dce696eb018c67161f
+PATH: pkgs-media-libs/woff2-1.0.3-1.gpkg.tar
+PROVIDES: x86_64: libwoff2common.so.1.0.3 libwoff2dec.so.1.0.3 libwoff2enc.so.1.0.3
+RDEPEND: app-arch/brotli:0/1= >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libbrotlidec.so.1 libbrotlienc.so.1 libc.so.6 libgcc_s.so.1 libstdc++.so.6
+SHA1: e9912c6063ceb6c45e0a9296808f6dd0206b022f
+SHA512: 2f130ee6f4a09fd9a5b73eba3b2fa5474d9e094f502587f1d11726bc563ea17bb0c90f1ceb6fb0180eb70eac4e3aaea394b1af26ec9ebae79526d3d90b401207
+SIZE: 102400
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1798085207
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BUILD_ID: 2
 BUILD_TIME: 1791090102
 CPV: media-libs/x264-0.0.20240513-r1
@@ -51211,6 +51260,32 @@ MTIME: 1796705124
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: >=sys-devel/gettext-0.19.8 virtual/pkgconfig app-arch/xz-utils >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BLAKE2B: deabf30b70d69cfd88edb35c40cd1567fe28d3b05b9e0d63fcf6c1e4acd34cc36409b2d56c3696a001783059fc06be7c03855d1b50d227b3e69e874c24d36be4
+BUILD_ID: 1
+BUILD_TIME: 1798085221
+CPV: net-libs/glib-networking-2.90.1
+DEFINED_PHASES: compile configure install postinst postrm preinst prepare test
+DEPEND: >=dev-libs/glib-2.73.3:2[abi_x86_64(-)] >=net-libs/libproxy-0.4.16[abi_x86_64(-)] >=net-libs/gnutls-3.7.4:0/30.30=[abi_x86_64(-)] app-misc/ca-certificates gnome-base/gsettings-desktop-schemas
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: +gnome +libproxy +ssl test abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~x64-macos ~x64-solaris
+LICENSE: LGPL-2.1+
+MD5: 019fd92314d5eb1144c57c52cd2664c9
+PATH: pkgs-net-libs/glib-networking-2.90.1-1.gpkg.tar
+PROVIDES: x86_64: libgiognomeproxy.so libgiognutls.so libgiolibproxy.so
+RDEPEND: >=dev-libs/glib-2.73.3:2[abi_x86_64(-)] >=net-libs/libproxy-0.4.16[abi_x86_64(-)] >=net-libs/gnutls-3.7.4:0/30.30=[abi_x86_64(-)] app-misc/ca-certificates gnome-base/gsettings-desktop-schemas >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6 libgio-2.0.so.0 libglib-2.0.so.0 libgnutls.so.30 libgobject-2.0.so.0 libproxy.so.1
+RESTRICT: test
+SHA1: e02f491a8f9d31fed365f3b5ef00f2153405cff7
+SHA512: e1da613b0490702f4201c53d7ee7b90c089e33606d767945b9d6f5d1a606daab0d7bb55d416e1bd2f9ec97bc2180d5b54addb1b1bc855297a254003b9249742f
+SIZE: 245760
+USE: abi_x86_64 amd64 elibc_glibc gnome kernel_linux libproxy ssl
+MTIME: 1798085222
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: dev-build/gtk-doc-am >=virtual/pkgconfig-0-r1 sys-devel/gettext >=app-portage/elt-patches-20250306
 BUILD_ID: 3
 BUILD_TIME: 1796615211
@@ -54820,6 +54895,30 @@ SHA1: 73e9b770cc03061113118bff2658a9981f6647d2
 SIZE: 102400
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1796705033
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-text/docbook-xml-dtd:4.3 app-text/docbook-xsl-stylesheets dev-libs/libxslt virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BLAKE2B: 459ce766922e32b77e2f936cd1aac1f8af6b8c4ef1551ad0217cf75c27460bbaaa9d4edcbc94484c8071ab61b95a596abe94f921061c88788c58d567f8b96e06
+BUILD_ID: 1
+BUILD_TIME: 1798085212
+CPV: sys-apps/bubblewrap-0.13.1
+DEFINED_PHASES: compile configure install prepare setup test
+DEPEND: sys-libs/libcap
+EAPI: 8
+IUSE: selinux test debug
+KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~ppc ~ppc64 ~riscv ~x86
+LICENSE: LGPL-2.1+
+MD5: 8ba79a87b429cb17d95a463dfced7429
+PATH: pkgs-sys-apps/bubblewrap-0.13.1-1.gpkg.tar
+RDEPEND: sys-libs/libcap >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6 libcap.so.2
+RESTRICT: test
+SHA1: d01b3228052bcaa9c9bab3ede81e76015d47f54e
+SHA512: 65d38aa438778f4f068bd9e4a0397fc87be3e0f3c39c5b0b1e1be9370d1ec0bbb318a621f4a3bbcf580afa4e70132e3728bf91c608c48ac74bd9393307a5a7c5
+SIZE: 92160
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1798085213
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -60754,6 +60853,28 @@ SHA1: de2bd65df5a6f8e371ec26caec3b10196ca11067
 SIZE: 829440
 USE: abi_x86_64 amd64 branding elibc_glibc kernel_linux
 MTIME: 1794374986
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-util/gtk-update-icon-cache sys-devel/gettext virtual/pkgconfig app-arch/xz-utils >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1798085142
+CPV: x11-themes/adwaita-icon-theme-51.0
+DEFINED_PHASES: compile configure install postinst postrm preinst prepare test
+DEPEND: >=x11-themes/hicolor-icon-theme-0.10
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: branding
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: || ( LGPL-3 CC-BY-SA-3.0 ) CC-BY-SA-4.0
+MD5: 12d47de7d04b3612deecf553da278ddc
+PATH: pkgs-x11-themes/adwaita-icon-theme-51.0-1.gpkg.tar
+RDEPEND: >=x11-themes/hicolor-icon-theme-0.10 || ( >=gui-libs/gtk-4.22 >=gnome-base/librsvg-2.48:2 ) x11-themes/adwaita-icon-theme-legacy
+RESTRICT: binchecks strip
+SHA1: abd7ff4e99a6d2694cdb6a0923506b612f15f9f0
+SIZE: 819200
+USE: abi_x86_64 amd64 branding elibc_glibc kernel_linux
+MTIME: 1798085143
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
