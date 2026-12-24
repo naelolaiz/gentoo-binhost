@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1798086012
-PACKAGES: 2711
+TIMESTAMP: 1798086624
+PACKAGES: 2712
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -7607,6 +7607,33 @@ SIZE: 2252800
 SLOT: 4.0
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux vulkan
 MTIME: 1796711654
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: virtual/pkgconfig || ( dev-lang/python:3.15 dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) app-arch/xz-utils >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BLAKE2B: ed9f274d1fdc86f230415be351c7bcc538991c60d162d45f1226e24d89de3250e2f82ca02f9622c5920bf87551ec84749013fc4c08a10f7fda665bcd10b94c6b
+BUILD_ID: 1
+BUILD_TIME: 1798086516
+CPV: dev-cpp/gtkmm-4.24.0
+DEFINED_PHASES: compile configure install setup test
+DEPEND: >=dev-cpp/glibmm-2.89.0:2.68 >=gui-libs/gtk-4.23.4:4[vulkan] >=dev-cpp/cairomm-1.15.4:1.16 >=dev-cpp/pangomm-2.50.0:2.48 >=x11-libs/gdk-pixbuf-2.35.5:2 >=media-libs/libepoxy-1.2 media-libs/vulkan-loader
+EAPI: 8
+IUSE: gtk-doc test vulkan test
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~ppc ~ppc64 ~riscv ~sparc ~x86
+LICENSE: LGPL-2.1+
+MD5: 4470b15f6e372dcad2e97d76880a6506
+PATH: pkgs-dev-cpp/gtkmm-4.24.0-1.gpkg.tar
+PROVIDES: x86_64: libgtkmm-4.0.so.0
+RDEPEND: >=dev-cpp/glibmm-2.89.0:2.68 >=gui-libs/gtk-4.23.4:4[vulkan] >=dev-cpp/cairomm-1.15.4:1.16 >=dev-cpp/pangomm-2.50.0:2.48 >=x11-libs/gdk-pixbuf-2.35.5:2 >=media-libs/libepoxy-1.2 media-libs/vulkan-loader >=sys-libs/glibc-2.43-r8
+REPO_REVISIONS: {"gentoo": "b0c20cc0b6573a15bc90579e0e1fcea0b0bed6c6"}
+REQUIRES: x86_64: libc.so.6 libcairo-gobject.so.2 libcairomm-1.16.so.1 libgcc_s.so.1 libgdk_pixbuf-2.0.so.0 libgio-2.0.so.0 libgiomm-2.68.so.1 libglib-2.0.so.0 libglibmm-2.68.so.1 libgobject-2.0.so.0 libgraphene-1.0.so.0 libgtk-4.so.1 libpangomm-2.48.so.1 libsigc-3.0.so.0 libstdc++.so.6
+RESTRICT: test test
+SHA1: 3dab6575a7e4bd17b36332f5cef0271a0e4a4ed3
+SHA512: 6886e486cd8b95c9c05b0a9f89adc0d27f5aff3fde3235d11ed5a3189d9ec70dd72601972c2883a7adc016c0fef2b627a93dcfe1260eb50676b4d0c8d298d654
+SIZE: 2293760
+SLOT: 4.0
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux vulkan
+MTIME: 1798086518
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -50426,9 +50453,10 @@ MTIME: 1793711245
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: dev-lang/python:3.14 >=dev-build/meson-1.3.0 virtual/pkgconfig dev-python/docutils >=dev-util/wayland-scanner-1.23 >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
-BUILD_ID: 5
-BUILD_TIME: 1796710958
+BDEPEND: dev-lang/python:3.14 >=dev-build/meson-1.3.0 virtual/pkgconfig dev-python/docutils >=dev-util/wayland-scanner-1.23 >=dev-build/meson-1.3.0 app-alternatives/ninja virtual/pkgconfig
+BLAKE2B: c49f0f56bc4452ebc4f2879bff3ca02efa3fdbde4bac43235a98bf4eaa38709c9b6a8665a1fb9b54c544fd880bf473f5c8da6a29c57a373b0a1eb972b6c183bf
+BUILD_ID: 6
+BUILD_TIME: 1798086006
 CPV: media-video/mpv-0.42.0
 DEFINED_PHASES: compile configure install postinst postrm preinst setup test
 DEPEND: media-libs/libass:0/9=[fontconfig] >=media-libs/libplacebo-7.387.0:0/387=[vulkan] >=media-video/ffmpeg-6.1:0/60.62.62=[encode(+),threads(+)] x11-libs/libX11 x11-libs/libXScrnSaver x11-libs/libXext x11-libs/libXfixes x11-libs/libXpresent x11-libs/libXrandr x11-libs/libXv media-libs/alsa-lib media-libs/libbluray:0/3= dev-libs/libcdio-paranoia:0/2= dev-libs/libcdio:0/21= net-misc/curl media-libs/libdisplay-info:0/4= x11-libs/libdrm media-libs/mesa[gbm(+)] media-libs/libdvdnav >=media-libs/libdvdread-7.1.1:0/8= media-libs/libglvnd media-libs/libplacebo[opengl] media-libs/libsdl2[joystick] virtual/libiconv app-i18n/uchardet virtual/jack media-libs/libjpeg-turbo:0/0.2= media-libs/lcms:2 dev-lang/luajit:2/2.1.1787165859= media-libs/openal media-video/pipewire:0/0.4= media-libs/libpulse media-libs/rubberband:0/3= media-libs/vulkan-loader[X,wayland] >=dev-libs/wayland-1.23 x11-libs/libxkbcommon virtual/zlib:0/1= x11-base/xorg-proto sys-kernel/linux-headers dev-util/vulkan-headers >=dev-libs/wayland-protocols-1.41
@@ -50437,18 +50465,18 @@ IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
 IUSE: +X +alsa aqua archive bluray cdda +cli coreaudio +curl debug +drm dvb dvd +egl gamepad +iconv jack javascript jpeg lcms libcaca +libmpv +lua nvenc openal pipewire pulseaudio rubberband sdl selinux sixel sndio soc subrandr test tools +uchardet vaapi vdpau +vulkan wayland xv zimg zlib lua_single_target_luajit lua_single_target_lua5-1 python_single_target_python3_12 python_single_target_python3_13 python_single_target_python3_14 python_single_target_python3_15
 KEYWORDS: amd64 ~arm arm64 ~loong ~ppc ppc64 ~riscv x86
 LICENSE: LGPL-2.1+ GPL-2+ BSD ISC MIT
-MD5: 959c66583e88d3167d72107d3bb1fb04
-PATH: pkgs-media-video/mpv-0.42.0-5.gpkg.tar
+MD5: 6d98ed590857d5a024022f6b21c40c94
+PATH: pkgs-media-video/mpv-0.42.0-6.gpkg.tar
 PROVIDES: x86_64: libmpv.so.2
-RDEPEND: media-libs/libass:0/9=[fontconfig] >=media-libs/libplacebo-7.387.0:0/387=[vulkan] >=media-video/ffmpeg-6.1:0/60.62.62=[encode(+),threads(+)] x11-libs/libX11 x11-libs/libXScrnSaver x11-libs/libXext x11-libs/libXfixes x11-libs/libXpresent x11-libs/libXrandr x11-libs/libXv media-libs/alsa-lib media-libs/libbluray:0/3= dev-libs/libcdio-paranoia:0/2= dev-libs/libcdio:0/21= net-misc/curl media-libs/libdisplay-info:0/4= x11-libs/libdrm media-libs/mesa[gbm(+)] media-libs/libdvdnav >=media-libs/libdvdread-7.1.1:0/8= media-libs/libglvnd media-libs/libplacebo[opengl] media-libs/libsdl2[joystick] virtual/libiconv app-i18n/uchardet virtual/jack media-libs/libjpeg-turbo:0/0.2= media-libs/lcms:2 dev-lang/luajit:2/2.1.1787165859= media-libs/openal media-video/pipewire:0/0.4= media-libs/libpulse media-libs/rubberband:0/3= media-libs/vulkan-loader[X,wayland] >=dev-libs/wayland-1.23 x11-libs/libxkbcommon virtual/zlib:0/1= dev-lang/python:3.14 >=sys-libs/glibc-2.43-r4
-REPO_REVISIONS: {"gentoo": "f03f1fbf2d416b97379b951ed75ebd7510a9a587"}
+RDEPEND: media-libs/libass:0/9=[fontconfig] >=media-libs/libplacebo-7.387.0:0/387=[vulkan] >=media-video/ffmpeg-6.1:0/60.62.62=[encode(+),threads(+)] x11-libs/libX11 x11-libs/libXScrnSaver x11-libs/libXext x11-libs/libXfixes x11-libs/libXpresent x11-libs/libXrandr x11-libs/libXv media-libs/alsa-lib media-libs/libbluray:0/3= dev-libs/libcdio-paranoia:0/2= dev-libs/libcdio:0/21= net-misc/curl media-libs/libdisplay-info:0/4= x11-libs/libdrm media-libs/mesa[gbm(+)] media-libs/libdvdnav >=media-libs/libdvdread-7.1.1:0/8= media-libs/libglvnd media-libs/libplacebo[opengl] media-libs/libsdl2[joystick] virtual/libiconv app-i18n/uchardet virtual/jack media-libs/libjpeg-turbo:0/0.2= media-libs/lcms:2 dev-lang/luajit:2/2.1.1787165859= media-libs/openal media-video/pipewire:0/0.4= media-libs/libpulse media-libs/rubberband:0/3= media-libs/vulkan-loader[X,wayland] >=dev-libs/wayland-1.23 x11-libs/libxkbcommon virtual/zlib:0/1= dev-lang/python:3.14 >=sys-libs/glibc-2.43-r8
 REQUIRES: x86_64: libEGL.so.1 libSDL2-2.0.so.0 libX11.so.6 libXext.so.6 libXfixes.so.3 libXpresent.so.1 libXrandr.so.2 libXss.so.1 libXv.so.1 libasound.so.2 libass.so.9 libavcodec.so.62 libavdevice.so.62 libavfilter.so.11 libavformat.so.62 libavutil.so.60 libbluray.so.3 libc.so.6 libcdio.so.21 libcdio_cdda.so.2 libcdio_paranoia.so.2 libcurl.so.4 libdisplay-info.so.4 libdrm.so.2 libdvdnav.so.4 libdvdread.so.8 libgbm.so.1 libjack.so.0 libjpeg.so.62 liblcms2.so.2 libluajit-5.1.so.2 libm.so.6 libopenal.so.1 libpipewire-0.3.so.0 libplacebo.so.387 libpulse.so.0 librubberband.so.3 libswresample.so.6 libswscale.so.9 libuchardet.so.0 libvulkan.so.1 libwayland-client.so.0 libwayland-cursor.so.0 libwayland-egl.so.1 libxkbcommon.so.0 libz.so.1
 RESTRICT: test
-SHA1: 2ae54f1d1b24f184c370973fb627b9b25ea71402
+SHA1: 7eecda4ee88238857c14d6a991aa4d29ad45c2c5
+SHA512: d9c58b803c09781c77b4f83315f15dbbe7f58a8bd63e93af7804a65acddd03f027a41843a263ee89175e5a344a623c25048ad2825d0c3709417b9339fa6bc3c0
 SIZE: 3379200
 SLOT: 0/2
 USE: X abi_x86_64 alsa amd64 bluray cdda cli curl drm dvb dvd egl elibc_glibc gamepad iconv jack jpeg kernel_linux lcms libmpv lua lua_single_target_luajit openal pipewire pulseaudio python_single_target_python3_14 rubberband tools uchardet vulkan wayland xv zlib
-MTIME: 1796710958
+MTIME: 1798086007
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
