@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1798257196
-PACKAGES: 2699
+TIMESTAMP: 1798257742
+PACKAGES: 2701
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -17787,6 +17787,29 @@ SHA1: ec0ccf7bef448a9bf2fc02ec479cdbea040408fd
 SIZE: 327680
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1795755462
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BLAKE2B: 3a654cf96b61c3e4756c2cc87616a6046176d298e61f2cd3c222c71f8c551c53bfd9edde9922b802f4a8a36acbe95b801da532297f28916645dacfdb68dfe11c
+BUILD_ID: 1
+BUILD_TIME: 1798257208
+CPV: dev-python/markdown-3.11.5
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: doc test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~x64-macos
+LICENSE: BSD
+MD5: 4882281b930766ba283b8ab396103526
+PATH: pkgs-dev-python/markdown-3.11.5-1.gpkg.tar
+RDEPEND: dev-lang/python:3.14
+RESTRICT: test
+SHA1: e644276e3f91f13cce3a9b597939ef551fa84afa
+SHA512: c45e12edb526ed425d96bd8ef1c2ad318f14efa95acebf169afffd799290608878fce4367c647f1ac232dabba117c8dc74c92e13f6d56e62da2b633ce59ad113
+SIZE: 337920
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1798257209
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -54601,6 +54624,31 @@ SHA512: 0e05b5f45fa11a07de05dc9e2047e934d2efd50ddecbbf8dea18772653aaa32b39839a60
 SIZE: 23756800
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1797897070
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-lang/go-1.26.12 app-alternatives/ninja >=dev-build/cmake-3.28.5 >=dev-lang/go-1.24.11:0/1.27.5= app-arch/unzip virtual/pkgconfig
+BLAKE2B: 5bb3b1d67fbd02c0da3364d3867562f04c5ed58c124c0a5e68a04e10dabe7a79ac0d3e732c610ac7c7035d2cf1944f5141ce91c9b1e6c25e3677f973e1a36fff
+BUILD_ID: 1
+BUILD_TIME: 1798257666
+CPV: sci-ml/ollama-0.40.26
+DEFINED_PHASES: compile configure install postinst preinst prepare test unpack
+DEPEND: acct-group/ollama acct-user/ollama >=sci-ml/ggml-1.2.0:0/1.3.0=
+EAPI: 8
+KEYWORDS: ~amd64
+LICENSE: MIT
+MD5: 5b80c14307f4c5bd48a859cc5ad48714
+PATH: pkgs-sci-ml/ollama-0.40.26-1.gpkg.tar
+PROVIDES: x86_64: libllama-common.so.1 libllama-quantize-impl.so libllama-server-impl.so libllama.so.1 libmtmd.so.1
+RDEPEND: acct-group/ollama acct-user/ollama >=sci-ml/ggml-1.2.0:0/1.3.0= net-misc/curl:0/0= >=sys-libs/glibc-2.43-r8
+REPO_REVISIONS: {"gentoo": "d483ee3478b7f712e723842c572ce389e87569fb"}
+REQUIRES: x86_64: libc.so.6 libgcc_s.so.1 libggml-base.so.1 libggml.so.1 libm.so.6 libstdc++.so.6
+RESTRICT: mirror test
+SHA1: 12bfff74c9ab80a4ca0aeaeaca622acf6d052578
+SHA512: 5d923e524b6f8b1c5d2bac41c4768f7c4de7dc55b57043a4855d7ae8801ce00d2bcbd4090aae6218c21af8dd6e4dc6d40b250aa63061e58a6e9145d5ff99c68f
+SIZE: 25600000
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1798257672
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
