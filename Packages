@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1798172175
-PACKAGES: 2695
+TIMESTAMP: 1798256889
+PACKAGES: 2698
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -1454,6 +1454,31 @@ SIZE: 256000
 SLOT: 0/1.10.0-meson
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1796705039
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BLAKE2B: 91367c2974f0080cd88741b290061d39ba1bb165fe88962feae7ad94476efcc5a0b1cbf59e494104973aeb42ffa39f88e5cee37e7fb4fff3e3a5debe4c1d1400
+BUILD_ID: 1
+BUILD_TIME: 1798256780
+CPV: app-arch/lz4-1.12.0
+DEFINED_PHASES: compile configure install test
+EAPI: 8
+IUSE: static-libs test abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~arm64-macos ~x64-macos ~x64-solaris
+LICENSE: BSD-2 GPL-2
+MD5: 32b40285cd65ff59ea4f623a9e5bb4e5
+PATH: pkgs-app-arch/lz4-1.12.0-1.gpkg.tar
+PROVIDES: x86_64: liblz4.so.1
+RDEPEND: >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6
+RESTRICT: test
+SHA1: 16b2dea61afa5227739a9e5205bdd286c2d2294d
+SHA512: c2d020c40419a7dc3abec29c728b60cd1727f027d97bea7eab2b82eb0b9f255c5df86a9e288fa3b0ef4e7962ca6a5b78d6cdfe5301235df178928d8adc00071b
+SIZE: 296960
+SLOT: 0/1.10.0-meson
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1798256781
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -5114,6 +5139,27 @@ SHA1: ab84eedf2d1529325a20837997b54d5c97749c69
 SIZE: 1198080
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux nls
 MTIME: 1796096834
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/python:3.14[threads(+),ssl(+)] >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/flit-core[python_targets_python3_14(-)]
+BUILD_ID: 1
+BUILD_TIME: 1798256534
+CPV: app-portage/gemato-20.16
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-lang/python:3.14[threads(+),ssl(+)]
+EAPI: 8
+IUSE: +gpg pretty-log tools test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: GPL-2+
+MD5: 20db2a2c8d842221ed7cda9fbbf78f92
+PATH: pkgs-app-portage/gemato-20.16-1.gpkg.tar
+RDEPEND: app-alternatives/gpg[ssl] dev-python/requests[python_targets_python3_14(-)] dev-lang/python:3.14[threads(+),ssl(+)]
+RESTRICT: test
+SHA1: 5b7ff37a096c05964392a074c3daa11dbed43e02
+SIZE: 174080
+USE: abi_x86_64 amd64 elibc_glibc gpg kernel_linux python_targets_python3_14
+MTIME: 1798256534
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -57538,6 +57584,32 @@ SIZE: 194560
 SLOT: 0/11
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux zlib
 MTIME: 1796705066
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BLAKE2B: d22cddf303315eb087ec67d0420cea70a70a5719af4aa975c9a32737e2ceb6e1a20d5c21123bd9cf71ae5d971504de39d1a2206327b4605d99dd7b91f5dce35e
+BUILD_ID: 1
+BUILD_TIME: 1798256803
+CPV: sys-libs/libunwind-1.10.0_rc2
+DEFINED_PHASES: compile configure install test
+DEPEND: virtual/zlib:0/1=[abi_x86_64(-)]
+EAPI: 8
+IUSE: debug debug-frame doc lzma static-libs test zlib abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~amd64 ~arm ~arm64 ~hppa ~loong ~ppc ~ppc64 ~riscv ~s390 -sparc ~x86
+LICENSE: MIT
+MD5: cd545bcbeb11128665677d146e435e60
+PATH: pkgs-sys-libs/libunwind-1.10.0_rc2-1.gpkg.tar
+PROVIDES: x86_64: libunwind-coredump.so.0 libunwind-ptrace.so.0 libunwind-setjmp.so.0 libunwind-x86_64.so.11 libunwind.so.11
+RDEPEND: virtual/zlib:0/1=[abi_x86_64(-)] >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6 liblzma.so.5
+RESTRICT: test
+SHA1: f42c8dedeba9b4cb26846f08737676a8d0c225cf
+SHA512: 4ab4f68ea8228f9ed1d0ded9746c79cffa5ff3c6889b90597d9d69c95d6631c038772d2369fa451e614d7a8c67372f169b0797cd49d3faa9fbc3176a051ae0e3
+SIZE: 194560
+SLOT: 0/11
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux zlib
+MTIME: 1798256804
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
