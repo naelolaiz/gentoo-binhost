@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1798344051
-PACKAGES: 2700
+TIMESTAMP: 1798344363
+PACKAGES: 2703
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -7759,6 +7759,32 @@ SIZE: 2140160
 SLOT: 3.0
 USE: X abi_x86_64 amd64 elibc_glibc kernel_linux wayland
 MTIME: 1796709308
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: virtual/pkgconfig || ( dev-lang/python:3.15 dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) app-arch/xz-utils >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BLAKE2B: 996727f2f65ef3360b83e4af61969461557c34fd4a7568e09517a68777bb69c26c66bf131c9c24074b9d4ab6ac25b33c948f659fbd7fb341fa1035261b2aefa2
+BUILD_ID: 1
+BUILD_TIME: 1798344175
+CPV: dev-cpp/gtkmm-3.24.11-r1
+DEFINED_PHASES: compile configure install prepare setup test
+DEPEND: >=dev-cpp/atkmm-2.24.2:0[abi_x86_64(-)] >=dev-cpp/cairomm-1.12.0:0[abi_x86_64(-)] >=dev-cpp/glibmm-2.54.0:2[abi_x86_64(-)] >=dev-cpp/pangomm-2.38.2:1.4[abi_x86_64(-)] >=dev-libs/libsigc++-2.3.2:2[abi_x86_64(-)] >=media-libs/libepoxy-1.2[abi_x86_64(-)] >=x11-libs/gdk-pixbuf-2.35.5:2[abi_x86_64(-)] >=x11-libs/gtk+-3.24.0:3[wayland,X,abi_x86_64(-)]
+EAPI: 8
+IUSE: aqua gtk-doc test wayland X abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64 test
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~ppc ~ppc64 ~riscv ~sparc ~x86
+LICENSE: LGPL-2.1+
+MD5: 7e2086696423c2081994ca6adb40799e
+PATH: pkgs-dev-cpp/gtkmm-3.24.11-r1-1.gpkg.tar
+PROVIDES: x86_64: libgdkmm-3.0.so.1 libgtkmm-3.0.so.1
+RDEPEND: >=dev-cpp/atkmm-2.24.2:0[abi_x86_64(-)] >=dev-cpp/cairomm-1.12.0:0[abi_x86_64(-)] >=dev-cpp/glibmm-2.54.0:2[abi_x86_64(-)] >=dev-cpp/pangomm-2.38.2:1.4[abi_x86_64(-)] >=dev-libs/libsigc++-2.3.2:2[abi_x86_64(-)] >=media-libs/libepoxy-1.2[abi_x86_64(-)] >=x11-libs/gdk-pixbuf-2.35.5:2[abi_x86_64(-)] >=x11-libs/gtk+-3.24.0:3[wayland,X,abi_x86_64(-)] >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libatkmm-1.6.so.1 libc.so.6 libcairomm-1.0.so.1 libgcc_s.so.1 libgdk-3.so.0 libgdk_pixbuf-2.0.so.0 libgiomm-2.4.so.1 libglib-2.0.so.0 libglibmm-2.4.so.1 libgobject-2.0.so.0 libgtk-3.so.0 libm.so.6 libpangomm-1.4.so.1 libsigc-2.0.so.0 libstdc++.so.6
+RESTRICT: test test
+SHA1: dd82413a03a6f3a9e94530314f4c9a6622ec30d0
+SHA512: 908226e730510cd676d9b67691f611a0a5743b910bccbf53e951db3555292e38be257e94243488a19424389aa5e7c02c939039042b126c0c93cc421374f72baf
+SIZE: 2140160
+SLOT: 3.0
+USE: X abi_x86_64 amd64 elibc_glibc kernel_linux wayland
+MTIME: 1798344177
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -17469,6 +17495,30 @@ MTIME: 1796097024
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BLAKE2B: 7ac8ff9a8b6bef7e196157b094d415f814f05b9f0f058c28c7a12514ec9d961cd1e02e688184adadd3fbb07b93547b958e4c65e91819cfb888de7f7441048d77
+BUILD_ID: 1
+BUILD_TIME: 1798344267
+CPV: dev-python/imagesize-2.0.2
+DEFINED_PHASES: compile configure install prepare test unpack
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15 verify-provenance
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~x64-solaris
+LICENSE: MIT
+MD5: b86517a529d5040f21a7181788ecea01
+PATH: pkgs-dev-python/imagesize-2.0.2-1.gpkg.tar
+RDEPEND: dev-lang/python:3.14
+REPO_REVISIONS: {"gentoo": "72824bf6f4a3c7975ff9ad77cefc4730ccd72990"}
+RESTRICT: test
+SHA1: 5670604368a3a505856cc8c922ecd389cfe6f9da
+SHA512: a74b3d2fedefd5be5ab39e6b70b30917afaa13617fe04c9f98f1b8ca2584238524c8bf7c92fb1f178aaa208f432071ad4a5c48449cc3f49c1223e006e18e82c0
+SIZE: 92160
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1798344268
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: >=dev-python/setuptools-scm-8[python_targets_python3_14(-)] dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
 BUILD_ID: 1
 BUILD_TIME: 1791445216
@@ -20238,6 +20288,29 @@ SHA1: a3d3cbdd7eed2b0f8df33a3fe1cedbff82b3c2fc
 SIZE: 102400
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1791282853
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BLAKE2B: c156058d52953cc61aa7d55364b94c5d602148023112af8673bda1ffc74a39ce3bdbdbb1db90ac52c58ced7177dbe70772280c6c63d78c5d9d8ca6ef157961e5
+BUILD_ID: 1
+BUILD_TIME: 1798344227
+CPV: dev-python/python-dotenv-1.2.5
+DEFINED_PHASES: compile configure install prepare test unpack
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14t python_targets_python3_14 python_targets_python3_15t python_targets_python3_15 verify-provenance
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: BSD
+MD5: ce75f49f96e2ea83217e942c8f8b43f5
+PATH: pkgs-dev-python/python-dotenv-1.2.5-1.gpkg.tar
+RDEPEND: dev-lang/python:3.14
+RESTRICT: test
+SHA1: 6012ed8678f956e3d006cd9e40660dba7c311a0b
+SHA512: 150bdf6876fe7f567b92419f7dc892b5c4ef989ceeb0b5626342a4bc610543baf9eec4a03c1ca7b206ec3efd6762dd0acd8794ec95644fe3db6188bb8b85d420
+SIZE: 102400
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1798344228
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
