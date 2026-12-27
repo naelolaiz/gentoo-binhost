@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1798344685
-PACKAGES: 2707
+TIMESTAMP: 1798344857
+PACKAGES: 2709
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -7764,6 +7764,34 @@ MTIME: 1796097668
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: virtual/pkgconfig >=app-portage/elt-patches-20250306 app-arch/xz-utils
+BLAKE2B: 672eef9e60a6154d9686f5df9b14466e48072d38236a2471f60d64b341db320acda19d80b158f54bce6bbb5481420298174223a1c8e8f24cb736ec2813cc3035
+BUILD_ID: 1
+BUILD_TIME: 1798344783
+CPV: dev-cpp/gtkmm-2.24.5-r3
+DEFINED_PHASES: compile configure install postinst postrm preinst prepare test
+DEPEND: >=dev-cpp/glibmm-2.34.1:2[abi_x86_64(-)] >=x11-libs/gtk+-2.24.15:2[abi_x86_64(-)] >=x11-libs/gdk-pixbuf-2.28:2[abi_x86_64(-)] >=dev-cpp/atkmm-2.22.7:0[abi_x86_64(-)] >=dev-cpp/cairomm-1.10.0-r1:0[abi_x86_64(-)] >=dev-cpp/pangomm-2.34.0:1.4[abi_x86_64(-)] >=dev-libs/libsigc++-2.3.2:2[abi_x86_64(-)]
+EAPI: 8
+IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
+IUSE: examples gtk-doc test abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~ppc ~ppc64 ~sparc ~x86
+LICENSE: LGPL-2.1+
+MD5: e38101412b9a871a7fbc76fc468ed2ef
+PATH: pkgs-dev-cpp/gtkmm-2.24.5-r3-1.gpkg.tar
+PROVIDES: x86_64: libgdkmm-2.4.so.1 libgtkmm-2.4.so.1
+RDEPEND: >=dev-cpp/glibmm-2.34.1:2[abi_x86_64(-)] >=x11-libs/gtk+-2.24.15:2[abi_x86_64(-)] >=x11-libs/gdk-pixbuf-2.28:2[abi_x86_64(-)] >=dev-cpp/atkmm-2.22.7:0[abi_x86_64(-)] >=dev-cpp/cairomm-1.10.0-r1:0[abi_x86_64(-)] >=dev-cpp/pangomm-2.34.0:1.4[abi_x86_64(-)] >=dev-libs/libsigc++-2.3.2:2[abi_x86_64(-)] >=sys-libs/glibc-2.43-r8
+REPO_REVISIONS: {"gentoo": "72824bf6f4a3c7975ff9ad77cefc4730ccd72990"}
+REQUIRES: x86_64: libatkmm-1.6.so.1 libc.so.6 libcairomm-1.0.so.1 libgcc_s.so.1 libgdk-x11-2.0.so.0 libgdk_pixbuf-2.0.so.0 libgiomm-2.4.so.1 libglib-2.0.so.0 libglibmm-2.4.so.1 libgobject-2.0.so.0 libgtk-x11-2.0.so.0 libm.so.6 libpangomm-1.4.so.1 libsigc-2.0.so.0 libstdc++.so.6
+RESTRICT: test
+SHA1: d7f9a8c96a39f6dbe2babb66343a441366a103b2
+SHA512: 3c9b82f60643e87735edf3a63d549b91c56e6c4079368db8555f8a8351e424312d8eca68bfd52b98d5573bb9d21a9c74e172d3f9a1ecc9582a7a88fafc4c33a8
+SIZE: 1658880
+SLOT: 2.4
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1798344784
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: virtual/pkgconfig || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) app-arch/xz-utils >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
 BUILD_ID: 4
 BUILD_TIME: 1796709307
@@ -7862,6 +7890,32 @@ SIZE: 2293760
 SLOT: 4.0
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux vulkan
 MTIME: 1798086518
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: virtual/pkgconfig || ( dev-lang/python:3.15 dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) app-arch/xz-utils >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BLAKE2B: dc07baca193a990462383fefe7ad740a1c69ffbd0075757a958e28cb167ac28a13913617c6c259079b492777c2357f4ae57b252867e5502cf6e9673af59fc1b0
+BUILD_ID: 1
+BUILD_TIME: 1798344548
+CPV: dev-cpp/gtkmm-4.24.0-r1
+DEFINED_PHASES: compile configure install prepare setup test
+DEPEND: >=dev-cpp/glibmm-2.89.0:2.68 >=gui-libs/gtk-4.23.4:4[vulkan] >=dev-cpp/cairomm-1.15.4:1.16 >=dev-cpp/pangomm-2.50.0:2.48 >=x11-libs/gdk-pixbuf-2.35.5:2 >=media-libs/libepoxy-1.2 media-libs/vulkan-loader
+EAPI: 8
+IUSE: gtk-doc test vulkan test
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~ppc ~ppc64 ~riscv ~sparc ~x86
+LICENSE: LGPL-2.1+
+MD5: ff50131a17b365071fb205b4312115fa
+PATH: pkgs-dev-cpp/gtkmm-4.24.0-r1-1.gpkg.tar
+PROVIDES: x86_64: libgtkmm-4.0.so.0
+RDEPEND: >=dev-cpp/glibmm-2.89.0:2.68 >=gui-libs/gtk-4.23.4:4[vulkan] >=dev-cpp/cairomm-1.15.4:1.16 >=dev-cpp/pangomm-2.50.0:2.48 >=x11-libs/gdk-pixbuf-2.35.5:2 >=media-libs/libepoxy-1.2 media-libs/vulkan-loader >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6 libcairo-gobject.so.2 libcairomm-1.16.so.1 libgcc_s.so.1 libgdk_pixbuf-2.0.so.0 libgio-2.0.so.0 libgiomm-2.68.so.1 libglib-2.0.so.0 libglibmm-2.68.so.1 libgobject-2.0.so.0 libgraphene-1.0.so.0 libgtk-4.so.1 libpangomm-2.48.so.1 libsigc-3.0.so.0 libstdc++.so.6
+RESTRICT: test test
+SHA1: 3692c90ef993122e4234db6263de04104fb155ff
+SHA512: 392446edcef2a4f53e06718040b24dfc02acfabcf2727353108f2610faed121c91faf2b3778ea530221925a0eb66570bf97c3c7c2c94aa87dfe47cce234e64d9
+SIZE: 2293760
+SLOT: 4.0
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux vulkan
+MTIME: 1798344549
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
