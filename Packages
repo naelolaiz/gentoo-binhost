@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1798344363
-PACKAGES: 2703
+TIMESTAMP: 1798344685
+PACKAGES: 2707
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -7456,6 +7456,32 @@ MTIME: 1796710680
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BLAKE2B: 75c418e81066cc3f1bd19017cca580dc670138e8f94c7ba197acf2225e87aca4701117426d4dfca47c41055de5db75dc6ccb3511e1e691303f8aaf265bb7a7bf
+BUILD_ID: 1
+BUILD_TIME: 1798344463
+CPV: dev-cpp/cairomm-1.18.1-r1
+DEFINED_PHASES: compile configure install prepare setup test
+DEPEND: dev-libs/libsigc++:3[abi_x86_64(-)] >=x11-libs/cairo-1.14.10[X,abi_x86_64(-)]
+EAPI: 8
+IUSE: gtk-doc test X abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~ppc ~ppc64 ~riscv ~sparc ~x86
+LICENSE: LGPL-2.1+
+MD5: 5c29fa16971d116bd311657e41f4e189
+PATH: pkgs-dev-cpp/cairomm-1.18.1-r1-1.gpkg.tar
+PROVIDES: x86_64: libcairomm-1.16.so.1
+RDEPEND: dev-libs/libsigc++:3[abi_x86_64(-)] >=x11-libs/cairo-1.14.10[X,abi_x86_64(-)] >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6 libcairo.so.2 libgcc_s.so.1 libsigc-3.0.so.0 libstdc++.so.6
+RESTRICT: test
+SHA1: 53670f1bc0cfd063f6edca592353fa1e6dcdd683
+SHA512: c9e43fdf979bf6d2db2b358597d9295f5adac9ea86f9a6383835e4c78afa854e70bd42ab08ad6b497532b5dd0ad6353fb4cedd25a7241a1321d55bb1e2cd1de8
+SIZE: 184320
+SLOT: 1.16
+USE: X abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1798344464
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
 BUILD_ID: 1
 BUILD_TIME: 1791221200
@@ -7993,6 +8019,31 @@ SIZE: 194560
 SLOT: 2.48
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1797999053
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: virtual/pkgconfig || ( dev-lang/python:3.15 dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) app-arch/xz-utils >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BLAKE2B: fe3d0c6709497f3494093fabe3b4da6e3cf1455dcba205830f8e67cd1b140846c33d75690f44ed0e5714bac1952f83679ad642547fc65ba599a3d8af3071e9a7
+BUILD_ID: 1
+BUILD_TIME: 1798344507
+CPV: dev-cpp/pangomm-2.58.0-r1
+DEFINED_PHASES: compile configure install prepare setup test
+DEPEND: >=dev-cpp/cairomm-1.16.0:1.16[abi_x86_64(-)] >=dev-cpp/glibmm-2.68.0:2.68[abi_x86_64(-)] >=dev-libs/libsigc++-3:3[abi_x86_64(-)] >=x11-libs/pango-1.58.0[abi_x86_64(-)]
+EAPI: 8
+IUSE: dot gtk-doc abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~ppc ~ppc64 ~riscv ~sparc ~x86
+LICENSE: LGPL-2.1+
+MD5: 442e34ff5a66a3008a630ad13e3b4ca7
+PATH: pkgs-dev-cpp/pangomm-2.58.0-r1-1.gpkg.tar
+PROVIDES: x86_64: libpangomm-2.48.so.1
+RDEPEND: >=dev-cpp/cairomm-1.16.0:1.16[abi_x86_64(-)] >=dev-cpp/glibmm-2.68.0:2.68[abi_x86_64(-)] >=dev-libs/libsigc++-3:3[abi_x86_64(-)] >=x11-libs/pango-1.58.0[abi_x86_64(-)] >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6 libcairomm-1.16.so.1 libgcc_s.so.1 libgiomm-2.68.so.1 libglib-2.0.so.0 libglibmm-2.68.so.1 libgobject-2.0.so.0 libpango-1.0.so.0 libpangocairo-1.0.so.0 libsigc-3.0.so.0 libstdc++.so.6
+SHA1: 3e7885c8c64a1cbd8d8d7e46f2ca376e7f6959eb
+SHA512: 809015515c0438d66caf2c3c797246a0103559b09b2dcc0f24b125cadf8d5105116228a74214fa8e545878e54706e0bcb9a61c59213782e06dfefbc4b66c6f43
+SIZE: 215040
+SLOT: 2.48
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1798344508
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -19297,6 +19348,31 @@ MTIME: 1797897102
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: dev-python/cffi[python_targets_python3_14(-)] app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-lang/python:3.14[threads(+)] >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BLAKE2B: b3420d5dc3973dc44cc5f47649e696b7ded0492fd801331be55f499b31a661a5cf5a3ca6dc6f5c5c2be659020ab76c4882b6fddb513373bd845d31b5ce5dba16
+BUILD_ID: 1
+BUILD_TIME: 1798344530
+CPV: dev-python/pycryptodome-4.8.1
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-libs/gmp:0/10.4= dev-lang/python:3.14[threads(+)]
+EAPI: 8
+IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15 debug
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~arm64-macos ~x64-macos ~x64-solaris
+LICENSE: BSD-2 MIT Unlicense
+MD5: 8846c517e6c031297e3afab930aa72ce
+PATH: pkgs-dev-python/pycryptodome-4.8.1-1.gpkg.tar
+PROVIDES: x86_64: _ARC4.abi3.so _BLAKE2b.abi3.so _BLAKE2s.abi3.so _MD2.abi3.so _MD4.abi3.so _MD5.abi3.so _RIPEMD160.abi3.so _SHA1.abi3.so _SHA224.abi3.so _SHA224_shani.abi3.so _SHA256.abi3.so _SHA256_shani.abi3.so _SHA384.abi3.so _SHA512.abi3.so _Salsa20.abi3.so _Salsa20_avx2_bmi2.abi3.so _argon2_core.abi3.so _argon2_core_avx2_bmi2.abi3.so _ascon.abi3.so _base64.abi3.so _chacha20.abi3.so _chacha20_avx2_bmi2.abi3.so _cpuid_c.abi3.so _curve25519.abi3.so _ec_nat.abi3.so _ec_nat_bmi2_adx.abi3.so _ed25519.abi3.so _ghash_clmul.abi3.so _ghash_portable.abi3.so _k12.abi3.so _k12_avx2_bmi2.abi3.so _keccak.abi3.so _keccak_avx2_bmi2.abi3.so _mldsa.abi3.so _mldsa_avx2_bmi2.abi3.so _mlkem.abi3.so _mlkem_avx2_bmi2.abi3.so _nat.abi3.so _nat_bmi2_adx.abi3.so _pkcs1_decode.abi3.so _poly1305.abi3.so _raw_aegis.abi3.so _raw_aegis_aesni.abi3.so _raw_aes.abi3.so _raw_aesni.abi3.so _raw_arc2.abi3.so _raw_ascon.abi3.so _raw_blowfish.abi3.so _raw_cast.abi3.so _raw_cbc.abi3.so _raw_cfb.abi3.so _raw_ctr.abi3.so _raw_des.abi3.so _raw_des3.abi3.so _raw_ecb.abi3.so _raw_eksblowfish.abi3.so _raw_ocb.abi3.so _raw_ofb.abi3.so _raw_xts.abi3.so _scrypt.abi3.so _slhdsa.abi3.so _slhdsa_avx2_bmi2.abi3.so _slhdsa_shani.abi3.so _strxor.abi3.so
+RDEPEND: dev-libs/gmp:0/10.4= dev-python/cffi[python_targets_python3_14(-)] dev-lang/python:3.14[threads(+)] >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6
+RESTRICT: test
+SHA1: fc56d2f9d36a3bb812e186920ccd2f1248771474
+SHA512: 11bc6db3ed626ecf28b85271b592e7d03e20803948b95cd8a518481333c1a415a9c33e21ee0fb2e0e8b2fcadfb82a52cc79759a37db6786284273bdaf40c75e0
+SIZE: 2867200
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1798344532
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
 BUILD_ID: 1
 BUILD_TIME: 1792305952
@@ -20777,6 +20853,30 @@ SHA512: 8220022578af47216fbd6a99614804ba63cab612715abfe87d3f670cbe1605dcba34640c
 SIZE: 583680
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1798172071
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BLAKE2B: b54ad366e8d08bf27b9ce4bb51825be6c7fc22622ff7a4e64fe338da3c957b888d5a99c6366212d9864352488a2e3b8b2c6ec1868a879f4d1681a441d83a2e99
+BUILD_ID: 1
+BUILD_TIME: 1798344474
+CPV: dev-python/regex-2026.12.25
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: doc python_targets_python3_12 python_targets_python3_13 python_targets_python3_14t python_targets_python3_14 python_targets_python3_15t python_targets_python3_15 debug
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~arm64-macos ~x64-macos
+LICENSE: Apache-2.0
+MD5: 279c2d9b8393499fc192a6c7f0ed4e95
+PATH: pkgs-dev-python/regex-2026.12.25-1.gpkg.tar
+PROVIDES: x86_64: _regex.cpython-314-x86_64-linux-gnu.so
+RDEPEND: dev-lang/python:3.14 >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6
+SHA1: 50db70830ae9dbac93af99e64fb0b2ead552f062
+SHA512: 761dec32a1aa03e7738d6b2542dd695e0e7ed0ac9ba1ff94cdd81c8486fbe1480de6b0b81af8734c226ea0d045e0e65cdd701997f78c93ad7247c45a6e982ab5
+SIZE: 583680
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1798344474
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
