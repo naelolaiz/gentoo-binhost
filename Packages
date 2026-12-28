@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1798461139
-PACKAGES: 2702
+TIMESTAMP: 1798461971
+PACKAGES: 2704
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -13384,6 +13384,27 @@ MTIME: 1796710498
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BLAKE2B: 37444e09ae0bd65b3e2911faa100b760048e64d0947ee6c0383e9c8f2a4a2d673eba62d1d9c76841ca27099b18d4d384d3c2499f431c72c41124ad2719d964aa
+BUILD_ID: 1
+BUILD_TIME: 1798461905
+CPV: dev-libs/simde-0.8.4
+DEFINED_PHASES: compile configure install test
+EAPI: 8
+IUSE: test
+KEYWORDS: ~amd64 ~arm64 ~x86
+LICENSE: MIT
+MD5: 1cb87911a2aad7489a1814e5372d269c
+PATH: pkgs-dev-libs/simde-0.8.4-1.gpkg.tar
+RESTRICT: test
+SHA1: ebacd11e780037338031e0ec9f3f93ba55a7f5bd
+SHA512: f8ae7a5c310cd39597d17d3d22debed5c00f8c406f985833100aa456d69d21947c1ace7c7d7ed7c2457b3ec3f26f8f743599c2f56a2605ceac04d87f8c73bba9
+SIZE: 839680
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1798461906
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: sys-apps/file sys-apps/grep virtual/pkgconfig app-alternatives/ninja >=dev-build/cmake-3.28.5
 BUILD_ID: 1
 BUILD_TIME: 1791611103
@@ -20804,6 +20825,31 @@ SHA512: 761dec32a1aa03e7738d6b2542dd695e0e7ed0ac9ba1ff94cdd81c8486fbe1480de6b0b8
 SIZE: 583680
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1798344474
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BLAKE2B: 18c55a75125934c60b201207d74a5543a434a549610200d190e42231aa5212a2abecb7d7cb912165d153678580b4fd72e131147c09a0a02a59e49234122f72be
+BUILD_ID: 1
+BUILD_TIME: 1798461914
+CPV: dev-python/regex-2026.12.28
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: doc python_targets_python3_12 python_targets_python3_13 python_targets_python3_14t python_targets_python3_14 python_targets_python3_15t python_targets_python3_15 debug
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~arm64-macos ~x64-macos
+LICENSE: Apache-2.0
+MD5: be936961662bf00c4d8f6b4c7def6a8c
+PATH: pkgs-dev-python/regex-2026.12.28-1.gpkg.tar
+PROVIDES: x86_64: _regex.cpython-314-x86_64-linux-gnu.so
+RDEPEND: dev-lang/python:3.14 >=sys-libs/glibc-2.43-r8
+REPO_REVISIONS: {"gentoo": "440f3962863a2480b57947bbf3e60da7e71b686a"}
+REQUIRES: x86_64: libc.so.6
+SHA1: 3a7ef45b4f8b0a281d665b915b6cabb6f9dec024
+SHA512: cac47140df4a2eddca1307b35398c459e2dc7a79237d0a3588dac2d8bd986f3f4443b4b3b7f2ee06566641fb91c1f3e082b3031ee1b5c4919d2c0ee10895db62
+SIZE: 593920
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1798461914
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
