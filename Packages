@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1798461971
-PACKAGES: 2704
+TIMESTAMP: 1798462024
+PACKAGES: 2694
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -8443,29 +8443,6 @@ SHA1: 7abcfc9de00a72746ad8916e9edfb9578eded1fb
 SIZE: 368640
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux minimal unicode
 MTIME: 1796081634
-REPO: gentoo
-CHOST: x86_64-pc-linux-gnu
-
-BDEPEND: app-arch/xz-utils sys-apps/texinfo app-alternatives/yacc sys-devel/gettext virtual/pkgconfig
-BUILD_ID: 1
-BUILD_TIME: 1791225904
-CPV: dev-debug/gdb-18.1
-DEFINED_PHASES: configure install postinst prepare setup test
-DEPEND: dev-libs/mpfr:0/6= dev-libs/gmp:0/10.4= >=sys-libs/ncurses-5.2-r2:0/6= >=sys-libs/readline-7:0/8= virtual/zlib:0/1= dev-libs/elfutils[debuginfod(-)] dev-lang/python:3.14 dev-libs/expat
-EAPI: 8
-IUSE: cet +debuginfod guile lzma multitarget nls +python rocm +server sim source-highlight test vanilla +xml xxhash zstd guile_single_target_2-2 guile_single_target_3-0 python_single_target_python3_12 python_single_target_python3_13 python_single_target_python3_14
-KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~x64-macos ~x64-solaris
-LICENSE: GPL-3+ LGPL-2.1+
-MD5: 9c55a2966146c9ca441563058d893f64
-PATH: pkgs-dev-debug/gdb-18.1-1.gpkg.tar
-PROVIDES: x86_64: libinproctrace.so
-RDEPEND: dev-libs/mpfr:0/6= dev-libs/gmp:0/10.4= >=sys-libs/ncurses-5.2-r2:0/6= >=sys-libs/readline-7:0/8= virtual/zlib:0/1= dev-libs/elfutils[debuginfod(-)] dev-lang/python:3.14 dev-libs/expat >=sys-libs/glibc-2.43-r2
-REQUIRES: x86_64: ld-linux-x86-64.so.2 libc.so.6 libdebuginfod.so.1 libexpat.so.1 libgcc_s.so.1 libgmp.so.10 libm.so.6 libmpfr.so.6 libncursesw.so.6 libpython3.14.so.1.0 libreadline.so.8 libstdc++.so.6 libtinfow.so.6 libz.so.1
-RESTRICT: test
-SHA1: 7fd428dca6605e5c16b2b7aabff679ecd92bc92b
-SIZE: 6144000
-USE: abi_x86_64 amd64 cet debuginfod elibc_glibc guile_single_target_3-0 kernel_linux nls python python_single_target_python3_14 server xml
-MTIME: 1791225909
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -21378,69 +21355,6 @@ CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/hatchling[python_targets_python3_14(-)]
 BUILD_ID: 1
-BUILD_TIME: 1792735462
-CPV: dev-python/soupsieve-3.0.4
-DEFINED_PHASES: compile configure install prepare test
-DEPEND: dev-lang/python:3.14
-EAPI: 8
-IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14t python_targets_python3_14 python_targets_python3_15t python_targets_python3_15
-KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
-LICENSE: MIT
-MD5: 7638dfcf1c6aede20914a06cfc335ada
-PATH: pkgs-dev-python/soupsieve-3.0.4-1.gpkg.tar
-RDEPEND: dev-lang/python:3.14
-RESTRICT: test
-SHA1: e6e1a17b9842520b7218d07a0fa001ca68b63bc2
-SIZE: 184320
-USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
-MTIME: 1792735464
-REPO: gentoo
-CHOST: x86_64-pc-linux-gnu
-
-BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/hatchling[python_targets_python3_14(-)]
-BUILD_ID: 1
-BUILD_TIME: 1793863661
-CPV: dev-python/soupsieve-4.0
-DEFINED_PHASES: compile configure install prepare test
-DEPEND: dev-lang/python:3.14
-EAPI: 8
-IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14t python_targets_python3_14 python_targets_python3_15t python_targets_python3_15
-KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
-LICENSE: MIT
-MD5: 49dd8c943c1275a9be9729ad46c7c7e8
-PATH: pkgs-dev-python/soupsieve-4.0-1.gpkg.tar
-RDEPEND: dev-lang/python:3.14
-RESTRICT: test
-SHA1: 2b28ff1079bd51c241f5acc2b35be2d5c668d599
-SIZE: 204800
-USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
-MTIME: 1793863662
-REPO: gentoo
-CHOST: x86_64-pc-linux-gnu
-
-BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/hatchling[python_targets_python3_14(-)]
-BUILD_ID: 1
-BUILD_TIME: 1793952620
-CPV: dev-python/soupsieve-4.0.1
-DEFINED_PHASES: compile configure install prepare test
-DEPEND: dev-lang/python:3.14
-EAPI: 8
-IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14t python_targets_python3_14 python_targets_python3_15t python_targets_python3_15
-KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
-LICENSE: MIT
-MD5: 64fd9325134b065a8874a552b6e62ea0
-PATH: pkgs-dev-python/soupsieve-4.0.1-1.gpkg.tar
-RDEPEND: dev-lang/python:3.14
-RESTRICT: test
-SHA1: 5c0684407c8210ed187c2a81def364b849b2d338
-SIZE: 204800
-USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
-MTIME: 1793952621
-REPO: gentoo
-CHOST: x86_64-pc-linux-gnu
-
-BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/hatchling[python_targets_python3_14(-)]
-BUILD_ID: 1
 BUILD_TIME: 1794394361
 CPV: dev-python/soupsieve-4.1
 DEFINED_PHASES: compile configure install prepare test
@@ -23128,32 +23042,6 @@ SIZE: 19558400
 SLOT: 6/6.11.3
 USE: X abi_x86_64 amd64 concurrent cups dbus elibc_glibc gtk gui icu kernel_linux libinput libproxy network nls opengl sql sqlite ssl udev vulkan wayland widgets xml zstd
 MTIME: 1796078827
-REPO: gentoo
-CHOST: x86_64-pc-linux-gnu
-
-BDEPEND: app-arch/libarchive[zstd] app-alternatives/ninja >=dev-build/cmake-3.28.5 dev-lang/perl virtual/pkgconfig
-BUILD_ID: 1
-BUILD_TIME: 1795839538
-CPV: dev-qt/qtbase-6.12.1-r1
-DEFINED_PHASES: compile configure install prepare test unpack
-DEPEND: virtual/zlib:0/1= dev-libs/openssl:0/4= virtual/libudev:0/1= app-arch/zstd:0/1= app-crypt/libb2 dev-libs/double-conversion:0/3= dev-libs/glib:2 dev-libs/libpcre2:0/3=[pcre16,unicode(+)] dev-libs/icu:0/78= sys-apps/dbus dev-libs/md4c media-libs/fontconfig >=media-libs/freetype-2.13.1:2 media-libs/harfbuzz:0/6.0.0= media-libs/libjpeg-turbo:0/0.2= media-libs/libpng:0/16= x11-libs/libdrm x11-libs/libxkbcommon[X] x11-libs/libICE x11-libs/libSM x11-libs/libX11 x11-libs/libxcb:0/1.12= x11-libs/xcb-util-cursor x11-libs/xcb-util-image x11-libs/xcb-util-keysyms x11-libs/xcb-util-renderutil x11-libs/xcb-util-wm dev-libs/libinput:0/10= media-libs/libglvnd[X] dev-libs/wayland net-print/cups x11-libs/gdk-pixbuf:2 >=x11-libs/gtk+-3.24.41-r1:3[X,wayland] x11-libs/pango net-libs/libproxy dev-db/sqlite:3 x11-base/xorg-proto dev-util/vulkan-headers dev-util/wayland-scanner
-EAPI: 8
-IUSE: +X accessibility eglfs evdev gles2-only +libinput opengl renderdoc tslib vulkan wayland +widgets +ssl +udev zstd brotli gssapi libproxy sctp +concurrent +dbus +gui +network +sql +xml icu io-uring journald syslog mysql oci8 odbc postgres +sqlite cups gtk nls custom-cflags test
-KEYWORDS: ~amd64 ~arm ~arm64 ~hppa ~loong ~ppc ~ppc64 ~riscv ~x86
-LICENSE: || ( GPL-2 GPL-3 LGPL-3 ) FDL-1.3
-MD5: a882b8183e19ddc39f07dca3731a31a8
-PATH: pkgs-dev-qt/qtbase-6.12.1-r1-1.gpkg.tar
-PDEPEND: ~dev-qt/qttranslations-6.12.1:6
-PROVIDES: x86_64: libQt6Concurrent.so.6 libQt6Core.so.6 libQt6DBus.so.6 libQt6Gui.so.6 libQt6Network.so.6 libQt6OpenGL.so.6 libQt6OpenGLWidgets.so.6 libQt6PrintSupport.so.6 libQt6Sql.so.6 libQt6Test.so.6 libQt6WaylandClient.so.6 libQt6Widgets.so.6 libQt6WlShellIntegration.so.6 libQt6XcbQpa.so.6 libQt6Xml.so.6 libbradient.so libcomposeplatforminputcontextplugin.so libcupsprintersupport.so libdmabuf-server.so libdrm-egl-server.so libfullscreen-shell-v1.so libibusplatforminputcontextplugin.so libqcertonlybackend.so libqconnman.so libqgif.so libqglib.so libqgtk3.so libqico.so libqjpeg.so libqlibinputplugin.so libqlinuxfb.so libqminimal.so libqnetworkmanager.so libqoffscreen.so libqopensslbackend.so libqsqlite.so libqt-plugin-wayland-egl.so libqtuiotouchplugin.so libqvkkhrdisplay.so libqvnc.so libqwayland.so libqxcb-egl-integration.so libqxcb-glx-integration.so libqxcb.so libqxdgdesktopportal.so libshm-emulation-server.so libvulkan-server.so libwl-shell-plugin.so libxdg-shell.so
-RDEPEND: virtual/zlib:0/1= dev-libs/openssl:0/4= virtual/libudev:0/1= app-arch/zstd:0/1= app-crypt/libb2 dev-libs/double-conversion:0/3= dev-libs/glib:2 dev-libs/libpcre2:0/3=[pcre16,unicode(+)] dev-libs/icu:0/78= sys-apps/dbus dev-libs/md4c media-libs/fontconfig >=media-libs/freetype-2.13.1:2 media-libs/harfbuzz:0/6.0.0= media-libs/libjpeg-turbo:0/0.2= media-libs/libpng:0/16= x11-libs/libdrm x11-libs/libxkbcommon[X] x11-libs/libICE x11-libs/libSM x11-libs/libX11 x11-libs/libxcb:0/1.12= x11-libs/xcb-util-cursor x11-libs/xcb-util-image x11-libs/xcb-util-keysyms x11-libs/xcb-util-renderutil x11-libs/xcb-util-wm dev-libs/libinput:0/10= media-libs/libglvnd[X] dev-libs/wayland net-print/cups x11-libs/gdk-pixbuf:2 >=x11-libs/gtk+-3.24.41-r1:3[X,wayland] x11-libs/pango net-libs/libproxy dev-db/sqlite:3 !<dev-qt/qt3d-6.12.1:6 !<dev-qt/qt5compat-6.12.1:6 !<dev-qt/qtcharts-6.12.1:6 !<dev-qt/qtconnectivity-6.12.1:6 !<dev-qt/qtdeclarative-6.12.1:6 !<dev-qt/qtgraphs-6.12.1:6 !<dev-qt/qthttpserver-6.12.1:6 !<dev-qt/qtimageformats-6.12.1:6 !<dev-qt/qtlanguageserver-6.12.1:6 !<dev-qt/qtlocation-6.12.1:6 !<dev-qt/qtmultimedia-6.12.1:6 !<dev-qt/qtnetworkauth-6.12.1:6 !<dev-qt/qtpositioning-6.12.1:6 !<dev-qt/qtquick3d-6.12.1:6 !<dev-qt/qtquicktimeline-6.12.1:6 !<dev-qt/qtremoteobjects-6.12.1:6 !<dev-qt/qtscxml-6.12.1:6 !<dev-qt/qtsensors-6.12.1:6 !<dev-qt/qtserialbus-6.12.1:6 !<dev-qt/qtserialport-6.12.1:6 !<dev-qt/qtshadertools-6.12.1:6 !<dev-qt/qtspeech-6.12.1:6 !<dev-qt/qtsvg-6.12.1:6 !<dev-qt/qttools-6.12.1:6 !<dev-qt/qtvirtualkeyboard-6.12.1:6 !<dev-qt/qtwayland-6.12.1:6 !<dev-qt/qtwebchannel-6.12.1:6 !<dev-qt/qtwebsockets-6.12.1:6 !<dev-qt/qtwebview-6.12.1:6 >=sys-libs/glibc-2.43-r4
-REPO_REVISIONS: {"gentoo": "ce1b46d9b01ae4bdb7115727727a07e6d4e626a4"}
-REQUIRES: x86_64: libEGL.so.1 libGLX.so.0 libICE.so.6 libOpenGL.so.0 libSM.so.6 libX11-xcb.so.1 libX11.so.6 libb2.so.1 libc.so.6 libcrypto.so.4 libcups.so.2 libdbus-1.so.3 libdouble-conversion.so.3 libdrm.so.2 libfontconfig.so.1 libfreetype.so.6 libgcc_s.so.1 libgdk-3.so.0 libgdk_pixbuf-2.0.so.0 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libgtk-3.so.0 libharfbuzz.so.0 libicui18n.so.78 libicuuc.so.78 libinput.so.10 libjpeg.so.62 libm.so.6 libmd4c.so.0 libpango-1.0.so.0 libpcre2-16.so.0 libpng16.so.16 libproxy.so.1 libsqlite3.so.0 libssl.so.4 libstdc++.so.6 libudev.so.1 libwayland-client.so.0 libwayland-cursor.so.0 libwayland-egl.so.1 libxcb-cursor.so.0 libxcb-glx.so.0 libxcb-icccm.so.4 libxcb-image.so.0 libxcb-keysyms.so.1 libxcb-randr.so.0 libxcb-render-util.so.0 libxcb-render.so.0 libxcb-shape.so.0 libxcb-shm.so.0 libxcb-sync.so.1 libxcb-xfixes.so.0 libxcb-xinput.so.0 libxcb-xkb.so.1 libxcb.so.1 libxkbcommon-x11.so.0 libxkbcommon.so.0 libz.so.1 libzstd.so.1
-RESTRICT: test
-SHA1: 2fea4ffcfa178e82f9ff8e8dfc0e89e0520c741e
-SIZE: 19916800
-SLOT: 6/6.12.1
-USE: X abi_x86_64 amd64 concurrent cups dbus elibc_glibc gtk gui icu kernel_linux libinput libproxy network nls opengl sql sqlite ssl udev vulkan wayland widgets xml zstd
-MTIME: 1795839545
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -31452,34 +31340,6 @@ SIZE: 1996800
 SLOT: 6
 USE: X abi_x86_64 activities amd64 elibc_glibc handbook kernel_linux libproxy man openexr sftp
 MTIME: 1793942257
-REPO: gentoo
-CHOST: x86_64-pc-linux-gnu
-
-BDEPEND: dev-util/gperf app-alternatives/ninja >=dev-build/cmake-3.28.5 >=kde-frameworks/kdoctools-6.31.0:6 dev-libs/libpcre2:* >=kde-frameworks/extra-cmake-modules-6.31.0:*
-BLAKE2B: 7a57f158fd80106e6cceaaf27098bbe48a66000ef44f28541002dccbbb223e79eac7de0e9b17502fefa24095b01e66a28c74e837bbfb15c71964808ecb14c353
-BUILD_ID: 1
-BUILD_TIME: 1796961257
-CPV: kde-apps/kio-extras-26.12.0
-DEFINED_PHASES: compile configure info install nofetch postinst postrm preinst prepare test unpack
-DEPEND: >=dev-qt/qtbase-6.11.2:6[dbus,gui,network,widgets,xml] >=dev-qt/qtsvg-6.11.2:6 kde-apps/libkexiv2:6 >=kde-frameworks/karchive-6.31.0:6 >=kde-frameworks/kcmutils-6.31.0:6 >=kde-frameworks/kcodecs-6.31.0:6 >=kde-frameworks/kconfig-6.31.0:6 >=kde-frameworks/kcoreaddons-6.31.0:6 >=kde-frameworks/kdbusaddons-6.31.0:6 >=kde-frameworks/ki18n-6.31.0:6 >=kde-frameworks/kio-6.31.0:6 >=kde-frameworks/kparts-6.31.0:6 >=kde-frameworks/kservice-6.31.0:6 >=kde-frameworks/kxmlgui-6.31.0:6 >=kde-frameworks/solid-6.31.0:6 >=kde-frameworks/syntax-highlighting-6.31.0:6 >=dev-qt/qtbase-6.11.2:6[sql] kde-plasma/plasma-activities:6/7= kde-plasma/plasma-activities-stats:6 >=kde-frameworks/knotifications-6.31.0:6 net-libs/libproxy media-libs/openexr:0/32= dev-libs/qcoro >=net-libs/libssh-0.9.8:0/4=[sftp] x11-libs/libX11 x11-libs/libXcursor dev-qt/qtbase:6
-EAPI: 8
-IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
-IUSE: activities ios +man mtp nfs +libproxy openexr samba +sftp taglib X debug +handbook test
-KEYWORDS: ~amd64 ~arm64 ~loong ~ppc64 ~riscv ~x86
-LICENSE: GPL-2
-MD5: 780c94d4880bbedb472eb739fa02abe8
-PATH: pkgs-kde-apps/kio-extras-26.12.0-1.gpkg.tar
-PROVIDES: x86_64: activities.so archive.so comicbookthumbnail.so cursorthumbnail.so directorythumbnail.so djvuthumbnail.so ebookthumbnail.so exrthumbnail.so filenamesearchmodule.so filter.so fish.so forgetfileitemaction.so imagethumbnail.so info.so jpegthumbnail.so kactivitymanagerd_fileitem_linking_plugin.so kcm_proxy.so kcm_trash.so kcm_webshortcuts.so kio_filenamesearch.so kraorathumbnail.so libkioarchive6.so.6 man.so opendocumentthumbnail.so recentlyused.so sftp.so svgthumbnail.so textthumbnail.so thumbnail.so windowsexethumbnail.so windowsimagethumbnail.so wpad_detector.so
-RDEPEND: >=dev-qt/qtbase-6.11.2:6[dbus,gui,network,widgets,xml] >=dev-qt/qtsvg-6.11.2:6 kde-apps/libkexiv2:6 >=kde-frameworks/karchive-6.31.0:6 >=kde-frameworks/kcmutils-6.31.0:6 >=kde-frameworks/kcodecs-6.31.0:6 >=kde-frameworks/kconfig-6.31.0:6 >=kde-frameworks/kcoreaddons-6.31.0:6 >=kde-frameworks/kdbusaddons-6.31.0:6 >=kde-frameworks/ki18n-6.31.0:6 >=kde-frameworks/kio-6.31.0:6 >=kde-frameworks/kparts-6.31.0:6 >=kde-frameworks/kservice-6.31.0:6 >=kde-frameworks/kxmlgui-6.31.0:6 >=kde-frameworks/solid-6.31.0:6 >=kde-frameworks/syntax-highlighting-6.31.0:6 >=dev-qt/qtbase-6.11.2:6[sql] kde-plasma/plasma-activities:6/7= kde-plasma/plasma-activities-stats:6 >=kde-frameworks/knotifications-6.31.0:6 net-libs/libproxy media-libs/openexr:0/32= dev-libs/qcoro >=net-libs/libssh-0.9.8:0/4=[sftp] x11-libs/libX11 x11-libs/libXcursor !kde-apps/kio-extras:5[-kf6compat(-)] !<kde-frameworks/kio-5.116.0-r2:5 !kde-frameworks/kio-trash-desktop-file:5 >=kde-frameworks/kded-6.31.0:6 || ( kde-frameworks/breeze-icons:* kde-frameworks/oxygen-icons:* ) >=kde-frameworks/kf-env-6 dev-qt/qtbase:6 >=sys-libs/glibc-2.43-r4
-REPO_REVISIONS: {"gentoo": "d83b63306c91393ed0c87e6c35b23f9771f2b171"}
-REQUIRES: x86_64: libKExiv2Qt6.so.0 libKF6Archive.so.6 libKF6ConfigCore.so.6 libKF6ConfigGui.so.6 libKF6CoreAddons.so.6 libKF6DBusAddons.so.6 libKF6I18n.so.6 libKF6KCMUtils.so.6 libKF6KCMUtilsCore.so.6 libKF6KCMUtilsQuick.so.6 libKF6KIOCore.so.6 libKF6KIOGui.so.6 libKF6KIOWidgets.so.6 libKF6Notifications.so.6 libKF6Service.so.6 libKF6SyntaxHighlighting.so.6 libKF6WidgetsAddons.so.6 libOpenEXR-3_3.so.32 libPlasmaActivities.so.7 libPlasmaActivitiesStats.so.1 libQt6Core.so.6 libQt6DBus.so.6 libQt6Gui.so.6 libQt6Network.so.6 libQt6Qml.so.6 libQt6Sql.so.6 libQt6Svg.so.6 libQt6Widgets.so.6 libXcursor.so.1 libc.so.6 libgcc_s.so.1 libproxy.so.1 libssh.so.4 libstdc++.so.6
-RESTRICT: test test
-SHA1: cef36d4f2c7be9682d6b5e99612a2555a89cb4bc
-SHA512: e7fd7a952fa939da80ac0a1a36dc89c8c793d69111cb62c9f4af20c7eb6ed4cf5234d566a4e34a4a6d3f1e3e14980bb4e2ddf649266d54b60c15b6460ee5a165
-SIZE: 1843200
-SLOT: 6
-USE: X abi_x86_64 activities amd64 elibc_glibc handbook kernel_linux libproxy man openexr sftp
-MTIME: 1796961258
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -49127,32 +48987,6 @@ MTIME: 1796469085
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: || ( dev-lang/python:3.15[threads(+)] dev-lang/python:3.14[threads(+)] dev-lang/python:3.13[threads(+)] dev-lang/python:3.12[threads(+)] ) dev-util/itstool sys-devel/gettext virtual/pkgconfig
-BUILD_ID: 1
-BUILD_TIME: 1791262166
-CPV: media-sound/ardour-9.8.0
-DEFINED_PHASES: compile configure install postinst postrm preinst prepare setup test
-DEPEND: app-arch/libarchive:0/13= dev-cpp/cairomm:0[X] dev-cpp/glibmm:2 dev-cpp/pangomm:1.4 dev-libs/glib:2 dev-libs/libsigc++:2 dev-libs/libxml2:2/16= media-libs/alsa-lib media-libs/aubio:0/5= media-libs/flac media-libs/fontconfig media-libs/freetype:2 media-libs/liblo media-libs/liblrdf media-libs/libpng:0/16= media-libs/libsamplerate media-libs/libsndfile media-libs/lilv media-libs/lv2 media-libs/raptor:2 media-libs/rubberband:0/3= media-libs/taglib:0/2= media-libs/vamp-plugin-sdk net-libs/libwebsockets:0/22= net-misc/curl sys-apps/dbus sys-libs/readline:0/8= sci-libs/fftw:3.0/3=[threads] virtual/libusb:1 x11-libs/cairo[X] x11-libs/libX11 x11-libs/libXext x11-libs/libXinerama x11-libs/libXrandr x11-libs/pango x11-themes/hicolor-icon-theme virtual/jack media-libs/libpulse dev-libs/boost dev-libs/sord media-libs/sratom x11-libs/libXi
-EAPI: 8
-IDEPEND: dev-util/desktop-file-utils x11-misc/shared-mime-info
-IUSE: doc jack phonehome pulseaudio test cpu_flags_x86_avx cpu_flags_x86_avx512f cpu_flags_x86_fma3 cpu_flags_x86_sse
-KEYWORDS: ~amd64 ~loong ~x86
-LICENSE: GPL-2
-MD5: 5d3d31e8e5d5c485cb7d93256c6630dc
-PATH: pkgs-media-sound/ardour-9.8.0-1.gpkg.tar
-PROVIDES: x86_64: a-comp.so a-delay.so a-eq.so a-exp.so a-fluidsynth.so a-reverb.so libaaf.so.0 libalsa_audiobackend.so libardour.so.3 libardour_cc121.so libardour_console1.so libardour_contourdesign.so libardour_faderport.so libardour_faderport16.so libardour_faderport2.so libardour_faderport8.so libardour_generic_midi.so libardour_launch_control_xl.so libardour_launchkey_4.so libardour_launchpad_mini.so libardour_launchpad_pro.so libardour_launchpad_x.so libardour_mcp.so libardour_mcp_http.so libardour_midisurface.so libardour_osc.so libardour_push2.so libardour_ssl_uf8.so libardour_us2400.so libardour_websockets.so libardouralsautil.so.0 libardourcp.so libardourvampplugins.so libardourvamppyin.so.0 libaudiographer.so.0 libcanvas.so.0 libclearlooks.so libdummy_audiobackend.so libevoral.so.0 libgtkmm2ext.so.0 libjack_audiobackend.so libmidipp.so.4 libpan1in2out.so libpan2in2out.so libpanbalance.so libpanvbap.so libpbd.so.4 libptformat.so.0 libpulseaudio_backend.so libsuil.so.0 libsuil_x11_in_gtk2.so libtemporal.so.0 libwaveview.so.0 libwidgets.so.0 libydk-pixbuf.so.2 libydk.so.2 libydkmm.so.2 libytk.so.2 libytkmm.so.2 libztk.so.2 libztkmm.so.2 reasonablesynth.so
-RDEPEND: app-arch/libarchive:0/13= dev-cpp/cairomm:0[X] dev-cpp/glibmm:2 dev-cpp/pangomm:1.4 dev-libs/glib:2 dev-libs/libsigc++:2 dev-libs/libxml2:2/16= media-libs/alsa-lib media-libs/aubio:0/5= media-libs/flac media-libs/fontconfig media-libs/freetype:2 media-libs/liblo media-libs/liblrdf media-libs/libpng:0/16= media-libs/libsamplerate media-libs/libsndfile media-libs/lilv media-libs/lv2 media-libs/raptor:2 media-libs/rubberband:0/3= media-libs/taglib:0/2= media-libs/vamp-plugin-sdk net-libs/libwebsockets:0/22= net-misc/curl sys-apps/dbus sys-libs/readline:0/8= sci-libs/fftw:3.0/3=[threads] virtual/libusb:1 x11-libs/cairo[X] x11-libs/libX11 x11-libs/libXext x11-libs/libXinerama x11-libs/libXrandr x11-libs/pango x11-themes/hicolor-icon-theme virtual/jack media-libs/libpulse >=sys-libs/glibc-2.43-r2
-REPO_REVISIONS: {"gentoo": "e768bac7322706bf5412ec4ff3fb9dae257b8f3e"}
-REQUIRES: x86_64: ld-linux-x86-64.so.2 libX11.so.6 libXext.so.6 libXinerama.so.1 libXrandr.so.2 libarchive.so.13 libasound.so.2 libaubio.so.5 libc.so.6 libcairo.so.2 libcairomm-1.0.so.1 libcurl.so.4 libdbus-1.so.3 libfftw3f.so.3 libfftw3f_threads.so.3 libfontconfig.so.1 libgcc_s.so.1 libgio-2.0.so.0 libgiomm-2.4.so.1 libglib-2.0.so.0 libglibmm-2.4.so.1 libgmodule-2.0.so.0 libgobject-2.0.so.0 libjack.so.0 libjpeg.so.62 liblilv-0.so.0 liblo.so.7 liblrdf.so.2 libm.so.6 libmvec.so.1 libpango-1.0.so.0 libpangocairo-1.0.so.0 libpangoft2-1.0.so.0 libpangomm-1.4.so.1 libpng16.so.16 libpulse.so.0 libreadline.so.8 librubberband.so.3 libsamplerate.so.0 libserd-0.so.0 libsigc-2.0.so.0 libsndfile.so.1 libstdc++.so.6 libtag.so.2 libusb-1.0.so.0 libvamp-hostsdk.so.3 libvamp-sdk.so.2 libwebsockets.so.22 libxml2.so.16
-RESTRICT: test
-SHA1: fa64af49788dfaa458b7ef0a183ac535be1f7164
-SIZE: 29153280
-SLOT: 9
-USE: abi_x86_64 amd64 cpu_flags_x86_avx cpu_flags_x86_fma3 cpu_flags_x86_sse elibc_glibc jack kernel_linux pulseaudio
-MTIME: 1791262170
-REPO: gentoo
-CHOST: x86_64-pc-linux-gnu
-
 BDEPEND: || ( dev-lang/nasm dev-lang/yasm ) sys-devel/gettext virtual/pkgconfig app-alternatives/ninja >=dev-build/cmake-3.28.5
 BUILD_ID: 1
 BUILD_TIME: 1791251144
@@ -52251,29 +52085,6 @@ SIZE: 39567360
 SLOT: 0/26
 USE: abi_x86_64 amd64 cpu_flags_x86_sse2 elibc_glibc icu inspector kernel_linux npm snapshot ssl system-ssl
 MTIME: 1795588108
-REPO: gentoo
-CHOST: x86_64-pc-linux-gnu
-
-BDEPEND: || ( dev-lang/python:3.14[threads(+)] dev-lang/python:3.13[threads(+)] dev-lang/python:3.12[threads(+)] ) app-alternatives/ninja sys-apps/coreutils virtual/pkgconfig
-BUILD_ID: 2
-BUILD_TIME: 1796356344
-CPV: net-libs/nodejs-26.14.0-r1
-DEFINED_PHASES: compile configure install postinst prepare pretend setup test
-DEPEND: >=app-arch/brotli-1.2.1:0/1= dev-db/sqlite:3 >=dev-cpp/ada-4.0.0:0/4= >=dev-cpp/simdutf-9.2.1-r1:0/37=[atomic-base64(+)] >=dev-libs/libuv-1.52.1:0/1= >=dev-libs/simdjson-5.1.1:0/39= >=net-dns/c-ares-1.34.9:0/2= >=net-libs/nghttp2-1.71.0:0/1.14= >=net-libs/nghttp3-1.19.0:0/0= virtual/zlib:0/1= >=net-libs/ngtcp2-1.26.0:0/0= >=dev-libs/openssl-3.5.9:0/4= || ( sys-devel/gcc:* llvm-runtimes/libatomic-stub )
-EAPI: 8
-IUSE: cpu_flags_x86_sse2 debug doc +icu +inspector lto +npm pax-kernel quic +snapshot +ssl system-icu +system-ssl test temporal
-KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~ppc64 ~riscv ~x86 ~x64-macos
-LICENSE: Apache-1.1 Apache-2.0 BlueOak-1.0.0 BSD BSD-2 MIT Artistic-2
-MD5: aecf896f94b104caa956a6ece57fb165
-PATH: pkgs-net-libs/nodejs-26.14.0-r1-2.gpkg.tar
-RDEPEND: >=app-arch/brotli-1.2.1:0/1= dev-db/sqlite:3 >=dev-cpp/ada-4.0.0:0/4= >=dev-cpp/simdutf-9.2.1-r1:0/37=[atomic-base64(+)] >=dev-libs/libuv-1.52.1:0/1= >=dev-libs/simdjson-5.1.1:0/39= >=net-dns/c-ares-1.34.9:0/2= >=net-libs/nghttp2-1.71.0:0/1.14= >=net-libs/nghttp3-1.19.0:0/0= virtual/zlib:0/1= >=net-libs/ngtcp2-1.26.0:0/0= >=dev-libs/openssl-3.5.9:0/4= || ( sys-devel/gcc:* llvm-runtimes/libatomic-stub ) >=sys-libs/glibc-2.43-r4
-REQUIRES: x86_64: ld-linux-x86-64.so.2 libada.so.4 libbrotlidec.so.1 libbrotlienc.so.1 libc.so.6 libcares.so.2 libcrypto.so.4 libgcc_s.so.1 libm.so.6 libnghttp2.so.14 libsimdjson.so.39 libsimdutf.so.37 libsqlite3.so.0 libssl.so.4 libstdc++.so.6 libuv.so.1 libz.so.1
-RESTRICT: test
-SHA1: 07aa7e357b1b0eb927818acef4934202b698d1bf
-SIZE: 39567360
-SLOT: 0/26
-USE: abi_x86_64 amd64 cpu_flags_x86_sse2 elibc_glibc icu inspector kernel_linux npm snapshot ssl system-ssl
-MTIME: 1796356347
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -55889,29 +55700,6 @@ CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: dev-lang/python:3.14[bzip2(+),threads(+)] >=app-arch/tar-1.27 >=dev-build/meson-1.3.0-r1 >=sys-apps/sed-4.0.5 sys-devel/patch dev-lang/python:3.14[ssl(+)] >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
 BUILD_ID: 1
-BUILD_TIME: 1796788464
-CPV: sys-apps/portage-3.0.84
-DEFINED_PHASES: compile configure install postinst preinst prepare pretend setup test
-EAPI: 8
-IUSE: apidoc build doc gentoo-dev +ipc +native-extensions +rsync-verify selinux test xattr python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15
-KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
-LICENSE: GPL-2
-MD5: 5d16baf336e491516b416a7887304d15
-PATH: pkgs-sys-apps/portage-3.0.84-1.gpkg.tar
-PDEPEND: >=net-misc/rsync-2.6.4 >=sys-apps/coreutils-6.4 >=sys-apps/file-5.44-r3
-PROVIDES: x86_64: _parser.cpython-314-x86_64-linux-gnu.so _whirlpool.cpython-314-x86_64-linux-gnu.so
-RDEPEND: dev-lang/python:3.14[bzip2(+),threads(+)] >=acct-user/portage-0-r4 >=app-arch/tar-1.27 app-arch/zstd >=app-misc/pax-utils-0.1.17 dev-lang/python-exec:2 >=sys-apps/baselayout-2.9 >=sys-apps/findutils-4.9 >=app-admin/eselect-1.2 app-portage/getuto >=app-shells/bash-5.3:0 dev-util/debugedit >=sec-keys/openpgp-keys-gentoo-release-20240703 >=sys-apps/sed-4.0.5 app-alternatives/gpg[ssl(-)] >=app-portage/gemato-14.5[python_targets_python3_14(-)] sys-apps/util-linux >=sys-apps/sandbox-2.2 >=sys-apps/install-xattr-0.3 >=sys-libs/glibc-2.43-r4
-REQUIRES: x86_64: libc.so.6
-RESTRICT: test
-SHA1: 686639a7fec1318d88068cd669a074faa706814c
-SIZE: 4526080
-USE: abi_x86_64 amd64 elibc_glibc ipc kernel_linux native-extensions python_targets_python3_14 rsync-verify xattr
-MTIME: 1796788466
-REPO: gentoo
-CHOST: x86_64-pc-linux-gnu
-
-BDEPEND: dev-lang/python:3.14[bzip2(+),threads(+)] >=app-arch/tar-1.27 >=dev-build/meson-1.3.0-r1 >=sys-apps/sed-4.0.5 sys-devel/patch dev-lang/python:3.14[ssl(+)] >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
-BUILD_ID: 1
 BUILD_TIME: 1797135229
 CPV: sys-apps/portage-3.0.84-r1
 DEFINED_PHASES: compile configure install postinst preinst prepare pretend setup test
@@ -57346,29 +57134,6 @@ SHA1: 87a0d7c12581906eb5218d2aa8661c0662f5f5e1
 SIZE: 491520
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1794118131
-REPO: gentoo
-CHOST: x86_64-pc-linux-gnu
-
-BDEPEND: app-text/asciidoc app-text/docbook-xml-dtd:4.5 >=app-text/docbook-xsl-stylesheets-1.75.2 >=dev-libs/libxslt-1.1.26 virtual/pkgconfig virtual/pkgconfig
-BUILD_ID: 1
-BUILD_TIME: 1795846029
-CPV: sys-kernel/dracut-113
-DEFINED_PHASES: compile configure install postinst preinst setup test
-DEPEND: >=sys-apps/kmod-23
-EAPI: 8
-IUSE: asciidoctor dracut-cpio selinux systemd test debug
-KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
-LICENSE: GPL-2
-MD5: 3b19a7b93df4fd45b37bd2ea5c961399
-PATH: pkgs-sys-kernel/dracut-113-1.gpkg.tar
-RDEPEND: >=sys-apps/kmod-23 app-alternatives/cpio >=app-shells/bash-4.0:0 sys-apps/coreutils[xattr(-)] >=sys-apps/kmod-23[tools] || ( >=sys-apps/sysvinit-2.87-r3 sys-apps/openrc[sysv-utils(-)] sys-apps/systemd[sysv-utils(+)] sys-apps/s6-linux-init[sysv-utils(-)] sys-apps/dinit[sysv-utils(-)] ) >=sys-apps/util-linux-2.21 virtual/pkgconfig[native-symlinks(+)] virtual/udev >=sys-libs/glibc-2.43-r4
-REPO_REVISIONS: {"gentoo": "ce1b46d9b01ae4bdb7115727727a07e6d4e626a4"}
-REQUIRES: x86_64: libc.so.6 libkmod.so.2
-RESTRICT: test
-SHA1: 44ec85c5f93c0dee7e2b4203228cb3a53fe1396d
-SIZE: 512000
-USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1795846030
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
