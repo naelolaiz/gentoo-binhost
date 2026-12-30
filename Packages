@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1798519269
-PACKAGES: 2738
+TIMESTAMP: 1798602286
+PACKAGES: 2740
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -44762,6 +44762,33 @@ MTIME: 1797910900
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: || ( dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) dev-util/gperf virtual/pkgconfig >=sys-devel/gettext-0.19.8 >=dev-build/meson-1.11.0 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1798602206
+CPV: media-libs/fontconfig-2.19.0
+DEFINED_PHASES: compile configure install postinst preinst setup test
+DEPEND: >=dev-libs/expat-2.1.0-r3[abi_x86_32(-),abi_x86_64(-)] >=media-libs/freetype-2.9.1[abi_x86_32(-),abi_x86_64(-)] virtual/libintl[abi_x86_32(-),abi_x86_64(-)] sys-apps/util-linux[abi_x86_32(-),abi_x86_64(-)]
+EAPI: 8
+IDEPEND: app-eselect/eselect-fontconfig
+IUSE: doc nls test abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: MIT
+MD5: 284cb81d2ac22615b3e1de7400fc4042
+PATH: pkgs-media-libs/fontconfig-2.19.0-1.gpkg.tar
+PDEPEND: virtual/ttf-fonts
+PROVIDES: x86_32: libfontconfig.so.1 x86_64: libfontconfig.so.1
+RDEPEND: >=dev-libs/expat-2.1.0-r3[abi_x86_32(-),abi_x86_64(-)] >=media-libs/freetype-2.9.1[abi_x86_32(-),abi_x86_64(-)] virtual/libintl[abi_x86_32(-),abi_x86_64(-)] sys-apps/util-linux[abi_x86_32(-),abi_x86_64(-)] >=sys-libs/glibc-2.43-r8
+REPO_REVISIONS: {"gentoo": "1a7fa2f6bafc5360e4658a556605e645bbc71ac6"}
+REQUIRES: x86_32: libc.so.6 libexpat.so.1 libfreetype.so.6 x86_64: libc.so.6 libexpat.so.1 libfreetype.so.6
+RESTRICT: test
+SHA1: b0f06f7843e7696fcf3e523a671270ee10ec8ac7
+SIZE: 839680
+SLOT: 1.0
+USE: abi_x86_32 abi_x86_64 amd64 elibc_glibc kernel_linux nls
+MTIME: 1798602208
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: virtual/pkgconfig sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
 BUILD_ID: 2
 BUILD_TIME: 1794109857
@@ -56061,6 +56088,27 @@ SHA1: 2fd3b2d47317644150781de8819d3f1fd463ab9d
 SIZE: 5836800
 USE: X abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1794714750
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-lang/perl-5.8 >=sys-apps/texinfo-5.0 sys-devel/m4
+BUILD_ID: 1
+BUILD_TIME: 1798602123
+CPV: sys-apps/groff-1.25.0-r1
+DEFINED_PHASES: compile configure install prepare unpack
+DEPEND: x11-libs/libICE x11-libs/libSM x11-libs/libX11 x11-libs/libXaw x11-libs/libXmu x11-libs/libXt
+EAPI: 8
+IUSE: examples postscript uchardet X verify-sig
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~arm64-macos ~x64-macos ~x64-solaris
+LICENSE: GPL-2
+MD5: fdb22ae19a75c7c41fef64f946f7ea98
+PATH: pkgs-sys-apps/groff-1.25.0-r1-1.gpkg.tar
+RDEPEND: x11-libs/libICE x11-libs/libSM x11-libs/libX11 x11-libs/libXaw x11-libs/libXmu x11-libs/libXt media-fonts/urw-fonts >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libX11.so.6 libXaw.so.7 libXmu.so.6 libXt.so.6 libc.so.6 libgcc_s.so.1 libm.so.6 libstdc++.so.6
+SHA1: 45ca10e2144974bf27e40aa9a42895995e7b4d03
+SIZE: 5836800
+USE: X abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1798602124
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
