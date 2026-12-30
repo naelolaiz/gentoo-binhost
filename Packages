@@ -1,5 +1,5 @@
 VERSION: 0
-TIMESTAMP: 1798603860
+TIMESTAMP: 1798604170
 PACKAGES: 2745
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
@@ -44909,27 +44909,28 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: || ( dev-lang/python:3.15 dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) dev-lang/perl >=sys-devel/gettext-0.19.8 virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
-BUILD_ID: 7
-BUILD_TIME: 1796709641
+BLAKE2B: 0a0b1d99690e95dfff0d56cc1c85dbecf95087a182465a03e97bc9f33e5199cafd9775d977b2c1350402a1d40328b0a45160103797e34c123f2e4e906cdc60ed
+BUILD_ID: 8
+BUILD_TIME: 1798603891
 CPV: media-libs/gegl-0.4.72
 DEFINED_PHASES: compile configure install postinst prepare pretend setup test
-DEPEND: >=dev-libs/glib-2.44.0:2 >=dev-libs/json-glib-1.0.0 >=dev-util/opencl-headers-2023.02.06 >=media-libs/babl-0.1.116[introspection,lcms] >=media-libs/libjpeg-turbo-1.0.0:0/0.2= >=media-libs/libnsgif-1.0.0:0/1.0.0= >=media-libs/libpng-1.6.0:0/16= >=virtual/zlib-1.2.0:0/1= >=x11-libs/gdk-pixbuf-2.32:2 >=x11-libs/pango-1.38.0 >=x11-libs/cairo-1.12.2 media-video/ffmpeg:0/60.62.62= >=dev-libs/gobject-introspection-1.82.0-r2:0/0= >=media-libs/jasper-1.900.1:0/7= >=media-libs/lcms-2.8:2 >=media-libs/openexr-1.6.1:0/32= >=app-text/poppler-0.71.0[cairo] >=media-libs/libsdl-1.2.0 >=media-libs/libsdl2-2.0.5 >=gnome-base/librsvg-2.40.6:2 >=media-libs/tiff-4:0/6= >=media-libs/libv4l-1.0.1 >=media-libs/libwebp-0.5.0:0/7=
+DEPEND: >=dev-libs/glib-2.44.0:2 >=dev-libs/json-glib-1.0.0 >=dev-util/opencl-headers-2023.02.06 >=media-libs/babl-0.1.116[introspection,lcms] >=media-libs/libjpeg-turbo-1.0.0:0/0.2= >=media-libs/libnsgif-1.0.0:0/1.0.1= >=media-libs/libpng-1.6.0:0/16= >=virtual/zlib-1.2.0:0/1= >=x11-libs/gdk-pixbuf-2.32:2 >=x11-libs/pango-1.38.0 >=x11-libs/cairo-1.12.2 media-video/ffmpeg:0/60.62.62= >=dev-libs/gobject-introspection-1.82.0-r2:0/0= >=media-libs/jasper-1.900.1:0/7= >=media-libs/lcms-2.8:2 >=media-libs/openexr-1.6.1:0/32= >=app-text/poppler-0.71.0[cairo] >=media-libs/libsdl-1.2.0 >=media-libs/libsdl2-2.0.5 >=gnome-base/librsvg-2.40.6:2 >=media-libs/tiff-4:0/6= >=media-libs/libv4l-1.0.1 >=media-libs/libwebp-0.5.0:0/7=
 EAPI: 8
 IUSE: cairo debug ffmpeg gtk-doc +introspection jpeg2k lcms openexr openmp pdf raw sdl sdl2 sdl3 svg test tiff umfpack vala v4l webp
 KEYWORDS: amd64 ~arm arm64 ~loong ~ppc ppc64 ~riscv x86
 LICENSE: || ( GPL-3+ LGPL-3 )
-MD5: 3eaf1201080ac71cff1b3e14c3944445
-PATH: pkgs-media-libs/gegl-0.4.72-7.gpkg.tar
+MD5: 1612fa4405f2bbc2738c6f73b8bd4d6b
+PATH: pkgs-media-libs/gegl-0.4.72-8.gpkg.tar
 PROVIDES: x86_64: exr-load.so exr-save.so ff-load.so ff-save.so gegl-common-cxx-x86_64-v2.so gegl-common-cxx-x86_64-v3.so gegl-common-cxx.so gegl-common-gpl3-x86_64-v2.so gegl-common-gpl3-x86_64-v3.so gegl-common-gpl3.so gegl-common-x86_64-v2.so gegl-common-x86_64-v3.so gegl-common.so gegl-core.so gegl-generated-x86_64-v2.so gegl-generated-x86_64-v3.so gegl-generated.so gegl-transformops-x86_64-v2.so gegl-transformops-x86_64-v3.so gif-load.so jp2-load.so jpg-load.so jpg-save.so lcms-from-profile.so libgegl-0.4.so.0 libgegl-npd-0.4.so libgegl-sc-0.4.so npd.so npy-save.so path.so pdf-load.so pixbuf-load.so pixbuf-save.so png-load.so png-save.so ppm-load.so ppm-save.so rgbe-load.so rgbe-save.so sdl-display.so sdl2-display.so seamless-clone-compose.so seamless-clone.so svg-load.so text.so tiff-load.so tiff-save.so transformops.so v4l.so vector-fill.so vector-stroke.so webp-load.so webp-save.so
-RDEPEND: >=dev-libs/glib-2.44.0:2 >=dev-libs/json-glib-1.0.0 >=dev-util/opencl-headers-2023.02.06 >=media-libs/babl-0.1.116[introspection,lcms] >=media-libs/libjpeg-turbo-1.0.0:0/0.2= >=media-libs/libnsgif-1.0.0:0/1.0.0= >=media-libs/libpng-1.6.0:0/16= >=virtual/zlib-1.2.0:0/1= >=x11-libs/gdk-pixbuf-2.32:2 >=x11-libs/pango-1.38.0 >=x11-libs/cairo-1.12.2 media-video/ffmpeg:0/60.62.62= >=dev-libs/gobject-introspection-1.82.0-r2:0/0= >=media-libs/jasper-1.900.1:0/7= >=media-libs/lcms-2.8:2 >=media-libs/openexr-1.6.1:0/32= >=app-text/poppler-0.71.0[cairo] >=media-libs/libsdl-1.2.0 >=media-libs/libsdl2-2.0.5 >=gnome-base/librsvg-2.40.6:2 >=media-libs/tiff-4:0/6= >=media-libs/libv4l-1.0.1 >=media-libs/libwebp-0.5.0:0/7= >=sys-libs/glibc-2.43-r4
-REPO_REVISIONS: {"gentoo": "f03f1fbf2d416b97379b951ed75ebd7510a9a587"}
+RDEPEND: >=dev-libs/glib-2.44.0:2 >=dev-libs/json-glib-1.0.0 >=dev-util/opencl-headers-2023.02.06 >=media-libs/babl-0.1.116[introspection,lcms] >=media-libs/libjpeg-turbo-1.0.0:0/0.2= >=media-libs/libnsgif-1.0.0:0/1.0.1= >=media-libs/libpng-1.6.0:0/16= >=virtual/zlib-1.2.0:0/1= >=x11-libs/gdk-pixbuf-2.32:2 >=x11-libs/pango-1.38.0 >=x11-libs/cairo-1.12.2 media-video/ffmpeg:0/60.62.62= >=dev-libs/gobject-introspection-1.82.0-r2:0/0= >=media-libs/jasper-1.900.1:0/7= >=media-libs/lcms-2.8:2 >=media-libs/openexr-1.6.1:0/32= >=app-text/poppler-0.71.0[cairo] >=media-libs/libsdl-1.2.0 >=media-libs/libsdl2-2.0.5 >=gnome-base/librsvg-2.40.6:2 >=media-libs/tiff-4:0/6= >=media-libs/libv4l-1.0.1 >=media-libs/libwebp-0.5.0:0/7= >=sys-libs/glibc-2.43-r8
 REQUIRES: x86_64: libOpenEXR-3_3.so.32 libSDL-1.2.so.0 libSDL2-2.0.so.0 libavcodec.so.62 libavformat.so.62 libavutil.so.60 libbabl-0.1.so.0 libc.so.6 libcairo.so.2 libgcc_s.so.1 libgdk_pixbuf-2.0.so.0 libgio-2.0.so.0 libglib-2.0.so.0 libgmodule-2.0.so.0 libgobject-2.0.so.0 libgomp.so.1 libjasper.so.7 libjpeg.so.62 libjson-glib-1.0.so.0 liblcms2.so.2 libm.so.6 libnsgif.so.1 libpango-1.0.so.0 libpangocairo-1.0.so.0 libpng16.so.16 libpoppler-glib.so.8 librsvg-2.so.2 libstdc++.so.6 libswscale.so.9 libtiff.so.6 libwebp.so.7
 RESTRICT: test
-SHA1: c7dd19d1d33d74624682010763d7464b3c27346f
-SIZE: 4014080
+SHA1: 532147d5380e16eaf82993569dedf7004b55b66d
+SHA512: 65d25dda2f6946db5458733648a1e5e7a3f8c8e0d3fca0e9b5f612467acccf81dc72fbff9fd29909bd619ba4ac209583c7193454341e5b1e1849e3f753d38f69
+SIZE: 4024320
 SLOT: 0.4
 USE: abi_x86_64 amd64 cairo elibc_glibc ffmpeg introspection jpeg2k kernel_linux lcms openexr openmp pdf sdl sdl2 svg tiff v4l webp
-MTIME: 1796709642
+MTIME: 1798603892
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -49007,10 +49008,10 @@ MTIME: 1796710709
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
-BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig || ( dev-lang/python:3.15 dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig dev-util/glib-utils
-BLAKE2B: a1d97d77285b362e81662eaf92da8e1e2d1d3f9cea176c50edaaf585abc8ce6a92e7bacda8338d2fad1ec17d3332d576498b041a69ee29afb0d644c43e750614
-BUILD_ID: 1
-BUILD_TIME: 1797138000
+BDEPEND: >=dev-build/meson-1.4 app-alternatives/ninja virtual/pkgconfig app-arch/xz-utils || ( dev-lang/python:3.15 dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig dev-util/glib-utils
+BLAKE2B: 8fb933c5212e978958c1ecd6a64078d6a0a6c08de4f58a7ae0b17630c2ff25f2e2094d5b1174a5721442dddc70b4f777f1a0e7aefbf84a58f75cd022a894e940
+BUILD_ID: 2
+BUILD_TIME: 1798604084
 CPV: media-plugins/gst-plugins-lv2-1.28.10
 DEFINED_PHASES: compile configure install setup test
 DEPEND: >=media-libs/lv2-1.14.0-r1[abi_x86_64(-)] >=media-libs/lilv-0.24.2-r2[abi_x86_64(-)] >=dev-libs/glib-2.64.0:2[abi_x86_64(-)] >=media-libs/gstreamer-1.28:1.0[abi_x86_64(-)] >=media-libs/gst-plugins-bad-1.28.10:1.0[abi_x86_64(-)]
@@ -49018,18 +49019,18 @@ EAPI: 8
 IUSE: abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
 KEYWORDS: ~amd64 ~arm ~arm64 ~ppc ~ppc64 ~x86
 LICENSE: GPL-2
-MD5: aefe14f2c41c66d70d8703d41e1d0c25
-PATH: pkgs-media-plugins/gst-plugins-lv2-1.28.10-1.gpkg.tar
+MD5: e9ba2ae76c96632c3178679b5d6dcfb1
+PATH: pkgs-media-plugins/gst-plugins-lv2-1.28.10-2.gpkg.tar
 PROVIDES: x86_64: libgstlv2.so
-RDEPEND: >=media-libs/lv2-1.14.0-r1[abi_x86_64(-)] >=media-libs/lilv-0.24.2-r2[abi_x86_64(-)] >=dev-libs/glib-2.64.0:2[abi_x86_64(-)] >=media-libs/gstreamer-1.28:1.0[abi_x86_64(-)] >=media-libs/gst-plugins-bad-1.28.10:1.0[abi_x86_64(-)] >=sys-libs/glibc-2.43-r4
+RDEPEND: >=media-libs/lv2-1.14.0-r1[abi_x86_64(-)] >=media-libs/lilv-0.24.2-r2[abi_x86_64(-)] >=dev-libs/glib-2.64.0:2[abi_x86_64(-)] >=media-libs/gstreamer-1.28:1.0[abi_x86_64(-)] >=media-libs/gst-plugins-bad-1.28.10:1.0[abi_x86_64(-)] >=sys-libs/glibc-2.43-r8
 REQUIRES: x86_64: libc.so.6 libglib-2.0.so.0 libgobject-2.0.so.0 libgstaudio-1.0.so.0 libgstbase-1.0.so.0 libgstreamer-1.0.so.0 liblilv-0.so.0
 RESTRICT: test
-SHA1: f0456210bdd31888f5fabc550110b7500ed9f768
-SHA512: 489642c761a2e0c7ce45d83cd3fc7e0111856627b6f7e1b58f98c8ec650a4f948087225335d981aabb61aece0be09b3b111dba783abe28084ea9adeaab9bebd5
+SHA1: 615cab522f93dd0c99bb6e5107e157515b482b12
+SHA512: e44d8426e081582c17c512682f676eed9207261fc03159869bac9599e7b1d2de9b1599d609fd49ee708fb3389df37e82c0b1ecced30f52243521ba63ef2424d2
 SIZE: 81920
 SLOT: 1.0
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1797138002
+MTIME: 1798604084
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
