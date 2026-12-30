@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1798604170
-PACKAGES: 2745
+TIMESTAMP: 1798604322
+PACKAGES: 2747
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -9,7 +9,7 @@ ACCEPT_RESTRICT: *
 ARCH: amd64
 CBUILD: x86_64-pc-linux-gnu
 CHOST: x86_64-pc-linux-gnu
-CONFIG_PROTECT_MASK: /etc/ca-certificates.conf /etc/dconf /etc/env.d /etc/fonts/fonts.conf /etc/gconf /etc/gentoo-release /etc/sandbox.d
+CONFIG_PROTECT_MASK: /etc/ca-certificates.conf /etc/dconf /etc/env.d /etc/fonts/fonts.conf /etc/gconf /etc/gentoo-release /etc/sandbox.d /etc/texmf/language.dat.d /etc/texmf/language.def.d /etc/texmf/updmap.d /etc/texmf/web2c
 ELIBC: glibc
 FEATURES: assume-digests binpkg-docompress binpkg-dostrip binpkg-logs binpkg-multi-instance binpkg-signing buildpkg buildpkg-live ccache compress-index config-protect-if-modified distlocks ebuild-locks fixlafiles ipc-sandbox merge-wait multilib-strict network-sandbox parallel-fetch pid-sandbox pkgdir-index-trusted preserve-libs protect-owned qa-unresolved-soname-deps sandbox strict unknown-features-warn unmerge-logs unmerge-orphans userfetch userpriv usersandbox usersync xattr
 GENTOO_MIRRORS: http://distfiles.gentoo.org
@@ -4064,6 +4064,31 @@ SIZE: 430080
 SLOT: 0/7.2
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux strip
 MTIME: 1797897261
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-util/pahole sys-apps/kmod[tools]
+BLAKE2B: 4690e93688efcb439c107ae5ac2253f5fc4447c6264c110a7d08066c5f4bef38d26c9e661e479480e6fcd7460196d01d922153a69093ec241836ee053477738f
+BUILD_ID: 1
+BUILD_TIME: 1798604285
+CPV: app-emulation/virtualbox-guest-modules-7.2.24-r1
+DEFINED_PHASES: compile install postinst setup
+DEPEND: virtual/linux-sources
+EAPI: 8
+IDEPEND: sys-apps/kmod[tools]
+IUSE: dist-kernel modules-compress modules-sign +strip
+KEYWORDS: ~amd64 ~arm64 ~x86
+LICENSE: GPL-3
+MD5: 935dca2ce8c777fe29a61df2b6e37594
+PATH: pkgs-app-emulation/virtualbox-guest-modules-7.2.24-r1-1.gpkg.tar
+RDEPEND: sys-apps/kmod[tools] >=sys-libs/glibc-2.43-r8
+REPO_REVISIONS: {"gentoo": "1a7fa2f6bafc5360e4658a556605e645bbc71ac6"}
+SHA1: 885deb21f183112dc6293c69ea0c451725e8df8e
+SHA512: b566075ad9a5b310f4b6725935a716f64517026c8f06f5218d6d0d665fa58e47fb3b0eaaaaf8c9c3a35d5f2e2c5312fcc7191ed04f27eba62e4c3794c04aa112
+SIZE: 430080
+SLOT: 0/7.2
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux strip
+MTIME: 1798604285
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -26074,6 +26099,28 @@ SHA512: c73f2a6d78248b461182223b1706b32c8ae9821a8e7df274799d3728ecad9c08e1b13c5f
 SIZE: 16527360
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1796789484
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=app-text/texlive-core-2026 app-arch/xz-utils
+BLAKE2B: 16c32f26ceeb8fec021500f7d74d06c3fa774e37e2aef878130c750e7d1a21bf36820d05b24c29ca8b538833c20311c9fe47b946e4737edad87d5018a51e5bed
+BUILD_ID: 1
+BUILD_TIME: 1798604138
+CPV: dev-texlive/texlive-formatsextra-2026_p72250-r2
+DEFINED_PHASES: compile install postinst postrm unpack
+DEPEND: >=dev-texlive/texlive-basic-2026 >=dev-texlive/texlive-fontsrecommended-2026 >=dev-texlive/texlive-latex-2026 >=dev-texlive/texlive-latexrecommended-2026 >=dev-texlive/texlive-plaingeneric-2026
+EAPI: 9
+IUSE: doc source
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: GPL-1+ GPL-2+ GPL-3 LPPL-1.0 LPPL-1.3 LPPL-1.3c MIT TeX TeX-other-free public-domain
+MD5: 676c9ab2da22b3ad7ea4aaec1a8cc72c
+PATH: pkgs-dev-texlive/texlive-formatsextra-2026_p72250-r2-1.gpkg.tar
+RDEPEND: >=dev-texlive/texlive-basic-2026 >=dev-texlive/texlive-fontsrecommended-2026 >=dev-texlive/texlive-latex-2026 >=dev-texlive/texlive-latexrecommended-2026 >=dev-texlive/texlive-plaingeneric-2026 >=app-text/texlive-core-2026
+SHA1: 8e2f23e1cf773e4de0b6f183fdf3ff9594a629c3
+SHA512: 83ef437dace13f900548fe81d3d0561b9484e4714a06d377a67251e62ec31a9d1fa4113c052ba57f818e333cf6b463f2aa63aebf0b8172a6cc1774d9af04f82d
+SIZE: 16015360
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1798604138
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
