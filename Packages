@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1798688730
-PACKAGES: 2739
+TIMESTAMP: 1798689049
+PACKAGES: 2742
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -12505,6 +12505,31 @@ SIZE: 235520
 SLOT: 0/9
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1796703746
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: || ( dev-lang/python:3.15 dev-lang/python:3.14 dev-lang/python:3.13 dev-lang/python:3.12 ) virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1798688930
+CPV: dev-libs/libwacom-2.20.1-r1
+DEFINED_PHASES: compile configure install postinst postrm setup test
+DEPEND: >=dev-libs/glib-2.68:2 dev-libs/libevdev dev-libs/libgudev:0/0=
+EAPI: 8
+IUSE: doc test
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~loong ~ppc ~ppc64 ~riscv ~x86
+LICENSE: MIT
+MD5: 472e61ebfe9cf1aa01cfcb9ab70e4b96
+PATH: pkgs-dev-libs/libwacom-2.20.1-r1-1.gpkg.tar
+PROVIDES: x86_64: libwacom.so.9
+RDEPEND: >=dev-libs/glib-2.68:2 dev-libs/libevdev dev-libs/libgudev:0/0= >=sys-libs/glibc-2.43-r8
+REPO_REVISIONS: {"gentoo": "8cd9a91e1dfc631029a61d8e929476c832cafdeb"}
+REQUIRES: x86_64: libc.so.6 libevdev.so.2 libglib-2.0.so.0 libgobject-2.0.so.0 libgudev-1.0.so.0
+RESTRICT: test
+SHA1: 416b42cf5aaaeb478d6230a206c848183f87f70b
+SIZE: 235520
+SLOT: 0/9
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1798688931
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -56554,6 +56579,29 @@ MTIME: 1797135231
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: dev-lang/python:3.14[bzip2(+),threads(+)] >=app-arch/tar-1.27 >=dev-build/meson-1.3.0-r1 >=sys-apps/sed-4.0.5 sys-devel/patch dev-lang/python:3.14[ssl(+)] >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BUILD_ID: 1
+BUILD_TIME: 1798688850
+CPV: sys-apps/portage-3.0.84-r2
+DEFINED_PHASES: compile configure install postinst preinst prepare pretend setup test
+EAPI: 8
+IUSE: apidoc build doc gentoo-dev +ipc +native-extensions +rsync-verify selinux test xattr python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: GPL-2
+MD5: 0110af52e3d133460d79f2fd8dadbd15
+PATH: pkgs-sys-apps/portage-3.0.84-r2-1.gpkg.tar
+PDEPEND: >=net-misc/rsync-2.6.4 >=sys-apps/coreutils-6.4 >=sys-apps/file-5.44-r3
+PROVIDES: x86_64: _parser.cpython-314-x86_64-linux-gnu.so _whirlpool.cpython-314-x86_64-linux-gnu.so
+RDEPEND: dev-lang/python:3.14[bzip2(+),threads(+)] >=acct-user/portage-0-r4 >=app-arch/tar-1.27 app-arch/zstd >=app-misc/pax-utils-0.1.17 dev-lang/python-exec:2 >=sys-apps/baselayout-2.9 >=sys-apps/findutils-4.9 >=app-admin/eselect-1.2 app-portage/getuto >=app-shells/bash-5.3:0 dev-util/debugedit >=sec-keys/openpgp-keys-gentoo-release-20240703 >=sys-apps/sed-4.0.5 app-alternatives/gpg[ssl(-)] >=app-portage/gemato-14.5[python_targets_python3_14(-)] sys-apps/util-linux >=sys-apps/sandbox-2.2 >=sys-apps/install-xattr-0.3 >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6
+RESTRICT: test
+SHA1: f30dc22ee3e1b656140101c91cf9345480aaa42b
+SIZE: 4526080
+USE: abi_x86_64 amd64 elibc_glibc ipc kernel_linux native-extensions python_targets_python3_14 rsync-verify xattr
+MTIME: 1798688852
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: app-arch/xz-utils
 BUILD_ID: 1
 BUILD_TIME: 1791063399
@@ -56970,6 +57018,26 @@ SHA1: 7b3030579aba2c73693aa2fa00df525b436236c2
 SIZE: 40960
 USE: abi_x86_64 amd64 elibc_glibc elogind kernel_linux nullok passwdqc yescrypt
 MTIME: 1791071265
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: || ( ( dev-lang/python:3.14 dev-python/jinja2[python_targets_python3_14(-)] ) ( dev-lang/python:3.13 dev-python/jinja2[python_targets_python3_13(-)] ) ( dev-lang/python:3.12 dev-python/jinja2[python_targets_python3_12(-)] ) )
+BUILD_ID: 1
+BUILD_TIME: 1798688734
+CPV: sys-auth/pambase-20260730-r1
+DEFINED_PHASES: configure install postinst setup test
+EAPI: 8
+IUSE: caps debug elogind gnome-keyring homed minimal mktemp +nullok pam_krb5 pam_ssh +passwdqc pwhistory pwquality securetty selinux sha512 sssd systemd +yescrypt turnstile
+KEYWORDS: ~alpha amd64 arm arm64 ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc x86
+LICENSE: MIT
+MD5: d05b7223a3ff603c4a6f8f5361ac4eab
+PATH: pkgs-sys-auth/pambase-20260730-r1-1.gpkg.tar
+RDEPEND: >=sys-libs/pam-1.4.0 sys-auth/elogind[pam] >=sys-auth/passwdqc-1.4.0-r1 sys-apps/openrc[pam] sys-libs/libxcrypt[system]
+RESTRICT: binchecks
+SHA1: 64bd5df76ecef3e9c312dfe358dda800091f9355
+SIZE: 40960
+USE: abi_x86_64 amd64 elibc_glibc elogind kernel_linux nullok passwdqc yescrypt
+MTIME: 1798688735
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
