@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1798689670
-PACKAGES: 2744
+TIMESTAMP: 1798690287
+PACKAGES: 2746
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -9,7 +9,7 @@ ACCEPT_RESTRICT: *
 ARCH: amd64
 CBUILD: x86_64-pc-linux-gnu
 CHOST: x86_64-pc-linux-gnu
-CONFIG_PROTECT_MASK: /etc/ca-certificates.conf /etc/dconf /etc/env.d /etc/fonts/fonts.conf /etc/gconf /etc/gentoo-release /etc/sandbox.d
+CONFIG_PROTECT_MASK: /etc/ca-certificates.conf /etc/dconf /etc/env.d /etc/fonts/fonts.conf /etc/gconf /etc/gentoo-release /etc/revdep-rebuild /etc/sandbox.d
 ELIBC: glibc
 FEATURES: assume-digests binpkg-docompress binpkg-dostrip binpkg-logs binpkg-multi-instance binpkg-signing buildpkg buildpkg-live ccache compress-index config-protect-if-modified distlocks ebuild-locks fixlafiles ipc-sandbox merge-wait multilib-strict network-sandbox parallel-fetch pid-sandbox pkgdir-index-trusted preserve-libs protect-owned qa-unresolved-soname-deps sandbox strict unknown-features-warn unmerge-logs unmerge-orphans userfetch userpriv usersandbox usersync xattr
 GENTOO_MIRRORS: http://distfiles.gentoo.org
@@ -5342,6 +5342,29 @@ SHA1: 1b462b0cf45dfd110ae7e3f2a8537f1a1fc0f720
 SIZE: 3543040
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1796710760
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/python:3.14[xml(+),threads(+)] >=dev-build/meson-1.2.1-r1 >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BLAKE2B: 782330dc09c2cf203b298384d4022ee2e484eba300f4ac0f10d23dc32e4c1cd11d568ffcd209bd18398379809606e9babb9b63430cd20818b4710e493690e91f
+BUILD_ID: 1
+BUILD_TIME: 1798690033
+CPV: app-portage/gentoolkit-0.8.3
+DEFINED_PHASES: compile configure install postinst prepare test
+DEPEND: >=sys-apps/portage-3.0.57[python_targets_python3_14(-)]
+EAPI: 8
+IUSE: test python_targets_python3_12 python_targets_python3_13 python_targets_python3_14 python_targets_python3_15
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~arm64-macos ~x64-macos ~x64-solaris
+LICENSE: GPL-2
+MD5: d5539442f11af0ef748dd8075ad13360
+PATH: pkgs-app-portage/gentoolkit-0.8.3-1.gpkg.tar
+RDEPEND: >=sys-apps/portage-3.0.57[python_targets_python3_14(-)] dev-lang/python:3.14[xml(+),threads(+)] app-alternatives/awk sys-apps/gentoo-functions virtual/tmpfiles
+RESTRICT: test
+SHA1: 161ddf0915dfb3dc1fdc5abbafaa8ac6c5e92c3b
+SHA512: 35b3b11eb1ff982acf68b0e80517d1e2087ff0b3286e9882faaa808d1e62357b195902fea7c45dddeceb97e3020efc463e5df4660aed63cbea2aee00120a1c48
+SIZE: 3543040
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1798690034
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -58974,6 +58997,32 @@ SIZE: 225280
 SLOT: 0/3
 USE: abi_x86_64 amd64 elibc_glibc introspection kernel_linux policykit
 MTIME: 1796706222
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-text/docbook-xsl-stylesheets dev-libs/libxslt >=dev-util/gdbus-codegen-2.80.5-r1 >=sys-devel/gettext-0.19.8 virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig virtual/pkgconfig virtual/pkgconfig
+BLAKE2B: 6a0e97f7ad91707685be0def30d837dd2e6e90486eb2054fb85abfc411b2512a5fe8e5e502c6585fa4fe4b05171b64ddf2ec3caa39afb8f8fb73c11c774ac79f
+BUILD_ID: 1
+BUILD_TIME: 1798689425
+CPV: sys-power/upower-1.91.6
+DEFINED_PHASES: compile configure install postinst postrm prepare setup test
+DEPEND: >=dev-libs/glib-2.76:2 sys-apps/dbus:0/0= >=dev-libs/gobject-introspection-1.82.0-r2:0/0= >=sys-auth/polkit-103 >=dev-libs/libgudev-238:0/0= virtual/udev
+EAPI: 8
+IUSE: doc +introspection ios policykit selinux test
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: GPL-2+
+MD5: cfc068cab66d722eab685a801104a025
+PATH: pkgs-sys-power/upower-1.91.6-1.gpkg.tar
+PROVIDES: x86_64: libupower-glib.so.3
+RDEPEND: >=dev-libs/glib-2.76:2 sys-apps/dbus:0/0= >=dev-libs/gobject-introspection-1.82.0-r2:0/0= >=sys-auth/polkit-103 >=dev-libs/libgudev-238:0/0= virtual/udev >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libgudev-1.0.so.0 libpolkit-gobject-1.so.0
+RESTRICT: test
+SHA1: 5f2a5aac611c7e2f9f4d2a8a9c00345ccb6e96d3
+SHA512: b712dba07f584b5ec02226b7f14100102fc032ba79fd803b302a81ceb432ace3ea7a5056f8e86d228e9cc8cdce38f0e190663c5262a9199bb3ab517fe254f070
+SIZE: 225280
+SLOT: 0/3
+USE: abi_x86_64 amd64 elibc_glibc introspection kernel_linux policykit
+MTIME: 1798689426
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
