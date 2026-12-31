@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1798690287
-PACKAGES: 2746
+TIMESTAMP: 1798690641
+PACKAGES: 2760
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -10210,6 +10210,31 @@ MTIME: 1796096993
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: >=dev-libs/expat-2.1.0-r3 >=dev-libs/glib-2.40:2 >=sys-apps/dbus-1.8 >=dev-util/glib-utils-2.40 >=dev-build/gtk-doc-am-1.14 virtual/pkgconfig sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
+BLAKE2B: c3078f52ec061fe58590a523811ac5f73f374e0d51fd413b91a72b250ec81395df1856884514bd93a39c16137405317f446f105c8ce36254da8ff3af0f525c02
+BUILD_ID: 1
+BUILD_TIME: 1798690295
+CPV: dev-libs/dbus-glib-0.116
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: >=dev-libs/expat-2.1.0-r3[abi_x86_64(-)] >=dev-libs/glib-2.40:2[abi_x86_64(-)] >=sys-apps/dbus-1.8[abi_x86_64(-)]
+EAPI: 8
+IUSE: debug static-libs test abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: || ( GPL-2 AFL-2.1 )
+MD5: 45fe52c734e6dd52d171c235b8beee0c
+PATH: pkgs-dev-libs/dbus-glib-0.116-1.gpkg.tar
+PROVIDES: x86_64: libdbus-glib-1.so.2
+RDEPEND: >=dev-libs/expat-2.1.0-r3[abi_x86_64(-)] >=dev-libs/glib-2.40:2[abi_x86_64(-)] >=sys-apps/dbus-1.8[abi_x86_64(-)] >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6 libdbus-1.so.3 libexpat.so.1 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0
+RESTRICT: test
+SHA1: 360129e0b1ff5694b0591867534fec11b9cfd8b7
+SHA512: c8e590674ab6ad82e6e134ed1d65f9ee6a01f34410f0b827c79aa8b72bee8017d3ca28dad01dad9fb971fad2c1915aa67df8e577bed50df8c94dd4a7c909f48d
+SIZE: 204800
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1798690296
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
 BUILD_ID: 11
 BUILD_TIME: 1794112156
@@ -11164,6 +11189,32 @@ MTIME: 1796096235
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: dev-build/netsurf-buildsystem virtual/pkgconfig
+BLAKE2B: f60c7fc63438c261fb12c3c814566207d32f30e2e82e51b18d2ea59b8a0c25a926fbfc201ae3745a996e9cf746f9f63e616e32b374fad9e87fd824d6b4b229d5
+BUILD_ID: 1
+BUILD_TIME: 1798690297
+CPV: dev-libs/libcss-0.9.3
+DEFINED_PHASES: compile install test
+DEPEND: dev-libs/libparserutils dev-libs/libwapcaplet
+EAPI: 9
+IUSE: test
+KEYWORDS: ~amd64 ~arm ~arm64 ~ppc ~ppc64 ~riscv ~sparc ~x86
+LICENSE: MIT
+MD5: f754145d4994c2a43591ec7a3f89a3c3
+PATH: pkgs-dev-libs/libcss-0.9.3-1.gpkg.tar
+PROVIDES: x86_64: libcss.so.0
+RDEPEND: dev-libs/libparserutils dev-libs/libwapcaplet >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6 libparserutils.so.0 libwapcaplet.so.0
+RESTRICT: test
+SHA1: b527baafa34cb35d6343af6d45ace12cf09eedfb
+SHA512: f0dd415a0e517824090e4fbb8ea6d456f4100940b649b3a5aea9043c2a17c8e023a28fb51d24296dea553f9b60ac967b99b214341727d2205e3feb60eb7a0ec6
+SIZE: 245760
+SLOT: 0/0.9.3
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1798690298
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3
 BUILD_ID: 1
 BUILD_TIME: 1796091167
@@ -11936,6 +11987,29 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: dev-build/netsurf-buildsystem
+BLAKE2B: 64cd4ecf9bc973ec3d0c08fa59ab8c1e949a973defd10fbebcd26bf0cbbd1203a81824c5dd53e5aba82c96547f438f1d0cd3b2ed509ad174cfc0b7f029932504
+BUILD_ID: 1
+BUILD_TIME: 1798690254
+CPV: dev-libs/libnsutils-0.1.2
+DEFINED_PHASES: compile install test
+EAPI: 9
+KEYWORDS: ~amd64 ~arm ~arm64 ~ppc ~ppc64 ~riscv ~x86
+LICENSE: MIT
+MD5: c75971c5c45a01016980366462624010
+PATH: pkgs-dev-libs/libnsutils-0.1.2-1.gpkg.tar
+PROVIDES: x86_64: libnsutils.so.0
+RDEPEND: >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6
+SHA1: 241a0a0209dfa85decc02a8b6459efa8282bac6b
+SHA512: ab251d03d0c4034d020e342641ea2a4ded05618c02dcb1579fff569a22cd71d8a8a4a42cf68eb64dd28b51a131ebfceefc03adaf8472d529a4479759b75ed636
+SIZE: 30720
+SLOT: 0/0.1.2
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1798690255
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-build/netsurf-buildsystem
 BUILD_ID: 1
 BUILD_TIME: 1796096028
 CPV: dev-libs/libparserutils-0.2.5
@@ -11955,6 +12029,31 @@ SIZE: 61440
 SLOT: 0/0.2.5
 USE: abi_x86_64 amd64 elibc_glibc iconv kernel_linux
 MTIME: 1796096029
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-build/netsurf-buildsystem
+BLAKE2B: 0281254265c9eeb796a2ca4defe228ff6585b0f32a2f22b934d6dde3e6dad966e1489498023cdbdfe05c28f3bb92ba68e21b5976fb45bdd2cbb944624b895a24
+BUILD_ID: 1
+BUILD_TIME: 1798690254
+CPV: dev-libs/libparserutils-0.2.6
+DEFINED_PHASES: compile configure install test
+EAPI: 9
+IUSE: iconv test
+KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~ppc ~ppc64 ~riscv ~sparc ~x86
+LICENSE: MIT
+MD5: a44aa2ebb2dd115cba1e918e007f77e9
+PATH: pkgs-dev-libs/libparserutils-0.2.6-1.gpkg.tar
+PROVIDES: x86_64: libparserutils.so.0
+RDEPEND: >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6
+RESTRICT: test
+SHA1: 13632e6f8a0eaa98e0efddb0065285b4771745d5
+SHA512: a2fce07a9f8441762a41b6276e4ea62383787270496cfc8465960ff43ebc72b8c04e55b8542e53cbcf4e547a8838896ac6310a1e8dcfe3a8fa8f629fe30ab3cb
+SIZE: 61440
+SLOT: 0/0.2.6
+USE: abi_x86_64 amd64 elibc_glibc iconv kernel_linux
+MTIME: 1798690254
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -12597,6 +12696,31 @@ MTIME: 1796096027
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: dev-build/netsurf-buildsystem
+BLAKE2B: 08c3a89f2e6c193084768de3fda501c0e34d1d1dd090f844e42e6e20c14da9a15a70c598afbbf5b33619b652f199a5b1f5c2c4ba04db1bd2f957ff566a2d3dca
+BUILD_ID: 1
+BUILD_TIME: 1798690251
+CPV: dev-libs/libwapcaplet-0.4.4
+DEFINED_PHASES: compile install test
+EAPI: 9
+IUSE: test
+KEYWORDS: ~amd64 ~arm ~arm64 ~ppc ~ppc64 ~riscv ~sparc ~x86
+LICENSE: MIT
+MD5: 89c88a84c3fd865b3de2d67137f9434a
+PATH: pkgs-dev-libs/libwapcaplet-0.4.4-1.gpkg.tar
+PROVIDES: x86_64: libwapcaplet.so.0
+RDEPEND: >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6
+RESTRICT: test
+SHA1: 989afadd96f9a3323b55e9e7ac015fd69e137bd7
+SHA512: 47defb810d67987a68276e974c28fb89b70935a35ba5247f73db3e6f65109138056edf6b93a59ac376c404dc2e7cca20394649263e162025617af9073d7d6d01
+SIZE: 30720
+SLOT: 0/0.4.4
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1798690252
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: virtual/pkgconfig >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig app-arch/xz-utils
 BUILD_ID: 11
 BUILD_TIME: 1796701248
@@ -12890,6 +13014,28 @@ SHA1: 993495fb8692c507a3b2886ed9c1310a6a521b1a
 SIZE: 296960
 USE: abi_x86_64 amd64 compat deprecated elibc_glibc kernel_linux ssl
 MTIME: 1796082171
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-build/netsurf-buildsystem app-alternatives/yacc
+BLAKE2B: e0766576e0799fe9fb6e40f7f407abe900cb47c6a66b55262687fe8cdc3985e0c2c653afcec8e49b5811bdc774b67485ae28ad90039798a64c16fef285d9c3c1
+BUILD_ID: 1
+BUILD_TIME: 1798690260
+CPV: dev-libs/nsgenbind-0.10
+DEFINED_PHASES: compile install test
+EAPI: 9
+KEYWORDS: ~amd64 ~arm ~arm64 ~ppc ~ppc64 ~riscv ~x86
+LICENSE: MIT
+MD5: 6ce51d3803f4283beb8913d7b18c4503
+PATH: pkgs-dev-libs/nsgenbind-0.10-1.gpkg.tar
+RDEPEND: >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6
+SHA1: 94d37aafeee2628c29f60df6be8dac471f763c96
+SHA512: cbb1bcd12a84bc602b52091d61025f29fed9473ee824ad8a36774a0df7ab76866c70a8fd27caf4878ca2f6accf04518e822610e0fc7df9bec823cbb85fb39f61
+SIZE: 92160
+SLOT: 0/0.10
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1798690260
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -21597,6 +21743,30 @@ SHA512: 2099da5ece5bdb970fec55f4433a90d95e3f08e7d9ba6a153561b40bbed380b86c5308aa
 SIZE: 593920
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1798519030
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)] dev-python/setuptools[python_targets_python3_14(-)]
+BLAKE2B: dbd23099e8842c3e68e78b7f8ef9824b21f8adfcf6bf5546e12dac7e976dbcae0c2bf92593c9de47c9fdbf526dac3c9979a2970a86ef45b7c8ff2e995d1be05c
+BUILD_ID: 1
+BUILD_TIME: 1798690306
+CPV: dev-python/regex-2026.12.32
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: doc python_targets_python3_12 python_targets_python3_13 python_targets_python3_14t python_targets_python3_14 python_targets_python3_15t python_targets_python3_15 debug
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~arm64-macos ~x64-macos
+LICENSE: Apache-2.0
+MD5: 2dcdfce6bf2b3ef348ba5ae7e41fefa7
+PATH: pkgs-dev-python/regex-2026.12.32-1.gpkg.tar
+PROVIDES: x86_64: _regex.cpython-314-x86_64-linux-gnu.so
+RDEPEND: dev-lang/python:3.14 >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6
+SHA1: 69aa01bd37db013892443a6fc32c6af1d07c6cad
+SHA512: 798cf3eebcdd741dcc00bf831565ab82680ae551d5ff34554076fc81f183e87880c6292bd245e6e53cf57407c5ef7ddb813aaa9fe9390632dbe40456e6c98e09
+SIZE: 604160
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1798690307
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -46497,6 +46667,29 @@ MTIME: 1791275981
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: dev-build/netsurf-buildsystem virtual/pkgconfig
+BLAKE2B: c014c404de504e3bfc64290af842657d861a7d21002075b53f500148b3538ad54126cca73f73ea39ce424beef7ce2e31e59a28f7203db4d010abe6fb337fd355
+BUILD_ID: 1
+BUILD_TIME: 1798690256
+CPV: media-libs/libnspsl-0.1.8
+DEFINED_PHASES: compile install
+EAPI: 9
+KEYWORDS: ~amd64 ~arm ~arm64 ~ppc ~ppc64 ~riscv ~x86
+LICENSE: MIT
+MD5: 7b55ac5658ca59cbf2c5397329f39c9b
+PATH: pkgs-media-libs/libnspsl-0.1.8-1.gpkg.tar
+PROVIDES: x86_64: libnspsl.so.0
+RDEPEND: >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6
+SHA1: fbdd5885d83ad4cd9c68bbda5390ac86edd0a8f0
+SHA512: b0662af7173eb8fac4b8bb82517249b24bf5b54fb6f4c898164ce4186a7c3211fe16775b378f0400747688f7533fec289acba91e012476dc6b6118a25e6e947b
+SIZE: 92160
+SLOT: 0/0.1.8
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1798690257
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BUILD_ID: 7
 BUILD_TIME: 1791057536
 CPV: media-libs/libogg-1.3.6
@@ -46938,6 +47131,30 @@ SIZE: 51200
 SLOT: 0/0.1.8
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1796096422
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-build/netsurf-buildsystem virtual/pkgconfig
+BLAKE2B: e1aebfdfa651d2977b0fe67dd842fbbcb0394944012f10e72b59e1bff2f0ebdad33ccb1bf5132ca11817802b3fac93e6c7584fd08a5bcd7af692cec5be46c204
+BUILD_ID: 1
+BUILD_TIME: 1798690321
+CPV: media-libs/libsvgtiny-0.1.9
+DEFINED_PHASES: compile install test
+DEPEND: net-libs/libdom[xml] dev-libs/libwapcaplet dev-util/gperf
+EAPI: 9
+KEYWORDS: ~amd64 ~arm ~arm64 ~ppc ~ppc64 ~riscv ~x86
+LICENSE: MIT
+MD5: 2aca57e626b716c166caca998a9f5a4a
+PATH: pkgs-media-libs/libsvgtiny-0.1.9-1.gpkg.tar
+PROVIDES: x86_64: libsvgtiny.so.0
+RDEPEND: net-libs/libdom[xml] dev-libs/libwapcaplet >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6 libdom.so.0 libm.so.6 libwapcaplet.so.0
+SHA1: a3009a196c614d0d86438d1722b74106754b6df5
+SHA512: 3ccd65c9b6dac8f4d49e60a7b918e3cacad4d77c618d1dad46db4d7ef78426f3d904afad428b7b97ad8ba54194cccfbcfa244ac75673cf38df4644f6aa7208fa
+SIZE: 61440
+SLOT: 0/0.1.9
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1798690322
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -52054,6 +52271,32 @@ MTIME: 1791276631
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: dev-build/netsurf-buildsystem virtual/pkgconfig
+BLAKE2B: 0ca6b7f1fb936467396c9d1f5393543bb8953a7f49dfed1cc185b87fd33287aaf2093688d28a929a6bf5986a9c886008274d7d3f21d7cbc0834d70f4307c9482
+BUILD_ID: 1
+BUILD_TIME: 1798690317
+CPV: net-libs/libdom-0.5.0
+DEFINED_PHASES: compile install test
+DEPEND: dev-libs/libparserutils dev-libs/libwapcaplet net-libs/libhubbub dev-libs/libxml2:2/16=
+EAPI: 9
+IUSE: expat test xml
+KEYWORDS: ~amd64 ~arm ~arm64 ~ppc ~ppc64 ~riscv ~sparc ~x86
+LICENSE: MIT
+MD5: 9a693d5618da4888433d1ef76ab2a92c
+PATH: pkgs-net-libs/libdom-0.5.0-1.gpkg.tar
+PROVIDES: x86_64: libdom.so.0
+RDEPEND: dev-libs/libparserutils dev-libs/libwapcaplet net-libs/libhubbub dev-libs/libxml2:2/16= >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6 libhubbub.so.0 libparserutils.so.0 libwapcaplet.so.0 libxml2.so.16
+RESTRICT: test
+SHA1: 377a6e20859921e857eb8ba0cabb77fd38ac8a2d
+SHA512: 6fa4bb58df9320331575ca8c16fb373659b294bfb32109b0691f6f6629d4dbc3e0392eed663b909b9f915e03a1081212c0e63cc87bc1217dc097c60e36471534
+SIZE: 184320
+SLOT: 0/0.5.0
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux xml
+MTIME: 1798690318
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: dev-build/netsurf-buildsystem dev-util/gperf virtual/pkgconfig
 BUILD_ID: 1
 BUILD_TIME: 1796096218
@@ -52075,6 +52318,32 @@ SIZE: 143360
 SLOT: 0/0.3.8
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1796096219
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-build/netsurf-buildsystem dev-util/gperf virtual/pkgconfig
+BLAKE2B: 293674daf621e935ab5885af5a5f2bc7643f899a01625997987ad1b6e814285a1a9fc116ed3ad252ec4bced0c894bf13337d459d0941e2133c69884d6543fb7f
+BUILD_ID: 1
+BUILD_TIME: 1798690272
+CPV: net-libs/libhubbub-0.4.0
+DEFINED_PHASES: compile install prepare test
+DEPEND: dev-libs/libparserutils:0/0.2.6=
+EAPI: 9
+IUSE: doc test
+KEYWORDS: ~amd64 ~arm ~arm64 ~loong ~ppc ~ppc64 ~riscv ~sparc ~x86
+LICENSE: MIT
+MD5: 3594113639e0ae13a77cf2a1dc8ff05f
+PATH: pkgs-net-libs/libhubbub-0.4.0-1.gpkg.tar
+PROVIDES: x86_64: libhubbub.so.0
+RDEPEND: dev-libs/libparserutils:0/0.2.6= >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6 libparserutils.so.0
+RESTRICT: test
+SHA1: e4673144ff9046e37311d2d3808a1051548714e0
+SHA512: 829353c5885a1dda1926d44c84aa2319705618609265391c57146c9cd8a0ad88ce55e936820511461e86aa7f82632c76b504e945637d87ea729f4e9aba7aa1c6
+SIZE: 143360
+SLOT: 0/0.4.0
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1798690273
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -58266,6 +58535,32 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: app-alternatives/bc app-alternatives/lex app-alternatives/yacc dev-util/pahole sys-libs/binutils-libs virtual/libelf app-crypt/sbsigntools
+BLAKE2B: 66705e71657ad2d263a04141ae6d880343e6fc4b33233609422426989c31b9aae5dc99fa861d1a387ca049d79f6c2b2b55e06511bcff13d7bd60198692131ef6
+BUILD_ID: 1
+BUILD_TIME: 1798690512
+CPV: sys-kernel/gentoo-kernel-bin-7.3.11_p1
+DEFINED_PHASES: config configure install postinst postrm preinst prepare pretend test unpack
+EAPI: 8
+IDEPEND: || ( >=sys-kernel/installkernel-14[dracut(-)] >=sys-kernel/installkernel-14[ugrd(-)] )
+IUSE: debug +initramfs test generic-uki modules-compress verify-sig
+KEYWORDS: ~amd64 ~arm64 ~ppc64 ~x86
+LICENSE: GPL-2
+MD5: 035604b80cedf06d04e32d0be7b42e03
+PATH: pkgs-sys-kernel/gentoo-kernel-bin-7.3.11_p1-1.gpkg.tar
+PDEPEND: >=virtual/dist-kernel-7.3.11_p1
+RDEPEND: sys-apps/kmod[lzma] virtual/libelf >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6 libcrypto.so.3 libcrypto.so.4 libelf.so.1 libopcodes-2.47.0.gentoo-sys-libs-binutils-libs-st-def.so libxxhash.so.0 libz.so.1
+RESTRICT: test
+SHA1: c3d4c50e2145ee4278cf1175094bb1b6b252532b
+SHA512: 4f9a3e74fe3924738a19621984a5aa1d917a9bb7726b3756d8302493872ec6fe910d611c8040ad5f20404190026f5c31fe2d1c27f22e5a00371b23ba64b12318
+SIZE: 200601600
+SLOT: 7.3.11_p1
+USE: abi_x86_64 amd64 elibc_glibc initramfs kernel_linux
+MTIME: 1798690546
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-alternatives/bc app-alternatives/lex app-alternatives/yacc dev-util/pahole sys-libs/binutils-libs virtual/libelf app-crypt/sbsigntools
 BUILD_ID: 1
 BUILD_TIME: 1796616896
 CPV: sys-kernel/gentoo-kernel-bin-7.3.8
@@ -59285,6 +59580,25 @@ MTIME: 1798086687
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BLAKE2B: b8ecbf2c39a80a1c08e0e5603e9febaee747060866dcc8090e6437163ba94b476b02742907fe29fbe2a2a9d75133c95ea2d35a971f787a50888fd8d13813be6b
+BUILD_ID: 1
+BUILD_TIME: 1798690570
+CPV: virtual/dist-kernel-7.3.11_p1
+DEFINED_PHASES: -
+EAPI: 8
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+MD5: cf7f8ae2e9e6f524802116d6473b44b7
+PATH: pkgs-virtual/dist-kernel-7.3.11_p1-1.gpkg.tar
+RDEPEND: || ( ~sys-kernel/gentoo-kernel-bin-7.3.11_p1 ~sys-kernel/gentoo-kernel-7.3.11_p1 ~sys-kernel/vanilla-kernel-7.3.11 ~sys-kernel/gentoo-kernel-modprep-7.3.11_p1 )
+SHA1: 61817acf1f55e7767f3a5401756b5777a4f64075
+SHA512: 6016af2dc637db50b54206e49a8a03d5f479364053cc3c8124688219d8422ae13c7a6758a54dcec21ed93f2bba22145ece4acb91103e014e196341261638aa3e
+SIZE: 20480
+SLOT: 0/7.3.11_p1
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1798690571
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BUILD_ID: 1
 BUILD_TIME: 1796616957
 CPV: virtual/dist-kernel-7.3.8
@@ -60139,6 +60453,29 @@ SHA1: 1defd176a5b6caba145cd415c51144322201558c
 SIZE: 1566720
 USE: abi_x86_64 amd64 elibc_glibc gif gtk javascript jpeg kernel_linux png psl svg svgtiny truetype webp
 MTIME: 1793710440
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-libs/check dev-perl/HTML-Parser dev-build/netsurf-buildsystem virtual/pkgconfig
+BLAKE2B: 6dfc9bee553f2a5e98acd6abe3eefebcf42c17f884ed9aefe8017b77408616b898d1a01e0dc492379579ce019cd839d1c52a3655a55344903fa47e626ba1776b
+BUILD_ID: 1
+BUILD_TIME: 1798690403
+CPV: www-client/netsurf-3.13
+DEFINED_PHASES: compile install prepare test
+DEPEND: dev-libs/libcss dev-libs/libnsutils dev-libs/openssl:0/4= dev-libs/libutf8proc dev-libs/libxml2:2/16= net-misc/curl net-libs/libdom net-libs/libhubbub media-libs/libnsgif dev-libs/glib:2 x11-libs/gtk+:3 dev-libs/nsgenbind dev-lang/duktape:0/2.7.0= media-libs/libjpeg-turbo:0/0.2= media-libs/libjxl:0/0.13= media-libs/libpng:0/16= media-libs/libnspsl media-libs/libsvgtiny media-libs/libwebp
+EAPI: 9
+IUSE: bmp fbcon truetype +gif +gtk +javascript +jpeg +jpegxl +png +psl rosprite +svg +svgtiny +webp
+KEYWORDS: ~amd64 ~arm ~arm64 ~ppc ~ppc64 ~riscv ~x86
+LICENSE: GPL-2 MIT
+MD5: 87ecbd972972eb36b68c5fa13dc3081b
+PATH: pkgs-www-client/netsurf-3.13-1.gpkg.tar
+RDEPEND: dev-libs/libcss dev-libs/libnsutils dev-libs/openssl:0/4= dev-libs/libutf8proc dev-libs/libxml2:2/16= net-misc/curl net-libs/libdom net-libs/libhubbub media-libs/libnsgif dev-libs/glib:2 x11-libs/gtk+:3 dev-libs/nsgenbind dev-lang/duktape:0/2.7.0= media-libs/libjpeg-turbo:0/0.2= media-libs/libjxl:0/0.13= media-libs/libpng:0/16= media-libs/libnspsl media-libs/libsvgtiny media-libs/libwebp >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6 libcairo.so.2 libcrypto.so.4 libcss.so.0 libcurl.so.4 libdom.so.0 libgdk-3.so.0 libgdk_pixbuf-2.0.so.0 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libgtk-3.so.0 libjpeg.so.62 libjxl.so.0.13 libm.so.6 libnsgif.so.1 libnspsl.so.0 libnsutils.so.0 libpango-1.0.so.0 libpangocairo-1.0.so.0 libparserutils.so.0 libpng16.so.16 libssl.so.4 libsvgtiny.so.0 libutf8proc.so.3 libwapcaplet.so.0 libwebp.so.7 libz.so.1
+SHA1: b6e06e6890f4b2f51a79445bd4d1e18b1891a91b
+SHA512: 3608f464aabc0f7dffc67748ccc07a7177346c3bde5f9c46b4d1beef073c57889a2a4662abd3d4b12f3e98ad5468c383a5b0e507d8376d893ed372cfa0ffb7ee
+SIZE: 1556480
+USE: abi_x86_64 amd64 elibc_glibc gif gtk javascript jpeg jpegxl kernel_linux png psl svg svgtiny truetype webp
+MTIME: 1798690404
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
