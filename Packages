@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1798776827
-PACKAGES: 2761
+TIMESTAMP: 1798777252
+PACKAGES: 2762
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -55743,27 +55743,27 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: >=dev-lang/go-1.26.12 app-alternatives/ninja >=dev-build/cmake-3.28.5 >=dev-lang/go-1.24.11:0/1.27.5= app-arch/unzip virtual/pkgconfig
-BLAKE2B: 5bb3b1d67fbd02c0da3364d3867562f04c5ed58c124c0a5e68a04e10dabe7a79ac0d3e732c610ac7c7035d2cf1944f5141ce91c9b1e6c25e3677f973e1a36fff
-BUILD_ID: 1
-BUILD_TIME: 1798257666
+BLAKE2B: 06ea843d7bc537560f290b1784b0ed1da23554061551b1749e5d11b9fd2de37127ea3470a484b07d187baa361316cf61e67bb9ecff65fe1125e18eb3314ae1d7
+BUILD_ID: 2
+BUILD_TIME: 1798777154
 CPV: sci-ml/ollama-0.40.26
 DEFINED_PHASES: compile configure install postinst preinst prepare test unpack
-DEPEND: acct-group/ollama acct-user/ollama >=sci-ml/ggml-1.2.0:0/1.3.0=
+DEPEND: acct-group/ollama acct-user/ollama >=sci-ml/ggml-1.2.0:0/1.4.0=
 EAPI: 8
 KEYWORDS: ~amd64
 LICENSE: MIT
-MD5: 5b80c14307f4c5bd48a859cc5ad48714
-PATH: pkgs-sci-ml/ollama-0.40.26-1.gpkg.tar
+MD5: a943cd6dd013f4b93ba8bc57d6c21896
+PATH: pkgs-sci-ml/ollama-0.40.26-2.gpkg.tar
 PROVIDES: x86_64: libllama-common.so.1 libllama-quantize-impl.so libllama-server-impl.so libllama.so.1 libmtmd.so.1
-RDEPEND: acct-group/ollama acct-user/ollama >=sci-ml/ggml-1.2.0:0/1.3.0= net-misc/curl:0/0= >=sys-libs/glibc-2.43-r8
-REPO_REVISIONS: {"gentoo": "d483ee3478b7f712e723842c572ce389e87569fb"}
+RDEPEND: acct-group/ollama acct-user/ollama >=sci-ml/ggml-1.2.0:0/1.4.0= net-misc/curl:0/0= >=sys-libs/glibc-2.43-r8
+REPO_REVISIONS: {"gentoo": "a403fe88b3e141362707ce68f799516d4cb00291"}
 REQUIRES: x86_64: libc.so.6 libgcc_s.so.1 libggml-base.so.1 libggml.so.1 libm.so.6 libstdc++.so.6
 RESTRICT: mirror test
-SHA1: 12bfff74c9ab80a4ca0aeaeaca622acf6d052578
-SHA512: 5d923e524b6f8b1c5d2bac41c4768f7c4de7dc55b57043a4855d7ae8801ce00d2bcbd4090aae6218c21af8dd6e4dc6d40b250aa63061e58a6e9145d5ff99c68f
-SIZE: 25600000
+SHA1: 802ce5aaa4849272ea3068b8622981f2b9b33902
+SHA512: d52bfdb144bb723cfd14784346ea34f64c36f052d5122b995808e5a2d73c79cb93ef4effb053665d4c7edeac4452bcb912c3ab66738c6778bff3e5e7bbce29b1
+SIZE: 25589760
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
-MTIME: 1798257672
+MTIME: 1798777161
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -56898,6 +56898,29 @@ SHA1: b26591be7020ec3c63df7b48c0767e17f09c6838
 SIZE: 1566720
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
 MTIME: 1795932586
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-python/snakeoil-0.11.6[python_targets_python3_14(-)] >=app-shells/bash-5.3[readline] dev-python/lxml[python_targets_python3_14(-)] dev-python/py-landlock[python_targets_python3_14(-)] >=dev-python/flit-core-3.8[python_targets_python3_14(-)] dev-lang/python:3.14 >=dev-python/gpep517-16[python_targets_python3_14(-)]
+BLAKE2B: fdbf581fe2b246a85560eca40d6fde91cc5e069c5a87cc253765dccd4d6aa53e6f61f62babf22b2c8b55d5582de5708e3bba23311c2de6c570bd68eeaedc9ed2
+BUILD_ID: 1
+BUILD_TIME: 1798776571
+CPV: sys-apps/pkgcore-0.12.52
+DEFINED_PHASES: compile configure install prepare test
+DEPEND: dev-lang/python:3.14
+EAPI: 8
+IUSE: test python_targets_python3_13 python_targets_python3_14 python_targets_python3_15
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~x64-macos
+LICENSE: BSD MIT
+MD5: 89458ac42e38cc4754bdeb85b34dad8d
+PATH: pkgs-sys-apps/pkgcore-0.12.52-1.gpkg.tar
+RDEPEND: >=dev-python/snakeoil-0.11.6[python_targets_python3_14(-)] >=app-shells/bash-5.3[readline] dev-python/lxml[python_targets_python3_14(-)] dev-python/py-landlock[python_targets_python3_14(-)] dev-lang/python:3.14
+RESTRICT: test
+SHA1: d4edcfa83afe4f542efe3ce677d5a29b8ea8b93f
+SHA512: f0ef4572f03067bec6b76af9404919b51adfc9a6e3311c9854c463698840913150197720650c92bd4228b091cea6d45bf3080a3129cdea6c0c651a421f81ab9d
+SIZE: 1576960
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_targets_python3_14
+MTIME: 1798776573
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
