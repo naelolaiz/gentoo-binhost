@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1798775589
-PACKAGES: 2757
+TIMESTAMP: 1798775896
+PACKAGES: 2758
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -10993,6 +10993,31 @@ SHA1: 5893135e424db1ea38cf6d50f46713e30995f040
 SIZE: 266240
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1796079801
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=app-portage/elt-patches-20250306
+BLAKE2B: 79b79fe1a133358954a051f41eab55d48ec60b674492bcfbf7f5333dcc10618e9f02f84a50997894072b2c74823fc80724d8246820d8dda8b50286cfd97faf0b
+BUILD_ID: 1
+BUILD_TIME: 1798775842
+CPV: dev-libs/libbsd-0.11.8-r1
+DEFINED_PHASES: compile configure install prepare test unpack
+DEPEND: app-crypt/libmd[abi_x86_64(-)] >=sys-kernel/linux-headers-3.17
+EAPI: 8
+IUSE: static-libs abi_x86_32 abi_x86_64 abi_x86_x32 abi_mips_n32 abi_mips_n64 abi_mips_o32 abi_s390_32 abi_s390_64 verify-sig
+KEYWORDS: ~alpha amd64 arm arm64 ~hppa ~loong ~m68k ~mips ppc ppc64 ~riscv ~s390 ~sparc x86
+LICENSE: BEER-WARE BSD BSD-2 BSD-4 ISC MIT
+MD5: 359c155ef91367f5e26b1327064bbdd8
+PATH: pkgs-dev-libs/libbsd-0.11.8-r1-1.gpkg.tar
+PROVIDES: x86_64: libbsd.so.0
+RDEPEND: app-crypt/libmd[abi_x86_64(-)] >=sys-libs/glibc-2.43-r8
+REPO_REVISIONS: {"gentoo": "a403fe88b3e141362707ce68f799516d4cb00291"}
+REQUIRES: x86_64: libc.so.6 libmd.so.0
+SHA1: 5abd5f827f54b92bf348bda3708eac3fcbe5714b
+SHA512: 1d681556e7cf3c5e109ed9eafa07a8ac929ea05f6211dc99a52c5d44e1fa37575e439feebff2b7a6606be9352a828486563068ce45946cbb8e73e08abf7d4dc5
+SIZE: 266240
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1798775844
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
