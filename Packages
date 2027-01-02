@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1798863310
-PACKAGES: 2765
+TIMESTAMP: 1798868183
+PACKAGES: 2771
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -54785,6 +54785,31 @@ MTIME: 1794203178
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: app-alternatives/ninja >=dev-lang/swig-4.0 app-alternatives/ninja >=dev-build/cmake-3.28.5
+BLAKE2B: 26c96baba8771e4d5061cdbdb88b39f1fba8192b9930554d449baa80f89d029dc7cb56cfa9baac69416c2452b1c54e5f1b1e0563c991de3b44a5675b3018b20d
+BUILD_ID: 1
+BUILD_TIME: 1798867842
+CPV: sci-electronics/kicad-10.0.9
+DEFINED_PHASES: compile configure install postinst postrm prepare pretend setup test unpack
+DEPEND: app-arch/zstd:0/1= app-crypt/libsecret app-text/poppler[cairo] dev-cpp/abseil-cpp:0/2601.1.0-cpp20= dev-db/unixODBC dev-libs/boost:0/1.91.0=[context,nls] >=dev-libs/libgit2-1.5:0/1.9= dev-libs/libspnav >=dev-libs/protobuf-27.2:0/34.2.0=[protobuf,protoc] >=dev-libs/nng-1.10.0:0/0= media-libs/fontconfig media-libs/freeglut media-libs/freetype:2 >=media-libs/glm-0.9.9.1 media-libs/harfbuzz:0/6.0.0= media-libs/mesa[X(+)] net-misc/curl >=sci-libs/opencascade-7.5.0:0/7.8= >=x11-libs/cairo-1.8.8:0/0= >=x11-libs/pixman-0.30 >=sci-electronics/ngspice-28[shared] virtual/zlib:0/1= x11-libs/wxGTK:3.2-gtk3/3.2=[X,opengl,webkit] >=dev-libs/wayland-1.20 dev-libs/boost:0/1.91.0=[context,nls,python,python_targets_python3_14(-)] >=dev-python/wxpython-4.2.0:*[python_targets_python3_14(-)] dev-lang/python:3.14 sys-devel/gettext
+EAPI: 8
+IUSE: doc examples nls openmp test wayland python_single_target_python3_12 python_single_target_python3_13 python_single_target_python3_14
+KEYWORDS: ~amd64 ~arm64 ~riscv ~x86
+LICENSE: GPL-2+ GPL-3+ Boost-1.0 BSD BSD-2 Apache-2.0 ISC MIT ZLIB CC-BY-SA-4.0 CC0-1.0 WTFPL-2
+MD5: 9abded8425d1f64ae64bf6b1d71d1a8d
+PATH: pkgs-sci-electronics/kicad-10.0.9-1.gpkg.tar
+PROVIDES: x86_64: _cvpcb.kiface _eeschema.kiface _gerbview.kiface _kipython.kiface _pcb_calculator.kiface _pcbnew.kiface _pl_editor.kiface libkiapi.so.10.0.9 libkicad_3dsg.so.2.0.0 libkicommon.so.10.0.9 libkigal.so.10.0.9 libs3d_plugin_idf.so libs3d_plugin_oce.so libs3d_plugin_vrml.so
+RDEPEND: app-arch/zstd:0/1= app-crypt/libsecret app-text/poppler[cairo] dev-cpp/abseil-cpp:0/2601.1.0-cpp20= dev-db/unixODBC dev-libs/boost:0/1.91.0=[context,nls] >=dev-libs/libgit2-1.5:0/1.9= dev-libs/libspnav >=dev-libs/protobuf-27.2:0/34.2.0=[protobuf,protoc] >=dev-libs/nng-1.10.0:0/0= media-libs/fontconfig media-libs/freeglut media-libs/freetype:2 >=media-libs/glm-0.9.9.1 media-libs/harfbuzz:0/6.0.0= media-libs/mesa[X(+)] net-misc/curl >=sci-libs/opencascade-7.5.0:0/7.8= >=x11-libs/cairo-1.8.8:0/0= >=x11-libs/pixman-0.30 >=sci-electronics/ngspice-28[shared] virtual/zlib:0/1= x11-libs/wxGTK:3.2-gtk3/3.2=[X,opengl,webkit] >=dev-libs/wayland-1.20 dev-libs/boost:0/1.91.0=[context,nls,python,python_targets_python3_14(-)] >=dev-python/wxpython-4.2.0:*[python_targets_python3_14(-)] dev-lang/python:3.14 sys-devel/gettext sci-electronics/electronics-menu >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libGLU.so.1 libGLX.so.0 libOpenGL.so.0 libTKBO.so.7.8 libTKBRep.so.7.8 libTKCDF.so.7.8 libTKDEGLTF.so.7.8 libTKDEIGES.so.7.8 libTKDEPLY.so.7.8 libTKDESTEP.so.7.8 libTKDESTL.so.7.8 libTKDEVRML.so.7.8 libTKG3d.so.7.8 libTKGeomBase.so.7.8 libTKLCAF.so.7.8 libTKMath.so.7.8 libTKMesh.so.7.8 libTKPrim.so.7.8 libTKRWMesh.so.7.8 libTKShHealing.so.7.8 libTKTopAlgo.so.7.8 libTKXCAF.so.7.8 libTKXSBase.so.7.8 libTKernel.so.7.8 libabsl_hash.so.2601.0.0 libabsl_log_entry.so.2601.0.0 libabsl_log_internal_message.so.2601.0.0 libabsl_time_zone.so.2601.0.0 libc.so.6 libcairo.so.2 libcurl.so.4 libfontconfig.so.1 libfreetype.so.6 libgcc_s.so.1 libgdk-3.so.0 libgio-2.0.so.0 libgit2.so.1.9 libglib-2.0.so.0 libgobject-2.0.so.0 libgtk-3.so.0 libharfbuzz.so.0 libm.so.6 libnng.so.1 libodbc.so.2 libpoppler-glib.so.8 libprotobuf.so.34.2.0 libpython3.14.so.1.0 libsecret-1.so.0 libspnav.so.0 libstdc++.so.6 libwayland-client.so.0 libwx_baseu-3.2.so.0 libwx_baseu_net-3.2.so.0 libwx_baseu_xml-3.2.so.0 libwx_gtk3u_aui-3.2.so.0 libwx_gtk3u_core-3.2.so.0 libwx_gtk3u_gl-3.2.so.0 libwx_gtk3u_html-3.2.so.0 libwx_gtk3u_propgrid-3.2.so.0 libwx_gtk3u_stc-3.2.so.0 libwx_gtk3u_webview-3.2.so.0 libz.so.1 libzstd.so.1
+RESTRICT: test
+SHA1: da821b07f82b28d2a77626e97c660c663dea1c2a
+SHA512: b5fef1f7fa086e0d90c1bc9233cfbf8b30cb106d2542419bfa3843446e561d3068d2e27f2629610b2343d432ce7c9111b1537e50d96a1ac31daa73c5d1b745b8
+SIZE: 78049280
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux nls openmp python_single_target_python3_14 wayland
+MTIME: 1798867848
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
 BUILD_ID: 1
 BUILD_TIME: 1791214530
@@ -54823,6 +54848,27 @@ MTIME: 1794203215
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
+BLAKE2B: 19a4b708b25faf489de5c039f419afb9268392e0ecf40b61d12d6a072747e755171445477e91079d3a2e1e0c60e12c18722e1924315c6030b37cdcb14855c694
+BUILD_ID: 1
+BUILD_TIME: 1798867873
+CPV: sci-electronics/kicad-footprints-10.0.9
+DEFINED_PHASES: compile configure install postinst prepare test
+EAPI: 8
+IUSE: stpz
+KEYWORDS: ~amd64 ~arm64 ~riscv ~x86
+LICENSE: CC-BY-SA-4.0
+MD5: 90715fc1a4c591a03b61eabf4d4904f1
+PATH: pkgs-sci-electronics/kicad-footprints-10.0.9-1.gpkg.tar
+RDEPEND: >=sci-electronics/kicad-8.0.0
+SHA1: 1f9fe80451767a349c08bd8f2f553fb1b9c9c878
+SHA512: 44b7d5d8bca7778b3f517e6f5291161ab6d9e0a8e52c6ce46a42ca5419917aaf7b0501d685b0691d9e051e7ba4e3630548460ca75a3630f9448848ac52adfda2
+SIZE: 9297920
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1798867879
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BUILD_ID: 1
 BUILD_TIME: 1791214657
 CPV: sci-electronics/kicad-meta-10.0.5
@@ -54858,6 +54904,26 @@ SHA1: fbbc84be93fcbc226fe7f8c8be664a1b5d565376
 SIZE: 20480
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1794203324
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BLAKE2B: bb1a8e95ade347b0ffd5495f99622656c3a12a9481ba61627e2fbf72a47d19028d56a75d71cf6e11517cdbac6e73537c2e9968c9873783d84afc93330ccd6e13
+BUILD_ID: 1
+BUILD_TIME: 1798867993
+CPV: sci-electronics/kicad-meta-10.0.9
+DEFINED_PHASES: -
+EAPI: 8
+IUSE: doc minimal
+KEYWORDS: ~amd64 ~arm64 ~riscv ~x86
+LICENSE: metapackage
+MD5: b3169e0d477a4d4967aba9eadadd96d9
+PATH: pkgs-sci-electronics/kicad-meta-10.0.9-1.gpkg.tar
+RDEPEND: >=sci-electronics/kicad-10.0.9 >=sci-electronics/kicad-symbols-10.0.9 >=sci-electronics/kicad-footprints-10.0.9 >=sci-electronics/kicad-packages3d-10.0.9 >=sci-electronics/kicad-templates-10.0.9
+SHA1: 0435c3ae715b21415a6bec37a3dba7785a03770c
+SHA512: b72f9032dc4bf7ecf38761db4fd665a626f95036cd6ed4a7e400b75f8619d968837e9545fdc642336c12f03824f41c16fed687cbbbfdebb82ecebdc8720d85d9
+SIZE: 20480
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1798867993
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -54900,6 +54966,27 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
+BLAKE2B: 8c39bd1c21842c0a7b46797898b5019fe47bef13c6661c524c8ebaf58c6d735a9b674ed6bef2c8ff1c47c6f27244333d56a728662d819374a0a3d89b7d9b8b39
+BUILD_ID: 1
+BUILD_TIME: 1798867955
+CPV: sci-electronics/kicad-packages3d-10.0.9
+DEFINED_PHASES: compile configure install postinst prepare pretend setup test
+EAPI: 8
+IUSE: stpz
+KEYWORDS: ~amd64 ~arm64 ~riscv ~x86
+LICENSE: CC-BY-SA-4.0
+MD5: 337031011d18ea695d187e2083bf0a1f
+PATH: pkgs-sci-electronics/kicad-packages3d-10.0.9-1.gpkg.tar
+RDEPEND: >=sci-electronics/kicad-10.0.0
+SHA1: 195c8f0c59c43b216f8f740cbaea948d92099ea7
+SHA512: 715d9ae84c6e3c17afd69d920ede74795ee4fe53cb10adc124a695d3a87703b2ef55f891da22ea7eb18b20804e4df71e1725e7d46f9f36ff3597eecb5ad60140
+SIZE: 531834880
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1798867972
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
 BUILD_ID: 1
 BUILD_TIME: 1791214512
 CPV: sci-electronics/kicad-symbols-10.0.5
@@ -54937,6 +55024,26 @@ REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
 BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
+BLAKE2B: 745304e3e1d858b217c125951a5c6e0995c019792ead4c36ed8b447ae2a6b0dbaed4e27a78dede222496825c6dcb65334a5b19e0fdce08a28a56d68e6ecae1e1
+BUILD_ID: 1
+BUILD_TIME: 1798867861
+CPV: sci-electronics/kicad-symbols-10.0.9
+DEFINED_PHASES: compile configure install prepare test
+EAPI: 8
+KEYWORDS: ~amd64 ~arm64 ~riscv ~x86
+LICENSE: CC-BY-SA-4.0
+MD5: d0e7624cf750ed73c8d4f74b7c964b14
+PATH: pkgs-sci-electronics/kicad-symbols-10.0.9-1.gpkg.tar
+RDEPEND: >=sci-electronics/kicad-8.0.0
+SHA1: 2a5489e82f29b890b8e926e4c8624a89a8fc6318
+SHA512: a7ad77001f6b7ebbdaea6c7d59d8e3d4b4ebb10f6f80791971978b53d56bf379c6d88d6cda66fcdc6148c2e250bd1611d0b284bb2b73c8931e3de77c0788ff6c
+SIZE: 5447680
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1798867863
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
 BUILD_ID: 1
 BUILD_TIME: 1791214645
 CPV: sci-electronics/kicad-templates-10.0.5
@@ -54969,6 +55076,26 @@ SHA1: e1c8f60ecd53894f4a12c137266f10b4ece6afb9
 SIZE: 2877440
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux
 MTIME: 1794203321
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-alternatives/ninja >=dev-build/cmake-3.28.5
+BLAKE2B: 3f834bda679710f9e8c93475c082766ed4d1145c15555570f1210d9da716b2bc5b6a1d4bd2c9c36e93db5822af8bdb0c4b5d1892248d35852ca60ead2326171d
+BUILD_ID: 1
+BUILD_TIME: 1798867990
+CPV: sci-electronics/kicad-templates-10.0.9
+DEFINED_PHASES: compile configure install prepare test
+EAPI: 8
+KEYWORDS: ~amd64 ~arm64 ~riscv ~x86
+LICENSE: CC-BY-SA-4.0
+MD5: c65be6b70a47b46893141b6bbc12f375
+PATH: pkgs-sci-electronics/kicad-templates-10.0.9-1.gpkg.tar
+RDEPEND: >=sci-electronics/kicad-8.0.0
+SHA1: 42a033511649cb3cd7e5edf05e8b0057eb7c3ee1
+SHA512: 6640418bdf1e9ed0981069d9f644ee1d79af79d060992de201bcd7a4d73c212b9c11d5a4eacc7aaecb06fa021fd06b555c2a82a004915ee0bcf426ae05800782
+SIZE: 2877440
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux
+MTIME: 1798867991
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
