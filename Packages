@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1798868498
-PACKAGES: 2775
+TIMESTAMP: 1798868812
+PACKAGES: 2779
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -1166,6 +1166,29 @@ SHA1: 584e2308cdf5354db0d2a92c7ccc99343cdecadf
 SIZE: 2856960
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux symlink
 MTIME: 1794296039
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: app-arch/xz-utils[extra-filters(+)]
+BLAKE2B: c83770b1ea052de1478b2b49f6f3c788da4bebc4f5b347ac3d9d5128b92d597d32c0a3057cae008b6c1c941a017fc8bc1e387ff478cc41efc0403e95f3a1ec8c
+BUILD_ID: 1
+BUILD_TIME: 1798868479
+CPV: app-arch/7zip-26.07
+DEFINED_PHASES: compile install prepare setup
+EAPI: 8
+IUSE: uasm jwasm rar +symlink
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: LGPL-2 BSD
+MD5: 9c424199b3bd3f44b726656c23d17737
+PATH: pkgs-app-arch/7zip-26.07-1.gpkg.tar
+PROVIDES: x86_64: 7z.so
+RDEPEND: !app-arch/p7zip >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6 libgcc_s.so.1 libstdc++.so.6
+SHA1: 074296ac1c7d1670b5d95a14bcaa4fb4db2068cc
+SHA512: e1ebd072b8b1966b508796cd8d7bf5fea99da8de6eb682c53a6146cfa1792d07b962f6b422b3e1c403c933cec19fce8696bbeef6c25160ec12f95053ff892d63
+SIZE: 2867200
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux symlink
+MTIME: 1798868480
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -3181,6 +3204,31 @@ MTIME: 1798518750
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: >=dev-build/autoconf-2.71 virtual/pkgconfig sys-devel/gettext
+BLAKE2B: a08a6bfcdcdb84ae99cfdb29d680db379c1ad1395b9335a0c4fa366edeebb5fc453af43d3da775077c09d25304154ac24611345a8a7b27758c4fd08c17c5f5e3
+BUILD_ID: 1
+BUILD_TIME: 1798868620
+CPV: app-editors/gvim-9.2.1653
+DEFINED_PHASES: compile configure install postinst postrm prepare setup test
+DEPEND: ~app-editors/vim-core-9.2.1653 >=app-eselect/eselect-vi-1.1 >=sys-libs/ncurses-5.2-r2:0/6= sys-apps/acl x11-libs/libICE x11-libs/libSM x11-libs/libXext x11-libs/libXt x11-libs/gtk+:3[X] x11-libs/libXft x11-libs/cairo >=x11-libs/pango-1.44 dev-libs/libsodium:0/26= dev-util/cscope virtual/libintl media-libs/libcanberra dev-libs/wayland x11-base/xorg-proto
+EAPI: 8
+IUSE: acl crypt cscope debug gtk4 images lua minimal motif netbeans nls +pango perl python racket ruby selinux session sound tcl wayland perl_features_debug perl_features_ithreads perl_features_quadmath lua_single_target_luajit lua_single_target_lua5-1 lua_single_target_lua5-3 lua_single_target_lua5-4 python_single_target_python3_12 python_single_target_python3_13 python_single_target_python3_14
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~arm64-macos ~x64-macos ~x64-solaris
+LICENSE: vim
+MD5: 382fbebf2ef59a99bda49dc4ffc0eb4f
+PATH: pkgs-app-editors/gvim-9.2.1653-1.gpkg.tar
+PDEPEND: app-vim/gentoo-syntax
+RDEPEND: ~app-editors/vim-core-9.2.1653 >=app-eselect/eselect-vi-1.1 >=sys-libs/ncurses-5.2-r2:0/6= sys-apps/acl x11-libs/libICE x11-libs/libSM x11-libs/libXext x11-libs/libXt x11-libs/gtk+:3[X] x11-libs/libXft x11-libs/cairo >=x11-libs/pango-1.44 dev-libs/libsodium:0/26= dev-util/cscope virtual/libintl media-libs/libcanberra dev-libs/wayland >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libX11.so.6 libXt.so.6 libacl.so.1 libc.so.6 libcairo.so.2 libcanberra.so.0 libgdk-3.so.0 libgdk_pixbuf-2.0.so.0 libgio-2.0.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libgtk-3.so.0 libm.so.6 libpango-1.0.so.0 libpangocairo-1.0.so.0 libsodium.so.26 libtinfo.so.6 libwayland-client.so.0
+RESTRICT: test
+SHA1: 6bd39f19038a16f5f3e5bf7317c28726494ec2fe
+SHA512: bd4d975ff8e1ae36c8e5e36dddf68b106aeb4f66d486bcd8bb5f1ce62c020017140d9f20d06c0c1547099713c8ac05de142e7667e218784364b0449af0c46f1f
+SIZE: 2519040
+USE: abi_x86_64 acl amd64 crypt cscope elibc_glibc kernel_linux lua_single_target_lua5-1 nls pango python_single_target_python3_14 sound wayland
+MTIME: 1798868623
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: virtual/pkgconfig sys-devel/gettext
 BUILD_ID: 1
 BUILD_TIME: 1793591134
@@ -4613,6 +4661,28 @@ SHA1: 5306d46ae8ffa064be07cf68fe67edf3a7f206f6
 SIZE: 399360
 USE: abi_x86_64 amd64 cron elibc_glibc kernel_linux
 MTIME: 1791281886
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: virtual/pkgconfig
+BLAKE2B: cacc289a04dc541f3084a907a6d9b8d3de9d39bc1df4f82bbe7c554edb86f04ef37a76cc02f45f977041b0d1023136d3876c6d34224adc57a914edf1ccd88e21
+BUILD_ID: 1
+BUILD_TIME: 1798868490
+CPV: app-forensics/chkrootkit-0.60
+DEFINED_PHASES: compile install postinst prepare
+EAPI: 8
+IUSE: +cron selinux
+KEYWORDS: ~alpha ~amd64 ~arm ~hppa ~mips ~ppc ~ppc64 ~s390 ~sparc ~x86
+LICENSE: BSD-2
+MD5: cee67efd8036607ba85ec4a0c769871e
+PATH: pkgs-app-forensics/chkrootkit-0.60-1.gpkg.tar
+RDEPEND: virtual/cron >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6
+SHA1: 9b1119748dc832b292d8871efbec8c65cf30b4e0
+SHA512: 5e83443f73c384ebba022af12b92844516b1a54d4a3a48d316f63b6745c6c65c06b5a49cd6fc04d1924015ea7aa0ddea9f6d0b1ebc112b1b897c49dfac790a2c
+SIZE: 419840
+USE: abi_x86_64 amd64 cron elibc_glibc kernel_linux
+MTIME: 1798868491
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -56984,6 +57054,26 @@ SHA1: 72b633b5d65756b72df87614df0e1a451850ac68
 SIZE: 153600
 USE: abi_x86_64 amd64 bios64 boot elibc_glibc kernel_linux uefi64
 MTIME: 1796469175
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: sys-devel/gcc:*
+BLAKE2B: e2c0b85ae479974b1301524f45ae88c35ada6ebd9fc36c1d40124593d40eac007816320411028ffc90d1c09148bee00952e92c58f4fff9829f36bc230610d209
+BUILD_ID: 1
+BUILD_TIME: 1798868415
+CPV: sys-apps/memtest86+-9.20
+DEFINED_PHASES: compile install postinst postrm preinst prepare prerm pretend setup
+EAPI: 8
+IUSE: bios32 bios64 +boot uefi32 uefi64 iso32 iso64 secureboot
+KEYWORDS: ~amd64 ~loong ~x86
+LICENSE: GPL-2
+MD5: dcc192da9296ab32b088aff979296ebd
+PATH: pkgs-sys-apps/memtest86_p_-9.20-1.gpkg.tar
+SHA1: f66359c948fde344e5457fcc4466509be2571b09
+SHA512: a1b95d03d717ce2d46fd65150dc7ea4dde02331e9b1f38e3fde783eaa0b3e6849202621f2d746092785b2ab3b2bea76182b4164401188a3f3bb1b19a22e4bb76
+SIZE: 153600
+USE: abi_x86_64 amd64 bios64 boot elibc_glibc kernel_linux uefi64
+MTIME: 1798868416
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
