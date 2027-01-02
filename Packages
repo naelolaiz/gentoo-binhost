@@ -1,6 +1,6 @@
 VERSION: 0
-TIMESTAMP: 1798868183
-PACKAGES: 2771
+TIMESTAMP: 1798868498
+PACKAGES: 2775
 URI: https://github.com/naelolaiz/gentoo-binhost/releases/download
 ACCEPT_KEYWORDS: amd64 ~amd64
 ACCEPT_LICENSE: @FREE @BINARY-REDISTRIBUTABLE
@@ -947,6 +947,29 @@ SHA512: 31096b041b95fc6039e41f0af79df0ad3bd7b1ab3ef79ebf939e31fe31c13f750e7e014b
 SIZE: 71680
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux unicode zlib
 MTIME: 1798170969
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: dev-build/autoconf-archive virtual/pkgconfig sys-devel/gnuconfig >=app-portage/elt-patches-20250306 || ( >=dev-build/automake-1.20:1.20 >=dev-build/automake-1.19:1.19 ) || ( >=dev-build/autoconf-2.73:2.73 >=dev-build/autoconf-2.72-r1:2.72 ) >=dev-build/libtool-2.4.7-r3 virtual/pkgconfig
+BLAKE2B: 8f1bd7f3257a352db4486d46dab18e5d78a4116651eb18f8b96b2544f70e21634ebea3f4c78c9349438133dbb7853994e8748e80037a1eeae9062ee1282bf125
+BUILD_ID: 1
+BUILD_TIME: 1798868070
+CPV: app-admin/metalog-20261231
+DEFINED_PHASES: configure install postinst preinst prepare
+DEPEND: dev-libs/libpcre2:0/3= virtual/zlib:0/1=
+EAPI: 8
+IUSE: unicode zlib
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86
+LICENSE: GPL-2
+MD5: b586d67f4825156d098f37acac4f44bf
+PATH: pkgs-app-admin/metalog-20261231-1.gpkg.tar
+RDEPEND: dev-libs/libpcre2:0/3= virtual/zlib:0/1= >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6 libpcre2-8.so.0 libz.so.1
+SHA1: b497c7fe77ab946b0e89a781a4075ed6c369aa92
+SHA512: c9f8598ea9ee8bbb077c5622255097eb99b383521cd048eaff7583806d1eb59a7930a5da4214b4b4193c00a760d0c7c82b910f0878e25ced33f66e5d998e3b53
+SIZE: 71680
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux unicode zlib
+MTIME: 1798868071
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -3521,6 +3544,30 @@ MTIME: 1798517335
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
+BDEPEND: >=dev-build/autoconf-2.71 sys-devel/gettext
+BLAKE2B: d26fd9e703342b529d69cb7f5c84c3025e6806f4a385aec0457d4357379e12d26b3bfefc6c711e80d2d8f956c8d8e8cc8ce10f855565671c7f8235260299bd36
+BUILD_ID: 1
+BUILD_TIME: 1798868190
+CPV: app-editors/vim-9.2.1653
+DEFINED_PHASES: compile configure install postinst postrm prepare setup test
+DEPEND: >=app-eselect/eselect-vi-1.1 >=sys-libs/ncurses-5.2-r2:0/6= virtual/libintl sys-apps/acl x11-libs/cairo >=x11-libs/pango-1.44 dev-libs/libsodium:0/26= >=sys-libs/gpm-1.19.3 ~app-editors/vim-core-9.2.1653 media-libs/libcanberra dev-libs/wayland x11-libs/libXt x11-base/xorg-proto
+EAPI: 8
+IUSE: X acl crypt cscope debug gpm images lua minimal nls pango perl python racket ruby selinux sound tcl terminal vim-pager wayland perl_features_debug perl_features_ithreads perl_features_quadmath lua_single_target_luajit lua_single_target_lua5-1 lua_single_target_lua5-3 lua_single_target_lua5-4 python_single_target_python3_12 python_single_target_python3_13 python_single_target_python3_14
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~arm64-macos ~x64-macos ~x64-solaris
+LICENSE: vim
+MD5: 6e07ac94b3c67002584722f7d1ffa712
+PATH: pkgs-app-editors/vim-9.2.1653-1.gpkg.tar
+PDEPEND: app-vim/gentoo-syntax
+RDEPEND: >=app-eselect/eselect-vi-1.1 >=sys-libs/ncurses-5.2-r2:0/6= virtual/libintl sys-apps/acl x11-libs/cairo >=x11-libs/pango-1.44 dev-libs/libsodium:0/26= >=sys-libs/gpm-1.19.3 ~app-editors/vim-core-9.2.1653 media-libs/libcanberra dev-libs/wayland x11-libs/libXt >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libICE.so.6 libSM.so.6 libX11.so.6 libXt.so.6 libacl.so.1 libc.so.6 libcairo.so.2 libcanberra.so.0 libglib-2.0.so.0 libgobject-2.0.so.0 libgpm.so.1 libm.so.6 libpango-1.0.so.0 libpangocairo-1.0.so.0 libsodium.so.26 libtinfo.so.6 libwayland-client.so.0
+SHA1: 1b7f7ada92c0711d49044803772c569b6ffd493b
+SHA512: d6a5933cfdc518c77bb96e014a157bcbe6ad232300336764cc11ce7cd02e5770ede6b64db3b5c4baa47830ee0f5e828349cc9ef314ffb151b545bdacca21dedb
+SIZE: 2314240
+USE: X abi_x86_64 acl amd64 crypt elibc_glibc gpm kernel_linux lua_single_target_lua5-1 nls pango python_single_target_python3_14 sound wayland
+MTIME: 1798868194
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
 BDEPEND: >=dev-build/autoconf-2.71
 BUILD_ID: 1
 BUILD_TIME: 1792305695
@@ -3722,6 +3769,28 @@ SHA512: 58482b50e5a88c057f97476be86f2ae2e28c6ae7d94a8cbf6d0f4f80b47fe297abdeb213
 SIZE: 10997760
 USE: abi_x86_64 acl amd64 elibc_glibc kernel_linux nls
 MTIME: 1798517173
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-build/autoconf-2.71
+BLAKE2B: e9e079429181e023748d36fcdcaedba3264e770bf6683013612289452cdee6eeb02b1d23eb351f03e0102178435b1670a2ee2ae2a56b6841cd41b4ab09342215
+BUILD_ID: 1
+BUILD_TIME: 1798868101
+CPV: app-editors/vim-core-9.2.1653
+DEFINED_PHASES: compile configure install postinst postrm prepare setup test
+DEPEND: >=sys-libs/ncurses-5.2-r2:0
+EAPI: 8
+IUSE: nls acl minimal
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~m68k ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~arm64-macos ~x64-macos ~x64-solaris
+LICENSE: vim
+MD5: 691cdb88a70b0875efeb8bb6b9f4d96b
+PATH: pkgs-app-editors/vim-core-9.2.1653-1.gpkg.tar
+RDEPEND: dev-util/xxd
+SHA1: 2f6a19d4d0a57929bb1a65cc465c485bef3cb1db
+SHA512: a706749afb4bf81b146ae6b68a8d6336daa65ec6070b3f23ee9cfe17b067b7b7af1e6d9c40409e7a45a062d181439d5a0a2873512a134ba2ec6cda935fbf5213
+SIZE: 10967040
+USE: abi_x86_64 acl amd64 elibc_glibc kernel_linux nls
+MTIME: 1798868105
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
@@ -10536,6 +10605,31 @@ SIZE: 153600
 SLOT: 0/4
 USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_single_target_python3_14
 MTIME: 1796706110
+REPO: gentoo
+CHOST: x86_64-pc-linux-gnu
+
+BDEPEND: >=dev-build/meson-1.2.3 app-alternatives/ninja virtual/pkgconfig
+BLAKE2B: 960bf45f75cb55a05a0f9fd8e66c06d8e970165fef69e9bf396001a21359b5e2c61d7ca5e3782c6a4a75c35f9b53a6858e1619721c7bbbf76ded73f0c57e3935
+BUILD_ID: 1
+BUILD_TIME: 1798868081
+CPV: dev-libs/gumbo-0.14.2
+DEFINED_PHASES: compile configure install prepare setup test
+EAPI: 8
+IUSE: doc test test python_single_target_python3_12 python_single_target_python3_13 python_single_target_python3_14
+KEYWORDS: ~alpha ~amd64 ~arm ~arm64 ~hppa ~loong ~mips ~ppc ~ppc64 ~riscv ~s390 ~sparc ~x86 ~x64-macos ~x64-solaris
+LICENSE: Apache-2.0
+MD5: 5c5d74dfc2cef22884bb08299007faf3
+PATH: pkgs-dev-libs/gumbo-0.14.2-1.gpkg.tar
+PROVIDES: x86_64: libgumbo.so.4
+RDEPEND: >=sys-libs/glibc-2.43-r8
+REQUIRES: x86_64: libc.so.6
+RESTRICT: test test
+SHA1: 32f53b72c5b772b35de62431189736f745d0fe2b
+SHA512: de14a745932d49170a1dc8f113a277c288300d40d035e05ff6bce9073d76e37349ab7d7c0ab833223e5e47784c8dbf1f04e5b129faadb46b234c3e51d5387ecf
+SIZE: 153600
+SLOT: 0/4
+USE: abi_x86_64 amd64 elibc_glibc kernel_linux python_single_target_python3_14
+MTIME: 1798868082
 REPO: gentoo
 CHOST: x86_64-pc-linux-gnu
 
